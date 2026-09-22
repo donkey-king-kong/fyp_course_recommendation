@@ -1224,3 +1224,82 @@ Status: Completed follow-up diligence after Opus review
 - Only the `SC4063` benchmark expected path was edited because the course description directly supports `network-security`.
 - Do not make further benchmark-label edits without similarly explicit course-description evidence or supervisor / TA review.
 - This keeps label correction separate from scorer tuning.
+
+## Benchmark Admin Dashboard Review And Tag Cleanup
+
+Status: Implemented and pushed on `benchmark-admin-dashboard`
+
+### Completed
+
+- Continued recommendation benchmark review on branch `benchmark-admin-dashboard`.
+- Applied the tag-review rule: a tag is valid only if the course teaches that topic directly; mentioning a topic as an application area is not enough.
+- Cleaned `SC4025 Digital Product Management` recommendation tags so it no longer carries inappropriate AI/ML, NLP, programming, or algorithms tags.
+- Updated `SC4025` to product-focused tags only: `product-management`, `design`, `strategy`, `metrics`, and `ethics`.
+- Added `SC4063 Network Security` as a `relevant` reviewed candidate in `software-engineer-csc-003`.
+- Cleaned security module tags for `SC4012 Software Security` and `SC4013 Application Security`.
+- Cleaned data engineering tags for `SC4023 Big Data Management`.
+- Cleaned parallel and GPU module tags for `SC4050 Parallel Computing` and `SC4064 GPU Programming`.
+- Cleaned cloud module tags for `SC4052 Cloud Computing`.
+- Calibrated Cloud / Platform career-skill priority layers in `backend/services/career_skill_mappings.py`.
+- Updated Cloud / Platform scoring in `backend/services/recommendation_service.py` so `edge-computing` receives `MPE_SPECIALISATION_CAREER_BOOST` and `high-performance-computing` receives a smaller supporting score.
+- Saved admin dashboard review decisions into `data/recommendation_benchmark_cases.json`.
+- Committed and pushed the latest saved admin review decisions:
+  - `e17700a chore: save benchmark review decisions`
+
+### Tag Cleanup Details
+
+- `SC4012 Software Security` now uses: `software-security`, `cybersecurity`, and `secure-coding`.
+- `SC4013 Application Security` now uses: `application-security`, `web-security`, `software-security`, `cybersecurity`, and `vulnerability-assessment`.
+- `SC4023 Big Data Management` now uses: `database`, `data-engineering`, `big-data`, `distributed-storage`, `distributed-systems`, and `nosql`.
+- `SC4050 Parallel Computing` now uses: `parallel-computing`, `parallel-programming`, `algorithms`, `systems`, `optimization`, and `performance-analysis`.
+- `SC4064 GPU Programming` now uses: `gpu-programming`, `systems-programming`, `parallel-computing`, `high-performance-computing`, `programming`, `systems`, and `optimization`.
+- Removed `artificial-intelligence` from `SC4064` because the course runs AI models as workloads but does not directly teach AI.
+- Removed `hardware-embedded` from `SC4064` because GPU architecture is covered but embedded systems are not directly taught.
+- `SC4052 Cloud Computing` now uses: `cloud-computing`, `distributed-systems`, `infrastructure`, `distributed-computing`, `database`, `networks`, and `algorithms`.
+- Removed `backend-engineering` and `data-science` from `SC4052` because they were too broad for the direct-topic tag rule.
+
+### Cloud Platform Calibration Notes
+
+- `cloud-platform-engineer` now has clearer priority layers:
+  - cloud platform services
+  - distributed platform foundations
+  - systems performance and reliability
+- Intended SC4xxx ranking for `cloud-platform-engineer-csc-001` is:
+  - `SC4052 Cloud Computing`
+  - `SC4051 Distributed Systems`
+  - `SC4050 Parallel Computing`
+- `SC4052` should rank first because it directly matches both the career goal and `cloud-computing` preference.
+- `SC4051` should rank above `SC4050` because distributed systems is more central to cloud platform engineering.
+- `SC4050` remains relevant, but it should be treated as supporting systems/performance knowledge rather than the top cloud-platform match.
+
+### Admin Review Decisions
+
+- Saved `adminReviewStatus: "approved"` for `software-engineer-csc-001`.
+- Saved `adminReviewStatus: "approved"` for `software-engineer-csc-003`.
+- Saved `adminReviewStatus: "approved"` for `software-engineer-csc-007`.
+- Saved `adminReviewStatus: "disapproved"` for `cloud-platform-engineer-csc-001`.
+- Saved `adminReviewStatus: "approved"` for `cybersecurity-engineer-csc-001`.
+- The `cloud-platform-engineer-csc-001` disapproval note records that `SC4052 Cloud Computing` and `SC4051 Distributed Systems` are highly relevant but were not returned by the saved prediction, while `SC4050 Parallel Computing` should not rank above the direct cloud/distributed systems matches.
+
+### Validation
+
+- Ran `.venv/bin/python -m json.tool data/modules.json`.
+- Ran `.venv/bin/python -m json.tool data/recommendation_benchmark_cases.json`.
+- Ran `.venv/bin/python -m compileall backend/services/career_skill_mappings.py backend/services/recommendation_service.py`.
+- Before committing the saved admin decisions, re-ran `.venv/bin/python -m json.tool data/recommendation_benchmark_cases.json`.
+- Confirmed the final admin-save diff was limited to `adminReviewStatus` and `adminReviewNotes` fields in `data/recommendation_benchmark_cases.json`.
+- Did not run the full benchmark evaluator after the latest Cloud / Platform scoring calibration.
+
+### Not Included
+
+- No PR was created for the pushed branch.
+- No full benchmark evaluation was run after the latest scoring calibration.
+- No automated recommender tests were added.
+- No Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, ML logic, MyCareersFuture scraping, auth, SSO, or backend user persistence.
+- `Recommendation_Technical_Audit.md` remains untracked and was not touched.
+
+### Next Step
+
+- If verifying the latest Cloud / Platform scoring behaviour, run a focused single-case recommendation check for `cloud-platform-engineer-csc-001` before running or refreshing the full benchmark.
+- If refreshing benchmark JSON, regenerate predictions only after reseeding or restarting the backend if needed.
+- Continue admin case review using the direct-topic tag-review rule and avoid overfitting module tags to career relevance.
