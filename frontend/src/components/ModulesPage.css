@@ -86,8 +86,8 @@
 }
 
 .modules-reset-button {
-  min-height: 2.65rem;
-  padding: 0 0.9rem;
+  min-height: 2.75rem;
+  padding: 0 1rem;
 }
 
 .modules-status-row {
@@ -157,15 +157,20 @@
 }
 
 .module-card:hover {
+  border-color: var(--accent-text);
   background: var(--raised-bg);
 }
 
 .module-card-code {
-  color: var(--muted-text);
+  justify-self: start;
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.25rem;
+  color: var(--heading-text);
   font-family: var(--font-mono);
   font-size: 0.8125rem;
-  font-weight: 500;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
+  background: var(--raised-bg);
 }
 
 .module-card-title {
@@ -196,8 +201,14 @@
   font-weight: 500;
 }
 
+.module-card-categories span:first-child {
+  border-color: transparent;
+  color: var(--ok-text);
+  background: color-mix(in srgb, var(--ok-text) 14%, transparent);
+}
+
 .module-card-signals {
-  color: var(--faint-text);
+  color: var(--muted-text);
   font-family: var(--font-mono);
   font-size: 0.75rem;
   font-variant-numeric: tabular-nums;

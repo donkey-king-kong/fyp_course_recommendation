@@ -1,24 +1,27 @@
 /* Theme tokens. Every page reads these, so changing them here restyles all screens. */
 .app-shell {
-  --page-text: #171717;
-  --panel-border: rgba(23, 23, 23, 0.1);
-  --page-bg: #f7f7f5;
-  --header-bg: #ffffff;
-  --raised-bg: #f0f0ee;
-  --header-shadow: 0 1px 2px rgba(23, 23, 23, 0.04);
-  --heading-text: #171717;
-  --muted-text: #525252;
-  --faint-text: #737373;
-  --accent-text: #0f6f7c;
-  --accent-bg: #0f6f7c;
+  --page-text: #1f1c18;
+  --panel-border: #ded7cb;
+  --page-bg: #f5f2ec;
+  --header-bg: #fffdf9;
+  --raised-bg: #ece7dd;
+  --header-shadow: none;
+  --heading-text: #17140f;
+  --muted-text: #575147;
+  --faint-text: #7a7366;
+  --accent-text: #a8232c;
+  --accent-bg: #a8232c;
+  --accent-soft: rgba(168, 35, 44, 0.09);
   --on-accent: #ffffff;
+  --gold: #a8232c;
   --danger-text: #b42318;
-  --ok-text: #15803d;
-  --warn-text: #a15c07;
+  --ok-text: #2f6f4a;
+  --warn-text: #8a5a12;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
-  --input-bg: #ffffff;
-  --input-text: #171717;
-  --input-placeholder: #737373;
+  --input-bg: #fffdf9;
+  --input-text: #1f1c18;
+  --input-placeholder: #7a7366;
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
@@ -31,25 +34,29 @@
   background: var(--page-bg);
 }
 
+/* Dark is a warm charcoal, not black or blue, so it stays readable and avoids the default tech look. */
 .app-shell[data-theme='dark'] {
-  --page-text: #ededed;
-  --panel-border: rgba(237, 237, 237, 0.1);
-  --page-bg: #141415;
-  --header-bg: #19191b;
-  --raised-bg: #232325;
+  --page-text: #f1ece2;
+  --panel-border: #5a544a;
+  --page-bg: #2b2823;
+  --header-bg: #37332d;
+  --raised-bg: #46413a;
   --header-shadow: none;
-  --heading-text: #ededed;
-  --muted-text: #a1a1a6;
-  --faint-text: #85858b;
-  --accent-text: #5eb3bf;
-  --accent-bg: #5eb3bf;
-  --on-accent: #0f1a1c;
-  --danger-text: #f0777b;
-  --ok-text: #4cc38a;
-  --warn-text: #e0a458;
-  --input-bg: #141415;
-  --input-text: #ededed;
-  --input-placeholder: #85858b;
+  --heading-text: #f6f2ea;
+  --muted-text: #d0c9bb;
+  --faint-text: #b5ad9c;
+  --accent-text: #ee8a8f;
+  --accent-bg: #e0646b;
+  --accent-soft: rgba(238, 138, 143, 0.14);
+  --on-accent: #1c0b0c;
+  --gold: #e0646b;
+  --danger-text: #ff9a94;
+  --ok-text: #7fcf9f;
+  --warn-text: #e8b565;
+  --input-bg: #2b2823;
+  --input-text: #f1ece2;
+  --input-placeholder: #b5ad9c;
+  background: var(--page-bg);
 }
 
 /* One slim bar: product name on the left, navigation and theme on the right. */
@@ -80,11 +87,34 @@
   text-align: left;
 }
 
+.app-brand {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.app-brand-mark {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.25rem;
+  color: var(--on-accent);
+  background: var(--accent-bg);
+}
+
+/* Headings use a serif display face; body and controls stay sans for legibility. */
+.app-shell h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
 .app-header h1 {
   margin: 0;
   color: var(--heading-text);
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 650;
   line-height: 1.5;
   letter-spacing: 0;
 }
@@ -95,7 +125,8 @@
 }
 
 .nav-button {
-  padding: 0.375rem 0.75rem;
+  min-height: 2.25rem;
+  padding: 0.375rem 0.875rem;
   border: none;
   border-radius: 0.5rem;
   color: var(--muted-text);
@@ -112,9 +143,14 @@
   background: var(--raised-bg);
 }
 
+.nav-button.active:hover {
+  color: var(--on-accent);
+  background: var(--accent-bg);
+}
+
 .nav-button.active {
-  color: var(--heading-text);
-  background: var(--raised-bg);
+  color: var(--on-accent);
+  background: var(--accent-bg);
 }
 
 .nav-button:focus-visible {
@@ -205,8 +241,8 @@
 }
 
 .roadmap-empty-state {
-  width: min(100%, 36rem);
-  padding: 1.5rem;
+  width: min(100%, 44rem);
+  padding: 2rem;
   border: 1px solid var(--panel-border);
   border-radius: 0.75rem;
   background: var(--header-bg);
@@ -217,14 +253,60 @@
 .roadmap-empty-state h2 {
   margin: 0 0 0.5rem;
   color: var(--heading-text);
-  font-size: 1.125rem;
+  font-size: 1.375rem;
+  font-weight: 650;
+}
+
+.roadmap-empty-state > p {
+  margin: 0 0 1.5rem;
+  color: var(--muted-text);
+  line-height: 1.6;
+}
+
+.roadmap-steps {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0 0 1.75rem;
+  list-style: none;
+  counter-reset: step;
+}
+
+.roadmap-steps li {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: 0 1rem;
+  align-items: start;
+  padding: 0.875rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--raised-bg);
+  counter-increment: step;
+}
+
+.roadmap-steps li::before {
+  display: grid;
+  grid-row: 1 / span 2;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--on-accent);
+  font-size: 0.875rem;
+  font-weight: 650;
+  background: var(--accent-bg);
+  content: counter(step);
+}
+
+.roadmap-steps strong {
+  color: var(--heading-text);
+  font-size: 0.9375rem;
   font-weight: 600;
 }
 
-.roadmap-empty-state p {
-  margin: 0 0 1.25rem;
+.roadmap-steps span {
   color: var(--muted-text);
-  line-height: 1.6;
+  font-size: 0.875rem;
+  line-height: 1.5;
 }
 
 .roadmap-error-state {
@@ -232,12 +314,13 @@
 }
 
 .roadmap-error-state h2,
-.roadmap-error-state p {
+.roadmap-error-state > p {
   color: var(--danger-text);
 }
 
 .roadmap-empty-state button {
-  padding: 0.5rem 1rem;
+  min-height: 2.75rem;
+  padding: 0.625rem 1.25rem;
   border: 0;
   border-radius: 0.5rem;
   color: var(--on-accent);
