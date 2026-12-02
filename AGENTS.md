@@ -29,7 +29,7 @@ The system should eventually support:
 - Curriculum guide upload and roadmap extraction
 - Transcript upload and completed course extraction
 - Chat-based course recommendations
-- Job-market-aware recommendations using scraped job postings (LinkedIn first)
+- Job-market-aware recommendations using a permitted source, with MyCareersFuture as a candidate
 - Future integration with Neo4j, ChromaDB, LangGraph, and OpenAI
 
 ## Tech Stack
@@ -42,7 +42,7 @@ Backend:
 - LangGraph
 - Neo4j
 - ChromaDB
-- Job posting scraper (LinkedIn first)
+- MyCareersFuture scraper
 - PDF curriculum guide parser
 - PDF transcript parser
 
@@ -115,7 +115,7 @@ The project should be organized into clear responsibility layers:
 - Frontend layer: React pages, components, hooks, state, and API calls
 - API layer: FastAPI routers that receive requests and return responses
 - Service layer: business logic such as roadmap handling, transcript processing, student context building, and recommendation logic
-- Data access/tools layer: clients and utilities for Neo4j, ChromaDB, job posting sources, transcript parsing, and OpenAI
+- Data access/tools layer: clients and utilities for Neo4j, ChromaDB, MyCareersFuture, transcript parsing, and OpenAI
 - Data layer: static JSON files, databases, uploaded files, and external APIs
 
 Do not use a microservice architecture.
@@ -189,7 +189,7 @@ Page -> Hook/Store -> API Client -> Backend -> Component UI
 
 - Read [docs/STATUS.md](docs/STATUS.md) for current capabilities, evidence boundaries, priorities, and deferred work. Update that file after a coherent work unit; replace outdated status rather than appending history.
 - Read [docs/plans/Development_Plan.md](docs/plans/Development_Plan.md) when milestone order, SSO design, or future evaluation planning is relevant. Do not start deferred integrations before the agreed prerequisite work is complete.
-- Follow the dependency-based plan without calendar deadlines: baseline/policy, student skills picture, job-market evidence, pathway chat, combined evaluation, then SSO and server persistence. Job-market evidence is the active priority and may proceed before the skills picture is reviewed; follow [docs/plans/Job_Market_Plan.md](docs/plans/Job_Market_Plan.md), starting with Software Engineer and LinkedIn public job postings. The initial improvement pilot targets Software Engineer and Data Engineer; retain the other supported careers.
+- Follow the dependency-based plan without calendar deadlines: baseline/policy, student skills picture, job-market evidence, pathway chat, combined evaluation, then SSO and server persistence. The initial improvement pilot targets Software Engineer and Data Engineer; retain the other supported careers.
 - Read [docs/progress/README.md](docs/progress/README.md) to find the active progress log. Consult older logs only when their historical context is relevant.
 - Preserve closed progress logs as historical records. Old branch names, paths, and metrics in those logs describe their original work, not the current session.
 - Get the actual branch from Git; do not infer it from a documentation snapshot.
@@ -206,7 +206,8 @@ Page -> Hook/Store -> API Client -> Backend -> Component UI
 - Do not show score breakdowns in the roadmap UI unless explicitly requested.
 - Do not add automated recommender tests yet. Existing benchmark, coverage, and counterfactual scripts remain the evaluation tools.
 - Use completed AU from the transcript for academic-standing requirements, not self-declared profile year.
-- During baseline/policy work, do not add Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, or ML logic. Later integrations follow the development plan and separate work-unit approval.
+- During baseline/policy work, do not add Neo4j, ChromaDB, LangGraph, OpenAI, job scraping, embeddings, or ML logic. Later integrations follow the development plan and separate work-unit approval.
+- Verify job-data collection, storage and reuse permissions before integration; do not assume an accessible endpoint is an authorized public API or build around unauthorized LinkedIn scraping.
 - Keep future pathway chat grounded in recommendation evidence. Confirm preference changes before applying them and have the backend recalculate; LLM-controlled scoring is not part of the pilot.
 - Do not change benchmark labels without explicit course-content evidence or supervisor / TA review. Do not tune constants solely to improve draft-label metrics.
 - Preserve frozen Software Engineer benchmark cases 001-005 unchanged; record review findings and new scenarios separately.

@@ -52,8 +52,7 @@ Confirmed constraints:
 - If no curriculum guide is uploaded, the roadmap page should show an empty state rather than defaulting to static sample data as the student's roadmap.
 - The static roadmap JSON is sample/test data, not the final source of truth for a student's uploaded roadmap.
 - NTU SSO is planned through Microsoft Azure AD OAuth using MSAL, with Azure Object ID (`oid`) as the stable internal user identity.
-- Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, ML ranking, and LLM explanation generation are intentionally deferred.
-- Job-market evidence from scraped job postings (LinkedIn first, Software Engineer pilot) is the active priority; see [Job_Market_Plan.md](../plans/Job_Market_Plan.md).
+- Neo4j, ChromaDB, LangGraph, OpenAI, MyCareersFuture scraping, embeddings, ML ranking, and LLM explanation generation are intentionally deferred.
 
 Open decisions:
 
