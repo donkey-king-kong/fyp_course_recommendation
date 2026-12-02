@@ -19,6 +19,8 @@ export interface TranscriptUploadResponse {
   completed_transcript_course_count: number
   total_academic_units_earned: number
   unmatched_course_codes: string[]
+  // Programme printed on the transcript header, when available.
+  programme: string | null
 }
 
 export interface TranscriptMatchedCourse {

@@ -102,6 +102,17 @@ def clean_course_title(title: str) -> str:
 
     return normalized_title.strip(" :-")
 
+# The programme name is the first text line after the "PROGRAMME" label.
+def extract_programme(transcript_text: str) -> Optional[str]:
+    lines = [line.strip() for line in transcript_text.splitlines()]
+    for index, line in enumerate(lines):
+        if line.upper() == "PROGRAMME":
+            for candidate in lines[index + 1 :]:
+                if candidate:
+                    return candidate
+    return None
+
+
 def extract_total_academic_units_earned(transcript_text: str) -> Optional[float]:
     normalized_text = normalize_line(transcript_text)
     total_match = TOTAL_AU_EARNED_PATTERN.search(normalized_text)
@@ -456,4 +467,5 @@ def extract_completed_courses(file_content: bytes) -> TranscriptUploadResponse:
         completed_transcript_course_count=completed_transcript_course_count,
         total_academic_units_earned=total_academic_units_earned,
         unmatched_course_codes=unmatched_course_codes,
+        programme=extract_programme(transcript_text),
     )

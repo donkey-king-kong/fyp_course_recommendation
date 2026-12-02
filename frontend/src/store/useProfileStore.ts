@@ -17,6 +17,8 @@ export interface SignedInAccount {
   googleSub: string
   email: string
   name: string
+  givenName?: string // Missing on sessions created before names were stored.
+  familyName?: string
 }
 
 export interface StudentProfile {
@@ -26,6 +28,7 @@ export interface StudentProfile {
   major: 'CSC'
   careerGoal: string
   preferredRecommendationTags: string[]
+  transcriptProgramme: string // Programme printed on the uploaded transcript.
 }
 
 interface SavedStudentProfile {
@@ -53,6 +56,7 @@ const DEFAULT_PROFILE: StudentProfile = {
   major: 'CSC',
   careerGoal: '',
   preferredRecommendationTags: [],
+  transcriptProgramme: '',
 }
 const CAREER_GOAL_ALIASES: Record<string, string> = {
   'cybersecurity-analyst': 'cybersecurity-engineer',
@@ -124,6 +128,7 @@ function hydrateStudentProfile(profile: Partial<StudentProfile> | undefined): St
     careerGoal: normalizeCareerGoal(profile?.careerGoal),
     preferredRecommendationTags:
       profile?.preferredRecommendationTags ?? DEFAULT_PROFILE.preferredRecommendationTags,
+    transcriptProgramme: profile?.transcriptProgramme ?? '',
   }
 }
 

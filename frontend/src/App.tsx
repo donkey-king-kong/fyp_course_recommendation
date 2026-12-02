@@ -337,10 +337,8 @@ function App() {
             </button>
           </nav>
           <label className="theme-switch"> 
-            {/* Moon icon for the theme toggle. */}
-            <span className="theme-switch-icon" aria-hidden="true">
-              ☾
-            </span>
+            {/* Text label so the toggle is not an unlabeled icon. */}
+            <span>Dark mode</span>
             <input
               type="checkbox"
               aria-label="Toggle dark mode"
@@ -350,33 +348,48 @@ function App() {
             <span className="theme-switch-control" />
           </label>
         </div>
-        <div className="app-header-copy">
+        <div className="app-header-copy app-brand">
+          <span className="app-brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round">
+              <circle cx="4" cy="13.5" r="2" />
+              <circle cx="14" cy="4.5" r="2" />
+              <path d="M6 13.5h4a3 3 0 0 0 3-3V6.5" />
+            </svg>
+          </span>
           <h1>NTU Course Recommender</h1>
-          <p className="app-subtitle">
-            Get your course roadmap to plan your NTU journey.
-          </p>
         </div>
       </header>
 
       {currentView === 'roadmap' && roadmapPageError && (
         <section className="roadmap-empty-state roadmap-error-state">
-          <h2>Roadmap Needs Attention</h2>
+          <h2>Roadmap needs attention</h2>
           <p>{roadmapPageError}</p>
           <button type="button" onClick={() => setCurrentView('profile')}>
-            Go to Profile
+            Open profile
           </button>
         </section>
       )}
 
       {currentView === 'roadmap' && !roadmap && !roadmapPageError && (
         <section className="roadmap-empty-state">
-          <h2>Upload Your Curriculum Guide</h2>
-          <p>
-            Your roadmap will be generated from your uploaded curriculum guide. Go to Profile and
-            upload the PDF before planning courses.
-          </p>
+          <h2>Build your roadmap</h2>
+          <p>Set up your profile to see your semester plan and module recommendations.</p>
+          <ol className="roadmap-steps">
+            <li>
+              <strong>Upload your curriculum guide</strong>
+              <span>The PDF defines the structure of your roadmap.</span>
+            </li>
+            <li>
+              <strong>Upload your transcript</strong>
+              <span>Optional. Marks the modules you have already completed.</span>
+            </li>
+            <li>
+              <strong>Choose a career goal</strong>
+              <span>Then load recommendations for your open choice slots.</span>
+            </li>
+          </ol>
           <button type="button" onClick={() => setCurrentView('profile')}>
-            Go to Profile
+            Open profile
           </button>
         </section>
       )}
