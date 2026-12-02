@@ -54,7 +54,7 @@ SSO and server-side user persistence come after this recommendation-and-chat pha
 | 3. Job-market evidence | Integrate one permitted source for the two pilot roles; normalize and version extracted skills. | Reviewed extraction quality, dated snapshots and static-versus-market comparison. | Planned; source feasibility research can begin early. |
 | 4. Pathway chat | Build a chat stub, understand a small workflow, then add grounded model responses and confirmed preference changes. | Supported explanations, validated recalculation and deterministic fallback behavior. | Planned; depends on stable recommendation evidence. |
 | 5. Combined evaluation | Compare the baseline, skills-gap version, market-informed version and chat experience. | Human-reviewed comparisons, explanation evaluation and reproducible report evidence. | Planned; evaluation also runs throughout Steps 1-4. |
-| 6. SSO and persistence | Add NTU authentication, then move user state to server storage. | Authenticated sessions and identity-scoped persistence. | Deferred until after the recommendation-and-chat phase. |
+| 6. Sessions and persistence | Google Sign-In restricted to NTU emails is done; add server sessions, then move user state to server storage. | Authenticated sessions and identity-scoped persistence. | Login shipped ahead of Steps 3-5; sessions and server persistence deferred until after the recommendation-and-chat phase. |
 
 ### Step 1: Baseline And Policy Checklist
 
@@ -140,16 +140,15 @@ See [Evaluation.md](../evaluation/Evaluation.md) for existing tools and evidence
 - RAGAS faithfulness/relevance concerns explanations; it does not establish optimal ranking, academic eligibility or actual employment outcomes.
 - Local consented usability sessions can use synthetic or anonymized profiles before SSO. Production usage logging and A/B infrastructure remain deferred.
 
-### Step 6: NTU SSO And Persistence
+### Step 6: Google Sign-In, Sessions And Persistence
 
-**Deferred until after Steps 1-5.** Retain the design boundaries below, but verify current official Microsoft documentation and NTU tenant requirements before implementation.
+**Login is done; sessions and persistence are deferred until after Steps 1-5.** Google Sign-In moved ahead of Steps 3-5 by owner decision.
 
-- Use Microsoft MSAL OAuth 2.0 Authorization Code flow with a backend-owned callback and server session. Keep Azure tokens out of the frontend.
-- Validate the intended tenant and token claims; an email substring is not an authorization check.
-- Use Azure `oid` as the internal identity within the validated tenant, separate from matriculation number and display email.
-- Prepare app registration, tenant authority, redirect configuration and server-side credentials. Ask before adding the MSAL dependency.
+- Done: `POST /auth/google` verifies a Google ID token and accepts only verified `@e.ntu.edu.sg` emails. NTU email runs on Microsoft 365 and Google sign-in redirects NTU addresses to Microsoft, so students use their NTU login; the `hd` claim is not relied on; the backend checks the email suffix instead.
+- Google `sub` is the internal identity, separate from matriculation number and email. Browser profiles are keyed by it.
+- Known limitation: a graduate's Google account can stay verified after the NTU mailbox is gone. Acceptable for the prototype.
+- Deferred: server-side sessions or cookies, authenticating other endpoints, a users table, and migrating profile, curriculum, transcript, completion and recommendation state to identity-scoped server storage. Browser storage then becomes a UI cache.
 - Do not build a fake NTU password form, scrape login pages or hardcode captured authentication URLs.
-- After SSO, migrate profile, curriculum, transcript, completion and recommendation state to identity-scoped server storage. Browser storage becomes a UI cache.
 - Until then, browser data remains inspectable, editable prototype input, not a trusted academic record.
 
 ## Intentionally Excluded

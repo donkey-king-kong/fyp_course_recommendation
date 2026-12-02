@@ -103,8 +103,8 @@ After each milestone, explain:
 - The Profile page should store the student's career goal so later MPE/choice-slot recommendations can use it.
 - Browser storage is prototype persistence only; treat localStorage profile, curriculum, transcript, completion, and recommendation data as inspectable and user-editable.
 - Backend recommendation requests currently receive user-controlled browser state, so do not treat submitted completed courses, profile fields, or uploaded-roadmap data as trusted production records.
-- NTU SSO uses Microsoft Azure AD OAuth 2.0 Authorization Code flow via `msal`; do not build a fake NTU password form, scrape NTU login pages, or hardcode captured auth URLs.
-- Use the Azure Object ID (`oid` from `id_token_claims`) as the stable user identity key; keep it separate from the student's matriculation number or email.
+- Login uses Google Sign-In restricted to verified `@e.ntu.edu.sg` emails. The backend verifies the Google ID token and enforces the email domain; hiding the button in the frontend is not enough. Do not rely on the `hd` claim, build a fake NTU password form, or scrape login pages.
+- Use the Google `sub` claim as the stable user identity key; keep it separate from the student's matriculation number (`profile.studentId`) and email.
 
 ## Architecture Style
 
@@ -189,7 +189,7 @@ Page -> Hook/Store -> API Client -> Backend -> Component UI
 
 - Read [docs/STATUS.md](docs/STATUS.md) for current capabilities, evidence boundaries, priorities, and deferred work. Update that file after a coherent work unit; replace outdated status rather than appending history.
 - Read [docs/plans/Development_Plan.md](docs/plans/Development_Plan.md) when milestone order, SSO design, or future evaluation planning is relevant. Do not start deferred integrations before the agreed prerequisite work is complete.
-- Follow the dependency-based plan without calendar deadlines: baseline/policy, student skills picture, job-market evidence, pathway chat, combined evaluation, then SSO and server persistence. The initial improvement pilot targets Software Engineer and Data Engineer; retain the other supported careers.
+- Follow the dependency-based plan without calendar deadlines: baseline/policy, student skills picture, job-market evidence, pathway chat, combined evaluation, then server sessions and server persistence (Google Sign-In already shipped ahead of the other steps). The initial improvement pilot targets Software Engineer and Data Engineer; retain the other supported careers.
 - Read [docs/progress/README.md](docs/progress/README.md) to find the active progress log. Consult older logs only when their historical context is relevant.
 - Preserve closed progress logs as historical records. Old branch names, paths, and metrics in those logs describe their original work, not the current session.
 - Get the actual branch from Git; do not infer it from a documentation snapshot.

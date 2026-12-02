@@ -253,3 +253,16 @@ Status: Separate evaluation-only change on `career-first-preference-check`; hist
 - Updated the runner so an observed change is counted even if a keyword was present before; only the explicitly reviewed AI/ML case may be inconclusive without any observable tag or set change when all slots remain filled by career picks. Other silent swaps and invariant failures still fail.
 - Fresh owned-backend rerun: 7 pass / 1 inconclusive / 0 fail, zero supplementary contract violations; all 15 request/response pairs are identical to the saved 6 pass / 1 inconclusive / 1 fail capture. The new run did not independently fingerprint the database. Positive interest-fallback usefulness and expert strength calibration remain separate.
 - Follow-up on the same evaluation branch: added an **opt-in** ninth counterfactual for the already reviewed HCI remaining-slot pair. Normalized inputs must differ only by interest; an explained open slot must become an `interest`-sourced, keyword-matched recommendation in the same slot. The default eight checks remain 7/1/0; the extended run is 8 pass / 1 inconclusive / 0 fail with zero contract violations. Its first 15 request/response captures match the saved counterfactuals and its two new captures match the saved policy remaining-slot pair. Malformed-pair and missing-interest negative probes fail. This proves one conditional interest path, not broad preference effectiveness or live course eligibility. No new ranking or benchmark labels were added.
+
+## Google Sign-In Restricted To NTU Accounts
+
+Date: 2026-12-02
+
+Status: Implemented on `google-ntu-login`; real Google sign-in not yet tested (needs the owner's Client ID and a browser). No recommendation, ranking or benchmark change.
+
+- Created: `backend/schemas/auth.py` (request/response shapes), `backend/services/auth_service.py` (token verification with `google-auth`, pure `is_allowed_ntu_email`, custom exceptions), `backend/routers/auth.py` (`POST /auth/google`: 200, 401, 403, 422, 503), and frontend `types/auth.ts`, `api/authApi.ts`. `LoginPage` now shows the Google button; `App.tsx` calls `googleLogout()` on logout.
+- How it works: the button returns a Google ID token; the backend verifies signature, audience, expiry and issuer, then requires `email_verified` and an email ending in `@e.ntu.edu.sg` (leading `@` included so lookalike domains fail). `hd` is not relied on; the email suffix is checked instead. The store now keys profiles by Google `sub` (`activeAccountId`, `profilesByAccountId`); editing `profile.studentId` no longer re-keys anything. The persisted store is version 2 and drops old Student-ID-keyed profiles.
+- Dependencies: `google-auth` 2.50.0 and `requests` 2.32.5 on Python 3.9 (works; google-auth prints an end-of-life FutureWarning), `@react-oauth/google`.
+- Run: set `GOOGLE_CLIENT_ID` in `.env` and `VITE_GOOGLE_CLIENT_ID` in `frontend/.env.local`; see the README setup steps.
+- Not included: server sessions or cookies, authenticated other endpoints, a users table, migration of old profiles, Microsoft/MSAL login.
+- Next: return to the pilot skills ranking work; add server sessions and persistence after the chat phase.

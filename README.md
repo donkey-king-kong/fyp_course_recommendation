@@ -21,6 +21,8 @@ Backend runs at `http://127.0.0.1:8000`. Health check:
 curl http://127.0.0.1:8000/health
 ```
 
+Login needs `GOOGLE_CLIENT_ID` in the root `.env` (see `.env.example`). Without it the rest of the app starts, but `POST /auth/google` returns 503.
+
 ## Start Frontend
 
 In a second terminal:
@@ -32,6 +34,16 @@ npm run dev
 ```
 
 Frontend runs at `http://127.0.0.1:5173`.
+
+## Google Sign-In Setup
+
+Sign-in accepts Google accounts whose verified email ends with `@e.ntu.edu.sg`.
+
+1. Create or choose a project at console.cloud.google.com.
+2. Configure the **OAuth consent screen** with user type **External**. While the app is in **Testing**, only listed test users can sign in, so add your own `@e.ntu.edu.sg` Google account as a test user.
+3. Go to **Credentials → Create credentials → OAuth client ID → Web application**.
+4. Add **Authorised JavaScript origins** `http://localhost:5173` and `http://127.0.0.1:5173`. No redirect URI is needed.
+5. Copy the Client ID into the root `.env` as `GOOGLE_CLIENT_ID` and into `frontend/.env.local` as `VITE_GOOGLE_CLIENT_ID`. No client secret is used.
 
 ## Module Data
 
