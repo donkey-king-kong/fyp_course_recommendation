@@ -45,6 +45,9 @@ TOTAL_AU_EARNED_PATTERN = re.compile(
     r"TOTAL\s+ACADEMIC\s+UNITS\s+EARNED\s*:?\s*(?P<total>\d+(?:\.\d+)?)",
     re.IGNORECASE,
 )
+# NTU matriculation numbers look like U2320608L: one letter, seven digits, one letter.
+MATRIC_NUMBER_PATTERN = re.compile(r"\b[A-Z]\d{7}[A-Z]\b")
+
 COURSE_TITLE_STOP_PHRASES = (
     "NO. OF ACADEMIC UNITS",
     "TOTAL ACADEMIC UNITS",
@@ -101,6 +104,23 @@ def clean_course_title(title: str) -> str:
         normalized_title = normalized_title[:min(stop_indexes)]
 
     return normalized_title.strip(" :-")
+
+# Only the matriculation number is read from the header; name and date of birth are ignored on purpose.
+def extract_matric_number(transcript_text: str) -> Optional[str]:
+    match = MATRIC_NUMBER_PATTERN.search(transcript_text)
+    return match.group(0) if match else None
+
+
+# The programme name is the first text line after the "PROGRAMME" label.
+def extract_programme(transcript_text: str) -> Optional[str]:
+    lines = [line.strip() for line in transcript_text.splitlines()]
+    for index, line in enumerate(lines):
+        if line.upper() == "PROGRAMME":
+            for candidate in lines[index + 1 :]:
+                if candidate:
+                    return candidate
+    return None
+
 
 def extract_total_academic_units_earned(transcript_text: str) -> Optional[float]:
     normalized_text = normalize_line(transcript_text)
@@ -456,4 +476,6 @@ def extract_completed_courses(file_content: bytes) -> TranscriptUploadResponse:
         completed_transcript_course_count=completed_transcript_course_count,
         total_academic_units_earned=total_academic_units_earned,
         unmatched_course_codes=unmatched_course_codes,
+        matric_number=extract_matric_number(transcript_text),
+        programme=extract_programme(transcript_text),
     )

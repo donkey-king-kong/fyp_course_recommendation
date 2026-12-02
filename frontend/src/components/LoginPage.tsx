@@ -30,6 +30,8 @@ function LoginPage() {
         googleSub: user.google_sub,
         email: user.email,
         name: user.name ?? '',
+        givenName: user.given_name ?? '',
+        familyName: user.family_name ?? '',
       })
     } catch (loginError) {
       setError(loginError instanceof Error ? loginError.message : 'Google sign-in failed.')

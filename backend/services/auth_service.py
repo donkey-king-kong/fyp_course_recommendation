@@ -60,5 +60,7 @@ def authenticate_google_user(credential: str) -> AuthenticatedUser:
         google_sub=claims["sub"],
         email=email,
         name=claims.get("name"),
+        given_name=claims.get("given_name"),
+        family_name=claims.get("family_name"),
         picture=claims.get("picture"),
     )

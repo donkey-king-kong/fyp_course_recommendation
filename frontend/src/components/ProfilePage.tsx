@@ -88,6 +88,18 @@ function ProfilePage({
   // Update profile fields
   const updateProfile = useProfileStore((state) => state.updateProfile)
 
+  // Identity details come from the Google sign-in. NTU wraps the name in # characters
+  // (given "#LAU", family "ZHAN YOU#"), so strip them and show "LAU, ZHAN YOU".
+  const account = useProfileStore((state) => state.account)
+  const nameParts = [account?.givenName, account?.familyName]
+    .map((part) => (part ?? '').replace(/#/g, '').trim())
+    .filter(Boolean)
+  const displayName = nameParts.length > 0
+    ? nameParts.join(', ')
+    : (account?.name ?? '').replace(/#/g, '').trim()
+  // The Student ID is the part of the email before the @.
+  const studentId = (account?.email ?? '').split('@')[0].toUpperCase()
+
   const transcriptCompletedCourseCount = useProfileStore((state) => state.transcriptCompletedCourseCount)
   const transcriptMatchedCourses = useProfileStore((state) => state.transcriptMatchedCourses)
   const transcriptUnmatchedCourseCodes = useProfileStore((state) => state.transcriptUnmatchedCourseCodes)
@@ -229,6 +241,12 @@ function ProfilePage({
       // Send the selected PDF to the backend transcript parser
       const result = await uploadTranscript(file)
 
+      // Matric number and programme are printed on the transcript; show them under the upload.
+      updateProfile({
+        transcriptMatricNumber: result.matric_number ?? '',
+        transcriptProgramme: result.programme ?? '',
+      })
+
       const completedCourseCodesFromTranscript = [
         ...new Set([
           ...result.completed_transcript_courses.map((course) => course.course_code),
@@ -282,6 +300,7 @@ function ProfilePage({
     }
 
     clearTranscriptResults()
+    updateProfile({ transcriptMatricNumber: '', transcriptProgramme: '' })
     setUploadingTranscriptFileName('')
     setTranscriptInputKey((currentKey) => currentKey + 1)
     setUploadError('')
@@ -328,29 +347,16 @@ function ProfilePage({
       </div>
 
       <form className="profile-form" onSubmit={(e) => e.preventDefault()}>
-        {/* Student ID is the matriculation number; the profile is keyed by Google account. */}
-        {/* Keep primary profile inputs together to avoid wasting a full row on Student ID. */}
+        {/* Name and Student ID come from the signed-in NTU account and cannot be edited here. */}
         <div className="profile-row profile-identity-row">
           <label className="profile-field">
-            <span>Student ID</span>
-            <input
-              type="text"
-              value={profile.studentId}
-              onChange={(e) => updateProfile({ studentId: e.target.value })}
-              placeholder="Enter your matriculation number"
-            />
+            <span>Name</span>
+            <input type="text" value={displayName} readOnly />
           </label>
 
-          {/* Major is included now so future roadmap/recommendation logic can branch by programme */}
           <label className="profile-field">
-            <span>Major</span>
-            <select
-              value={profile.major}
-              onChange={(e) => updateProfile({ major: e.target.value as 'CSC' })}
-            >
-              {/* Only CSC is available for now */}
-              <option value="CSC">CSC</option>
-            </select>
+            <span>Student ID</span>
+            <input type="text" value={studentId} readOnly />
           </label>
 
           <label className="profile-field">
@@ -642,6 +648,23 @@ function ProfilePage({
             </div>
           )}
           {uploadError && <p className="upload-error">{uploadError}</p>}
+
+          {hasTranscriptResults && (profile.transcriptMatricNumber || profile.transcriptProgramme) && (
+            <dl className="transcript-identity">
+              {profile.transcriptMatricNumber && (
+                <div>
+                  <dt>Matric number</dt>
+                  <dd>{profile.transcriptMatricNumber}</dd>
+                </div>
+              )}
+              {profile.transcriptProgramme && (
+                <div>
+                  <dt>Programme</dt>
+                  <dd>{profile.transcriptProgramme}</dd>
+                </div>
+              )}
+            </dl>
+          )}
 
           {hasTranscriptResults && (
             <div className="transcript-summary-grid">
