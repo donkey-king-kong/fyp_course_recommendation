@@ -28,7 +28,6 @@ export interface StudentProfile {
   major: 'CSC'
   careerGoal: string
   preferredRecommendationTags: string[]
-  transcriptMatricNumber: string // Read from the uploaded transcript; empty until one is uploaded.
   transcriptProgramme: string // Programme printed on the uploaded transcript.
 }
 
@@ -57,7 +56,6 @@ const DEFAULT_PROFILE: StudentProfile = {
   major: 'CSC',
   careerGoal: '',
   preferredRecommendationTags: [],
-  transcriptMatricNumber: '',
   transcriptProgramme: '',
 }
 const CAREER_GOAL_ALIASES: Record<string, string> = {
@@ -130,7 +128,6 @@ function hydrateStudentProfile(profile: Partial<StudentProfile> | undefined): St
     careerGoal: normalizeCareerGoal(profile?.careerGoal),
     preferredRecommendationTags:
       profile?.preferredRecommendationTags ?? DEFAULT_PROFILE.preferredRecommendationTags,
-    transcriptMatricNumber: profile?.transcriptMatricNumber ?? '',
     transcriptProgramme: profile?.transcriptProgramme ?? '',
   }
 }

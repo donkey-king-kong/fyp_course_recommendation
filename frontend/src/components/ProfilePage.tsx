@@ -8,6 +8,11 @@ function formatAcademicUnits(academicUnits: number) {
   return Number.isInteger(academicUnits) ? academicUnits.toString() : academicUnits.toFixed(1)
 }
 
+// Transcripts print the programme in capitals; show it in normal title case.
+function formatProgramme(programme: string) {
+  return programme.toLowerCase().replace(/(^|[\s(])([a-z])/g, (_, lead: string, letter: string) => lead + letter.toUpperCase())
+}
+
 interface ProfilePageProps {
   isLoadingRoadmap: boolean
   hasLoadedRoadmap: boolean
@@ -89,14 +94,14 @@ function ProfilePage({
   const updateProfile = useProfileStore((state) => state.updateProfile)
 
   // Identity details come from the Google sign-in. NTU wraps the name in # characters
-  // (given "#LAU", family "ZHAN YOU#"), so strip them and show "LAU, ZHAN YOU".
+  // (for example "#LAU ZHAN YOU#"); they are kept. NTU lists the family name first, so the
+  // display is "family, given". When Google sends no separate names, the first word of the
+  // display name is the family name and the rest is the given name.
   const account = useProfileStore((state) => state.account)
-  const nameParts = [account?.givenName, account?.familyName]
-    .map((part) => (part ?? '').replace(/#/g, '').trim())
-    .filter(Boolean)
-  const displayName = nameParts.length > 0
-    ? nameParts.join(', ')
-    : (account?.name ?? '').replace(/#/g, '').trim()
+  const [firstWord, ...otherWords] = (account?.name ?? '').trim().split(' ')
+  const familyName = (account?.familyName || firstWord || '').trim()
+  const givenName = (account?.givenName || otherWords.join(' ')).trim()
+  const displayName = [familyName, givenName].filter(Boolean).join(', ')
   // The Student ID is the part of the email before the @.
   const studentId = (account?.email ?? '').split('@')[0].toUpperCase()
 
@@ -144,7 +149,6 @@ function ProfilePage({
   const standingRequirements = curriculumGuide?.standingRequirements ?? []
   const displayedCurriculumGuideFileName = uploadingCurriculumGuideFileName || curriculumGuideFileName
   const displayedTranscriptFileName = uploadingTranscriptFileName || transcriptFileName
-  const transcriptSummaryMessage = `Current transcript: ${transcriptCompletedCourseCount} completed module(s), ${formatAcademicUnits(transcriptTotalAcademicUnitsEarned)} AU earned.`
   const hasStaleRecommendations = Boolean(recommendationNotice)
   const canLoadRoadmap =
     hasCurriculumGuide &&
@@ -241,11 +245,8 @@ function ProfilePage({
       // Send the selected PDF to the backend transcript parser
       const result = await uploadTranscript(file)
 
-      // Matric number and programme are printed on the transcript; show them under the upload.
-      updateProfile({
-        transcriptMatricNumber: result.matric_number ?? '',
-        transcriptProgramme: result.programme ?? '',
-      })
+      // The programme is printed on the transcript; show it with the upload summary.
+      updateProfile({ transcriptProgramme: result.programme ?? '' })
 
       const completedCourseCodesFromTranscript = [
         ...new Set([
@@ -300,7 +301,7 @@ function ProfilePage({
     }
 
     clearTranscriptResults()
-    updateProfile({ transcriptMatricNumber: '', transcriptProgramme: '' })
+    updateProfile({ transcriptProgramme: '' })
     setUploadingTranscriptFileName('')
     setTranscriptInputKey((currentKey) => currentKey + 1)
     setUploadError('')
@@ -535,20 +536,24 @@ function ProfilePage({
               </span>
               <span className="file-picker-name">
                 {displayedCurriculumGuideFileName || 'No file chosen'}
+                {hasCurriculumGuide && !isUploadingCurriculumGuide && (
+                  <button
+                    type="button"
+                    className="file-remove-button"
+                    aria-label="Remove curriculum guide"
+                    title="Remove curriculum guide"
+                    onClick={(event) => {
+                      event.preventDefault()
+                      handleClearCurriculumGuide()
+                    }}
+                  >
+                    ×
+                  </button>
+                )}
               </span>
             </span>
           </label>
 
-          <div className="transcript-action-row">
-            <button
-              className="clear-transcript-button"
-              type="button"
-              onClick={handleClearCurriculumGuide}
-              disabled={!hasCurriculumGuide || isUploadingCurriculumGuide}
-            >
-              Clear Curriculum Guide
-            </button>
-          </div>
 
           {curriculumUploadMessage && <p className="upload-success">{curriculumUploadMessage}</p>}
           {!curriculumUploadMessage && !hasCurriculumGuide && hasTranscriptResults && (
@@ -612,21 +617,26 @@ function ProfilePage({
               </span>
               <span className="file-picker-name">
                 {displayedTranscriptFileName || 'No file chosen'}
+                {hasTranscriptResults && !isUploading && (
+                  <button
+                    type="button"
+                    className="file-remove-button"
+                    aria-label="Remove transcript"
+                    title="Remove transcript"
+                    onClick={(event) => {
+                      event.preventDefault()
+                      handleClearTranscriptResults()
+                    }}
+                  >
+                    ×
+                  </button>
+                )}
               </span>
             </span>
           </label>
 
-          <div className="transcript-action-row">
-            <button
-              className="clear-transcript-button"
-              type="button"
-              onClick={handleClearTranscriptResults}
-              disabled={!hasTranscriptResults || isUploading}
-            >
-              Clear Transcript
-            </button>
-
-            {canReapplyTranscript && (
+          {canReapplyTranscript && (
+            <div className="transcript-action-row">
               <button
                 className="reapply-transcript-button"
                 type="button"
@@ -635,12 +645,12 @@ function ProfilePage({
               >
                 {isReapplyingTranscript ? 'Re-applying' : 'Re-apply transcript'}
               </button>
-            )}
-          </div>
+            </div>
+          )}
 
           {uploadMessage && <p className="upload-success">{uploadMessage}</p>}
-          {!uploadMessage && hasTranscriptResults && (
-            <p className="upload-success">{transcriptSummaryMessage}</p>
+          {!uploadMessage && hasTranscriptResults && !hasCurriculumGuide && (
+            <p className="upload-hint">Upload your curriculum guide to match these modules to your roadmap.</p>
           )}
           {curriculumReappliedTranscriptCount !== null && (
             <div className="transcript-reapplied-notice" role="status">
@@ -649,33 +659,24 @@ function ProfilePage({
           )}
           {uploadError && <p className="upload-error">{uploadError}</p>}
 
-          {hasTranscriptResults && (profile.transcriptMatricNumber || profile.transcriptProgramme) && (
-            <dl className="transcript-identity">
-              {profile.transcriptMatricNumber && (
-                <div>
-                  <dt>Matric number</dt>
-                  <dd>{profile.transcriptMatricNumber}</dd>
-                </div>
-              )}
-              {profile.transcriptProgramme && (
-                <div>
-                  <dt>Programme</dt>
-                  <dd>{profile.transcriptProgramme}</dd>
-                </div>
-              )}
-            </dl>
-          )}
-
           {hasTranscriptResults && (
-            <div className="transcript-summary-grid">
-              <div className="transcript-summary-item">
-                <strong>{transcriptCompletedCourseCount}</strong>
-                <span>Completed modules</span>
-              </div>
-              <div className="transcript-summary-item transcript-au-summary-item">
-                <strong>{formatAcademicUnits(transcriptTotalAcademicUnitsEarned)}</strong>
-                <span>Total AU earned</span>
-              </div>
+            <div className="transcript-summary">
+              {profile.transcriptProgramme && (
+                <div className="transcript-programme">
+                  <span>Programme</span>
+                  <strong>{formatProgramme(profile.transcriptProgramme)}</strong>
+                </div>
+              )}
+              <dl className="transcript-stats">
+                <div>
+                  <dd>{transcriptCompletedCourseCount}</dd>
+                  <dt>Completed modules</dt>
+                </div>
+                <div>
+                  <dd>{formatAcademicUnits(transcriptTotalAcademicUnitsEarned)}</dd>
+                  <dt>Total AU earned</dt>
+                </div>
+              </dl>
             </div>
           )}
         </section>
