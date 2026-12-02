@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { fetchModuleByCode, fetchModuleFilters, fetchModules } from '../api/modulesApi'
 import type { ModuleFilterOptions, ModuleSummary } from '../types/module'
+import ModuleDetailPanel from './ModuleDetailPanel'
 import './ModulesPage.css'
 
 const MODULE_PAGE_SIZE = 24
@@ -274,37 +275,12 @@ function ModulesPage() {
       )}
 
       {isDetailOpen && (
-        <div className="module-detail-overlay" onMouseDown={(event) => event.currentTarget === event.target && closeModuleDetail()}>
-          <aside className="module-detail-panel" role="dialog" aria-modal="true" aria-label="Module details">
-            {isDetailLoading && <p>Loading selected module...</p>}
-            {!isDetailLoading && selectedModule && (
-              <>
-                <div className="module-detail-header">
-                  <span>{selectedModule.code}</span>
-                  <button type="button" onClick={closeModuleDetail}>
-                    Close
-                  </button>
-                </div>
-                <h3>{selectedModule.title}</h3>
-                <p>{selectedModule.description ?? 'No description available yet.'}</p>
-                <dl>
-                  <div>
-                    <dt>Prerequisites</dt>
-                    <dd>{selectedModule.prerequisites.length > 0 ? selectedModule.prerequisites.join(', ') : 'None listed'}</dd>
-                  </div>
-                  <div>
-                    <dt>Unlocks</dt>
-                    <dd>{selectedModule.unlocks.length > 0 ? selectedModule.unlocks.join(', ') : 'None listed'}</dd>
-                  </div>
-                  <div>
-                    <dt>Restrictions</dt>
-                    <dd>{selectedModule.not_available_to_programme ?? 'None listed'}</dd>
-                  </div>
-                </dl>
-              </>
-            )}
-          </aside>
-        </div>
+        <ModuleDetailPanel
+          module={selectedModule}
+          isLoading={isDetailLoading}
+          onClose={closeModuleDetail}
+          ariaLabel="Module details"
+        />
       )}
 
       <div className="modules-board">

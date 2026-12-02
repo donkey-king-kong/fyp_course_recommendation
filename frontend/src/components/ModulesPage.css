@@ -6,8 +6,7 @@
 }
 
 .modules-status-row,
-.modules-board,
-.module-detail-panel {
+.modules-board {
   border: 1px solid var(--panel-border);
   background: var(--header-bg);
   box-shadow: var(--header-shadow);
@@ -66,15 +65,13 @@
 .modules-toolbar select:focus,
 .modules-reset-button:focus-visible,
 .modules-pagination button:focus-visible,
-.module-card:focus-visible,
-.module-detail-header button:focus-visible {
+.module-card:focus-visible {
   outline: 2px solid var(--accent-text);
   outline-offset: 0;
 }
 
 .modules-reset-button,
-.modules-pagination button,
-.module-detail-header button {
+.modules-pagination button {
   border: 1px solid var(--panel-border);
   border-radius: 0.5rem;
   color: var(--page-text);
@@ -232,74 +229,6 @@
 .modules-pagination button:disabled {
   opacity: 0.45;
   cursor: not-allowed;
-}
-
-.module-detail-panel {
-  display: grid;
-  gap: 0.75rem;
-  width: min(42rem, calc(100vw - 2rem));
-  max-height: calc(100vh - 4rem);
-  padding: 1.35rem;
-  overflow: auto;
-  border-radius: 0.75rem;
-}
-
-.module-detail-overlay {
-  position: fixed;
-  z-index: 50;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  padding: 1rem;
-  background: rgba(0, 0, 0, 0.5);
-}
-
-.module-detail-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-.module-detail-header span {
-  color: var(--muted-text);
-  font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  font-weight: 500;
-}
-
-.module-detail-header button {
-  padding: 0.45rem 0.7rem;
-}
-
-.module-detail-panel h3 {
-  margin: 0.9rem 0 0.7rem;
-  color: var(--heading-text);
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.2;
-}
-
-.module-detail-panel p {
-  color: var(--muted-text);
-  line-height: 1.6;
-}
-
-.module-detail-panel dl {
-  display: grid;
-  gap: 0.75rem;
-  margin: 1rem 0 0;
-}
-
-.module-detail-panel dt {
-  color: var(--heading-text);
-  font-size: 0.8125rem;
-  font-weight: 600;
-}
-
-.module-detail-panel dd {
-  margin: 0.25rem 0 0;
-  color: var(--muted-text);
 }
 
 @media (max-width: 980px) {
