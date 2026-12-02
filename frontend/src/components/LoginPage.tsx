@@ -44,7 +44,6 @@ function LoginPage() {
         <p className="login-eyebrow">NTU Course Recommender</p>
         <h1>Sign in with your NTU email</h1>
         <p className="login-copy">
-          Sign in with a Google account registered to your NTU email (@e.ntu.edu.sg).
           This identifies your profile and keeps your roadmap progress available.
         </p>
 
@@ -56,6 +55,7 @@ function LoginPage() {
           <p className="login-copy">Verifying your account...</p>
         ) : (
           <GoogleLogin
+            text="signin"
             onSuccess={handleGoogleSuccess}
             onError={() => setError('Google sign-in failed. Please try again.')}
           />
