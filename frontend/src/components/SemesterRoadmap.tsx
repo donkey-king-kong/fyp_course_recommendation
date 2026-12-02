@@ -64,6 +64,20 @@ interface RecommendationAssignmentResult {
   recommendedPrerequisiteLinks: RoadmapEdge[]
 }
 
+// Catalogue descriptions arrive as one run-on string. Split out the content and the lettered
+// learning outcomes so the popup can show them as a paragraph and a list.
+function parseModuleDescription(text: string): { content: string; outcomes: string[] } {
+  const [rawContent, rawOutcomes] = text.split(/Learning Outcomes?/i)
+  const content = rawContent.replace(/^\s*Course Content\s*/i, '').trim()
+  if (!rawOutcomes) return { content, outcomes: [] }
+  const body = rawOutcomes.replace(/^[\s\S]*?(?=\ba\.\s)/, '')
+  const outcomes = body
+    .split(/\s(?=[a-h]\.\s)/)
+    .map((item) => item.replace(/^[a-h]\.\s*/, '').trim())
+    .filter(Boolean)
+  return outcomes.length > 1 ? { content, outcomes } : { content: text.trim(), outcomes: [] }
+}
+
 // Every year uses the theme accent so the roadmap follows the light/dark toggle.
 const YEAR_ACCENTS = ['var(--accent-text)']
 const TRANSCRIPT_ONLY_ACCENT = 'var(--ok-text)'
@@ -735,32 +749,64 @@ function SemesterRoadmap({
           >
             {isDetailLoading && <p>Loading selected module...</p>}
             {!isDetailLoading && detailError && <p className="roadmap-recommendation-error">{detailError}</p>}
-            {!isDetailLoading && selectedModule && (
-              <>
-                <div className="roadmap-module-detail-header">
-                  <span>{selectedModule.code}</span>
-                  <button type="button" onClick={closeRecommendedModuleDetail}>
-                    Close
-                  </button>
-                </div>
-                <h3>{selectedModule.title}</h3>
-                <p>{selectedModule.description ?? 'No description available yet.'}</p>
-                <dl>
-                  <div>
-                    <dt>Prerequisites</dt>
-                    <dd>{selectedModule.prerequisites.length > 0 ? selectedModule.prerequisites.join(', ') : 'None listed'}</dd>
+            {!isDetailLoading && selectedModule && (() => {
+              const description = parseModuleDescription(
+                selectedModule.description ?? 'No description available yet.',
+              )
+              const renderChips = (codes: string[]) =>
+                codes.length > 0 ? (
+                  <ul className="module-detail-chips">
+                    {codes.map((code) => (
+                      <li key={code}>{code}</li>
+                    ))}
+                  </ul>
+                ) : (
+                  <span className="module-detail-none">None listed</span>
+                )
+              return (
+                <>
+                  <div className="roadmap-module-detail-header">
+                    <span>{selectedModule.code}</span>
+                    <button type="button" onClick={closeRecommendedModuleDetail} aria-label="Close module details">
+                      ×
+                    </button>
                   </div>
-                  <div>
-                    <dt>Unlocks</dt>
-                    <dd>{selectedModule.unlocks.length > 0 ? selectedModule.unlocks.join(', ') : 'None listed'}</dd>
-                  </div>
-                  <div>
-                    <dt>Restrictions</dt>
-                    <dd>{selectedModule.not_available_to_programme ?? 'None listed'}</dd>
-                  </div>
-                </dl>
-              </>
-            )}
+                  <h3>{selectedModule.title}</h3>
+                  <section className="module-detail-section">
+                    <h4>About this module</h4>
+                    <p>{description.content}</p>
+                  </section>
+                  {description.outcomes.length > 0 && (
+                    <section className="module-detail-section">
+                      <h4>Learning outcomes</h4>
+                      <ol className="module-detail-outcomes">
+                        {description.outcomes.map((outcome) => (
+                          <li key={outcome}>{outcome}</li>
+                        ))}
+                      </ol>
+                    </section>
+                  )}
+                  <dl className="module-detail-facts">
+                    <div>
+                      <dt>Prerequisites</dt>
+                      <dd>{renderChips(selectedModule.prerequisites)}</dd>
+                    </div>
+                    <div>
+                      <dt>Unlocks</dt>
+                      <dd>{renderChips(selectedModule.unlocks)}</dd>
+                    </div>
+                    <div>
+                      <dt>Restrictions</dt>
+                      <dd>
+                        {selectedModule.not_available_to_programme ?? (
+                          <span className="module-detail-none">None listed</span>
+                        )}
+                      </dd>
+                    </div>
+                  </dl>
+                </>
+              )
+            })()}
           </aside>
         </div>
       )}
