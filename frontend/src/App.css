@@ -13,6 +13,8 @@
   --accent-bg: #0f6f7c;
   --on-accent: #ffffff;
   --danger-text: #b42318;
+  --ok-text: #15803d;
+  --warn-text: #a15c07;
   --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
   --input-bg: #ffffff;
   --input-text: #171717;
@@ -43,6 +45,8 @@
   --accent-bg: #5eb3bf;
   --on-accent: #0f1a1c;
   --danger-text: #f0777b;
+  --ok-text: #4cc38a;
+  --warn-text: #e0a458;
   --input-bg: #141415;
   --input-text: #ededed;
   --input-placeholder: #85858b;

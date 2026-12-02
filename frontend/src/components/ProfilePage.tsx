@@ -323,7 +323,7 @@ function ProfilePage({
   return (
     <section className="profile-section">
       <div className="profile-header">
-        <h2>Student Profile</h2>
+        <h2>Student profile</h2>
         <p>Manage your details to personalize your course recommendations.</p>
       </div>
 
@@ -354,7 +354,7 @@ function ProfilePage({
           </label>
 
           <label className="profile-field">
-            <span>Career Goal</span>
+            <span>Career goal</span>
             <select
               value={profile.careerGoal}
               onChange={(e) => updateProfile({ careerGoal: e.target.value })}
@@ -372,10 +372,10 @@ function ProfilePage({
         <section className="profile-preferences-card">
           <div className="profile-preferences-header">
             <div>
-              <h3>Topic Preferences</h3>
+              <h3>Topic preferences</h3>
               <p>
-                Optional. These tags softly boost matching modules after the career goal,
-                eligibility, and prerequisite checks pass.
+                Optional. Matching modules rank slightly higher, after eligibility and
+                prerequisite checks.
               </p>
             </div>
             {selectedPreferenceTags.length > 0 && (
@@ -390,12 +390,12 @@ function ProfilePage({
           </div>
 
           <label className="profile-field">
-            <span>Search Tags</span>
+            <span>Search tags</span>
             <input
               type="search"
               value={preferenceSearch}
               onChange={(event) => setPreferenceSearch(event.target.value)}
-              placeholder="Type backend, AI, database..."
+              placeholder="backend, AI, database"
             />
           </label>
 
@@ -469,8 +469,8 @@ function ProfilePage({
               {hasStaleRecommendations
                 ? 'Reload Recommendations'
                 : hasLoadedRoadmap
-                  ? 'Recommendations Loaded'
-                  : 'Load Recommendations'}
+                  ? 'Recommendations loaded'
+                  : 'Load recommendations'}
             </button>
 
             <button
@@ -479,7 +479,7 @@ function ProfilePage({
               onClick={onClearRecommendations}
               disabled={!hasLoadedRoadmap || isLoadingRoadmap}
             >
-              Clear Recommendations
+              Clear recommendations
             </button>
 
             {recommendationNotice && (
@@ -488,7 +488,7 @@ function ProfilePage({
           </div>
 
           <button className="profile-roadmap-link" type="button" onClick={onGoToRoadmap}>
-            Go to roadmap...
+            Go to roadmap
           </button>
           {recommendationError && <p className="upload-error">{recommendationError}</p>}
         </div>
@@ -497,14 +497,14 @@ function ProfilePage({
       <div className="profile-upload-grid">
         <section className="transcript-upload-card">
           <div>
-            <h3>Curriculum Guide Upload</h3>
+            <h3>Curriculum guide upload</h3>
             <p>
               Upload your curriculum guide PDF first so the roadmap can be generated for your profile.
             </p>
           </div>
 
           <label className="transcript-file-field">
-            <span>PDF Curriculum Guide</span>
+            <span>Curriculum guide (PDF)</span>
             <input
               key={curriculumGuideInputKey}
               type="file"
@@ -525,7 +525,7 @@ function ProfilePage({
             />
             <span className="file-picker-row">
               <span className="file-picker-button">
-                {isUploadingCurriculumGuide ? 'Uploading...' : 'Choose file'}
+                {isUploadingCurriculumGuide ? 'Uploading' : 'Choose file'}
               </span>
               <span className="file-picker-name">
                 {displayedCurriculumGuideFileName || 'No file chosen'}
@@ -555,7 +555,7 @@ function ProfilePage({
             <>
               {standingRequirements.length > 0 && (
                 <div className="standing-requirements-card">
-                  <h4>Minimum AU For Year Standing</h4>
+                  <h4>Minimum AU for year standing</h4>
                   <ul>
                     {standingRequirements.map((requirement) => (
                       <li key={requirement.standingYear}>
@@ -575,14 +575,14 @@ function ProfilePage({
 
         <section className="transcript-upload-card">
           <div>
-            <h3>Transcript Upload</h3>
+            <h3>Transcript upload</h3>
             <p>
               Upload a PDF transcript to auto-mark completed roadmap courses.
             </p>
           </div>
 
           <label className="transcript-file-field">
-            <span>PDF Transcript</span>
+            <span>Transcript (PDF)</span>
             <input
               key={transcriptInputKey}
               type="file"
@@ -602,7 +602,7 @@ function ProfilePage({
             />
             <span className="file-picker-row">
               <span className="file-picker-button">
-                {isUploading ? 'Uploading...' : 'Choose file'}
+                {isUploading ? 'Uploading' : 'Choose file'}
               </span>
               <span className="file-picker-name">
                 {displayedTranscriptFileName || 'No file chosen'}
@@ -627,7 +627,7 @@ function ProfilePage({
                 onClick={handleReapplyTranscriptResults}
                 disabled={isReapplyingTranscript}
               >
-                {isReapplyingTranscript ? 'Re-applying...' : 'Re-apply Transcript'}
+                {isReapplyingTranscript ? 'Re-applying' : 'Re-apply transcript'}
               </button>
             )}
           </div>
@@ -647,11 +647,11 @@ function ProfilePage({
             <div className="transcript-summary-grid">
               <div className="transcript-summary-item">
                 <strong>{transcriptCompletedCourseCount}</strong>
-                <span>Completed Modules</span>
+                <span>Completed modules</span>
               </div>
               <div className="transcript-summary-item transcript-au-summary-item">
                 <strong>{formatAcademicUnits(transcriptTotalAcademicUnitsEarned)}</strong>
-                <span>Total AU Earned</span>
+                <span>Total AU earned</span>
               </div>
             </div>
           )}
@@ -661,13 +661,13 @@ function ProfilePage({
       {hasTranscriptResults && (
         <section className="transcript-results-card">
           <div className="transcript-results-header">
-            <h3>Transcript Results</h3>
+            <h3>Transcript results</h3>
             <span>Latest upload</span>
           </div>
 
           <div className="transcript-results-grid">
             <div className="transcript-result-list">
-              <h4>Transcript Modules Found In Roadmap</h4>
+              <h4>Transcript modules found in roadmap</h4>
               {!hasCurriculumGuide ? (
                 <p>Upload a curriculum guide to match transcript modules to your roadmap.</p>
               ) : transcriptMatchedCourses.length > 0 ? (
@@ -685,7 +685,7 @@ function ProfilePage({
             </div>
 
             <div className="transcript-result-list">
-              <h4>Transcript Modules Outside Roadmap</h4>
+              <h4>Transcript modules outside roadmap</h4>
               {!hasCurriculumGuide ? (
                 <>
                   <p>
