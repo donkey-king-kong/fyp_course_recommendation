@@ -17,6 +17,10 @@
   --danger-text: #b42318;
   --ok-text: #2f6f4a;
   --warn-text: #8a5a12;
+  --done-bg: #d9eedf;
+  --done-line: #23753f;
+  --locked-bg: #f9d9d4;
+  --locked-line: #c0392b;
   --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
   --input-bg: #fffdf9;
@@ -53,6 +57,10 @@
   --danger-text: #ff9a94;
   --ok-text: #7fcf9f;
   --warn-text: #e8b565;
+  --done-bg: #1f4a33;
+  --done-line: #62c98c;
+  --locked-bg: #5c2727;
+  --locked-line: #f27c75;
   --input-bg: #2b2823;
   --input-text: #f1ece2;
   --input-placeholder: #b5ad9c;
