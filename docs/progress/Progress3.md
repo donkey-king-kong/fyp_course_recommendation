@@ -254,6 +254,18 @@ Status: Separate evaluation-only change on `career-first-preference-check`; hist
 - Fresh owned-backend rerun: 7 pass / 1 inconclusive / 0 fail, zero supplementary contract violations; all 15 request/response pairs are identical to the saved 6 pass / 1 inconclusive / 1 fail capture. The new run did not independently fingerprint the database. Positive interest-fallback usefulness and expert strength calibration remain separate.
 - Follow-up on the same evaluation branch: added an **opt-in** ninth counterfactual for the already reviewed HCI remaining-slot pair. Normalized inputs must differ only by interest; an explained open slot must become an `interest`-sourced, keyword-matched recommendation in the same slot. The default eight checks remain 7/1/0; the extended run is 8 pass / 1 inconclusive / 0 fail with zero contract violations. Its first 15 request/response captures match the saved counterfactuals and its two new captures match the saved policy remaining-slot pair. Malformed-pair and missing-interest negative probes fail. This proves one conditional interest path, not broad preference effectiveness or live course eligibility. No new ranking or benchmark labels were added.
 
+## Job Market Plan And LinkedIn Feasibility Probe
+
+Date: 2026-12-02
+
+Status: Planning and documentation on `job-market-plan`, plus a first feasibility probe. No application code, ranking, labels or evaluator changed.
+
+- The owner chose job-market evidence as the next priority, ahead of prior-learning ranking and expert review. Scope is the **Software Engineer** pilot, with **LinkedIn public job postings** as the first source. Market demand will become a capped, deterministic ranking factor built from dated monthly snapshots. Added [Job_Market_Plan.md](../plans/Job_Market_Plan.md), which replaces the November job-intelligence planning package as the working plan. That package is kept as history.
+- By owner decision, removed the rules that blocked job scraping: the LinkedIn/permitted-source rule and "job scraping" in the baseline exclusions in `AGENTS.md`, plus the matching wording in `README.md`, `PRODUCT.md`, `STATUS.md` and `Development_Plan.md`. The owner accepts the LinkedIn terms-of-service risk. The plan keeps fixed collection boundaries: logged-out postings only, low volume, no personal data, stop when blocked with no evasion, and raw postings git-ignored.
+- First probe (step 0): guest search returned 10 Software Engineer job IDs for Singapore, and 2 of 2 job details returned full descriptions (about 5,000 characters each). The third detail request got a 429 at 3-second spacing, so the probe stopped after 4 requests. LinkedIn's entry-level filter also returned senior roles. Result: **partial pass**. The data is usable, but the collector must be slow and must judge seniority itself.
+- Next: a second probe at least an hour after the rate limit resets (about 15 details at 45-second gaps), which decides whether step 0 passes. If LinkedIn stays blocked, fall back to a hand-collected sample or Greenhouse/Lever. Steps 2-6 (skill dictionary, extraction, course-skill tags, market factor and evaluation) do not depend on the source.
+- Related, separate work: Google sign-in restricted to `@e.ntu.edu.sg` accounts (replacing the planned MSAL SSO) is being built on the `google-ntu-login` branch by another session. Its doc updates may conflict slightly with this branch in `AGENTS.md`, `STATUS.md` and `Development_Plan.md`.
+
 ## Google Sign-In Restricted To NTU Accounts
 
 Date: 2026-12-02

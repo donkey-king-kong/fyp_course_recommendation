@@ -77,7 +77,7 @@ This creates `data/course_catalog.json` for unique module details and `data/cour
 - Missing prerequisites can be returned as planned prerequisite roadmap nodes and arrows when useful for planning.
 - Recommendation score breakdowns are returned by the API for inspection, but the roadmap UI does not display them yet.
 - Roadmap readiness is handled by `POST /roadmap/readiness`, including academic-standing requirements based on completed AU.
-- This project does not use Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, ML ranking, MyCareersFuture scraping, backend user persistence, or production auth yet.
+- This project does not use Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, ML ranking, backend user persistence, or production auth yet. Job posting collection (LinkedIn first) is planned in [docs/plans/Job_Market_Plan.md](docs/plans/Job_Market_Plan.md).
 
 ## Pilot Student Skills Preview
 
