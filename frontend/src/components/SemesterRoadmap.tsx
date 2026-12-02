@@ -78,6 +78,56 @@ function parseModuleDescription(text: string): { content: string; outcomes: stri
   return outcomes.length > 1 ? { content, outcomes } : { content: text.trim(), outcomes: [] }
 }
 
+// Long lists (unlocks, restrictions) show a few chips first and expand on request.
+function ChipList({ items, limit = 8 }: { items: string[]; limit?: number }) {
+  const [expanded, setExpanded] = useState(false)
+  const visible = expanded ? items : items.slice(0, limit)
+  const hidden = items.length - visible.length
+  return (
+    <>
+      <ul className="module-detail-chips">
+        {visible.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+      {items.length > limit && (
+        <button type="button" className="module-detail-toggle" onClick={() => setExpanded(!expanded)}>
+          {expanded ? 'Show fewer' : `Show ${hidden} more`}
+        </button>
+      )}
+    </>
+  )
+}
+
+// Empty lists get an explicit, visible "none" pill so the absence reads as information.
+function NoneBadge({ label }: { label: string }) {
+  return <span className="module-detail-none">{label}</span>
+}
+
+// Long descriptions are clamped to a few lines with a read more control.
+function DescriptionText({ text }: { text: string }) {
+  const [expanded, setExpanded] = useState(false)
+  const isLong = text.length > 320
+  return (
+    <>
+      <p className={isLong && !expanded ? 'module-detail-clamped' : undefined}>{text}</p>
+      {isLong && (
+        <button type="button" className="module-detail-toggle" onClick={() => setExpanded(!expanded)}>
+          {expanded ? 'Show less' : 'Read more'}
+        </button>
+      )}
+    </>
+  )
+}
+
+// Splits a comma list while keeping commas inside brackets together.
+function splitList(text: string): string[] {
+  return text
+    .split(/,\s*(?![^()]*\))/)
+    .map((item) => item.trim())
+    .filter(Boolean)
+}
+
 // Every year uses the theme accent so the roadmap follows the light/dark toggle.
 const YEAR_ACCENTS = ['var(--accent-text)']
 const TRANSCRIPT_ONLY_ACCENT = 'var(--ok-text)'
@@ -753,16 +803,6 @@ function SemesterRoadmap({
               const description = parseModuleDescription(
                 selectedModule.description ?? 'No description available yet.',
               )
-              const renderChips = (codes: string[]) =>
-                codes.length > 0 ? (
-                  <ul className="module-detail-chips">
-                    {codes.map((code) => (
-                      <li key={code}>{code}</li>
-                    ))}
-                  </ul>
-                ) : (
-                  <span className="module-detail-none">None listed</span>
-                )
               return (
                 <>
                   <div className="roadmap-module-detail-header">
@@ -774,7 +814,7 @@ function SemesterRoadmap({
                   <h3>{selectedModule.title}</h3>
                   <section className="module-detail-section">
                     <h4>About this module</h4>
-                    <p>{description.content}</p>
+                    <DescriptionText text={description.content} />
                   </section>
                   {description.outcomes.length > 0 && (
                     <section className="module-detail-section">
@@ -789,17 +829,31 @@ function SemesterRoadmap({
                   <dl className="module-detail-facts">
                     <div>
                       <dt>Prerequisites</dt>
-                      <dd>{renderChips(selectedModule.prerequisites)}</dd>
+                      <dd>
+                        {selectedModule.prerequisites.length > 0 ? (
+                          <ChipList items={selectedModule.prerequisites} />
+                        ) : (
+                          <NoneBadge label="No prerequisites" />
+                        )}
+                      </dd>
                     </div>
                     <div>
                       <dt>Unlocks</dt>
-                      <dd>{renderChips(selectedModule.unlocks)}</dd>
+                      <dd>
+                        {selectedModule.unlocks.length > 0 ? (
+                          <ChipList items={selectedModule.unlocks} />
+                        ) : (
+                          <NoneBadge label="Unlocks no modules" />
+                        )}
+                      </dd>
                     </div>
                     <div>
-                      <dt>Restrictions</dt>
+                      <dt>Not available to</dt>
                       <dd>
-                        {selectedModule.not_available_to_programme ?? (
-                          <span className="module-detail-none">None listed</span>
+                        {selectedModule.not_available_to_programme ? (
+                          <ChipList items={splitList(selectedModule.not_available_to_programme)} />
+                        ) : (
+                          <NoneBadge label="No restrictions" />
                         )}
                       </dd>
                     </div>
