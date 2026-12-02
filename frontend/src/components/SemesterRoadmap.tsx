@@ -64,8 +64,9 @@ interface RecommendationAssignmentResult {
   recommendedPrerequisiteLinks: RoadmapEdge[]
 }
 
-const YEAR_ACCENTS = ['#f59e0b', '#ec4899', '#8b5cf6', '#22d3ee']
-const TRANSCRIPT_ONLY_ACCENT = '#22c55e'
+// Every year uses the theme accent so the roadmap follows the light/dark toggle.
+const YEAR_ACCENTS = ['var(--accent-text)']
+const TRANSCRIPT_ONLY_ACCENT = 'var(--ok-text)'
 const COURSE_CODE_PATTERN = /[A-Z]{2,4}\d{4}[A-Z]?/gi
 const EMPTY_STANDING_REQUIREMENTS: StandingRequirement[] = []
 
