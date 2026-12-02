@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { uploadCurriculumGuide } from '../api/curriculumApi'
 import { matchTranscriptToCurriculum, uploadTranscript } from '../api/transcriptApi'
 import { useProfileStore } from '../store/useProfileStore'
@@ -6,6 +6,40 @@ import './ProfilePage.css'
 
 function formatAcademicUnits(academicUnits: number) {
   return Number.isInteger(academicUnits) ? academicUnits.toString() : academicUnits.toFixed(1)
+}
+
+// Shows the first few items of a long list with a control to reveal the rest.
+function ExpandableList<T>({
+  items,
+  limit,
+  className,
+  renderItem,
+  as = 'div',
+}: {
+  items: T[]
+  limit: number
+  className: string
+  renderItem: (item: T) => ReactNode
+  as?: 'div' | 'ul'
+}) {
+  const [expanded, setExpanded] = useState(false)
+  const visible = expanded ? items : items.slice(0, limit)
+  const Wrapper = as
+  return (
+    <>
+      <Wrapper className={className}>{visible.map(renderItem)}</Wrapper>
+      {items.length > limit && (
+        <button type="button" className="results-toggle" onClick={() => setExpanded(!expanded)}>
+          {expanded ? 'Show fewer' : `Show all ${items.length}`}
+        </button>
+      )}
+    </>
+  )
+}
+
+// Transcripts print the programme in capitals; show it in normal title case.
+function formatProgramme(programme: string) {
+  return programme.toLowerCase().replace(/(^|[\s(])([a-z])/g, (_, lead: string, letter: string) => lead + letter.toUpperCase())
 }
 
 interface ProfilePageProps {
@@ -88,6 +122,18 @@ function ProfilePage({
   // Update profile fields
   const updateProfile = useProfileStore((state) => state.updateProfile)
 
+  // Identity details come from the Google sign-in. NTU wraps the name in # characters
+  // (for example "#LAU ZHAN YOU#"); they are kept. NTU lists the family name first, so the
+  // display is "family, given". When Google sends no separate names, the first word of the
+  // display name is the family name and the rest is the given name.
+  const account = useProfileStore((state) => state.account)
+  const [firstWord, ...otherWords] = (account?.name ?? '').trim().split(' ')
+  const familyName = (account?.familyName || firstWord || '').trim()
+  const givenName = (account?.givenName || otherWords.join(' ')).trim()
+  const displayName = [familyName, givenName].filter(Boolean).join(', ')
+  // The Student ID is the part of the email before the @.
+  const studentId = (account?.email ?? '').split('@')[0].toUpperCase()
+
   const transcriptCompletedCourseCount = useProfileStore((state) => state.transcriptCompletedCourseCount)
   const transcriptMatchedCourses = useProfileStore((state) => state.transcriptMatchedCourses)
   const transcriptUnmatchedCourseCodes = useProfileStore((state) => state.transcriptUnmatchedCourseCodes)
@@ -132,7 +178,6 @@ function ProfilePage({
   const standingRequirements = curriculumGuide?.standingRequirements ?? []
   const displayedCurriculumGuideFileName = uploadingCurriculumGuideFileName || curriculumGuideFileName
   const displayedTranscriptFileName = uploadingTranscriptFileName || transcriptFileName
-  const transcriptSummaryMessage = `Current transcript: ${transcriptCompletedCourseCount} completed module(s), ${formatAcademicUnits(transcriptTotalAcademicUnitsEarned)} AU earned.`
   const hasStaleRecommendations = Boolean(recommendationNotice)
   const canLoadRoadmap =
     hasCurriculumGuide &&
@@ -229,6 +274,9 @@ function ProfilePage({
       // Send the selected PDF to the backend transcript parser
       const result = await uploadTranscript(file)
 
+      // The programme is printed on the transcript; show it with the upload summary.
+      updateProfile({ transcriptProgramme: result.programme ?? '' })
+
       const completedCourseCodesFromTranscript = [
         ...new Set([
           ...result.completed_transcript_courses.map((course) => course.course_code),
@@ -282,6 +330,7 @@ function ProfilePage({
     }
 
     clearTranscriptResults()
+    updateProfile({ transcriptProgramme: '' })
     setUploadingTranscriptFileName('')
     setTranscriptInputKey((currentKey) => currentKey + 1)
     setUploadError('')
@@ -320,41 +369,33 @@ function ProfilePage({
     }
   }
 
+  // Matched modules sorted by code so a module is easy to find.
+  const sortedMatchedCourses = [...transcriptMatchedCourses].sort((first, second) =>
+    first.courseCode.localeCompare(second.courseCode),
+  )
+
   return (
     <section className="profile-section">
       <div className="profile-header">
-        <h2>Student Profile</h2>
+        <h2>Student profile</h2>
         <p>Manage your details to personalize your course recommendations.</p>
       </div>
 
       <form className="profile-form" onSubmit={(e) => e.preventDefault()}>
-        {/* Student ID is the browser-side profile identity. */}
-        {/* Keep primary profile inputs together to avoid wasting a full row on Student ID. */}
+        {/* Name and Student ID come from the signed-in NTU account and cannot be edited here. */}
         <div className="profile-row profile-identity-row">
           <label className="profile-field">
+            <span>Name</span>
+            <input type="text" value={displayName} readOnly />
+          </label>
+
+          <label className="profile-field">
             <span>Student ID</span>
-            <input
-              type="text"
-              value={profile.studentId}
-              onChange={(e) => updateProfile({ studentId: e.target.value })}
-              placeholder="Enter your student ID"
-            />
-          </label>
-
-          {/* Major is included now so future roadmap/recommendation logic can branch by programme */}
-          <label className="profile-field">
-            <span>Major</span>
-            <select
-              value={profile.major}
-              onChange={(e) => updateProfile({ major: e.target.value as 'CSC' })}
-            >
-              {/* Only CSC is available for now */}
-              <option value="CSC">CSC</option>
-            </select>
+            <input type="text" value={studentId} readOnly />
           </label>
 
           <label className="profile-field">
-            <span>Career Goal</span>
+            <span>Career goal</span>
             <select
               value={profile.careerGoal}
               onChange={(e) => updateProfile({ careerGoal: e.target.value })}
@@ -372,10 +413,10 @@ function ProfilePage({
         <section className="profile-preferences-card">
           <div className="profile-preferences-header">
             <div>
-              <h3>Topic Preferences</h3>
+              <h3>Topic preferences</h3>
               <p>
-                Optional. These tags softly boost matching modules after the career goal,
-                eligibility, and prerequisite checks pass.
+                Optional. Matching modules rank slightly higher, after eligibility and
+                prerequisite checks.
               </p>
             </div>
             {selectedPreferenceTags.length > 0 && (
@@ -390,12 +431,12 @@ function ProfilePage({
           </div>
 
           <label className="profile-field">
-            <span>Search Tags</span>
+            <span>Search tags</span>
             <input
               type="search"
               value={preferenceSearch}
               onChange={(event) => setPreferenceSearch(event.target.value)}
-              placeholder="Type backend, AI, database..."
+              placeholder="backend, AI, database"
             />
           </label>
 
@@ -469,8 +510,8 @@ function ProfilePage({
               {hasStaleRecommendations
                 ? 'Reload Recommendations'
                 : hasLoadedRoadmap
-                  ? 'Recommendations Loaded'
-                  : 'Load Recommendations'}
+                  ? 'Recommendations loaded'
+                  : 'Load recommendations'}
             </button>
 
             <button
@@ -479,7 +520,7 @@ function ProfilePage({
               onClick={onClearRecommendations}
               disabled={!hasLoadedRoadmap || isLoadingRoadmap}
             >
-              Clear Recommendations
+              Clear recommendations
             </button>
 
             {recommendationNotice && (
@@ -488,7 +529,7 @@ function ProfilePage({
           </div>
 
           <button className="profile-roadmap-link" type="button" onClick={onGoToRoadmap}>
-            Go to roadmap...
+            Go to roadmap
           </button>
           {recommendationError && <p className="upload-error">{recommendationError}</p>}
         </div>
@@ -497,14 +538,14 @@ function ProfilePage({
       <div className="profile-upload-grid">
         <section className="transcript-upload-card">
           <div>
-            <h3>Curriculum Guide Upload</h3>
+            <h3>Curriculum guide upload</h3>
             <p>
               Upload your curriculum guide PDF first so the roadmap can be generated for your profile.
             </p>
           </div>
 
           <label className="transcript-file-field">
-            <span>PDF Curriculum Guide</span>
+            <span>Curriculum guide (PDF)</span>
             <input
               key={curriculumGuideInputKey}
               type="file"
@@ -525,24 +566,28 @@ function ProfilePage({
             />
             <span className="file-picker-row">
               <span className="file-picker-button">
-                {isUploadingCurriculumGuide ? 'Uploading...' : 'Choose file'}
+                {isUploadingCurriculumGuide ? 'Uploading' : 'Choose file'}
               </span>
               <span className="file-picker-name">
                 {displayedCurriculumGuideFileName || 'No file chosen'}
+                {hasCurriculumGuide && !isUploadingCurriculumGuide && (
+                  <button
+                    type="button"
+                    className="file-remove-button"
+                    aria-label="Remove curriculum guide"
+                    title="Remove curriculum guide"
+                    onClick={(event) => {
+                      event.preventDefault()
+                      handleClearCurriculumGuide()
+                    }}
+                  >
+                    ×
+                  </button>
+                )}
               </span>
             </span>
           </label>
 
-          <div className="transcript-action-row">
-            <button
-              className="clear-transcript-button"
-              type="button"
-              onClick={handleClearCurriculumGuide}
-              disabled={!hasCurriculumGuide || isUploadingCurriculumGuide}
-            >
-              Clear Curriculum Guide
-            </button>
-          </div>
 
           {curriculumUploadMessage && <p className="upload-success">{curriculumUploadMessage}</p>}
           {!curriculumUploadMessage && !hasCurriculumGuide && hasTranscriptResults && (
@@ -555,7 +600,7 @@ function ProfilePage({
             <>
               {standingRequirements.length > 0 && (
                 <div className="standing-requirements-card">
-                  <h4>Minimum AU For Year Standing</h4>
+                  <h4>Minimum AU for year standing</h4>
                   <ul>
                     {standingRequirements.map((requirement) => (
                       <li key={requirement.standingYear}>
@@ -575,14 +620,14 @@ function ProfilePage({
 
         <section className="transcript-upload-card">
           <div>
-            <h3>Transcript Upload</h3>
+            <h3>Transcript upload</h3>
             <p>
               Upload a PDF transcript to auto-mark completed roadmap courses.
             </p>
           </div>
 
           <label className="transcript-file-field">
-            <span>PDF Transcript</span>
+            <span>Transcript (PDF)</span>
             <input
               key={transcriptInputKey}
               type="file"
@@ -602,39 +647,44 @@ function ProfilePage({
             />
             <span className="file-picker-row">
               <span className="file-picker-button">
-                {isUploading ? 'Uploading...' : 'Choose file'}
+                {isUploading ? 'Uploading' : 'Choose file'}
               </span>
               <span className="file-picker-name">
                 {displayedTranscriptFileName || 'No file chosen'}
+                {hasTranscriptResults && !isUploading && (
+                  <button
+                    type="button"
+                    className="file-remove-button"
+                    aria-label="Remove transcript"
+                    title="Remove transcript"
+                    onClick={(event) => {
+                      event.preventDefault()
+                      handleClearTranscriptResults()
+                    }}
+                  >
+                    ×
+                  </button>
+                )}
               </span>
             </span>
           </label>
 
-          <div className="transcript-action-row">
-            <button
-              className="clear-transcript-button"
-              type="button"
-              onClick={handleClearTranscriptResults}
-              disabled={!hasTranscriptResults || isUploading}
-            >
-              Clear Transcript
-            </button>
-
-            {canReapplyTranscript && (
+          {canReapplyTranscript && (
+            <div className="transcript-action-row">
               <button
                 className="reapply-transcript-button"
                 type="button"
                 onClick={handleReapplyTranscriptResults}
                 disabled={isReapplyingTranscript}
               >
-                {isReapplyingTranscript ? 'Re-applying...' : 'Re-apply Transcript'}
+                {isReapplyingTranscript ? 'Re-applying' : 'Re-apply transcript'}
               </button>
-            )}
-          </div>
+            </div>
+          )}
 
           {uploadMessage && <p className="upload-success">{uploadMessage}</p>}
-          {!uploadMessage && hasTranscriptResults && (
-            <p className="upload-success">{transcriptSummaryMessage}</p>
+          {!uploadMessage && hasTranscriptResults && !hasCurriculumGuide && (
+            <p className="upload-hint">Upload your curriculum guide to match these modules to your roadmap.</p>
           )}
           {curriculumReappliedTranscriptCount !== null && (
             <div className="transcript-reapplied-notice" role="status">
@@ -644,75 +694,92 @@ function ProfilePage({
           {uploadError && <p className="upload-error">{uploadError}</p>}
 
           {hasTranscriptResults && (
-            <div className="transcript-summary-grid">
-              <div className="transcript-summary-item">
-                <strong>{transcriptCompletedCourseCount}</strong>
-                <span>Completed Modules</span>
-              </div>
-              <div className="transcript-summary-item transcript-au-summary-item">
-                <strong>{formatAcademicUnits(transcriptTotalAcademicUnitsEarned)}</strong>
-                <span>Total AU Earned</span>
-              </div>
+            <div className="transcript-summary">
+              {profile.transcriptProgramme && (
+                <div className="transcript-programme">
+                  <span>Programme</span>
+                  <strong>{formatProgramme(profile.transcriptProgramme)}</strong>
+                </div>
+              )}
+              <dl className="transcript-stats">
+                <div>
+                  <dd>{transcriptCompletedCourseCount}</dd>
+                  <dt>Completed modules</dt>
+                </div>
+                <div>
+                  <dd>{formatAcademicUnits(transcriptTotalAcademicUnitsEarned)}</dd>
+                  <dt>Total AU earned</dt>
+                </div>
+              </dl>
             </div>
           )}
         </section>
       </div>
 
       {hasTranscriptResults && (
-        <section className="transcript-results-card">
+        <section className="transcript-results">
           <div className="transcript-results-header">
-            <h3>Transcript Results</h3>
+            <h3>Transcript results</h3>
             <span>Latest upload</span>
           </div>
 
-          <div className="transcript-results-grid">
-            <div className="transcript-result-list">
-              <h4>Transcript Modules Found In Roadmap</h4>
-              {!hasCurriculumGuide ? (
-                <p>Upload a curriculum guide to match transcript modules to your roadmap.</p>
-              ) : transcriptMatchedCourses.length > 0 ? (
-                <ul>
-                  {transcriptMatchedCourses.map((course) => (
-                    <li key={course.courseCode}>
-                      <strong>{course.courseCode}</strong>
-                      <span>{course.title}</span>
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                <p>No completed transcript modules were found in the uploaded curriculum guide.</p>
-              )}
+          {!hasCurriculumGuide ? (
+            <div className="results-group">
+              <h4>
+                Completed modules <span className="results-count">{transcriptCompletedCourseCodes.length}</span>
+              </h4>
+              <p>Upload a curriculum guide to match these modules to your roadmap.</p>
+              <ExpandableList
+                items={transcriptCompletedCourseCodes}
+                limit={20}
+                className="unmatched-code-list"
+                renderItem={(courseCode) => <span key={courseCode}>{courseCode}</span>}
+              />
             </div>
+          ) : (
+            <>
+              <p className="results-summary">
+                {transcriptUnmatchedCourseCodes.length === 0
+                  ? `All ${transcriptCompletedCourseCodes.length} completed modules are in your roadmap and ticked off.`
+                  : `${transcriptMatchedCourses.length} of your ${transcriptCompletedCourseCodes.length} completed modules are in your roadmap and ticked off.`}{' '}
+                <button type="button" className="results-toggle" onClick={onGoToRoadmap}>
+                  View roadmap
+                </button>
+              </p>
 
-            <div className="transcript-result-list">
-              <h4>Transcript Modules Outside Roadmap</h4>
-              {!hasCurriculumGuide ? (
-                <>
-                  <p>
-                    These are completed transcript modules waiting for a curriculum guide match.
-                  </p>
-                <div className="unmatched-code-list">
-                  {transcriptCompletedCourseCodes.map((courseCode) => (
-                    <span key={courseCode}>{courseCode}</span>
-                  ))}
-                </div>
-                </>
-              ) : transcriptUnmatchedCourseCodes.length > 0 ? (
-                <>
-                  <p>
-                    These completed modules were not found in the uploaded curriculum guide.
-                  </p>
-                <div className="unmatched-code-list">
-                  {transcriptUnmatchedCourseCodes.map((courseCode) => (
-                    <span key={courseCode}>{courseCode}</span>
-                  ))}
-                </div>
-                </>
-              ) : (
-                <p>All completed transcript modules were found in the uploaded curriculum guide.</p>
+              {transcriptMatchedCourses.length > 0 && (
+                <details className="matched-details">
+                  <summary>Show matched modules ({transcriptMatchedCourses.length})</summary>
+                  <ul className="matched-course-list">
+                    {sortedMatchedCourses.map((course) => (
+                      <li key={course.courseCode}>
+                        <strong>{course.courseCode}</strong>
+                        <span>{course.title}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
               )}
-            </div>
-          </div>
+
+              {transcriptUnmatchedCourseCodes.length > 0 && (
+                <div className="results-group">
+                  <h4>
+                    Not in your curriculum guide{' '}
+                    <span className="results-count">{transcriptUnmatchedCourseCodes.length}</span>
+                  </h4>
+                  <p>
+                    These completed modules are saved but do not appear on your roadmap.
+                  </p>
+                  <ExpandableList
+                    items={transcriptUnmatchedCourseCodes}
+                    limit={20}
+                    className="unmatched-code-list"
+                    renderItem={(courseCode) => <span key={courseCode}>{courseCode}</span>}
+                  />
+                </div>
+              )}
+            </>
+          )}
         </section>
       )}
     </section>

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { fetchModuleByCode, fetchModuleFilters, fetchModules } from '../api/modulesApi'
 import type { ModuleFilterOptions, ModuleSummary } from '../types/module'
+import ModuleDetailPanel from './ModuleDetailPanel'
 import './ModulesPage.css'
 
 const MODULE_PAGE_SIZE = 24
@@ -63,6 +64,18 @@ function formatAu(au: number | null) {
   }
 
   return `${au.toFixed(1)} AU`
+}
+
+// Page numbers to show: first, last, and a window around the current page, with gaps as null.
+function getPageItems(current: number, total: number): Array<number | null> {
+  const pages = new Set([1, total, current - 1, current, current + 1])
+  const sorted = [...pages].filter((page) => page >= 1 && page <= total).sort((a, b) => a - b)
+  const items: Array<number | null> = []
+  sorted.forEach((page, index) => {
+    if (index > 0 && page - sorted[index - 1] > 1) items.push(null)
+    items.push(page)
+  })
+  return items
 }
 
 function ModulesPage() {
@@ -171,6 +184,12 @@ function ModulesPage() {
     setOffset(DEFAULT_MODULE_FILTERS.offset)
   }
 
+  // Jump to a page; the bottom controls also scroll back to the top of the list.
+  function goToPage(page: number, scrollToTop = false) {
+    setOffset((page - 1) * MODULE_PAGE_SIZE)
+    if (scrollToTop) window.scrollTo({ top: 0 })
+  }
+
   async function openModuleDetail(code: string) {
     try {
       setSelectedModule(null)
@@ -258,13 +277,27 @@ function ModulesPage() {
       </form>
 
       <div className="modules-status-row">
-        <span>{activeFilterCount} active filter{activeFilterCount === 1 ? '' : 's'}</span>
-        <span className="modules-count-note">{total} matching modules</span>
-        <span>Page {currentPage} of {totalPages}</span>
+        <p className="modules-result-count">
+          <strong>{total}</strong> {total === 1 ? 'module' : 'modules'}
+          {activeFilterCount > 0 && (
+            <span> · {activeFilterCount} filter{activeFilterCount === 1 ? '' : 's'} applied</span>
+          )}
+        </p>
+        <nav className="modules-pager-compact" aria-label="Pagination">
+          <button type="button" aria-label="Previous page" disabled={currentPage === 1} onClick={() => goToPage(currentPage - 1)}>
+            ‹
+          </button>
+          <span>
+            Page {currentPage} of {totalPages}
+          </span>
+          <button type="button" aria-label="Next page" disabled={currentPage === totalPages} onClick={() => goToPage(currentPage + 1)}>
+            ›
+          </button>
+        </nav>
       </div>
 
       {error && <p className="modules-error">{error}</p>}
-      {isLoading && <p className="modules-loading">Loading modules from PostgreSQL...</p>}
+      {isLoading && <p className="modules-loading">Loading modules</p>}
 
       {!isLoading && modules.length === 0 && (
         <div className="modules-empty">
@@ -274,37 +307,12 @@ function ModulesPage() {
       )}
 
       {isDetailOpen && (
-        <div className="module-detail-overlay" onMouseDown={(event) => event.currentTarget === event.target && closeModuleDetail()}>
-          <aside className="module-detail-panel" role="dialog" aria-modal="true" aria-label="Module details">
-            {isDetailLoading && <p>Loading selected module...</p>}
-            {!isDetailLoading && selectedModule && (
-              <>
-                <div className="module-detail-header">
-                  <span>{selectedModule.code}</span>
-                  <button type="button" onClick={closeModuleDetail}>
-                    Close
-                  </button>
-                </div>
-                <h3>{selectedModule.title}</h3>
-                <p>{selectedModule.description ?? 'No description available yet.'}</p>
-                <dl>
-                  <div>
-                    <dt>Prerequisites</dt>
-                    <dd>{selectedModule.prerequisites.length > 0 ? selectedModule.prerequisites.join(', ') : 'None listed'}</dd>
-                  </div>
-                  <div>
-                    <dt>Unlocks</dt>
-                    <dd>{selectedModule.unlocks.length > 0 ? selectedModule.unlocks.join(', ') : 'None listed'}</dd>
-                  </div>
-                  <div>
-                    <dt>Restrictions</dt>
-                    <dd>{selectedModule.not_available_to_programme ?? 'None listed'}</dd>
-                  </div>
-                </dl>
-              </>
-            )}
-          </aside>
-        </div>
+        <ModuleDetailPanel
+          module={selectedModule}
+          isLoading={isDetailLoading}
+          onClose={closeModuleDetail}
+          ariaLabel="Module details"
+        />
       )}
 
       <div className="modules-board">
@@ -320,22 +328,46 @@ function ModulesPage() {
                 <span key={category}>{category}</span>
               ))}
             </span>
-            <span className="module-card-signals">
-              <span>requires {module.prerequisite_count}</span>
-              <span>unlocks {module.unlock_count}</span>
-            </span>
+            {(module.prerequisite_count > 0 || module.unlock_count > 0) && (
+              <span className="module-card-signals">
+                {module.prerequisite_count > 0 && <span>requires {module.prerequisite_count}</span>}
+                {module.unlock_count > 0 && <span>unlocks {module.unlock_count}</span>}
+              </span>
+            )}
           </button>
         ))}
       </div>
 
-      <div className="modules-pagination">
-        <button type="button" disabled={offset === 0} onClick={() => setOffset(Math.max(0, offset - MODULE_PAGE_SIZE))}>
-          Previous
-        </button>
-        <button type="button" disabled={offset + MODULE_PAGE_SIZE >= total} onClick={() => setOffset(offset + MODULE_PAGE_SIZE)}>
-          Next
-        </button>
-      </div>
+      {totalPages > 1 && (
+        <nav className="modules-pagination" aria-label="Pagination">
+          <button type="button" disabled={currentPage === 1} onClick={() => goToPage(currentPage - 1, true)}>
+            Previous
+          </button>
+          <ul>
+            {getPageItems(currentPage, totalPages).map((item, index) =>
+              item === null ? (
+                <li key={`gap-${index}`} className="modules-pagination-gap" aria-hidden="true">
+                  …
+                </li>
+              ) : (
+                <li key={item}>
+                  <button
+                    type="button"
+                    className={item === currentPage ? 'modules-page-current' : undefined}
+                    aria-current={item === currentPage ? 'page' : undefined}
+                    onClick={() => goToPage(item, true)}
+                  >
+                    {item}
+                  </button>
+                </li>
+              ),
+            )}
+          </ul>
+          <button type="button" disabled={currentPage === totalPages} onClick={() => goToPage(currentPage + 1, true)}>
+            Next
+          </button>
+        </nav>
+      )}
     </section>
   )
 }

@@ -8,6 +8,7 @@ import { useProfileStore } from '../store/useProfileStore'
 import type { StandingRequirement } from '../types/curriculum'
 import type { CourseRecommendation, RecommendationConfidence, RecommendationOpenSlot } from '../types/recommendation'
 import ClassicLoader from './ClassicLoader'
+import ModuleDetailPanel from './ModuleDetailPanel'
 
 // Pass courses and prerequisite links into this component
 interface SemesterRoadmapProps {
@@ -64,8 +65,9 @@ interface RecommendationAssignmentResult {
   recommendedPrerequisiteLinks: RoadmapEdge[]
 }
 
-const YEAR_ACCENTS = ['#f59e0b', '#ec4899', '#8b5cf6', '#22d3ee']
-const TRANSCRIPT_ONLY_ACCENT = '#22c55e'
+// Every year uses the theme accent so the roadmap follows the light/dark toggle.
+const YEAR_ACCENTS = ['var(--accent-text)']
+const TRANSCRIPT_ONLY_ACCENT = 'var(--ok-text)'
 const COURSE_CODE_PATTERN = /[A-Z]{2,4}\d{4}[A-Z]?/gi
 const EMPTY_STANDING_REQUIREMENTS: StandingRequirement[] = []
 
@@ -722,46 +724,13 @@ function SemesterRoadmap({
         </p>
       )}
       {isDetailOpen && (
-        <div
-          className="roadmap-module-detail-overlay"
-          onMouseDown={(event) => event.currentTarget === event.target && closeRecommendedModuleDetail()}
-        >
-          <aside
-            className="roadmap-module-detail-panel"
-            role="dialog"
-            aria-modal="true"
-            aria-label="Recommended module details"
-          >
-            {isDetailLoading && <p>Loading selected module...</p>}
-            {!isDetailLoading && detailError && <p className="roadmap-recommendation-error">{detailError}</p>}
-            {!isDetailLoading && selectedModule && (
-              <>
-                <div className="roadmap-module-detail-header">
-                  <span>{selectedModule.code}</span>
-                  <button type="button" onClick={closeRecommendedModuleDetail}>
-                    Close
-                  </button>
-                </div>
-                <h3>{selectedModule.title}</h3>
-                <p>{selectedModule.description ?? 'No description available yet.'}</p>
-                <dl>
-                  <div>
-                    <dt>Prerequisites</dt>
-                    <dd>{selectedModule.prerequisites.length > 0 ? selectedModule.prerequisites.join(', ') : 'None listed'}</dd>
-                  </div>
-                  <div>
-                    <dt>Unlocks</dt>
-                    <dd>{selectedModule.unlocks.length > 0 ? selectedModule.unlocks.join(', ') : 'None listed'}</dd>
-                  </div>
-                  <div>
-                    <dt>Restrictions</dt>
-                    <dd>{selectedModule.not_available_to_programme ?? 'None listed'}</dd>
-                  </div>
-                </dl>
-              </>
-            )}
-          </aside>
-        </div>
+        <ModuleDetailPanel
+          module={selectedModule}
+          isLoading={isDetailLoading}
+          error={detailError}
+          onClose={closeRecommendedModuleDetail}
+          ariaLabel="Recommended module details"
+        />
       )}
 
       <div

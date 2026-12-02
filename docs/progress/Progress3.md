@@ -265,3 +265,16 @@ Status: Planning and documentation on `job-market-plan`, plus a first feasibilit
 - First probe (step 0): guest search returned 10 Software Engineer job IDs for Singapore, and 2 of 2 job details returned full descriptions (about 5,000 characters each). The third detail request got a 429 at 3-second spacing, so the probe stopped after 4 requests. LinkedIn's entry-level filter also returned senior roles. Result: **partial pass**. The data is usable, but the collector must be slow and must judge seniority itself.
 - Next: a second probe at least an hour after the rate limit resets (about 15 details at 45-second gaps), which decides whether step 0 passes. If LinkedIn stays blocked, fall back to a hand-collected sample or Greenhouse/Lever. Steps 2-6 (skill dictionary, extraction, course-skill tags, market factor and evaluation) do not depend on the source.
 - Related, separate work: Google sign-in restricted to `@e.ntu.edu.sg` accounts (replacing the planned MSAL SSO) is being built on the `google-ntu-login` branch by another session. Its doc updates may conflict slightly with this branch in `AGENTS.md`, `STATUS.md` and `Development_Plan.md`.
+
+## Google Sign-In Restricted To NTU Accounts
+
+Date: 2026-12-02
+
+Status: Implemented on `google-ntu-login`; real Google sign-in not yet tested (needs the owner's Client ID and a browser). No recommendation, ranking or benchmark change.
+
+- Created: `backend/schemas/auth.py` (request/response shapes), `backend/services/auth_service.py` (token verification with `google-auth`, pure `is_allowed_ntu_email`, custom exceptions), `backend/routers/auth.py` (`POST /auth/google`: 200, 401, 403, 422, 503), and frontend `types/auth.ts`, `api/authApi.ts`. `LoginPage` now shows the Google button; `App.tsx` calls `googleLogout()` on logout.
+- How it works: the button returns a Google ID token; the backend verifies signature, audience, expiry and issuer, then requires `email_verified` and an email ending in `@e.ntu.edu.sg` (leading `@` included so lookalike domains fail). `hd` is not relied on; the email suffix is checked instead. The store now keys profiles by Google `sub` (`activeAccountId`, `profilesByAccountId`); editing `profile.studentId` no longer re-keys anything. The persisted store is version 2 and drops old Student-ID-keyed profiles.
+- Dependencies: `google-auth` 2.50.0 and `requests` 2.32.5 on Python 3.9 (works; google-auth prints an end-of-life FutureWarning), `@react-oauth/google`.
+- Run: set `GOOGLE_CLIENT_ID` in `.env` and `VITE_GOOGLE_CLIENT_ID` in `frontend/.env.local`; see the README setup steps.
+- Not included: server sessions or cookies, authenticated other endpoints, a users table, migration of old profiles, Microsoft/MSAL login.
+- Next: return to the pilot skills ranking work; add server sessions and persistence after the chat phase.

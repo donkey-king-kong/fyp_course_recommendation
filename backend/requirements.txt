@@ -5,3 +5,5 @@ python-dotenv
 psycopg2-binary
 SQLAlchemy
 uvicorn[standard]
+google-auth
+requests

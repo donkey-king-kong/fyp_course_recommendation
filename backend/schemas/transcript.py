@@ -28,6 +28,8 @@ class TranscriptUploadResponse(BaseModel):
     total_academic_units_earned: float
     # Parsed transcript course codes that are not in the current CSC roadmap
     unmatched_course_codes: list[str]
+    # Degree programme printed on the transcript, for example COMPUTING (COMPUTER SCIENCE).
+    programme: Optional[str] = None
 
 class TranscriptMatchedCourse(BaseModel):
     courseCode: str

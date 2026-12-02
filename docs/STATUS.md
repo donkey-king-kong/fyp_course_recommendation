@@ -36,7 +36,16 @@ See the [latest previous progress entry](progress/Progress2.md#cloud-career-tag-
 2. Define and separately evaluate any bounded prior-learning ranking change for the **Software Engineer and Data Engineer pilot**. The source-based second pass was the author's review, not independent supervisor/TA validation. Keep unknown coverage explicit, use transcript-derived completions as likely exposure rather than mastery, and compare against the frozen all-six-career benchmark. The preview is a foundation, not a complete skills-gap recommender.
 3. Obtain expert input on the provisional career-strength boundary and disputed course content. Preserve both the historical failed database-preference check and its separately reviewed inconclusive interpretation; the opt-in open-slot pair is one positive conditional interest control, not a general preference claim. Preserve frozen cases 001-005. Resolve stale Cloud label paths and `SC4001`'s neural-versus-computer-network semantic defect separately; `SC4022`'s secure-software credit and `SC3040`'s broad architecture/testing tags remain contested.
 4. Add grounded pathway chat and combined evaluation after the market factor exists. Retain the other four careers.
-5. Work on NTU SSO and identity-scoped server persistence **after the recommendation-and-chat phase**, not as the next major feature. Retain backend-owned MSAL authentication, tenant-validated Azure `oid` and server-session boundaries.
+5. Add server sessions and identity-scoped server persistence **after the recommendation-and-chat phase**, not as the next major feature. Google Sign-In already exists (see Authentication below).
+
+## Authentication
+
+- Works: Google Sign-In (`POST /auth/google`) accepts only verified `@e.ntu.edu.sg` emails, enforced in the backend. Browser profiles are keyed by Google `sub`; `profile.studentId` is an editable matriculation-number field.
+- Limits: NTU Google sign-in redirects to Microsoft, so students sign in with their NTU email and no separate Google signup is expected (reported by a peer and confirmed with one NTU account; not verified for all students). The `hd` claim is not relied on. NTU admin policy could still block third-party apps. A graduate's Google account may stay verified after losing the NTU mailbox.
+- Google Cloud app is in Testing mode, so only listed test users can sign in. Publishing needs a complete Branding page and has not been done.
+- No server sessions: later API calls are unauthenticated and browser state stays untrusted prototype input.
+- Old Student-ID-keyed browser profiles were dropped by a store migration and do not carry over.
+- Real Google sign-in has not been tested end to end; it needs the owner's Client ID and a browser.
 
 The [development plan](plans/Development_Plan.md) replaces the old SSO-first sequence with dependency-based steps and no calendar deadlines. Job-market work is active; other integrations still follow the plan.
 

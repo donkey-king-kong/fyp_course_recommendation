@@ -1,154 +1,182 @@
+/* Theme tokens. Every page reads these, so changing them here restyles all screens. */
 .app-shell {
-  --page-text: #263238;
-  --panel-border: rgba(15, 124, 138, 0.2);
-  --header-bg: rgba(255, 248, 237, 0.9);
-  --header-shadow: 0 24px 70px rgba(107, 95, 84, 0.16);
-  --heading-text: #263238;
-  --muted-text: #6b5f54;
-  --accent-text: #0f7c8a;
-  --input-bg: rgba(255, 248, 237, 0.92);
-  --input-text: #263238;
-  --input-placeholder: #9a8572;
+  --page-text: #1f1c18;
+  --panel-border: #ded7cb;
+  --page-bg: #f5f2ec;
+  --header-bg: #fffdf9;
+  --raised-bg: #ece7dd;
+  --header-shadow: none;
+  --heading-text: #17140f;
+  --muted-text: #575147;
+  --faint-text: #7a7366;
+  --accent-text: #a8232c;
+  --accent-bg: #a8232c;
+  --accent-soft: rgba(168, 35, 44, 0.09);
+  --on-accent: #ffffff;
+  --gold: #a8232c;
+  --danger-text: #b42318;
+  --ok-text: #2f6f4a;
+  --warn-text: #8a5a12;
+  --done-bg: #d9eedf;
+  --done-line: #23753f;
+  --locked-bg: #f9d9d4;
+  --locked-line: #c0392b;
+  --font-display: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  --input-bg: #fffdf9;
+  --input-text: #1f1c18;
+  --input-placeholder: #7a7366;
   display: flex;
   flex-direction: column;
-  gap: 1.75rem;
+  gap: 1.5rem;
   min-height: 100vh;
   align-items: center;
   justify-content: flex-start;
-  padding: 3rem 1.5rem;
+  padding: 1.5rem;
   color: var(--page-text);
   text-align: center;
-  background:
-    radial-gradient(circle at top left, rgba(15, 124, 138, 0.16), transparent 30rem),
-    radial-gradient(circle at bottom right, rgba(233, 137, 115, 0.18), transparent 28rem),
-    linear-gradient(180deg, #f5ead6 0%, #d8f3f0 100%);
+  background: var(--page-bg);
 }
 
+/* Dark is a warm charcoal, not black or blue, so it stays readable and avoids the default tech look. */
 .app-shell[data-theme='dark'] {
-  --page-text: #e8eef6;
-  --panel-border: rgba(148, 163, 184, 0.26);
-  --header-bg: rgba(24, 32, 45, 0.94);
-  --header-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
-  --heading-text: #f8fafc;
-  --muted-text: #bac4d2;
-  --accent-text: #67b7c8;
-  --input-bg: rgba(24, 32, 45, 0.92);
-  --input-text: #e8eef6;
-  --input-placeholder: #8e9bad;
-  background:
-    radial-gradient(circle at top left, rgba(103, 183, 200, 0.1), transparent 30rem),
-    radial-gradient(circle at bottom right, rgba(148, 163, 184, 0.08), transparent 28rem),
-    #111827;
+  --page-text: #f1ece2;
+  --panel-border: #5a544a;
+  --page-bg: #2b2823;
+  --header-bg: #37332d;
+  --raised-bg: #46413a;
+  --header-shadow: none;
+  --heading-text: #f6f2ea;
+  --muted-text: #d0c9bb;
+  --faint-text: #b5ad9c;
+  --accent-text: #ee8a8f;
+  --accent-bg: #e0646b;
+  --accent-soft: rgba(238, 138, 143, 0.14);
+  --on-accent: #1c0b0c;
+  --gold: #e0646b;
+  --danger-text: #ff9a94;
+  --ok-text: #7fcf9f;
+  --warn-text: #e8b565;
+  --done-bg: #1f4a33;
+  --done-line: #62c98c;
+  --locked-bg: #5c2727;
+  --locked-line: #f27c75;
+  --input-bg: #2b2823;
+  --input-text: #f1ece2;
+  --input-placeholder: #b5ad9c;
+  background: var(--page-bg);
 }
 
+/* One slim bar: product name on the left, navigation and theme on the right. */
 .app-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
   width: min(100%, 78rem);
-  padding: 2rem;
+  padding: 0.75rem 1rem;
   border: 1px solid var(--panel-border);
-  border-radius: 1.25rem;
+  border-radius: 0.75rem;
   background: var(--header-bg);
   box-shadow: var(--header-shadow);
 }
 
 .app-header-top {
   display: flex;
+  flex: 1;
+  gap: 1.5rem;
   align-items: center;
-  justify-content: space-between;
-  margin-bottom: 1.5rem;
+  justify-content: flex-end;
+}
+
+.app-header-copy {
+  order: -1;
+  text-align: left;
+}
+
+.app-brand {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.app-brand-mark {
+  display: grid;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 0.25rem;
+  color: var(--on-accent);
+  background: var(--accent-bg);
+}
+
+/* Headings use a serif display face; body and controls stay sans for legibility. */
+.app-shell h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.app-header h1 {
+  margin: 0;
+  color: var(--heading-text);
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.5;
+  letter-spacing: 0;
 }
 
 .app-nav {
   display: flex;
-  gap: 0.5rem;
-  background: rgba(15, 23, 42, 0.5);
-  padding: 0.25rem;
-  border-radius: 0.5rem;
-  border: 1px solid rgba(148, 163, 184, 0.15);
+  gap: 0.25rem;
 }
 
 .nav-button {
-  background: transparent;
+  min-height: 2.25rem;
+  padding: 0.375rem 0.875rem;
   border: none;
-  color: #94a3b8;
-  font-size: 0.85rem;
-  font-weight: 600;
-  padding: 0.5rem 1rem;
-  border-radius: 0.35rem;
+  border-radius: 0.5rem;
+  color: var(--muted-text);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  background: transparent;
   cursor: pointer;
-  transition: all 160ms ease;
-  font-family: inherit;
+  transition: background-color 160ms ease, color 160ms ease;
 }
 
 .nav-button:hover {
-  color: #f8fafc;
-  background: rgba(255, 255, 255, 0.05);
+  color: var(--heading-text);
+  background: var(--raised-bg);
+}
+
+.nav-button.active:hover {
+  color: var(--on-accent);
+  background: var(--accent-bg);
 }
 
 .nav-button.active {
-  color: #0f172a;
-  background: #38bdf8;
-  box-shadow: 0 2px 4px rgba(56, 189, 248, 0.2);
+  color: var(--on-accent);
+  background: var(--accent-bg);
+}
+
+.nav-button:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
 }
 
 .logout-button {
-  color: #fda4af;
-}
-
-.logout-button:hover {
-  color: #fecdd3;
-  background: rgba(244, 63, 94, 0.12);
-}
-
-.app-shell[data-theme='light'] .app-nav {
-  background: rgba(255, 248, 237, 0.6);
-  border-color: rgba(15, 124, 138, 0.2);
-}
-
-.app-shell[data-theme='light'] .nav-button {
-  color: #6b5f54;
-}
-
-.app-shell[data-theme='light'] .nav-button:hover {
-  color: #263238;
-  background: rgba(0, 0, 0, 0.04);
-}
-
-.app-shell[data-theme='light'] .nav-button.active {
-  color: #ffffff;
-  background: #0f7c8a;
-  box-shadow: 0 2px 4px rgba(15, 124, 138, 0.25);
-}
-
-.app-shell[data-theme='light'] .logout-button {
-  color: #be123c;
-}
-
-.app-shell[data-theme='light'] .logout-button:hover {
-  color: #9f1239;
-  background: rgba(225, 29, 72, 0.08);
-}
-
-.app-shell[data-theme='light'] .theme-switch-icon {
-  color: #0f7c8a;
-}
-
-.app-header-copy {
-  text-align: center;
+  color: var(--faint-text);
 }
 
 .theme-switch {
   display: inline-flex;
-  gap: 0.45rem;
+  gap: 0.5rem;
   align-items: center;
   color: var(--muted-text);
-  font-size: 0.78rem;
-  font-weight: 800;
-}
-
-.theme-switch-icon {
-  color: var(--accent-text);
-  font-size: 1.25rem;
-  line-height: 1;
+  font-size: 0.8125rem;
+  font-weight: 500;
 }
 
 .theme-switch input {
@@ -161,46 +189,33 @@
 
 .theme-switch-control {
   position: relative;
-  width: 2.25rem;
+  width: 2rem;
   height: 1.25rem;
-  border: 1px solid color-mix(in srgb, var(--accent-text) 45%, transparent);
+  border: 1px solid var(--panel-border);
   border-radius: 999px;
-  background: color-mix(in srgb, var(--accent-text) 14%, transparent);
+  background: var(--raised-bg);
 }
 
 .theme-switch-control::after {
   position: absolute;
-  top: 0.16rem;
-  left: 0.16rem;
-  width: 0.82rem;
-  height: 0.82rem;
+  top: 0.1875rem;
+  left: 0.1875rem;
+  width: 0.75rem;
+  height: 0.75rem;
   border-radius: 50%;
-  background: var(--accent-text);
+  background: var(--muted-text);
   content: "";
-  transition: transform 160ms ease;
+  transition: transform 160ms ease, background-color 160ms ease;
 }
 
 .theme-switch input:checked + .theme-switch-control::after {
-  transform: translateX(1rem);
+  background: var(--accent-text);
+  transform: translateX(0.75rem);
 }
 
 .theme-switch:focus-within .theme-switch-control {
-  outline: 3px solid color-mix(in srgb, var(--accent-text) 20%, transparent);
-}
-
-.app-header h1 {
-  margin: 0;
-  color: var(--heading-text);
-  font-size: clamp(2.25rem, 7vw, 4.5rem);
-  line-height: 0.95;
-  letter-spacing: -0.06em;
-}
-
-.app-subtitle {
-  max-width: 36rem;
-  margin: 1rem auto 0;
-  color: var(--muted-text);
-  font-size: 1.05rem;
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
 }
 
 .course-search {
@@ -209,14 +224,14 @@
   gap: 0.5rem;
   width: min(100%, 32rem);
   color: var(--muted-text);
-  font-weight: 700;
+  font-weight: 500;
   text-align: left;
 }
 
 .course-search input {
   padding: 0.75rem 0.875rem;
   border: 1px solid var(--panel-border);
-  border-radius: 0.75rem;
+  border-radius: 0.5rem;
   color: var(--input-text);
   font: inherit;
   font-weight: 400;
@@ -224,8 +239,9 @@
 }
 
 .course-search input:focus {
-  outline: 3px solid rgba(56, 189, 248, 0.18);
-  border-color: #38bdf8;
+  outline: 2px solid var(--accent-text);
+  outline-offset: 0;
+  border-color: transparent;
 }
 
 .course-search input::placeholder {
@@ -233,70 +249,108 @@
 }
 
 .roadmap-empty-state {
-  width: min(100%, 42rem);
+  width: min(100%, 44rem);
   padding: 2rem;
   border: 1px solid var(--panel-border);
-  border-radius: 1rem;
+  border-radius: 0.75rem;
   background: var(--header-bg);
   box-shadow: var(--header-shadow);
+  text-align: left;
 }
 
 .roadmap-empty-state h2 {
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.5rem;
   color: var(--heading-text);
+  font-size: 1.375rem;
+  font-weight: 650;
 }
 
-.roadmap-empty-state p {
-  margin: 0 auto 1.25rem;
-  max-width: 34rem;
+.roadmap-empty-state > p {
+  margin: 0 0 1.5rem;
   color: var(--muted-text);
   line-height: 1.6;
 }
 
+.roadmap-steps {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0 0 1.75rem;
+  list-style: none;
+  counter-reset: step;
+}
+
+.roadmap-steps li {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: 0 1rem;
+  align-items: start;
+  padding: 0.875rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--raised-bg);
+  counter-increment: step;
+}
+
+.roadmap-steps li::before {
+  display: grid;
+  grid-row: 1 / span 2;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--on-accent);
+  font-size: 0.875rem;
+  font-weight: 650;
+  background: var(--accent-bg);
+  content: counter(step);
+}
+
+.roadmap-steps strong {
+  color: var(--heading-text);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.roadmap-steps span {
+  color: var(--muted-text);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
 .roadmap-error-state {
-  border-color: rgba(220, 38, 38, 0.32);
+  border-color: color-mix(in srgb, var(--danger-text) 40%, transparent);
 }
 
-.roadmap-error-state h2 {
-  color: #dc2626;
-}
-
-.roadmap-error-state p {
-  color: #991b1b;
-  font-weight: 800;
-}
-
-.app-shell[data-theme='dark'] .roadmap-error-state p {
-  color: #fecaca;
+.roadmap-error-state h2,
+.roadmap-error-state > p {
+  color: var(--danger-text);
 }
 
 .roadmap-empty-state button {
-  padding: 0.7rem 1rem;
+  min-height: 2.75rem;
+  padding: 0.625rem 1.25rem;
   border: 0;
   border-radius: 0.5rem;
-  color: #0f172a;
+  color: var(--on-accent);
   font: inherit;
-  font-weight: 800;
+  font-size: 0.875rem;
+  font-weight: 600;
   cursor: pointer;
-  background: #38bdf8;
+  background: var(--accent-bg);
 }
 
-.app-shell[data-theme='light'] .roadmap-empty-state button {
-  color: #ffffff;
-  background: #0f7c8a;
+.roadmap-empty-state button:focus-visible {
+  outline: 2px solid var(--accent-text);
+  outline-offset: 2px;
 }
 
 @media (max-width: 700px) {
   .app-shell {
-    padding: 1.5rem 1rem;
-  }
-
-  .app-header {
-    padding: 1.5rem;
+    padding: 1rem;
   }
 
   .app-header-top {
-    align-items: flex-start;
-    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
   }
 }
