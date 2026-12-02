@@ -1,78 +1,71 @@
 import { useState } from 'react'
+import { GoogleLogin } from '@react-oauth/google'
+import type { CredentialResponse } from '@react-oauth/google'
+import { loginWithGoogle } from '../api/authApi'
 import { useProfileStore } from '../store/useProfileStore'
 import './LoginPage.css'
 
-const STUDENT_ID_PATTERN = /^[A-Z]{4}\d{4}$/
+const GOOGLE_CLIENT_ID = import.meta.env.VITE_GOOGLE_CLIENT_ID
 
 function LoginPage() {
-  // Activate an existing browser-saved profile, or create one for this Student ID.
-  const loginWithStudentId = useProfileStore((state) => state.loginWithStudentId)
+  // Activate an existing browser-saved profile, or create one for this Google account.
+  const loginWithGoogleAccount = useProfileStore((state) => state.loginWithGoogleAccount)
 
-  // Keep what the user is typing before it is saved into the profile store
-  const [studentIdInput, setStudentIdInput] = useState('')
+  const [isVerifying, setIsVerifying] = useState(false)
   const [error, setError] = useState('')
 
-  function handleSubmit(event: { preventDefault: () => void }) {
-    // HTML forms reload the page by default
-    // React handles this submit instead.
-    event.preventDefault()
-
-    const normalizedStudentId = studentIdInput.trim().toUpperCase()
-
-    // Empty Student ID should not create a profile
-    if (!normalizedStudentId) {
-      setError('Enter your Student ID to continue.')
-      return
-    }
-
-    // Student IDs currently follow a four-letter, four-digit format.
-    if (!STUDENT_ID_PATTERN.test(normalizedStudentId)) {
-      setError('Enter a valid Student ID.')
+  // The backend verifies the token and enforces the @e.ntu.edu.sg rule.
+  async function handleGoogleSuccess(credentialResponse: CredentialResponse) {
+    if (!credentialResponse.credential) {
+      setError('Google did not return a sign-in token. Please try again.')
       return
     }
 
     setError('')
+    setIsVerifying(true)
 
-    // Load the saved browser profile for this ID, or create one if it is new
-    loginWithStudentId(normalizedStudentId)
+    try {
+      const user = await loginWithGoogle(credentialResponse.credential)
+      loginWithGoogleAccount({
+        googleSub: user.google_sub,
+        email: user.email,
+        name: user.name ?? '',
+      })
+    } catch (loginError) {
+      setError(loginError instanceof Error ? loginError.message : 'Google sign-in failed.')
+    } finally {
+      setIsVerifying(false)
+    }
   }
 
   return (
     <main className="login-shell">
       <section className="login-card">
         <p className="login-eyebrow">NTU Course Recommender</p>
-        <h1>Start with your student profile</h1>
+        <h1>Sign in with your NTU email</h1>
         <p className="login-copy">
-          Enter your Student ID to continue. This identifies your profile and keeps
-          your roadmap progress available.
+          Sign in with a Google account registered to your NTU email (@e.ntu.edu.sg).
+          This identifies your profile and keeps your roadmap progress available.
         </p>
 
-        <form className="login-form" onSubmit={handleSubmit}>
-          {/* Student ID is the user identity for the profile flow. */}
-          <label>
-            <span>Student ID</span>
-            <input
-              type="text"
-              value={studentIdInput}
-              onChange={(event) => {
-                setStudentIdInput(event.target.value)
-                setError('')
-              }}
-              placeholder="Enter your student ID"
-              aria-invalid={Boolean(error)}
-              aria-describedby={error ? 'student-id-error' : undefined}
-              autoFocus
-            />
-          </label>
+        {!GOOGLE_CLIENT_ID ? (
+          <p className="login-error" role="alert">
+            Google sign-in is not configured. Set VITE_GOOGLE_CLIENT_ID in frontend/.env.local.
+          </p>
+        ) : isVerifying ? (
+          <p className="login-copy">Verifying your account...</p>
+        ) : (
+          <GoogleLogin
+            onSuccess={handleGoogleSuccess}
+            onError={() => setError('Google sign-in failed. Please try again.')}
+          />
+        )}
 
-          {error && (
-            <p className="login-error" id="student-id-error">
-              {error}
-            </p>
-          )}
-
-          <button type="submit">Continue</button>
-        </form>
+        {error && (
+          <p className="login-error" role="alert">
+            {error}
+          </p>
+        )}
       </section>
     </main>
   )

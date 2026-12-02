@@ -328,7 +328,7 @@ function ProfilePage({
       </div>
 
       <form className="profile-form" onSubmit={(e) => e.preventDefault()}>
-        {/* Student ID is the browser-side profile identity. */}
+        {/* Student ID is the matriculation number; the profile is keyed by Google account. */}
         {/* Keep primary profile inputs together to avoid wasting a full row on Student ID. */}
         <div className="profile-row profile-identity-row">
           <label className="profile-field">
@@ -337,7 +337,7 @@ function ProfilePage({
               type="text"
               value={profile.studentId}
               onChange={(e) => updateProfile({ studentId: e.target.value })}
-              placeholder="Enter your student ID"
+              placeholder="Enter your matriculation number"
             />
           </label>
 

@@ -13,6 +13,12 @@ export type RoadmapRecommendationStaleReason =
   | 'transcript'
   | 'completed-courses'
 
+export interface SignedInAccount {
+  googleSub: string
+  email: string
+  name: string
+}
+
 export interface StudentProfile {
   studentId: string
   // CSC is the only supported major currently
@@ -53,8 +59,9 @@ const CAREER_GOAL_ALIASES: Record<string, string> = {
 }
 
 interface ProfileState {
-  activeStudentId: string
-  profilesByStudentId: Record<string, SavedStudentProfile>
+  activeAccountId: string // Google `sub` of the signed-in account.
+  account: SignedInAccount | null
+  profilesByAccountId: Record<string, SavedStudentProfile>
   profile: StudentProfile
   completedCourseIds: string[] // Checked roadmap course IDs.
   curriculumGuide: CurriculumGuideResponse | null // Active uploaded roadmap.
@@ -71,7 +78,7 @@ interface ProfileState {
   roadmapRecommendations: CourseRecommendation[] // Last loaded recommendation results.
   roadmapOpenSlots: RecommendationOpenSlot[] // Last loaded explanations for unassigned slots.
   roadmapRecommendationStaleReasons: RoadmapRecommendationStaleReason[] // Changed inputs since recommendations loaded.
-  loginWithStudentId: (studentId: string) => void // Load or create profile.
+  loginWithGoogleAccount: (account: SignedInAccount) => void // Load or create profile for this Google account.
   updateProfile: (updates: Partial<StudentProfile>) => void // Save profile fields.
   toggleCourseCompletion: (courseId: string) => void // Toggle one roadmap checkbox.
   setCompletedCourses: (courseIds: string[]) => void // Replace checked roadmap IDs.
@@ -96,11 +103,6 @@ interface ProfileState {
   logout: () => void // End active browser session.
 }
 
-function normalizeStudentId(studentId: string) {
-  // Normalize studentIDs
-  return studentId.trim().toUpperCase()
-}
-
 function normalizeCareerGoal(careerGoal: string | undefined) {
   if (!careerGoal) {
     return DEFAULT_PROFILE.careerGoal
@@ -109,18 +111,15 @@ function normalizeCareerGoal(careerGoal: string | undefined) {
   return CAREER_GOAL_ALIASES[careerGoal] ?? careerGoal
 }
 
-// Create the default profile values for a new Student ID.
+// Create the default profile values for a new account.
 // This keeps new users consistent with the same starting year, semester, and major
-function createStudentProfile(studentId: string): StudentProfile {
-  return {
-    ...DEFAULT_PROFILE,
-    studentId,
-  }
+function createStudentProfile(): StudentProfile {
+  return { ...DEFAULT_PROFILE }
 }
 
-function hydrateStudentProfile(profile: Partial<StudentProfile> | undefined, studentId: string): StudentProfile {
+function hydrateStudentProfile(profile: Partial<StudentProfile> | undefined): StudentProfile {
   return {
-    studentId,
+    studentId: profile?.studentId ?? DEFAULT_PROFILE.studentId,
     major: profile?.major ?? DEFAULT_PROFILE.major,
     careerGoal: normalizeCareerGoal(profile?.careerGoal),
     preferredRecommendationTags:
@@ -128,11 +127,11 @@ function hydrateStudentProfile(profile: Partial<StudentProfile> | undefined, stu
   }
 }
 
-// Create the full browser-saved record for one Student ID
+// Create the full browser-saved record for one Google account
 // It includes profile details, roadmap completion state, and transcript upload stats.
-function createSavedStudentProfile(studentId: string): SavedStudentProfile {
+function createSavedStudentProfile(): SavedStudentProfile {
   return {
-    profile: createStudentProfile(studentId),
+    profile: createStudentProfile(),
     completedCourseIds: [],
     curriculumGuide: null,
     curriculumGuideFileName: '',
@@ -175,8 +174,9 @@ export const useProfileStore = create<ProfileState>()(
   // persist saves this store to browser localStorage under the name below
   persist(
     (set) => ({
-      activeStudentId: '',
-      profilesByStudentId: {},
+      activeAccountId: '',
+      account: null,
+      profilesByAccountId: {},
       profile: DEFAULT_PROFILE,
       completedCourseIds: [],
       curriculumGuide: null,
@@ -194,17 +194,17 @@ export const useProfileStore = create<ProfileState>()(
       roadmapOpenSlots: [],
       roadmapRecommendationStaleReasons: [],
 
-      loginWithStudentId: (studentId) =>
+      loginWithGoogleAccount: (account) =>
         set((state) => {
-          // Use one consistent ID format as the lookup key
-          const normalizedStudentId = normalizeStudentId(studentId)
+          // The Google `sub` is the lookup key; it never changes when the profile is edited
+          const accountId = account.googleSub
 
           // Load saved profile if it exists
-          const savedProfile = state.profilesByStudentId[normalizedStudentId]
+          const savedProfile = state.profilesByAccountId[accountId]
 
-          // Use the saved profile if it exists; otherwise start a new profile for this ID
-          const activeProfile = savedProfile ?? createSavedStudentProfile(normalizedStudentId)
-          const activeStudentProfile = hydrateStudentProfile(activeProfile.profile, normalizedStudentId)
+          // Use the saved profile if it exists; otherwise start a new profile for this account
+          const activeProfile = savedProfile ?? createSavedStudentProfile()
+          const activeStudentProfile = hydrateStudentProfile(activeProfile.profile)
           const hydratedProfile = {
             profile: activeStudentProfile,
             curriculumGuide: activeProfile.curriculumGuide ?? null,
@@ -230,7 +230,8 @@ export const useProfileStore = create<ProfileState>()(
 
           return {
             // Controls whether the app shows login page or roadmap
-            activeStudentId: normalizedStudentId,
+            activeAccountId: accountId,
+            account,
             profile: hydratedProfile.profile,
             completedCourseIds,
             curriculumGuide: hydratedProfile.curriculumGuide,
@@ -249,10 +250,10 @@ export const useProfileStore = create<ProfileState>()(
             roadmapOpenSlots: hydratedProfile.roadmapOpenSlots,
             roadmapRecommendationStaleReasons:
               hydratedProfile.roadmapRecommendationStaleReasons,
-            // Store the active profile back into the map so it persists under this Student ID
-            profilesByStudentId: {
-              ...state.profilesByStudentId,
-              [normalizedStudentId]: {
+            // Store the active profile back into the map so it persists under this account
+            profilesByAccountId: {
+              ...state.profilesByAccountId,
+              [accountId]: {
                 ...hydratedProfile,
                 completedCourseIds,
               },
@@ -262,12 +263,8 @@ export const useProfileStore = create<ProfileState>()(
 
       updateProfile: (updates) =>
         set((state) => {
-          const studentId =
-            updates.studentId === undefined
-              ? state.profile.studentId
-              : normalizeStudentId(updates.studentId)
-          const nextProfile = hydrateStudentProfile({ ...state.profile, ...updates }, studentId)
-          const nextProfilesByStudentId = { ...state.profilesByStudentId }
+          // Student ID is just an editable field; the account key never changes here
+          const nextProfile = hydrateStudentProfile({ ...state.profile, ...updates })
           const shouldClearRoadmapRecommendations =
             updates.major !== undefined ||
             updates.careerGoal !== undefined ||
@@ -278,43 +275,38 @@ export const useProfileStore = create<ProfileState>()(
           const nextRoadmapOpenSlots = shouldClearRoadmapRecommendations
             ? []
             : state.roadmapOpenSlots
-
-          if (state.activeStudentId && state.activeStudentId !== nextProfile.studentId) {
-            delete nextProfilesByStudentId[state.activeStudentId]
-          }
-
-          if (nextProfile.studentId) {
-            nextProfilesByStudentId[nextProfile.studentId] = {
-              profile: nextProfile,
-              completedCourseIds: state.completedCourseIds,
-              curriculumGuide: state.curriculumGuide,
-              curriculumGuideFileName: state.curriculumGuideFileName,
-              transcriptFileName: state.transcriptFileName,
-              transcriptCompletedCourseCodes: state.transcriptCompletedCourseCodes,
-              transcriptCompletedCourses: state.transcriptCompletedCourses,
-              transcriptCompletedCourseCount: state.transcriptCompletedCourseCount,
-              transcriptTotalAcademicUnitsEarned: state.transcriptTotalAcademicUnitsEarned,
-              transcriptUnmatchedCourseCount: state.transcriptUnmatchedCourseCount,
-              transcriptMatchedCourses: state.transcriptMatchedCourses,
-              transcriptUnmatchedCourseCodes: state.transcriptUnmatchedCourseCodes,
-              isTranscriptAppliedToRoadmap: state.isTranscriptAppliedToRoadmap,
-              roadmapRecommendations: nextRoadmapRecommendations,
-              roadmapOpenSlots: nextRoadmapOpenSlots,
-              roadmapRecommendationStaleReasons: shouldClearRoadmapRecommendations
-                ? []
-                : state.roadmapRecommendationStaleReasons,
-            }
-          }
+          const nextStaleReasons = shouldClearRoadmapRecommendations
+            ? []
+            : state.roadmapRecommendationStaleReasons
 
           return {
-            activeStudentId: nextProfile.studentId,
             profile: nextProfile,
             roadmapRecommendations: nextRoadmapRecommendations,
             roadmapOpenSlots: nextRoadmapOpenSlots,
-            roadmapRecommendationStaleReasons: shouldClearRoadmapRecommendations
-              ? []
-              : state.roadmapRecommendationStaleReasons,
-            profilesByStudentId: nextProfilesByStudentId,
+            roadmapRecommendationStaleReasons: nextStaleReasons,
+            profilesByAccountId: state.activeAccountId
+              ? {
+                  ...state.profilesByAccountId,
+                  [state.activeAccountId]: {
+                    profile: nextProfile,
+                    completedCourseIds: state.completedCourseIds,
+                    curriculumGuide: state.curriculumGuide,
+                    curriculumGuideFileName: state.curriculumGuideFileName,
+                    transcriptFileName: state.transcriptFileName,
+                    transcriptCompletedCourseCodes: state.transcriptCompletedCourseCodes,
+                    transcriptCompletedCourses: state.transcriptCompletedCourses,
+                    transcriptCompletedCourseCount: state.transcriptCompletedCourseCount,
+                    transcriptTotalAcademicUnitsEarned: state.transcriptTotalAcademicUnitsEarned,
+                    transcriptUnmatchedCourseCount: state.transcriptUnmatchedCourseCount,
+                    transcriptMatchedCourses: state.transcriptMatchedCourses,
+                    transcriptUnmatchedCourseCodes: state.transcriptUnmatchedCourseCodes,
+                    isTranscriptAppliedToRoadmap: state.isTranscriptAppliedToRoadmap,
+                    roadmapRecommendations: nextRoadmapRecommendations,
+                    roadmapOpenSlots: nextRoadmapOpenSlots,
+                    roadmapRecommendationStaleReasons: nextStaleReasons,
+                  },
+                }
+              : state.profilesByAccountId,
           }
         }),
 
@@ -333,10 +325,10 @@ export const useProfileStore = create<ProfileState>()(
           return {
             completedCourseIds: nextCompletedCourseIds,
             roadmapRecommendationStaleReasons: nextStaleReasons,
-            profilesByStudentId: state.activeStudentId
+            profilesByAccountId: state.activeAccountId
               ? {
-                  ...state.profilesByStudentId,
-                  [state.activeStudentId]: {
+                  ...state.profilesByAccountId,
+                  [state.activeAccountId]: {
                     profile: state.profile,
                     completedCourseIds: nextCompletedCourseIds,
                     curriculumGuide: state.curriculumGuide,
@@ -355,7 +347,7 @@ export const useProfileStore = create<ProfileState>()(
                     roadmapRecommendationStaleReasons: nextStaleReasons,
                   },
                 }
-              : state.profilesByStudentId,
+              : state.profilesByAccountId,
           }
         }),
 
@@ -370,10 +362,10 @@ export const useProfileStore = create<ProfileState>()(
           return {
             completedCourseIds: courseIds,
             roadmapRecommendationStaleReasons: nextStaleReasons,
-            profilesByStudentId: state.activeStudentId
+            profilesByAccountId: state.activeAccountId
               ? {
-                  ...state.profilesByStudentId,
-                  [state.activeStudentId]: {
+                  ...state.profilesByAccountId,
+                  [state.activeAccountId]: {
                     profile: state.profile,
                     completedCourseIds: courseIds,
                     curriculumGuide: state.curriculumGuide,
@@ -392,7 +384,7 @@ export const useProfileStore = create<ProfileState>()(
                     roadmapRecommendationStaleReasons: nextStaleReasons,
                   },
                 }
-              : state.profilesByStudentId,
+              : state.profilesByAccountId,
           }
         }),
 
@@ -414,10 +406,10 @@ export const useProfileStore = create<ProfileState>()(
             transcriptMatchedCourses: matchedResults.transcriptMatchedCourses,
             transcriptUnmatchedCourseCodes: matchedResults.transcriptUnmatchedCourseCodes,
             isTranscriptAppliedToRoadmap: Boolean(transcriptMatch),
-            profilesByStudentId: state.activeStudentId
+            profilesByAccountId: state.activeAccountId
               ? {
-                  ...state.profilesByStudentId,
-                  [state.activeStudentId]: {
+                  ...state.profilesByAccountId,
+                  [state.activeAccountId]: {
                     profile: state.profile,
                     completedCourseIds: matchedResults.completedCourseIds,
                     curriculumGuide,
@@ -437,7 +429,7 @@ export const useProfileStore = create<ProfileState>()(
                     isTranscriptAppliedToRoadmap: Boolean(transcriptMatch),
                   },
                 }
-              : state.profilesByStudentId,
+              : state.profilesByAccountId,
           }
         }),
 
@@ -453,10 +445,10 @@ export const useProfileStore = create<ProfileState>()(
           roadmapRecommendations: [],
           roadmapOpenSlots: [],
           roadmapRecommendationStaleReasons: [],
-          profilesByStudentId: state.activeStudentId
+          profilesByAccountId: state.activeAccountId
             ? {
-                ...state.profilesByStudentId,
-                [state.activeStudentId]: {
+                ...state.profilesByAccountId,
+                [state.activeAccountId]: {
                   profile: state.profile,
                   completedCourseIds: [],
                   curriculumGuide: null,
@@ -475,7 +467,7 @@ export const useProfileStore = create<ProfileState>()(
                   isTranscriptAppliedToRoadmap: false,
                 },
               }
-            : state.profilesByStudentId,
+            : state.profilesByAccountId,
         })),
 
       setRoadmapRecommendations: (result) =>
@@ -483,10 +475,10 @@ export const useProfileStore = create<ProfileState>()(
           roadmapRecommendations: result.recommendations,
           roadmapOpenSlots: result.openChoiceSlots ?? [],
           roadmapRecommendationStaleReasons: [],
-          profilesByStudentId: state.activeStudentId
+          profilesByAccountId: state.activeAccountId
             ? {
-                ...state.profilesByStudentId,
-                [state.activeStudentId]: {
+                ...state.profilesByAccountId,
+                [state.activeAccountId]: {
                   profile: state.profile,
                   completedCourseIds: state.completedCourseIds,
                   curriculumGuide: state.curriculumGuide,
@@ -505,7 +497,7 @@ export const useProfileStore = create<ProfileState>()(
                   isTranscriptAppliedToRoadmap: state.isTranscriptAppliedToRoadmap,
                 },
               }
-            : state.profilesByStudentId,
+            : state.profilesByAccountId,
         })),
 
       clearRoadmapRecommendations: () =>
@@ -513,10 +505,10 @@ export const useProfileStore = create<ProfileState>()(
           roadmapRecommendations: [],
           roadmapOpenSlots: [],
           roadmapRecommendationStaleReasons: [],
-          profilesByStudentId: state.activeStudentId
+          profilesByAccountId: state.activeAccountId
             ? {
-                ...state.profilesByStudentId,
-                [state.activeStudentId]: {
+                ...state.profilesByAccountId,
+                [state.activeAccountId]: {
                   profile: state.profile,
                   completedCourseIds: state.completedCourseIds,
                   curriculumGuide: state.curriculumGuide,
@@ -535,7 +527,7 @@ export const useProfileStore = create<ProfileState>()(
                   isTranscriptAppliedToRoadmap: state.isTranscriptAppliedToRoadmap,
                 },
               }
-            : state.profilesByStudentId,
+            : state.profilesByAccountId,
         })),
 
       setTranscriptResults: (
@@ -567,10 +559,10 @@ export const useProfileStore = create<ProfileState>()(
             transcriptMatchedCourses: matchedResults.transcriptMatchedCourses,
             transcriptUnmatchedCourseCodes: matchedResults.transcriptUnmatchedCourseCodes,
             isTranscriptAppliedToRoadmap: isAppliedToRoadmap,
-            profilesByStudentId: state.activeStudentId
+            profilesByAccountId: state.activeAccountId
               ? {
-                  ...state.profilesByStudentId,
-                  [state.activeStudentId]: {
+                  ...state.profilesByAccountId,
+                  [state.activeAccountId]: {
                     profile: state.profile,
                     completedCourseIds: matchedResults.completedCourseIds,
                     curriculumGuide: state.curriculumGuide,
@@ -590,7 +582,7 @@ export const useProfileStore = create<ProfileState>()(
                     isTranscriptAppliedToRoadmap: isAppliedToRoadmap,
                   },
                 }
-              : state.profilesByStudentId,
+              : state.profilesByAccountId,
           }
         }),
 
@@ -609,10 +601,10 @@ export const useProfileStore = create<ProfileState>()(
             transcriptUnmatchedCourseCodes: [],
             isTranscriptAppliedToRoadmap: false,
             roadmapRecommendationStaleReasons: nextStaleReasons,
-            profilesByStudentId: state.activeStudentId
+            profilesByAccountId: state.activeAccountId
               ? {
-                  ...state.profilesByStudentId,
-                  [state.activeStudentId]: {
+                  ...state.profilesByAccountId,
+                  [state.activeAccountId]: {
                     profile: state.profile,
                     completedCourseIds: [],
                     curriculumGuide: state.curriculumGuide,
@@ -631,7 +623,7 @@ export const useProfileStore = create<ProfileState>()(
                     isTranscriptAppliedToRoadmap: false,
                   },
                 }
-              : state.profilesByStudentId,
+              : state.profilesByAccountId,
           }
         }),
 
@@ -655,10 +647,10 @@ export const useProfileStore = create<ProfileState>()(
             transcriptUnmatchedCourseCodes: [],
             isTranscriptAppliedToRoadmap: false,
             roadmapRecommendationStaleReasons: nextStaleReasons,
-            profilesByStudentId: state.activeStudentId
+            profilesByAccountId: state.activeAccountId
               ? {
-                  ...state.profilesByStudentId,
-                  [state.activeStudentId]: {
+                  ...state.profilesByAccountId,
+                  [state.activeAccountId]: {
                     profile: state.profile,
                     completedCourseIds: [],
                     curriculumGuide: state.curriculumGuide,
@@ -677,13 +669,14 @@ export const useProfileStore = create<ProfileState>()(
                     isTranscriptAppliedToRoadmap: false,
                   },
                 }
-              : state.profilesByStudentId,
+              : state.profilesByAccountId,
           }
         }),
 
       logout: () =>
         set(() => ({
-          activeStudentId: '',
+          activeAccountId: '',
+          account: null,
           profile: DEFAULT_PROFILE,
           completedCourseIds: [],
           curriculumGuide: null,
@@ -705,6 +698,19 @@ export const useProfileStore = create<ProfileState>()(
     {
       // Browser storage key. Changing this would make existing saved profiles invisible
       name: 'student-profile-storage',
+      // Version 2 keys profiles by Google account. Older Student-ID-keyed profiles are dropped.
+      version: 2,
+      migrate: (persistedState, version) => {
+        if (version < 2) {
+          return {
+            activeAccountId: '',
+            account: null,
+            profilesByAccountId: {},
+          } as unknown as ProfileState
+        }
+
+        return persistedState as ProfileState
+      },
     },
   ),
 )

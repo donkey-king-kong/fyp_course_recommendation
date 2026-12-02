@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
+import { googleLogout } from '@react-oauth/google'
 import './App.css'
 import CourseList from './components/CourseList'
 import LoginPage from './components/LoginPage'
@@ -93,7 +94,7 @@ function App() {
   const [recommendationError, setRecommendationError] = useState('')
   const [roadmap, setRoadmap] = useState<RoadmapResponse | null>(null)
   const [roadmapProjectionError, setRoadmapProjectionError] = useState('')
-  const activeStudentId = useProfileStore((state) => state.activeStudentId)
+  const activeAccountId = useProfileStore((state) => state.activeAccountId)
   const curriculumGuide = useProfileStore((state) => state.curriculumGuide)
   const completedCourseIds = useProfileStore((state) => state.completedCourseIds)
   const profile = useProfileStore((state) => state.profile)
@@ -205,13 +206,14 @@ function App() {
       )
     }) ?? []
 
-  // Show the login page until a studentID is entered
-  if (!activeStudentId) {
+  // Show the login page until a Google account has signed in
+  if (!activeAccountId) {
     return <LoginPage />
   }
 
   function handleLogout() {
     setCurrentView(DEFAULT_VIEW)
+    googleLogout()
     logout()
   }
 
