@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { uploadCurriculumGuide } from '../api/curriculumApi'
 import { matchTranscriptToCurriculum, uploadTranscript } from '../api/transcriptApi'
 import { useProfileStore } from '../store/useProfileStore'
@@ -6,6 +6,35 @@ import './ProfilePage.css'
 
 function formatAcademicUnits(academicUnits: number) {
   return Number.isInteger(academicUnits) ? academicUnits.toString() : academicUnits.toFixed(1)
+}
+
+// Shows the first few items of a long list with a control to reveal the rest.
+function ExpandableList<T>({
+  items,
+  limit,
+  className,
+  renderItem,
+  as = 'div',
+}: {
+  items: T[]
+  limit: number
+  className: string
+  renderItem: (item: T) => ReactNode
+  as?: 'div' | 'ul'
+}) {
+  const [expanded, setExpanded] = useState(false)
+  const visible = expanded ? items : items.slice(0, limit)
+  const Wrapper = as
+  return (
+    <>
+      <Wrapper className={className}>{visible.map(renderItem)}</Wrapper>
+      {items.length > limit && (
+        <button type="button" className="results-toggle" onClick={() => setExpanded(!expanded)}>
+          {expanded ? 'Show fewer' : `Show all ${items.length}`}
+        </button>
+      )}
+    </>
+  )
 }
 
 // Transcripts print the programme in capitals; show it in normal title case.
@@ -339,6 +368,11 @@ function ProfilePage({
       setIsReapplyingTranscript(false)
     }
   }
+
+  // Matched modules sorted by code so a module is easy to find.
+  const sortedMatchedCourses = [...transcriptMatchedCourses].sort((first, second) =>
+    first.courseCode.localeCompare(second.courseCode),
+  )
 
   return (
     <section className="profile-section">
@@ -683,60 +717,69 @@ function ProfilePage({
       </div>
 
       {hasTranscriptResults && (
-        <section className="transcript-results-card">
+        <section className="transcript-results">
           <div className="transcript-results-header">
             <h3>Transcript results</h3>
             <span>Latest upload</span>
           </div>
 
-          <div className="transcript-results-grid">
-            <div className="transcript-result-list">
-              <h4>Transcript modules found in roadmap</h4>
-              {!hasCurriculumGuide ? (
-                <p>Upload a curriculum guide to match transcript modules to your roadmap.</p>
-              ) : transcriptMatchedCourses.length > 0 ? (
-                <ul>
-                  {transcriptMatchedCourses.map((course) => (
-                    <li key={course.courseCode}>
-                      <strong>{course.courseCode}</strong>
-                      <span>{course.title}</span>
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                <p>No completed transcript modules were found in the uploaded curriculum guide.</p>
-              )}
+          {!hasCurriculumGuide ? (
+            <div className="results-group">
+              <h4>
+                Completed modules <span className="results-count">{transcriptCompletedCourseCodes.length}</span>
+              </h4>
+              <p>Upload a curriculum guide to match these modules to your roadmap.</p>
+              <ExpandableList
+                items={transcriptCompletedCourseCodes}
+                limit={20}
+                className="unmatched-code-list"
+                renderItem={(courseCode) => <span key={courseCode}>{courseCode}</span>}
+              />
             </div>
+          ) : (
+            <>
+              <p className="results-summary">
+                {transcriptUnmatchedCourseCodes.length === 0
+                  ? `All ${transcriptCompletedCourseCodes.length} completed modules are in your roadmap and ticked off.`
+                  : `${transcriptMatchedCourses.length} of your ${transcriptCompletedCourseCodes.length} completed modules are in your roadmap and ticked off.`}{' '}
+                <button type="button" className="results-toggle" onClick={onGoToRoadmap}>
+                  View roadmap
+                </button>
+              </p>
 
-            <div className="transcript-result-list">
-              <h4>Transcript modules outside roadmap</h4>
-              {!hasCurriculumGuide ? (
-                <>
-                  <p>
-                    These are completed transcript modules waiting for a curriculum guide match.
-                  </p>
-                <div className="unmatched-code-list">
-                  {transcriptCompletedCourseCodes.map((courseCode) => (
-                    <span key={courseCode}>{courseCode}</span>
-                  ))}
-                </div>
-                </>
-              ) : transcriptUnmatchedCourseCodes.length > 0 ? (
-                <>
-                  <p>
-                    These completed modules were not found in the uploaded curriculum guide.
-                  </p>
-                <div className="unmatched-code-list">
-                  {transcriptUnmatchedCourseCodes.map((courseCode) => (
-                    <span key={courseCode}>{courseCode}</span>
-                  ))}
-                </div>
-                </>
-              ) : (
-                <p>All completed transcript modules were found in the uploaded curriculum guide.</p>
+              {transcriptMatchedCourses.length > 0 && (
+                <details className="matched-details">
+                  <summary>Show matched modules ({transcriptMatchedCourses.length})</summary>
+                  <ul className="matched-course-list">
+                    {sortedMatchedCourses.map((course) => (
+                      <li key={course.courseCode}>
+                        <strong>{course.courseCode}</strong>
+                        <span>{course.title}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
               )}
-            </div>
-          </div>
+
+              {transcriptUnmatchedCourseCodes.length > 0 && (
+                <div className="results-group">
+                  <h4>
+                    Not in your curriculum guide{' '}
+                    <span className="results-count">{transcriptUnmatchedCourseCodes.length}</span>
+                  </h4>
+                  <p>
+                    These completed modules are saved but do not appear on your roadmap.
+                  </p>
+                  <ExpandableList
+                    items={transcriptUnmatchedCourseCodes}
+                    limit={20}
+                    className="unmatched-code-list"
+                    renderItem={(courseCode) => <span key={courseCode}>{courseCode}</span>}
+                  />
+                </div>
+              )}
+            </>
+          )}
         </section>
       )}
     </section>
