@@ -337,10 +337,8 @@ function App() {
             </button>
           </nav>
           <label className="theme-switch"> 
-            {/* Moon icon for the theme toggle. */}
-            <span className="theme-switch-icon" aria-hidden="true">
-              ☾
-            </span>
+            {/* Text label so the toggle is not an unlabeled icon. */}
+            <span>Dark mode</span>
             <input
               type="checkbox"
               aria-label="Toggle dark mode"
@@ -352,31 +350,28 @@ function App() {
         </div>
         <div className="app-header-copy">
           <h1>NTU Course Recommender</h1>
-          <p className="app-subtitle">
-            Get your course roadmap to plan your NTU journey.
-          </p>
         </div>
       </header>
 
       {currentView === 'roadmap' && roadmapPageError && (
         <section className="roadmap-empty-state roadmap-error-state">
-          <h2>Roadmap Needs Attention</h2>
+          <h2>Roadmap needs attention</h2>
           <p>{roadmapPageError}</p>
           <button type="button" onClick={() => setCurrentView('profile')}>
-            Go to Profile
+            Open profile
           </button>
         </section>
       )}
 
       {currentView === 'roadmap' && !roadmap && !roadmapPageError && (
         <section className="roadmap-empty-state">
-          <h2>Upload Your Curriculum Guide</h2>
+          <h2>Upload your curriculum guide</h2>
           <p>
-            Your roadmap will be generated from your uploaded curriculum guide. Go to Profile and
-            upload the PDF before planning courses.
+            Your roadmap is built from your curriculum guide. Upload the PDF in your profile
+            to start planning.
           </p>
           <button type="button" onClick={() => setCurrentView('profile')}>
-            Go to Profile
+            Open profile
           </button>
         </section>
       )}

@@ -264,7 +264,7 @@ function ModulesPage() {
       </div>
 
       {error && <p className="modules-error">{error}</p>}
-      {isLoading && <p className="modules-loading">Loading modules from PostgreSQL...</p>}
+      {isLoading && <p className="modules-loading">Loading modules</p>}
 
       {!isLoading && modules.length === 0 && (
         <div className="modules-empty">
@@ -320,10 +320,12 @@ function ModulesPage() {
                 <span key={category}>{category}</span>
               ))}
             </span>
-            <span className="module-card-signals">
-              <span>requires {module.prerequisite_count}</span>
-              <span>unlocks {module.unlock_count}</span>
-            </span>
+            {(module.prerequisite_count > 0 || module.unlock_count > 0) && (
+              <span className="module-card-signals">
+                {module.prerequisite_count > 0 && <span>requires {module.prerequisite_count}</span>}
+                {module.unlock_count > 0 && <span>unlocks {module.unlock_count}</span>}
+              </span>
+            )}
           </button>
         ))}
       </div>
