@@ -5,7 +5,6 @@
   text-align: left;
 }
 
-.modules-status-row,
 .modules-board {
   border: 1px solid var(--panel-border);
   background: var(--header-bg);
@@ -65,13 +64,15 @@
 .modules-toolbar select:focus,
 .modules-reset-button:focus-visible,
 .modules-pagination button:focus-visible,
+.modules-pager-compact button:focus-visible,
 .module-card:focus-visible {
   outline: 2px solid var(--accent-text);
   outline-offset: 0;
 }
 
 .modules-reset-button,
-.modules-pagination button {
+.modules-pagination button,
+.modules-pager-compact button {
   border: 1px solid var(--panel-border);
   border-radius: 0.5rem;
   color: var(--page-text);
@@ -89,17 +90,40 @@
 
 .modules-status-row {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  padding: 0.75rem 1rem;
-  border-radius: 0.5rem;
+  gap: 1rem;
+  padding: 0 0.25rem;
+}
+
+.modules-result-count {
+  margin: 0;
   color: var(--muted-text);
-  font-size: 0.8125rem;
+  font-size: 0.9375rem;
+}
+
+.modules-result-count strong {
+  color: var(--heading-text);
+  font-size: 1.125rem;
   font-variant-numeric: tabular-nums;
 }
 
-.modules-count-note {
-  color: var(--heading-text);
-  font-weight: 500;
+.modules-pager-compact {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--muted-text);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.modules-pager-compact button {
+  display: grid;
+  width: 2.25rem;
+  height: 2.25rem;
+  place-items: center;
+  font-size: 1.25rem;
+  line-height: 1;
 }
 
 .modules-loading,
@@ -218,15 +242,49 @@
 
 .modules-pagination {
   display: flex;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 0.5rem;
 }
 
-.modules-pagination button {
-  padding: 0.5rem 1rem;
+.modules-pagination ul {
+  display: flex;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.modules-pagination button:disabled {
+.modules-pagination button,
+.modules-pager-compact button {
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+  padding: 0 0.75rem;
+}
+
+.modules-pager-compact button {
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+  padding: 0;
+}
+
+.modules-pagination button.modules-page-current {
+  border-color: var(--accent-bg);
+  color: var(--on-accent);
+  font-weight: 700;
+  background: var(--accent-bg);
+}
+
+.modules-pagination-gap {
+  display: grid;
+  min-width: 1.5rem;
+  place-items: center;
+  color: var(--faint-text);
+}
+
+.modules-pagination button:disabled,
+.modules-pager-compact button:disabled {
   opacity: 0.45;
   cursor: not-allowed;
 }
@@ -238,9 +296,12 @@
 }
 
 @media (max-width: 640px) {
-  .modules-toolbar,
-  .modules-status-row {
+  .modules-toolbar {
     flex-direction: column;
+  }
+
+  .modules-status-row {
+    flex-wrap: wrap;
   }
 
   .modules-toolbar {
