@@ -35,6 +35,35 @@ Confirm that logged-out requests can return Software Engineer search results for
 - Pass: continue to step 1.
 - Fail: use a hand-collected sample of 50-100 postings, or employer job boards on Greenhouse or Lever. Steps 2 onward do not depend on the source.
 
+#### Step 0 result (first probe, 2026-12-02): partial pass
+
+A one-off probe made 4 logged-out requests with an honest user agent (`fyp-course-recommender-feasibility/0.1`) and 3-second gaps. Its output was kept outside the repo.
+
+| Check | Result |
+| --- | --- |
+| Guest search, Software Engineer, Singapore, entry-level filter (`f_E=2`) | 200 OK, 10 job IDs per page |
+| Guest job detail | 2 of 2 succeeded, about 5,000 characters of full description each |
+| Rate limiting | 429 on the third detail request at 3-second spacing; the probe stopped as required |
+| Entry-level filter | Unreliable: results included "Senior" and "Software Engineer III" titles |
+
+Endpoints used:
+
+```text
+https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=Software+Engineer&location=Singapore&f_E=2&start=0
+https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/<job_id>
+```
+
+What this means:
+
+- Description quality is good enough for skill extraction.
+- Fast collection is not possible. The collector must be slow: 30-60 seconds between requests, and stop or back off after a 429. At 60 seconds, 150 postings takes about 2.5 hours, which is acceptable for a monthly background run.
+- Seniority must be judged from the title and description (for example "Senior", "III", "5+ years"), not from LinkedIn's filter.
+
+Next action: a second probe after the rate limit has reset (at least an hour later), fetching about 15 job details at 45-second gaps.
+
+- All succeed: step 0 passes, and the collector uses that pace.
+- Repeated 429s even at that pace: LinkedIn is not workable. Switch to a hand-collected sample or Greenhouse/Lever employer boards. Steps 2-6 still apply unchanged.
+
 ### Step 1: Collector
 
 - `scraper/linkedin_jobs.py`, behind a small source-adapter interface so other sources can be added later.
@@ -80,6 +109,16 @@ Extend `data/student_skill_evidence.json` (currently 7 courses) to cover the rel
 ## Cadence
 
 Run collection by hand once a month. Add a scheduler only after the pipeline is stable.
+
+## Decisions And Considerations (2026-12-02)
+
+- **LinkedIn first, by owner decision.** Collecting LinkedIn job postings goes against LinkedIn's User Agreement and robots.txt. It is not an approved data source. The owner accepts this risk for the research prototype. The realistic risks are being blocked and an examiner questioning the data source, so mention the method to the supervisor and describe it honestly in the report.
+- **The collection boundaries above are fixed.** No personal data (profiles, comments, emails, recruiter names), and no evasion when blocked. Collecting personal data would also conflict with Singapore's PDPA.
+- **Fallback sources:** a hand-collected sample of 50-100 postings, Greenhouse/Lever employer job-board APIs, and MyCareersFuture after checking its terms of use.
+- **Scraper versus AI:** fetching uses ordinary code. Extraction starts rule-based, and an LLM may later extract into the fixed skill list, compared against the rules on hand-labelled postings. Scoring and ranking stay deterministic, and the LLM never sets scores.
+- **Cadence:** monthly runs started by hand. Ranking uses the most recent 3 snapshots, so it reacts to real shifts (for example Python to C++ demand) without swinging on one unusual month.
+- **Main bottleneck:** market demand can only affect courses with skill tags, and the ledger has 7 courses. Step 4 must expand it before the market factor can change much.
+- **Superseded plan:** the November job-intelligence package needed seven separate approvals and excluded job data from ranking. That suits a production product, not one-person FYP work. It is kept as history only.
 
 ## Rules That Still Apply
 
