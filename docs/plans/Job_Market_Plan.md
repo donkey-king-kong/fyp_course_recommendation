@@ -43,6 +43,18 @@ Online, per recommendation request
 
 Storage is the PostgreSQL database only (owner decision, 2026-12-04). There is no committed snapshot file. History is kept by never overwriting old runs: each month adds a new run.
 
+### Seniority: store every level, choose at read time
+
+Every posting keeps its seniority label (`entry`, `mid`, `senior`, `unknown`), and skill counts are stored per level. Nothing is filtered out when saving. The recommender chooses which levels to use through a backend setting that students never see (owner decision, 2026-12-04):
+
+```python
+JOB_MARKET_SENIORITY_LEVELS = ("entry",)  # fresh-graduate phase
+```
+
+A skill's demand share is then the sum of its counts for the chosen levels divided by the sum of postings for those levels. Changing the setting needs no new scrape, and old runs can be re-read with the new levels. Storing every level also allows comparing entry and senior shares on the same month, which is the evidence for deciding whether to include more levels later.
+
+To collect enough entry-level postings, each run also searches junior and graduate terms. This deliberately over-samples junior roles, so the combined all-levels mix is not a representative picture of the whole market. Comparing levels with each other is fine.
+
 ### Table: `job_market_runs`
 
 One row per scraper run for one career.
@@ -52,28 +64,30 @@ One row per scraper run for one career.
 | `id` | integer, primary key | Run identifier. |
 | `career_goal` | varchar(50), indexed | Career dropdown value, for example `software-engineer`. Same IDs as the recommendation request. |
 | `source` | varchar(30) | Job source, for example `indeed`. |
-| `search_term` | varchar(100) | Query sent to the source, for example `software engineer`. |
+| `search_terms` | varchar(255) | Queries sent to the source, comma-separated, for example `software engineer,junior software engineer,graduate software engineer`. |
 | `location` | varchar(50) | For example `Singapore`. |
-| `started_at` | timestamp with time zone | When the scraper started for this career. |
+| `started_at` | timestamp with time zone | When the scraper started for this career. Unique together with `career_goal` and `source`, so the same run cannot be loaded twice. |
 | `finished_at` | timestamp with time zone | When the scraper finished. |
 | `status` | varchar(20) | `success`, `blocked` or `failed`. Only `success` runs are used for ranking. |
-| `postings_collected` | integer | Postings after de-duplication by job ID. |
-| `postings_used` | integer | Postings kept after the seniority filter. The denominator for demand shares. |
-| `seniority_included` | varchar(50) | Seniority labels kept, for example `entry,mid,unknown`. Chosen in Step 3. |
+| `postings_collected` | integer | Postings after de-duplication by job ID across all search terms. |
+| `entry_postings` | integer | Postings labelled `entry`. |
+| `mid_postings` | integer | Postings labelled `mid`. |
+| `senior_postings` | integer | Postings labelled `senior`. |
+| `unknown_postings` | integer | Postings labelled `unknown`. |
 | `skill_dictionary_version` | varchar(30) | Version of the skill dictionary used, so runs can be compared fairly. |
 
 ### Table: `job_market_skill_demand`
 
-One row per skill found in a run.
+One row per skill per seniority level found in a run. Levels with zero postings for a skill have no row.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `run_id` | integer, foreign key to `job_market_runs.id`, part of primary key | The run this count belongs to. |
 | `skill_id` | varchar(50), part of primary key | Skill from the dictionary, for example `python`. |
-| `posting_count` | integer | Number of used postings that mention the skill. |
-| `demand_share` | float | `posting_count / postings_used`, from 0 to 1. |
+| `seniority` | varchar(20), part of primary key | `entry`, `mid`, `senior` or `unknown`. |
+| `posting_count` | integer | Number of postings at this level that mention the skill at least once. |
 
-How the recommender reads it: find the most recent `success` runs for the student's `career_goal`, then read their `job_market_skill_demand` rows. The response records which run IDs were used, and the benchmark can pin specific run IDs so results are reproducible.
+How the recommender reads it: find the most recent `success` runs for the student's `career_goal`, sum `posting_count` for the configured levels, and divide by the matching `*_postings` totals. The response records which run IDs and levels were used (not shown in the UI), and the benchmark can pin specific run IDs so results are reproducible.
 
 Trade-offs of database-only storage: there is no file-based history to read in Git, and a fresh database starts with no market data until the loader runs. Old runs stay in the table, so month-to-month comparison is a query.
 
@@ -180,10 +194,10 @@ Implemented as `v1` in `data/skills/swe_skill_taxonomy.json`: 88 Software Engine
 
 ### Step 3: Extraction and aggregation
 
-- Rule-based skill matching per posting, marking required or preferred where the text says so.
-- Deduplicate by job ID, and choose which seniority labels to keep.
-- The collector also records the run's start and finish time, search term and status so the loader can fill `job_market_runs`.
-- A loader in the backend environment writes one `job_market_runs` row and its `job_market_skill_demand` rows. It adds new runs and never overwrites old ones.
+- The collector runs several search terms per career (for Software Engineer: `software engineer`, `junior software engineer`, `graduate software engineer`), de-duplicates by job ID across them, and writes a run metadata file next to the raw postings (career, source, search terms, location, start and finish time, status).
+- A loader in the backend environment matches dictionary skills in each posting using the Step 2 matching rule, counting a skill at most once per posting, and groups counts by seniority level.
+- It writes one `job_market_runs` row and its `job_market_skill_demand` rows, adds new runs, never overwrites old ones, and refuses to load the same run twice.
+- Marking required versus preferred skills is deferred; the tables do not store it yet.
 
 ### Step 4: Course-skill tags
 
@@ -230,6 +244,7 @@ Recommended order: tag drafting first, because course-skill tags are the main bo
 - **No scraping per request.** Collection runs offline once a month, started by hand; the recommender only reads stored results.
 - **Database-only storage.** Aggregated skill demand is stored in `job_market_runs` and `job_market_skill_demand`, with the scraper start and finish time per career. No snapshot file is committed.
 - **Source:** Indeed Singapore through JobSpy; see the Step 0 results.
+- **Seniority:** store skill counts for every level and choose levels at read time with a hidden backend setting. The first phase uses entry-level postings only, for fresh graduates, with junior and graduate search terms added so the entry sample is large enough.
 
 ## Decisions And Considerations (2026-12-02)
 
