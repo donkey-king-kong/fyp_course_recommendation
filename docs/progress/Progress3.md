@@ -332,3 +332,17 @@ Status: Documentation only on `job-market-data-flow-docs`. No code, database, ra
 - Added a job-market data-flow diagram to `docs/architecture/Diagrams.md`, and replaced stale "LinkedIn first" wording in `AGENTS.md`, `README.md` and the development plan with Indeed Singapore through JobSpy.
 - Not included: the tables, loader, skill dictionary or any LLM integration.
 - Next: Step 2, the Software Engineer skill dictionary, starting by re-running the collector locally because the previous raw postings were removed with the old worktree.
+
+## Software Engineer Skill Dictionary
+
+Date: 2026-12-04
+
+Status: Implemented on `swe-skill-dictionary`, uncommitted. No backend, frontend, database, ranking, label or benchmark change.
+
+- Created `data/skills/swe_skill_taxonomy.json` (`v1`, 88 skills). Each skill has `id`, `label`, `category`, `synonyms` and `ledgerSkillId`. The `id` is the stable key Step 3 will store as `skill_id`. The `ledgerSkillId` maps the skill to the closest of the six broad skill IDs in `data/student_skill_evidence.json` (or `null`), which is how Step 4 will connect market demand to course tags.
+- How skills were chosen: a throwaway script outside the repo counted postings per candidate skill in a fresh run of the collector (150 Indeed Singapore postings). A skill stays only if at least 3 postings mention it. Candidates below that were dropped (for example Scala, Rust, DynamoDB, Spark, GraphQL, gRPC, NLP, blockchain, game development). Soft skills and degree requirements were left out.
+- Noisy synonyms were spot-checked on sample postings and fixed. Generic words such as `testing`, `apis`, `documentation`, `best practices`, `optimization`, `scalable`, `monitoring`, `http` and `rag` were removed or replaced with phrases, because they matched boilerplate or unrelated text. `data analysis` and `big data` were dropped, since most matches were benefit or company boilerplate.
+- Coverage: 149 of 150 postings (99.3%) match at least one skill, median 12 skills per posting. Non-senior postings: 105 of 106 (99.1%), median 12. The dictionary was built from these same postings, so this is coverage, not tested recall.
+- Limitations: one month, one source, 150 postings; keyword matching cannot see paraphrases such as "container orchestration"; synonym choices are the author's draft and need owner review. Some broad skills (debugging, documentation, code quality) are generic and may need a tighter definition.
+- Not included: extraction code, the loader, database tables, required versus preferred marking, a ranking change, other careers, or any LLM use.
+- Next: Step 3, extraction and the database loader.
