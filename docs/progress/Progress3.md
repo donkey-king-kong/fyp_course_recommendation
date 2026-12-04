@@ -377,3 +377,37 @@ Status: Drafted and owner-reviewed on `course-skill-tags`. No code, ranking, dic
 - Not included: approval of any tag, a ranking factor, other course prefixes, new dictionary skills.
 - Next: owner review of the sheet, then Step 5 (market factor using approved tags only).
 - Review: an independent second AI review (blind pass, then comparison) recommended 49 approve, 12 reject and 2 change, plus one missed tag. The owner accepted the combined recommendations: 49 `approved`, 15 `rejected` with reasons (including `SC4055` `aws`, `SC2002` `java`/`c-cpp`, `SC2302` `java`, `SC2008` `cloud-general`), `SC4025` `etl-pipelines` changed to introductory, and `SC2207` `performance` added. Rule issues raised for later: topic-heading-only evidence is weak, there is no depth rubric, and one course can carry overlapping skills (`SC2207` `sql` and `sql-databases`), which Step 5 should not double count.
+
+## Market Factor Design
+
+Date: 2026-12-04
+
+Status: Design adopted on `market-factor-design`. No code, ranking, label or benchmark change.
+
+- Created `docs/evaluation/Market_Factor_Design_Review_2026-12-04.md`, an independent AI design review. It measured the current score scale on the 24 benchmark requests, simulated candidate formulas on run 1 and the 49 approved tags, and cites sources it verified.
+- Score scale: the median pick scores 59, and the median gap between the best and second-best candidate in a slot is 7. About a third of slots have a gap of 5 or less.
+- Adopted design (recorded in Step 5 of the job market plan):
+  - The bonus is at most 5 points, set by the course's single most in-demand approved skill family. Demand is `min(1, share / 0.30)` over entry-level postings.
+  - There is no depth weighting.
+  - Up to 3 runs within 120 days are pooled. The factor needs at least 50 postings, and a skill needs at least 5.
+  - The bonus is added after the score gates and applies to career picks only.
+  - The switch is off by default and kept permanently.
+- Simulation on 13 Software Engineer cases: cap 5 changed 2 of 31 assignments, cap 8 changed 4, and cap 10 changed 10. The cap was chosen from the score scale, not from this table, and filled slots never changed.
+- Owner changes to the review: the switch stays permanently, and the slot-level counterfactual uses networking vs ML, because Python vs C++ cannot change real picks (SC1008 is never in a benchmark candidate pool).
+- Limitations: one run with 80 entry postings, so shares carry about ±0.1 uncertainty. Only the 39 tagged courses can gain. The cap, saturation and minimums are judgement values. Two sources were confirmed from search listings only.
+- Paused here on 2026-12-04, to continue on another device. Open items:
+  - **Owner decision pending:** accept the proposed "safe to enable" checklist in Step 6 of the job market plan, recorded there as a proposal. The Opus session recommended accepting it. The answer is needed before Step 6, not before implementing.
+  - **Implementation handoff:** the Step 5 instructions file was a local untracked file and is not in the repo. Regenerate it in the next session on a new branch `market-factor-ranking` from `main`. Its key points:
+    - New `backend/services/job_market_settings.py` holds the fixed constants and `is_market_factor_enabled()`, which reads the environment variable `JOB_MARKET_FACTOR_ENABLED` at call time and is off unless it is `true`.
+    - New `backend/services/job_market_factor.py` holds pure demand, family and bonus helpers, plus one read-only database read per request.
+    - In `recommend_courses`, add the bonus after the `minimum_assignment_score` gate: `score` and `finalScore` include it, while `recommendationConfidence` uses the pre-bonus score. `fill_interest_slots` gets no bonus.
+    - Optional schema fields: `scoreBreakdown.marketBonus`, `CourseRecommendation.marketEvidence` (one line), and `RecommendationResponse.marketFactor` (status, run IDs, postings, levels).
+    - No frontend change.
+    - Main check: with the switch off, all evaluation scripts exactly reproduce `data/review/baseline_2026-11-03/` (24 cases, 53 picks, nDCG@returned 0.7413, precision@returned 0.7778).
+    - With the switch on, only a smoke check: list the changed Software Engineer slots, confirm filled slots are unchanged, and confirm interest picks get no bonus.
+    - Bonus values from run 1 should match section 3.2 of the design review (for example SC1015 and SC3021 get 5, SC1008 gets 3).
+  - The job market data lives only in the local PostgreSQL database; raw postings are git-ignored. On a new device, recreate both before implementing:
+    - rerun the collector, which creates a new run with different counts, or copy `data/raw/indeed/` across;
+    - then load the run with `python -m backend.database.load_job_market --meta <file>`.
+    The expected bonus values in the design review come from run 1, so compare against them only when run 1 is loaded.
+- Next: the owner answers the checklist question, then Step 5 is implemented with the switch off, then the Step 6 evaluation runs.
