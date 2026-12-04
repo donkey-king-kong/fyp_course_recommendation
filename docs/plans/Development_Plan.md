@@ -11,7 +11,7 @@ There are three connected parts:
 | Part | Responsibility |
 | --- | --- |
 | Skills-gap recommendations | Use completed-course evidence to identify likely prior learning and useful next learning. |
-| Job-market evidence | Refine the target role's skill requirements using periodically scraped job postings (LinkedIn first). |
+| Job-market evidence | Refine the target role's skill requirements using periodically scraped job postings (Indeed Singapore first). |
 | Pathway chat | Explain recommendations and help students explore confirmed preference changes. |
 
 The backend remains responsible for eligibility, deterministic ranking and exact-slot allocation. Job data supplies evidence; an LLM does not override academic constraints or directly control core scores. Keep one FastAPI application and the existing layered architecture described in [Diagrams.md](../architecture/Diagrams.md).
@@ -51,7 +51,7 @@ SSO and server-side user persistence come after this recommendation-and-chat pha
 | --- | --- | --- | --- |
 | 1. Baseline and policy | Capture current behavior, review pilot cases, define policy boundaries, then implement the bounded weak-fit change separately. | Reproducible baseline, reviewed examples, agreed acceptance criteria and a controlled policy comparison. | Policy merged; historical failed preference check preserved and its expectation separately reviewed as inconclusive for the AI/ML swap. Expert strength calibration remains pending. |
 | 2. Student skills picture | Map relevant completed and candidate courses to shared skill identifiers and learning depth, using static role mappings first. | Traceable course-content evidence and reviewed examples of useful next learning. | Seven-course backend preview, two source-based review passes and limited coverage audit recorded; external validation and separately evaluated ranking integration remain pending. |
-| 3. Job-market evidence | Scrape job postings (LinkedIn first) for Software Engineer, then Data Engineer; normalize and version extracted skills; add a capped market factor to ranking. | Reviewed extraction quality, dated snapshots and static-versus-market comparison. | Active priority; may proceed before Step 2 review. See [Job_Market_Plan.md](Job_Market_Plan.md). |
+| 3. Job-market evidence | Scrape job postings (Indeed Singapore first) for Software Engineer, then Data Engineer; normalize and version extracted skills; store monthly runs in the database; add a capped market factor to ranking. | Reviewed extraction quality, dated database runs and static-versus-market comparison. | Active priority; may proceed before Step 2 review. See [Job_Market_Plan.md](Job_Market_Plan.md). |
 | 4. Pathway chat | Build a chat stub, understand a small workflow, then add grounded model responses and confirmed preference changes. | Supported explanations, validated recalculation and deterministic fallback behavior. | Planned; depends on stable recommendation evidence. |
 | 5. Combined evaluation | Compare the baseline, skills-gap version, market-informed version and chat experience. | Human-reviewed comparisons, explanation evaluation and reproducible report evidence. | Planned; evaluation also runs throughout Steps 1-4. |
 | 6. Sessions and persistence | Google Sign-In restricted to NTU emails is done; add server sessions, then move user state to server storage. | Authenticated sessions and identity-scoped persistence. | Login shipped ahead of Steps 3-5; sessions and server persistence deferred until after the recommendation-and-chat phase. |
@@ -111,9 +111,9 @@ See [Evaluation.md](../evaluation/Evaluation.md) for existing tools and evidence
 
 ### Step 3: Job-Market Evidence
 
-- Follow [Job_Market_Plan.md](Job_Market_Plan.md). LinkedIn public job postings are the first source; other sources can be added through the same adapter later.
+- Follow [Job_Market_Plan.md](Job_Market_Plan.md). Indeed Singapore through JobSpy is the first source, after LinkedIn was rate-limited in feasibility probes; other sources can be added later.
 - Start with Software Engineer, then Data Engineer. Entry-level Singapore roles are the initial search scope.
-- Collect shared role-based snapshots periodically, not a new scrape per student. Deduplicate advertisements, distinguish required/preferred skills and normalize synonyms.
+- Collect shared role-based runs monthly and store them in the database, not a new scrape per student. Deduplicate advertisements, distinguish required/preferred skills and normalize synonyms.
 - Store provenance, retrieval dates, sample counts and extraction versions. Do not present one job board's frequency counts as the whole labour market.
 - Validate extraction against human-reviewed examples before ranking. Use deterministic parsing where sufficient; model-assisted extraction is a separate dependency decision.
 - Refine the existing role-skill signal rather than adding overlapping relevance bonuses. Check that candidate retrieval can admit courses relevant to the new skills.
@@ -161,7 +161,7 @@ See [Evaluation.md](../evaluation/Evaluation.md) for existing tools and evidence
 
 ## Decisions Still Open
 
-- Whether logged-out LinkedIn collection is reliable enough, and acceptable sample coverage per snapshot.
+- Acceptable sample coverage per run, and whether a second source (for example LinkedIn) is worth adding.
 - Course-skill depth representation and handling of uncertain prior learning.
 - Career/interest boundary thresholds, precise fallback behavior and evidence-based abstention reasons.
 - Reviewer availability, later model/provider budget and privacy arrangements for evaluation.

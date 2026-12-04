@@ -86,6 +86,42 @@ sequenceDiagram
     Frontend-->>Student: Shows roadmap or recommendation
 ```
 
+## Job Market Data Flow
+
+Job postings are collected offline once a month, never while a student waits. The backend only reads stored results. Dotted lines are optional LLM helpers; none of them sets scores or ranking.
+
+```mermaid
+flowchart TB
+    subgraph Offline["Offline, monthly, started by hand"]
+        Indeed["Indeed Singapore"] --> Collector["Job collector<br/>scraper/jobs (Python 3.13, JobSpy)"]
+        Collector --> Raw["Raw postings<br/>data/raw (local, git-ignored)"]
+        Raw --> Loader["Loader<br/>skill extraction + aggregation"]
+        Dictionary["Skill dictionary"] --> Loader
+        Loader --> Runs[("job_market_runs<br/>career, source, started_at, finished_at")]
+        Loader --> Demand[("job_market_skill_demand<br/>skill, posting_count, demand_share")]
+        Catalog["Course catalog text"] --> Tags["Course-skill tags<br/>(owner reviewed)"]
+    end
+
+    subgraph Online["Online, per student request"]
+        Student["Student"] --> Frontend["React Frontend"]
+        Frontend --> Router["FastAPI Router"]
+        Router --> Service["Recommendation Service<br/>eligibility, ranking, capped market factor"]
+        Service --> Router
+        Router --> Frontend
+    end
+
+    Runs --> Service
+    Demand --> Service
+    Tags --> Service
+
+    LLMTags["LLM drafts tags"] -. later .-> Tags
+    LLMExtract["LLM extraction"] -. optional .-> Loader
+    Chat["Pathway chat (LLM explains)"] -. later .-> Frontend
+    Service -. evidence .-> Chat
+```
+
+See [Job_Market_Plan.md](../plans/Job_Market_Plan.md) for the table columns and the LLM guardrails.
+
 ## Implementation Order
 
 This file only explains the architecture and request flow.

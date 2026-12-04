@@ -1,20 +1,20 @@
 # Job Market Plan: Software Engineer Pilot
 
-Status: proposed, 2026-12-02. Not implemented.
+Status: in progress. Step 1 (collector) implemented 2026-12-04; storage and LLM roles agreed 2026-12-04.
 
 This plan replaces the November job-intelligence planning package (`project-records/swe-team/job-intelligence-llm-planner-20261110/`) as the working plan for job-market evidence. That package stays in the repo as a historical record. Its approval gates were sized for a production product, and it excluded job data from ranking. This plan is sized for the FYP and does use job data in ranking.
 
 ## Goal
 
-Job postings become another input to the recommender. Each collection run produces a dated snapshot of which skills employers ask for. Courses that teach in-demand skills rank higher among eligible candidates. When a later snapshot shows demand shifting (for example from Python to C++), recommendations shift with it.
+Job postings become another input to the recommender. Each monthly collection run is stored in the database with its run time and the share of postings that ask for each skill. Courses that teach in-demand skills rank higher among eligible candidates. When a later snapshot shows demand shifting (for example from Python to C++), recommendations shift with it.
 
-Scope for the pilot: **Software Engineer only**, entry-level and associate roles in Singapore, with **LinkedIn public job postings** as the first source.
+Scope for the pilot: **Software Engineer only**, entry-level and associate roles in Singapore, with **Indeed Singapore through JobSpy** as the source (LinkedIn was rate-limited in feasibility probes).
 
 ## Pipeline
 
 ```text
 Collect postings -> Extract skills -> Aggregate per career -> Map skills to courses -> Ranking factor
-   (monthly)        (rules first)      (dated snapshot)      (course-skill ledger)    (capped weight)
+   (monthly)        (rules first)      (database run)        (course-skill ledger)    (capped weight)
 ```
 
 ## Collection Boundaries
@@ -23,8 +23,59 @@ Collect postings -> Extract skills -> Aggregate per career -> Map skills to cour
 - Do not collect personal data: no profiles, comments, emails, or recruiter and poster names.
 - Use low volume: about 150 postings per run, in a single JobSpy call that handles its own pacing for Indeed.
 - Stop when blocked (login wall, 429, CAPTCHA). Do not use CAPTCHA solving or logged-in automation. JobSpy's default browser-like user agent is used (owner decision, 2026-12-04).
-- Keep raw postings local and git-ignored. Commit only aggregated snapshots.
+- Keep raw postings local and git-ignored. Store only aggregated skill counts in the database.
 - Describe the data source and method honestly in the FYP report.
+
+## Storage And Data Flow
+
+The scraper never runs when a student asks for recommendations. Scraping per request would be slow, would raise the chance of being blocked, would go beyond low-volume collection, and would make results irreproducible. Instead, collection runs offline once a month, and the backend reads the stored results.
+
+```text
+Offline, monthly, started by hand
+  collect_jobs.py (Python 3.13, JobSpy) -> raw postings in data/raw/ (local, git-ignored)
+  loader (backend Python 3.9) -> extract skills with the skill dictionary -> aggregate
+                              -> one job_market_runs row + its job_market_skill_demand rows
+
+Online, per recommendation request
+  Router -> RecommendationService -> latest successful runs for the student's career goal
+         -> capped market factor alongside existing eligibility and ranking -> response
+```
+
+Storage is the PostgreSQL database only (owner decision, 2026-12-04). There is no committed snapshot file. History is kept by never overwriting old runs: each month adds a new run.
+
+### Table: `job_market_runs`
+
+One row per scraper run for one career.
+
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `id` | integer, primary key | Run identifier. |
+| `career_goal` | varchar(50), indexed | Career dropdown value, for example `software-engineer`. Same IDs as the recommendation request. |
+| `source` | varchar(30) | Job source, for example `indeed`. |
+| `search_term` | varchar(100) | Query sent to the source, for example `software engineer`. |
+| `location` | varchar(50) | For example `Singapore`. |
+| `started_at` | timestamp with time zone | When the scraper started for this career. |
+| `finished_at` | timestamp with time zone | When the scraper finished. |
+| `status` | varchar(20) | `success`, `blocked` or `failed`. Only `success` runs are used for ranking. |
+| `postings_collected` | integer | Postings after de-duplication by job ID. |
+| `postings_used` | integer | Postings kept after the seniority filter. The denominator for demand shares. |
+| `seniority_included` | varchar(50) | Seniority labels kept, for example `entry,mid,unknown`. Chosen in Step 3. |
+| `skill_dictionary_version` | varchar(30) | Version of the skill dictionary used, so runs can be compared fairly. |
+
+### Table: `job_market_skill_demand`
+
+One row per skill found in a run.
+
+| Column | Type | Meaning |
+| --- | --- | --- |
+| `run_id` | integer, foreign key to `job_market_runs.id`, part of primary key | The run this count belongs to. |
+| `skill_id` | varchar(50), part of primary key | Skill from the dictionary, for example `python`. |
+| `posting_count` | integer | Number of used postings that mention the skill. |
+| `demand_share` | float | `posting_count / postings_used`, from 0 to 1. |
+
+How the recommender reads it: find the most recent `success` runs for the student's `career_goal`, then read their `job_market_skill_demand` rows. The response records which run IDs were used, and the benchmark can pin specific run IDs so results are reproducible.
+
+Trade-offs of database-only storage: there is no file-based history to read in Git, and a fresh database starts with no market data until the loader runs. Old runs stay in the table, so month-to-month comparison is a query.
 
 ## Steps
 
@@ -122,8 +173,9 @@ Implemented. A command-line collector fetches Software Engineer postings in Sing
 ### Step 3: Extraction and aggregation
 
 - Rule-based skill matching per posting, marking required or preferred where the text says so.
-- Deduplicate by job ID.
-- Output `data/market_snapshots/software_engineer_<YYYY-MM>.json`. It holds the share of postings that mention each skill, the posting count, the collection dates, and the source.
+- Deduplicate by job ID, and choose which seniority labels to keep.
+- The collector also records the run's start and finish time, search term and status so the loader can fill `job_market_runs`.
+- A loader in the backend environment writes one `job_market_runs` row and its `job_market_skill_demand` rows. It adds new runs and never overwrites old ones.
 
 ### Step 4: Course-skill tags
 
@@ -134,25 +186,42 @@ Extend `data/student_skill_evidence.json` (currently 7 courses) to cover the rel
 - `market_score`: demand-weighted skill overlap, scaled from 0 to 1.
 - One capped factor alongside the existing ones, behind an on/off switch.
 - Hard filters, prerequisites, and slot rules stay unchanged.
-- Responses record which snapshot was used.
-- Ranking uses the most recent 3 snapshots so one unusual month does not swing results.
+- Responses record which run IDs were used.
+- Ranking uses the most recent 3 successful runs so one unusual month does not swing results.
 
 ### Step 6: Evaluation
 
-- Counterfactual: a Python-heavy synthetic snapshot and a C++-heavy synthetic snapshot should move the expected courses in opposite directions while eligibility and slots stay identical.
+- Counterfactual: a Python-heavy synthetic run and a C++-heavy synthetic run should move the expected courses in opposite directions while eligibility and slots stay identical.
 - Run the frozen benchmark with the factor off and on, and report both results.
 - Hand-label about 50 postings to measure extraction precision and recall.
 
 ### Later
 
 - A job-market panel in the UI.
-- LLM-based extraction, compared against the rule-based extractor.
 - A scheduled monthly run.
 - More careers, starting with Data Engineer.
 
 ## Cadence
 
 Run collection by hand once a month. Add a scheduler only after the pipeline is stable.
+
+## Where An LLM Fits
+
+An LLM helps with language. It never sets scores, thresholds, eligibility or ranking. None of these roles is needed to finish the market pipeline.
+
+| Role | When | What it does | Guardrail |
+| --- | --- | --- | --- |
+| Draft course-skill tags (Step 4) | Offline, once per course | Reads catalog text and suggests which dictionary skills a course teaches. | The owner reviews every tag, and each tag cites catalog text. |
+| Skill extraction (later, optional) | Offline, during the monthly run | Maps phrasing such as "container orchestration" to dictionary skills such as `kubernetes`. | Only dictionary skills are allowed. Adopted only if it beats the rule-based extractor on hand-labelled postings. |
+| Pathway chat (development plan Step 4) | Online, when a student asks | Explains backend results with stored evidence, and turns requests such as "I prefer data topics" into a proposed preference change. | The student confirms changes and the backend recalculates. Deterministic explanations remain if the model fails. |
+
+Recommended order: tag drafting first, because course-skill tags are the main bottleneck. Chat comes after the market factor works, following chat stub, then LangGraph, then model integration. LLM extraction is tried only if rule-based extraction proves weak.
+
+## Decisions And Considerations (2026-12-04)
+
+- **No scraping per request.** Collection runs offline once a month, started by hand; the recommender only reads stored results.
+- **Database-only storage.** Aggregated skill demand is stored in `job_market_runs` and `job_market_skill_demand`, with the scraper start and finish time per career. No snapshot file is committed.
+- **Source:** Indeed Singapore through JobSpy; see the Step 0 results.
 
 ## Decisions And Considerations (2026-12-02)
 
