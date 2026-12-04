@@ -362,3 +362,18 @@ Status: Implemented on `job-market-loader`. No ranking, API, frontend, label or 
 - Not included: the read-time seniority setting, a ranking factor, an API endpoint, UI.
 - Notes for the next session: the new collector run overwrote the Step 2 raw file because the file name only carried the date (the 149/150 coverage check was done first). Review fix: file names now carry the run's UTC start time (`<career>_<YYYY-MM-DD>T<HHMMSS>Z`), so a later run on the same day, including a blocked one, can no longer overwrite an earlier run's files. `.venv/bin/uvicorn` points to an old checkout path, so start the backend with `python -m uvicorn backend.main:app`.
 - Next: Step 4 (course-skill tags) or Step 5 (market factor), for the owner to choose.
+
+## Course-Skill Tag Drafts
+
+Date: 2026-12-04
+
+Status: Drafted and owner-reviewed on `course-skill-tags`. No code, ranking, dictionary, `student_skill_evidence.json`, label or benchmark change.
+
+- Created `data/course_skill_tags.json` (63 draft tags, 45 courses) and the review sheet `docs/evaluation/Course_Skill_Tags_Review_2026-12-04.md`. The sheet has one table per course with an empty Decision column, the zero-tag courses with reasons, the market gap, and missing dictionary skills.
+- How tags were chosen: an AI session read the catalog text of the 80 `SC` courses and tagged a dictionary skill only when the text shows the course teaches it, with an exact excerpt. Mentions, assumed prior knowledge and title-only inference were rejected, and generic skills (debugging, code review, documentation, agile) were not tagged. Borderline tags carry a note; `SC3040` and `SC4001` tags carry the disputed-course note, and `SC4022` has no tag.
+- Totals: 45 courses tagged, 63 tags, 35 courses with no tag. By skill category: architecture 15, ai-ml 12, language 7, devops 6, security 6, practice 5, data 4, cloud 3, database 3, testing 1, framework 1. A script outside the repo confirmed that every excerpt is in its course text, every skill is in the dictionary, there are no duplicates, none has more than 6 tags per course, and all are `draft`.
+- Market gap (run 1, 80 entry-level postings): 17 skills with entry share of 10% or more have no tagged course, including debugging 42%, Git 30%, CI/CD 25%, Docker 20%, REST APIs 18%, JavaScript 14% and testing 14%. The catalog text rarely names these, so the cause may be the curriculum or thin descriptions.
+- Limitations: AI drafts only; catalog text can be vague; `SC` courses only; not expert-reviewed; depth labels are judgments from short text.
+- Not included: approval of any tag, a ranking factor, other course prefixes, new dictionary skills.
+- Next: owner review of the sheet, then Step 5 (market factor using approved tags only).
+- Review: an independent second AI review (blind pass, then comparison) recommended 49 approve, 12 reject and 2 change, plus one missed tag. The owner accepted the combined recommendations: 49 `approved`, 15 `rejected` with reasons (including `SC4055` `aws`, `SC2002` `java`/`c-cpp`, `SC2302` `java`, `SC2008` `cloud-general`), `SC4025` `etl-pipelines` changed to introductory, and `SC2207` `performance` added. Rule issues raised for later: topic-heading-only evidence is weak, there is no depth rubric, and one course can carry overlapping skills (`SC2207` `sql` and `sql-databases`), which Step 5 should not double count.
