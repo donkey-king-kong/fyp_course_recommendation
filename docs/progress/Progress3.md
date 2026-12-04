@@ -278,3 +278,4 @@ Status: Implemented on `google-ntu-login`; real Google sign-in not yet tested (n
 - Run: set `GOOGLE_CLIENT_ID` in `.env` and `VITE_GOOGLE_CLIENT_ID` in `frontend/.env.local`; see the README setup steps.
 - Not included: server sessions or cookies, authenticated other endpoints, a users table, migration of old profiles, Microsoft/MSAL login.
 - Next: return to the pilot skills ranking work; add server sessions and persistence after the chat phase.
+- Closeout (2026-12-04): merged to `main` in PR #61. The owner confirmed the work is complete, so the untracked execution plan `GOOGLE_NTU_LOGIN_PLAN.md` was deleted; it was never committed. The plan's decisions are recorded above and in `STATUS.md`.
