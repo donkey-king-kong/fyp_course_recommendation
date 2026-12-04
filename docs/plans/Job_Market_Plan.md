@@ -59,10 +59,29 @@ What this means:
 - Fast collection is not possible. The collector must be slow: 30-60 seconds between requests, and stop or back off after a 429. At 60 seconds, 150 postings takes about 2.5 hours, which is acceptable for a monthly background run.
 - Seniority must be judged from the title and description (for example "Senior", "III", "5+ years"), not from LinkedIn's filter.
 
-Next action: a second probe after the rate limit has reset (at least an hour later), fetching about 15 job details at 45-second gaps.
+The second probe was planned as follows: about 15 job details at 45-second gaps, at least an hour after the rate limit reset.
 
 - All succeed: step 0 passes, and the collector uses that pace.
 - Repeated 429s even at that pace: LinkedIn is not workable. Switch to a hand-collected sample or Greenhouse/Lever employer boards. Steps 2-6 still apply unchanged.
+
+#### Step 0 result (second probe, 2026-12-04): inconclusive (rate-limited)
+
+One run, 2 logged-out requests with the honest user agent (`fyp-course-recommender-feasibility/0.2`) and a 45-second gap. The probe stopped at the first 429 as required, and its output was kept outside the repo.
+
+| Check | Result |
+| --- | --- |
+| Guest search, page 1 (`start=0`) | 200 OK, 10 job IDs |
+| Guest search, page 2 (`start=10`), 45 seconds later | 429 |
+| Guest job detail | Not tested: the run stopped before any detail request |
+| Seniority check | Not tested |
+
+What this means:
+
+- LinkedIn rate-limited the second request at 45-second spacing, roughly two days after the first probe. Step 0 did not pass, and the 45-second pace is not shown to be safe.
+- This is one run from one IP at one time. It does not show whether the detail endpoint would have succeeded, and it does not prove LinkedIn is permanently blocked.
+- The probe's budget allowed no retry, so the result is inconclusive rather than a fail: one 429 after one success, not repeated 429s.
+
+Owner decision (2026-12-04): a hand-collected sample is ruled out. The next probe uses the JobSpy library (MIT licence) in a separate Python 3.13 environment, trying Indeed Singapore first, then JobStreet (SEEK), then a small LinkedIn run. Steps 2-6 still apply unchanged.
 
 ### Step 1: Collector
 

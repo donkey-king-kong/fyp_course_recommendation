@@ -1,6 +1,6 @@
 # Current Project Status
 
-Last updated: 2026-11-10. This is the session handoff; detailed history is in the [progress index](progress/README.md). Check Git for the current branch and working tree.
+Last updated: 2026-12-04. This is the session handoff; detailed history is in the [progress index](progress/README.md). Check Git for the current branch and working tree.
 
 ## What Works
 
@@ -32,7 +32,7 @@ See the [latest previous progress entry](progress/Progress2.md#cloud-career-tag-
 
 ## Next Priorities
 
-1. Build the job-market pipeline for the **Software Engineer** pilot, starting with LinkedIn public job postings, following [Job_Market_Plan.md](plans/Job_Market_Plan.md): feasibility check, collector, skill dictionary, dated snapshots, course-skill tags, then a capped market factor in ranking. Keep ranking and allocation backend-owned and deterministic.
+1. Build the job-market pipeline for the **Software Engineer** pilot, following [Job_Market_Plan.md](plans/Job_Market_Plan.md). The second LinkedIn probe (2026-12-04) was rate-limited with a 429 on its second request, an inconclusive result. The owner chose to probe the JobSpy library next (Indeed Singapore first, then JobStreet, then a small LinkedIn run); a hand-collected sample is ruled out. Then: collector, skill dictionary, dated snapshots, course-skill tags, then a capped market factor in ranking. Keep ranking and allocation backend-owned and deterministic.
 2. Define and separately evaluate any bounded prior-learning ranking change for the **Software Engineer and Data Engineer pilot**. The source-based second pass was the author's review, not independent supervisor/TA validation. Keep unknown coverage explicit, use transcript-derived completions as likely exposure rather than mastery, and compare against the frozen all-six-career benchmark. The preview is a foundation, not a complete skills-gap recommender.
 3. Obtain expert input on the provisional career-strength boundary and disputed course content. Preserve both the historical failed database-preference check and its separately reviewed inconclusive interpretation; the opt-in open-slot pair is one positive conditional interest control, not a general preference claim. Preserve frozen cases 001-005. Resolve stale Cloud label paths and `SC4001`'s neural-versus-computer-network semantic defect separately; `SC4022`'s secure-software credit and `SC3040`'s broad architecture/testing tags remain contested.
 4. Add grounded pathway chat and combined evaluation after the market factor exists. Retain the other four careers.
@@ -55,7 +55,7 @@ The [development plan](plans/Development_Plan.md) replaces the old SSO-first seq
 - Cloud planning for a new prerequisite card is inconclusive where `SC1004` co-requisites or `MH2802` H2 Maths conditions remain unreviewed. Completed or existing earlier prerequisite paths have narrower supported behavior.
 - Full prerequisite chains, co-requisites, cohort registration, offering availability, and workload/AU capacity remain outside current guarantees.
 - Browser profile, transcript, curriculum, and completion state is inspectable and user-controlled; there is no production identity or cross-device user persistence.
-- The pilot introductory/advanced course-depth judgments and weak-fit evidence threshold are provisional, not expert-calibrated. LinkedIn public job postings are the first job source; whether logged-out collection works reliably is untested until the Job_Market_Plan feasibility check.
+- The pilot introductory/advanced course-depth judgments and weak-fit evidence threshold are provisional, not expert-calibrated. LinkedIn public job postings are the first job source; logged-out collection did not pass the feasibility check (first probe: 429 on the third detail request; second probe: 429 on the second search request at 45-second gaps). The JobSpy probe across Indeed, JobStreet and LinkedIn is the next source check.
 - No job-market pipeline, skills-gap ranking model or LLM chat has been implemented. LangGraph/model work follows a working chat stub and understood workflow; RAGAS follows generated explanations. Keep the existing offline evaluator.
 - Neo4j, ChromaDB, embeddings, ML/LLM ranking and A/B infrastructure are not required for the pilot and remain deferred.
 
