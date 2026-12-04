@@ -1,0 +1,987 @@
+{
+  "version": "v1",
+  "career": "software-engineer",
+  "createdAt": "2026-12-04",
+  "basis": "Indeed Singapore, software engineer, 150 postings collected 2026-12-04",
+  "skills": [
+    {
+      "id": "python",
+      "label": "Python",
+      "category": "language",
+      "synonyms": [
+        "python",
+        "python3"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "java",
+      "label": "Java",
+      "category": "language",
+      "synonyms": [
+        "java"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "javascript",
+      "label": "JavaScript",
+      "category": "language",
+      "synonyms": [
+        "javascript",
+        "ecmascript",
+        "es6"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "typescript",
+      "label": "TypeScript",
+      "category": "language",
+      "synonyms": [
+        "typescript"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "c-cpp",
+      "label": "C/C++",
+      "category": "language",
+      "synonyms": [
+        "c++",
+        "c/c++",
+        "c programming",
+        "c language",
+        "cpp"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "c-sharp",
+      "label": "C#",
+      "category": "language",
+      "synonyms": [
+        "c#",
+        "c sharp"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "go",
+      "label": "Go",
+      "category": "language",
+      "synonyms": [
+        "golang",
+        "go language"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "kotlin",
+      "label": "Kotlin",
+      "category": "language",
+      "synonyms": [
+        "kotlin"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "swift",
+      "label": "Swift",
+      "category": "language",
+      "synonyms": [
+        "swift",
+        "swiftui"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "php",
+      "label": "PHP",
+      "category": "language",
+      "synonyms": [
+        "php"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "ruby",
+      "label": "Ruby",
+      "category": "language",
+      "synonyms": [
+        "ruby",
+        "ruby on rails"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "sql",
+      "label": "SQL",
+      "category": "language",
+      "synonyms": [
+        "sql"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "shell-scripting",
+      "label": "Shell scripting",
+      "category": "language",
+      "synonyms": [
+        "bash",
+        "shell script",
+        "shell scripting",
+        "shell scripts"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "html-css",
+      "label": "HTML/CSS",
+      "category": "language",
+      "synonyms": [
+        "html",
+        "css",
+        "html5",
+        "css3"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "react",
+      "label": "React",
+      "category": "framework",
+      "synonyms": [
+        "react",
+        "reactjs",
+        "react.js"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "angular",
+      "label": "Angular",
+      "category": "framework",
+      "synonyms": [
+        "angular",
+        "angularjs"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "vue",
+      "label": "Vue.js",
+      "category": "framework",
+      "synonyms": [
+        "vue",
+        "vuejs",
+        "vue.js"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "nodejs",
+      "label": "Node.js",
+      "category": "framework",
+      "synonyms": [
+        "node.js",
+        "nodejs",
+        "node js"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "spring-boot",
+      "label": "Spring Boot",
+      "category": "framework",
+      "synonyms": [
+        "spring boot",
+        "spring framework",
+        "spring mvc",
+        "spring cloud"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "django",
+      "label": "Django",
+      "category": "framework",
+      "synonyms": [
+        "django"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "flask",
+      "label": "Flask",
+      "category": "framework",
+      "synonyms": [
+        "flask"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "fastapi",
+      "label": "FastAPI",
+      "category": "framework",
+      "synonyms": [
+        "fastapi"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "dotnet",
+      "label": "NET",
+      "category": "framework",
+      "synonyms": [
+        ".net",
+        "dotnet",
+        "asp.net",
+        "net core"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "react-native",
+      "label": "React Native",
+      "category": "framework",
+      "synonyms": [
+        "react native"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "flutter",
+      "label": "Flutter",
+      "category": "framework",
+      "synonyms": [
+        "flutter"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "android",
+      "label": "Android",
+      "category": "framework",
+      "synonyms": [
+        "android"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "ios",
+      "label": "iOS",
+      "category": "framework",
+      "synonyms": [
+        "ios"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "nextjs",
+      "label": "Next.js",
+      "category": "framework",
+      "synonyms": [
+        "next.js",
+        "nextjs"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "sql-databases",
+      "label": "Relational databases",
+      "category": "database",
+      "synonyms": [
+        "relational database",
+        "relational databases",
+        "rdbms"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "postgresql",
+      "label": "PostgreSQL",
+      "category": "database",
+      "synonyms": [
+        "postgresql",
+        "postgres"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "mysql",
+      "label": "MySQL",
+      "category": "database",
+      "synonyms": [
+        "mysql"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "oracle-db",
+      "label": "Oracle Database",
+      "category": "database",
+      "synonyms": [
+        "oracle database",
+        "oracle db",
+        "pl/sql"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "sql-server",
+      "label": "SQL Server",
+      "category": "database",
+      "synonyms": [
+        "sql server",
+        "mssql",
+        "ms sql"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "mongodb",
+      "label": "MongoDB",
+      "category": "database",
+      "synonyms": [
+        "mongodb",
+        "mongo db"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "nosql",
+      "label": "NoSQL",
+      "category": "database",
+      "synonyms": [
+        "nosql"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "redis",
+      "label": "Redis",
+      "category": "database",
+      "synonyms": [
+        "redis"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "elasticsearch",
+      "label": "Elasticsearch",
+      "category": "database",
+      "synonyms": [
+        "elasticsearch",
+        "elastic search",
+        "opensearch"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "aws",
+      "label": "AWS",
+      "category": "cloud",
+      "synonyms": [
+        "aws",
+        "amazon web services",
+        "ec2",
+        "s3",
+        "eks",
+        "aws lambda"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "azure",
+      "label": "Azure",
+      "category": "cloud",
+      "synonyms": [
+        "azure"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "gcp",
+      "label": "Google Cloud",
+      "category": "cloud",
+      "synonyms": [
+        "gcp",
+        "google cloud",
+        "google cloud platform"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "docker",
+      "label": "Docker",
+      "category": "devops",
+      "synonyms": [
+        "docker",
+        "containerization",
+        "containerisation",
+        "containerized"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "category": "devops",
+      "synonyms": [
+        "kubernetes",
+        "k8s"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "ci-cd",
+      "label": "CI/CD",
+      "category": "devops",
+      "synonyms": [
+        "ci/cd",
+        "cicd",
+        "ci cd",
+        "continuous integration",
+        "continuous delivery",
+        "continuous deployment"
+      ],
+      "ledgerSkillId": "software-delivery-management"
+    },
+    {
+      "id": "jenkins",
+      "label": "Jenkins",
+      "category": "devops",
+      "synonyms": [
+        "jenkins"
+      ],
+      "ledgerSkillId": "software-delivery-management"
+    },
+    {
+      "id": "github-actions",
+      "label": "GitHub Actions",
+      "category": "devops",
+      "synonyms": [
+        "github actions",
+        "gitlab ci",
+        "gitlab-ci"
+      ],
+      "ledgerSkillId": "software-delivery-management"
+    },
+    {
+      "id": "terraform",
+      "label": "Terraform",
+      "category": "devops",
+      "synonyms": [
+        "terraform"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "infrastructure-as-code",
+      "label": "Infrastructure as code",
+      "category": "devops",
+      "synonyms": [
+        "infrastructure as code",
+        "iac",
+        "ansible",
+        "cloudformation"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "linux",
+      "label": "Linux",
+      "category": "devops",
+      "synonyms": [
+        "linux",
+        "unix"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "git",
+      "label": "Git",
+      "category": "devops",
+      "synonyms": [
+        "git",
+        "github",
+        "gitlab",
+        "bitbucket",
+        "version control",
+        "source control"
+      ],
+      "ledgerSkillId": "software-delivery-management"
+    },
+    {
+      "id": "monitoring",
+      "label": "Monitoring and observability",
+      "category": "devops",
+      "synonyms": [
+        "observability",
+        "prometheus",
+        "grafana",
+        "datadog",
+        "application monitoring",
+        "system monitoring",
+        "monitoring and alerting"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "kafka",
+      "label": "Kafka",
+      "category": "data",
+      "synonyms": [
+        "kafka"
+      ],
+      "ledgerSkillId": "distributed-systems"
+    },
+    {
+      "id": "message-queues",
+      "label": "Message queues",
+      "category": "data",
+      "synonyms": [
+        "rabbitmq",
+        "message queue",
+        "message queues",
+        "message broker",
+        "sqs",
+        "pub/sub"
+      ],
+      "ledgerSkillId": "distributed-systems"
+    },
+    {
+      "id": "etl-pipelines",
+      "label": "Data pipelines and ETL",
+      "category": "data",
+      "synonyms": [
+        "etl",
+        "data pipeline",
+        "data pipelines",
+        "airflow",
+        "elt"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "data-structures-algorithms",
+      "label": "Data structures and algorithms",
+      "category": "architecture",
+      "synonyms": [
+        "data structures",
+        "algorithms and data structures",
+        "data structures and algorithms"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "object-oriented",
+      "label": "Object-oriented design",
+      "category": "architecture",
+      "synonyms": [
+        "object-oriented",
+        "object oriented",
+        "oop",
+        "design patterns",
+        "design pattern"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "microservices",
+      "label": "Microservices",
+      "category": "architecture",
+      "synonyms": [
+        "microservices",
+        "microservice",
+        "micro-services"
+      ],
+      "ledgerSkillId": "distributed-systems"
+    },
+    {
+      "id": "rest-api",
+      "label": "REST APIs",
+      "category": "architecture",
+      "synonyms": [
+        "rest api",
+        "rest apis",
+        "restful",
+        "rest web services"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "api-design",
+      "label": "API development",
+      "category": "architecture",
+      "synonyms": [
+        "api development",
+        "api design",
+        "web services",
+        "web api"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "distributed-systems",
+      "label": "Distributed systems",
+      "category": "architecture",
+      "synonyms": [
+        "distributed systems",
+        "distributed system",
+        "distributed computing"
+      ],
+      "ledgerSkillId": "distributed-systems"
+    },
+    {
+      "id": "system-design",
+      "label": "System design",
+      "category": "architecture",
+      "synonyms": [
+        "system design",
+        "software architecture",
+        "systems design",
+        "scalable systems",
+        "high availability"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "event-driven",
+      "label": "Event-driven architecture",
+      "category": "architecture",
+      "synonyms": [
+        "event-driven",
+        "event driven"
+      ],
+      "ledgerSkillId": "distributed-systems"
+    },
+    {
+      "id": "agile",
+      "label": "Agile",
+      "category": "practice",
+      "synonyms": [
+        "agile",
+        "scrum",
+        "kanban"
+      ],
+      "ledgerSkillId": "software-delivery-management"
+    },
+    {
+      "id": "code-review",
+      "label": "Code review",
+      "category": "practice",
+      "synonyms": [
+        "code review",
+        "code reviews",
+        "peer review"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "tdd",
+      "label": "Test-driven development",
+      "category": "testing",
+      "synonyms": [
+        "tdd",
+        "test-driven",
+        "test driven"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "unit-testing",
+      "label": "Unit testing",
+      "category": "testing",
+      "synonyms": [
+        "unit test",
+        "unit tests",
+        "unit testing",
+        "junit",
+        "pytest",
+        "jest",
+        "mocha"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "integration-testing",
+      "label": "Integration and end-to-end testing",
+      "category": "testing",
+      "synonyms": [
+        "integration testing",
+        "integration tests",
+        "end-to-end testing",
+        "e2e",
+        "selenium",
+        "cypress",
+        "playwright"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "automated-testing",
+      "label": "Automated testing",
+      "category": "testing",
+      "synonyms": [
+        "automated testing",
+        "test automation",
+        "automation testing",
+        "automated tests"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "debugging",
+      "label": "Debugging and troubleshooting",
+      "category": "practice",
+      "synonyms": [
+        "debugging",
+        "troubleshooting",
+        "debug"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "sdlc",
+      "label": "Software development life cycle",
+      "category": "practice",
+      "synonyms": [
+        "sdlc",
+        "software development life cycle",
+        "software development lifecycle"
+      ],
+      "ledgerSkillId": "software-delivery-management"
+    },
+    {
+      "id": "documentation",
+      "label": "Technical documentation",
+      "category": "practice",
+      "synonyms": [
+        "technical documentation",
+        "technical documents"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "jira",
+      "label": "Jira",
+      "category": "practice",
+      "synonyms": [
+        "jira",
+        "confluence"
+      ],
+      "ledgerSkillId": "software-delivery-management"
+    },
+    {
+      "id": "security-basics",
+      "label": "Secure coding",
+      "category": "security",
+      "synonyms": [
+        "secure coding",
+        "application security",
+        "owasp",
+        "security best practices"
+      ],
+      "ledgerSkillId": null
+    },
+    {
+      "id": "authentication",
+      "label": "Authentication and authorization",
+      "category": "security",
+      "synonyms": [
+        "oauth",
+        "jwt",
+        "authentication",
+        "authorization",
+        "sso"
+      ],
+      "ledgerSkillId": null
+    },
+    {
+      "id": "encryption",
+      "label": "Encryption and PKI",
+      "category": "security",
+      "synonyms": [
+        "encryption",
+        "ssl",
+        "tls",
+        "cryptography"
+      ],
+      "ledgerSkillId": null
+    },
+    {
+      "id": "machine-learning",
+      "label": "Machine learning",
+      "category": "ai-ml",
+      "synonyms": [
+        "machine learning",
+        "deep learning"
+      ],
+      "ledgerSkillId": null
+    },
+    {
+      "id": "llm-genai",
+      "label": "LLMs and generative AI",
+      "category": "ai-ml",
+      "synonyms": [
+        "llm",
+        "llms",
+        "generative ai",
+        "genai",
+        "large language model",
+        "large language models",
+        "langchain",
+        "retrieval-augmented generation",
+        "retrieval augmented generation"
+      ],
+      "ledgerSkillId": null
+    },
+    {
+      "id": "data-modelling",
+      "label": "Data modelling",
+      "category": "data",
+      "synonyms": [
+        "data modelling",
+        "data modeling"
+      ],
+      "ledgerSkillId": "data-storage"
+    },
+    {
+      "id": "mobile-dev",
+      "label": "Mobile development",
+      "category": "framework",
+      "synonyms": [
+        "mobile app",
+        "mobile application",
+        "mobile development",
+        "mobile apps"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "frontend-state",
+      "label": "Frontend state libraries",
+      "category": "framework",
+      "synonyms": [
+        "redux",
+        "webpack",
+        "tailwind",
+        "jquery",
+        "sass"
+      ],
+      "ledgerSkillId": "programming-foundations"
+    },
+    {
+      "id": "responsive-design",
+      "label": "Responsive and UI design",
+      "category": "practice",
+      "synonyms": [
+        "responsive design",
+        "ui/ux",
+        "ux design"
+      ],
+      "ledgerSkillId": null
+    },
+    {
+      "id": "performance",
+      "label": "Performance optimization",
+      "category": "practice",
+      "synonyms": [
+        "performance optimization",
+        "performance tuning",
+        "query optimization"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    },
+    {
+      "id": "concurrency",
+      "label": "Concurrency and multithreading",
+      "category": "architecture",
+      "synonyms": [
+        "multithreading",
+        "multi-threading",
+        "concurrency",
+        "concurrent programming",
+        "asynchronous programming"
+      ],
+      "ledgerSkillId": "distributed-systems"
+    },
+    {
+      "id": "sap-erp",
+      "label": "ERP and enterprise platforms",
+      "category": "framework",
+      "synonyms": [
+        "sap",
+        "salesforce",
+        "servicenow",
+        "dynamics 365"
+      ],
+      "ledgerSkillId": null
+    },
+    {
+      "id": "rpa-lowcode",
+      "label": "Low-code and RPA",
+      "category": "framework",
+      "synonyms": [
+        "low-code",
+        "low code",
+        "rpa",
+        "power automate",
+        "outsystems",
+        "mendix"
+      ],
+      "ledgerSkillId": null
+    },
+    {
+      "id": "devops",
+      "label": "DevOps",
+      "category": "devops",
+      "synonyms": [
+        "devops",
+        "sre",
+        "site reliability"
+      ],
+      "ledgerSkillId": "software-delivery-management"
+    },
+    {
+      "id": "cloud-general",
+      "label": "Cloud computing",
+      "category": "cloud",
+      "synonyms": [
+        "cloud computing",
+        "cloud platform",
+        "cloud platforms",
+        "cloud native",
+        "cloud-native",
+        "serverless"
+      ],
+      "ledgerSkillId": "cloud-service-platforms"
+    },
+    {
+      "id": "networking",
+      "label": "Networking",
+      "category": "devops",
+      "synonyms": [
+        "tcp/ip",
+        "networking",
+        "load balancer",
+        "load balancing"
+      ],
+      "ledgerSkillId": "distributed-systems"
+    },
+    {
+      "id": "code-quality",
+      "label": "Code quality",
+      "category": "practice",
+      "synonyms": [
+        "clean code",
+        "code quality",
+        "refactoring",
+        "solid principles"
+      ],
+      "ledgerSkillId": "software-engineering-practice"
+    }
+  ]
+}

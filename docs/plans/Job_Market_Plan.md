@@ -168,7 +168,15 @@ Implemented. A command-line collector fetches Software Engineer postings in Sing
 
 ### Step 2: Skill dictionary
 
-`data/skills/swe_skill_taxonomy.json`: about 60 Software Engineer skills with synonyms, for example `python: ["python", "python3"]` and `kubernetes: ["kubernetes", "k8s"]`.
+Implemented as `v1` in `data/skills/swe_skill_taxonomy.json`: 88 Software Engineer skills with synonyms, for example `python: ["python", "python3"]` and `kubernetes: ["kubernetes", "k8s"]`.
+
+- Fields per skill: `id` (stable kebab-case, stored later in `job_market_skill_demand.skill_id`), `label`, `category` (one of `language`, `framework`, `database`, `cloud`, `devops`, `data`, `testing`, `architecture`, `practice`, `security`, `ai-ml`), `synonyms` (lowercase phrases), and `ledgerSkillId`.
+- Matching rule: case-insensitive, with each escaped synonym wrapped as `(?<![a-z0-9+#.])` + synonym + `(?![a-z0-9+#])`. Plain `\b` word boundaries fail on symbol names such as `c++`, `c#`, `.net` and `ci/cd`. The Step 3 extractor must use this same rule so its counts match the v1 coverage numbers.
+- `ledgerSkillId` is the bridge to Step 4: the closest of the six broad skill IDs in `data/student_skill_evidence.json`, or `null`. Course tags use those six IDs, so market demand reaches courses through this field. Eight skills have no fitting area and use `null` (machine learning, LLM/GenAI, SAP/ERP, RPA/low-code, responsive design, and the three security skills), so their demand cannot boost unrelated courses such as introductory programming.
+- Near-universal skills (for example debugging 54%, code review 41%, agile 38%) are kept as evidence. How much weight they get is decided in Step 5.
+- Inclusion rule: a candidate skill stays only if at least 3 of the 150 collected postings mention it. This gave 88 skills, more than the 60 first estimated, because many skills passed the rule.
+- Soft skills and degree requirements are left out of v1.
+- Coverage on the 150 Indeed Singapore postings collected 2026-12-04: 149 postings (99.3%) match at least one skill, with a median of 12 skills per posting. On the 106 non-senior postings, 105 (99.1%) match, also with a median of 12. These numbers show the dictionary was built from the same postings, so they are not a test of recall on new data. Step 6 measures extraction against hand-labelled postings.
 
 ### Step 3: Extraction and aggregation
 
