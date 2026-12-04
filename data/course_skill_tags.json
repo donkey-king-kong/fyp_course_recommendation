@@ -11,7 +11,7 @@
       "skillId": "data-structures-algorithms",
       "depth": "introductory",
       "excerpt": "Student will also learn about basic program construct and simple data structures",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -19,7 +19,7 @@
       "skillId": "data-structures-algorithms",
       "depth": "introductory",
       "excerpt": "teach the concepts, implementations and applications of data structures such as arrays, linked lists, stacks, queues and trees",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -27,7 +27,7 @@
       "skillId": "c-cpp",
       "depth": "introductory",
       "excerpt": "This course lays the foundation knowledge in C and C++ programming",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -35,15 +35,16 @@
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "fundamentals of Artificial Intelligence - state space representation, uninformed search, and reinforcement learning",
-      "status": "draft",
-      "note": "borderline: only reinforcement learning is named; neural networks and deep learning are only touched upon"
+      "status": "rejected",
+      "note": "borderline: only reinforcement learning is named; neural networks and deep learning are only touched upon",
+      "decisionReason": "excerpt does not show machine learning being taught"
     },
     {
       "courseCode": "SC1015",
       "skillId": "python",
       "depth": "introductory",
       "excerpt": "Python will be the language of choice to introduce hands-on computational techniques",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -51,7 +52,7 @@
       "skillId": "data-structures-algorithms",
       "depth": "introductory",
       "excerpt": "selections and implementations of appropriate data structures and algorithms",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -59,7 +60,7 @@
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "problems of sequential decision making, and machine learning",
-      "status": "draft",
+      "status": "approved",
       "note": "borderline: machine learning is one of several AI topics"
     },
     {
@@ -67,7 +68,7 @@
       "skillId": "data-structures-algorithms",
       "depth": "advanced",
       "excerpt": "apply, design and analyse algorithms using a number of approaches to solve various problems like sorting, shortest-path, minimum spanning tree",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -75,23 +76,25 @@
       "skillId": "c-cpp",
       "depth": "introductory",
       "excerpt": "object-oriented programming languages such as Java and/or C++",
-      "status": "draft",
-      "note": "borderline: C++ is an example language, not the focus"
+      "status": "rejected",
+      "note": "borderline: C++ is an example language, not the focus",
+      "decisionReason": "C++ is an optional example language; not a language course"
     },
     {
       "courseCode": "SC2002",
       "skillId": "java",
       "depth": "introductory",
       "excerpt": "object-oriented programming languages such as Java and/or C++",
-      "status": "draft",
-      "note": "borderline: Java is an example language, not the focus"
+      "status": "rejected",
+      "note": "borderline: Java is an example language, not the focus",
+      "decisionReason": "Java is an optional example language; not a language course"
     },
     {
       "courseCode": "SC2002",
       "skillId": "object-oriented",
       "depth": "introductory",
       "excerpt": "learn essential object-oriented concepts such as encapsulation",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -99,15 +102,16 @@
       "skillId": "integration-testing",
       "depth": "introductory",
       "excerpt": "Testing and Integration",
-      "status": "draft",
-      "note": "borderline: topic title only"
+      "status": "rejected",
+      "note": "borderline: topic title only",
+      "decisionReason": "evidence is only a topic heading"
     },
     {
       "courseCode": "SC2006",
       "skillId": "sdlc",
       "depth": "introductory",
       "excerpt": "Software Engineering Process",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -115,15 +119,16 @@
       "skillId": "cloud-general",
       "depth": "introductory",
       "excerpt": "Advanced materials, such as, cloud computing, will also be covered",
-      "status": "draft",
-      "note": "borderline: cloud computing is a side topic"
+      "status": "rejected",
+      "note": "borderline: cloud computing is a side topic",
+      "decisionReason": "cloud computing is a side topic; SC4052 covers it"
     },
     {
       "courseCode": "SC2008",
       "skillId": "networking",
       "depth": "introductory",
       "excerpt": "This course serves as a foundation for computer and communication networks",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -131,15 +136,24 @@
       "skillId": "data-modelling",
       "depth": "introductory",
       "excerpt": "Entity-Relationship Data Model",
-      "status": "draft",
+      "status": "approved",
       "note": null
+    },
+    {
+      "courseCode": "SC2207",
+      "skillId": "performance",
+      "depth": "introductory",
+      "excerpt": "Query Processing and Optimization",
+      "status": "approved",
+      "note": null,
+      "decisionReason": "missed tag added by the second review"
     },
     {
       "courseCode": "SC2207",
       "skillId": "sql",
       "depth": "introductory",
       "excerpt": "Structured Query Language (SQL)",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -147,7 +161,7 @@
       "skillId": "sql-databases",
       "depth": "introductory",
       "excerpt": "Relational Data Model; Functional Dependencies (FD) and Normalization",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -155,7 +169,7 @@
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "build a solid foundation in machine learning",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -163,7 +177,7 @@
       "skillId": "data-structures-algorithms",
       "depth": "advanced",
       "excerpt": "apply, design and analyse algorithms using a number of approaches to solve various problems like sorting, shortest-path, minimum spanning tree",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -171,15 +185,16 @@
       "skillId": "java",
       "depth": "introductory",
       "excerpt": "object-oriented programming languages such as Java",
-      "status": "draft",
-      "note": "borderline: Java is the example language, not the focus"
+      "status": "rejected",
+      "note": "borderline: Java is the example language, not the focus",
+      "decisionReason": "Java is an example language; rejected for consistency with SC2002"
     },
     {
       "courseCode": "SC2302",
       "skillId": "object-oriented",
       "depth": "introductory",
       "excerpt": "learn essential object-oriented concepts such as encapsulation",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -187,39 +202,43 @@
       "skillId": "etl-pipelines",
       "depth": "introductory",
       "excerpt": "build scalable pipelines",
-      "status": "draft",
-      "note": "borderline: pipelines are mentioned as an aim, with data cleaning to evaluation workflows"
+      "status": "rejected",
+      "note": "borderline: pipelines are mentioned as an aim, with data cleaning to evaluation workflows",
+      "decisionReason": "generic aim; no ETL or data pipeline teaching named"
     },
     {
       "courseCode": "SC2320",
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "Modern data analytics combines statistics, machine learning, and database systems",
-      "status": "draft",
-      "note": "borderline: machine learning is one ingredient of the course"
+      "status": "rejected",
+      "note": "borderline: machine learning is one ingredient of the course",
+      "decisionReason": "background wording, not a teaching statement"
     },
     {
       "courseCode": "SC2500",
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "practical applications, including estimation, regression/classification models, Bayesian methods",
-      "status": "draft",
-      "note": "borderline: statistics course; models taught are ML-adjacent"
+      "status": "rejected",
+      "note": "borderline: statistics course; models taught are ML-adjacent",
+      "decisionReason": "statistics course; ML named only as an application"
     },
     {
       "courseCode": "SC3010",
       "skillId": "security-basics",
       "depth": "introductory",
       "excerpt": "foundational knowledge on many important security issues and techniques required for cyber security",
-      "status": "draft",
-      "note": "borderline: general security, not specifically secure coding"
+      "status": "rejected",
+      "note": "borderline: general security, not specifically secure coding",
+      "decisionReason": "general security, not secure coding"
     },
     {
       "courseCode": "SC3020",
       "skillId": "sql-databases",
       "depth": "advanced",
       "excerpt": "The fundamentals of the implementation of database management systems must be understood",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -227,15 +246,16 @@
       "skillId": "etl-pipelines",
       "depth": "introductory",
       "excerpt": "hands-on data science pipelines",
-      "status": "draft",
-      "note": "borderline: data science pipelines, not necessarily ETL"
+      "status": "rejected",
+      "note": "borderline: data science pipelines, not necessarily ETL",
+      "decisionReason": "data science pipelines are not ETL"
     },
     {
       "courseCode": "SC3021",
       "skillId": "python",
       "depth": "introductory",
       "excerpt": "Python will be the language of choice to introduce hands-on data science pipelines",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -243,7 +263,7 @@
       "skillId": "networking",
       "depth": "advanced",
       "excerpt": "practical network design and management methodologies will be introduced",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -251,7 +271,7 @@
       "skillId": "sdlc",
       "depth": "advanced",
       "excerpt": "advanced software engineering management topics to you including Quality Management, Project Management, Configuration Management, and Maintenance",
-      "status": "draft",
+      "status": "approved",
       "note": "disputed course, see STATUS.md"
     },
     {
@@ -259,31 +279,34 @@
       "skillId": "responsive-design",
       "depth": "introductory",
       "excerpt": "Practical UI development concepts",
-      "status": "draft",
-      "note": "borderline: UI development topic only"
+      "status": "rejected",
+      "note": "borderline: UI development topic only",
+      "decisionReason": "excerpt does not show responsive design"
     },
     {
       "courseCode": "SC3099",
       "skillId": "mobile-dev",
       "depth": "introductory",
       "excerpt": "mobile app development",
-      "status": "draft",
-      "note": "borderline: listed as an area the project may involve"
+      "status": "rejected",
+      "note": "borderline: listed as an area the project may involve",
+      "decisionReason": "optional project area, not taught"
     },
     {
       "courseCode": "SC3099",
       "skillId": "system-design",
       "depth": "advanced",
       "excerpt": "the software development of an end-to-end system from the frontend to the backend",
-      "status": "draft",
-      "note": null
+      "status": "rejected",
+      "note": null,
+      "decisionReason": "team subsystem integration, not system design"
     },
     {
       "courseCode": "SC3103",
       "skillId": "concurrency",
       "depth": "advanced",
       "excerpt": "concurrent programming techniques (IPC, multitasking and multithreading)",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -291,7 +314,7 @@
       "skillId": "linux",
       "depth": "advanced",
       "excerpt": "programming techniques used in Linux based systems",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -299,7 +322,7 @@
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "introduces basic concepts and methodologies for machine learning as well as their applications",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -307,7 +330,7 @@
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "a basic but comprehensive foundation of neural networks and deep learning",
-      "status": "draft",
+      "status": "approved",
       "note": "disputed course, see STATUS.md"
     },
     {
@@ -315,7 +338,7 @@
       "skillId": "encryption",
       "depth": "advanced",
       "excerpt": "fundamentals of symmetric key ciphers, hash functions and public key ciphers",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -323,7 +346,7 @@
       "skillId": "security-basics",
       "depth": "advanced",
       "excerpt": "the secure coding techniques (defences)",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -331,7 +354,7 @@
       "skillId": "security-basics",
       "depth": "advanced",
       "excerpt": "a deep understanding of web application security principles",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -339,7 +362,7 @@
       "skillId": "encryption",
       "depth": "advanced",
       "excerpt": "fully homomorphic encryption",
-      "status": "draft",
+      "status": "approved",
       "note": "borderline: privacy-enhancing techniques rather than PKI in practice"
     },
     {
@@ -347,7 +370,7 @@
       "skillId": "distributed-systems",
       "depth": "advanced",
       "excerpt": "distributed storage and computation of big data",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -355,23 +378,24 @@
       "skillId": "nosql",
       "depth": "advanced",
       "excerpt": "NoSQL key-value stores",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
       "courseCode": "SC4025",
       "skillId": "etl-pipelines",
-      "depth": "advanced",
+      "depth": "introductory",
       "excerpt": "data acquisition, wrangling and storage",
-      "status": "draft",
-      "note": null
+      "status": "approved",
+      "note": null,
+      "decisionReason": "depth changed from advanced: one phrase in a survey course"
     },
     {
       "courseCode": "SC4025",
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "application of machine learning techniques for decision support, anomaly detection and recommendation systems",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -379,7 +403,7 @@
       "skillId": "networking",
       "depth": "introductory",
       "excerpt": "introduce students to the realm of mobile networks and communications made possible through wireless technologies",
-      "status": "draft",
+      "status": "approved",
       "note": "borderline: wireless focus"
     },
     {
@@ -387,7 +411,7 @@
       "skillId": "networking",
       "depth": "introductory",
       "excerpt": "wireless communications and wireless networking to support IoT applications and systems",
-      "status": "draft",
+      "status": "approved",
       "note": "borderline: wireless focus"
     },
     {
@@ -395,7 +419,7 @@
       "skillId": "data-structures-algorithms",
       "depth": "advanced",
       "excerpt": "algorithmic design patterns",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -403,7 +427,7 @@
       "skillId": "concurrency",
       "depth": "advanced",
       "excerpt": "competencies in parallel programming on actual parallel systems",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -411,7 +435,7 @@
       "skillId": "performance",
       "depth": "advanced",
       "excerpt": "emphasizing performance optimization and scalability",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -419,7 +443,7 @@
       "skillId": "distributed-systems",
       "depth": "advanced",
       "excerpt": "introduces the concepts and design of distributed systems",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -427,7 +451,7 @@
       "skillId": "cloud-general",
       "depth": "introductory",
       "excerpt": "introduces the students to the basic concepts and theory behind cloud computing",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -435,7 +459,7 @@
       "skillId": "distributed-systems",
       "depth": "introductory",
       "excerpt": "Techniques and algorithms in distributed computing",
-      "status": "draft",
+      "status": "approved",
       "note": "borderline: covered alongside AI and blockchain topics"
     },
     {
@@ -443,7 +467,7 @@
       "skillId": "distributed-systems",
       "depth": "introductory",
       "excerpt": "encompassing distributed systems, consensus protocols",
-      "status": "draft",
+      "status": "approved",
       "note": "borderline: blockchain-focused"
     },
     {
@@ -451,15 +475,16 @@
       "skillId": "aws",
       "depth": "introductory",
       "excerpt": "Braket from AWS",
-      "status": "draft",
-      "note": "borderline: only a quantum service on AWS is used"
+      "status": "rejected",
+      "note": "borderline: only a quantum service on AWS is used",
+      "decisionReason": "only a quantum service on AWS is used; AWS itself is not taught"
     },
     {
       "courseCode": "SC4061",
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "Pattern recognition using neural networks",
-      "status": "draft",
+      "status": "approved",
       "note": "borderline: one topic in a computer vision course"
     },
     {
@@ -467,7 +492,7 @@
       "skillId": "llm-genai",
       "depth": "advanced",
       "excerpt": "large language models like ChatGPT",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -475,7 +500,7 @@
       "skillId": "machine-learning",
       "depth": "advanced",
       "excerpt": "fundamental concepts, techniques, and algorithms of generative AI, including Transformers",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -483,7 +508,7 @@
       "skillId": "encryption",
       "depth": "introductory",
       "excerpt": "Beginning with cryptography fundamentals and secure communication protocols",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -491,7 +516,7 @@
       "skillId": "networking",
       "depth": "advanced",
       "excerpt": "network protocol analysis",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -499,7 +524,7 @@
       "skillId": "performance",
       "depth": "advanced",
       "excerpt": "GPU architecture, programming, profiling, and performance optimization",
-      "status": "draft",
+      "status": "approved",
       "note": null
     },
     {
@@ -507,8 +532,9 @@
       "skillId": "machine-learning",
       "depth": "advanced",
       "excerpt": "implement machine learning on resource constrained devices",
-      "status": "draft",
+      "status": "approved",
       "note": null
     }
-  ]
+  ],
+  "reviewedBy": "Owner decisions, 2026-12-04, informed by the drafter's notes and an independent second AI review"
 }

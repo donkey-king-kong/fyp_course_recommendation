@@ -367,7 +367,7 @@ Status: Implemented on `job-market-loader`. No ranking, API, frontend, label or 
 
 Date: 2026-12-04
 
-Status: Drafted on `course-skill-tags`, pending owner review. No code, ranking, dictionary, `student_skill_evidence.json`, label or benchmark change.
+Status: Drafted and owner-reviewed on `course-skill-tags`. No code, ranking, dictionary, `student_skill_evidence.json`, label or benchmark change.
 
 - Created `data/course_skill_tags.json` (63 draft tags, 45 courses) and the review sheet `docs/evaluation/Course_Skill_Tags_Review_2026-12-04.md`. The sheet has one table per course with an empty Decision column, the zero-tag courses with reasons, the market gap, and missing dictionary skills.
 - How tags were chosen: an AI session read the catalog text of the 80 `SC` courses and tagged a dictionary skill only when the text shows the course teaches it, with an exact excerpt. Mentions, assumed prior knowledge and title-only inference were rejected, and generic skills (debugging, code review, documentation, agile) were not tagged. Borderline tags carry a note; `SC3040` and `SC4001` tags carry the disputed-course note, and `SC4022` has no tag.
@@ -376,3 +376,4 @@ Status: Drafted on `course-skill-tags`, pending owner review. No code, ranking, 
 - Limitations: AI drafts only; catalog text can be vague; `SC` courses only; not expert-reviewed; depth labels are judgments from short text.
 - Not included: approval of any tag, a ranking factor, other course prefixes, new dictionary skills.
 - Next: owner review of the sheet, then Step 5 (market factor using approved tags only).
+- Review: an independent second AI review (blind pass, then comparison) recommended 49 approve, 12 reject and 2 change, plus one missed tag. The owner accepted the combined recommendations: 49 `approved`, 15 `rejected` with reasons (including `SC4055` `aws`, `SC2002` `java`/`c-cpp`, `SC2302` `java`, `SC2008` `cloud-general`), `SC4025` `etl-pipelines` changed to introductory, and `SC2207` `performance` added. Rule issues raised for later: topic-heading-only evidence is weak, there is no depth rubric, and one course can carry overlapping skills (`SC2207` `sql` and `sql-databases`), which Step 5 should not double count.
