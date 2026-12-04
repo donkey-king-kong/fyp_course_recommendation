@@ -1,9 +1,12 @@
 from __future__ import annotations
 
+import re
 from datetime import datetime, timezone
 from typing import Any
 
 from jobspy import scrape_jobs
+
+EMAIL_ADDRESS = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
 
 # Indeed's country and location are fixed to Singapore for the pilot.
 # JobSpy's default user agent is used on purpose (owner decision, 2026-12-04).
@@ -36,10 +39,16 @@ def to_posting(row: dict[str, Any], fetched_at: str) -> dict[str, Any]:
         "company": clean(row.get("company")),
         "location": clean(row.get("location")),
         "date_posted": str(date_posted) if date_posted is not None else None,
-        "description": clean(row.get("description")),
+        "description": redact_emails(clean(row.get("description"))),
         "job_url": clean(row.get("job_url")),
         "fetched_at": fetched_at,
     }
+
+# Descriptions often include recruiter contact emails, which count as personal data under the collection boundaries.
+def redact_emails(text: str | None) -> str | None:
+    if text is None:
+        return None
+    return EMAIL_ADDRESS.sub("[email]", text)
 
 # pandas uses NaN and NaT for missing values, which are not valid JSON.
 def clean(value: Any) -> Any:

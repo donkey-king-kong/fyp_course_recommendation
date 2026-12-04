@@ -109,7 +109,7 @@ Owner decision (2026-12-04): a hand-collected sample is ruled out. The recommend
 Implemented. A command-line collector fetches Software Engineer postings in Singapore from Indeed through JobSpy.
 
 - Files in `scraper/jobs/`: `indeed_source.py` (calls JobSpy and builds the fixed record), `seniority.py` (rule-based `entry` / `mid` / `senior` / `unknown` label), `collect_jobs.py` (command-line entry point), and `requirements.txt` (pinned `python-jobspy==1.5.0`).
-- Record fields: `job_id`, `source`, `title`, `company`, `location`, `date_posted`, `description`, `job_url`, `fetched_at`, `seniority`. No emails or poster fields are kept.
+- Record fields: `job_id`, `source`, `title`, `company`, `location`, `date_posted`, `description`, `job_url`, `fetched_at`, `seniority`. No emails or poster fields are kept, and email addresses inside descriptions are replaced with `[email]`.
 - Raw output goes to `data/raw/indeed/<career>_<date>.jsonl`, which is git-ignored.
 - JobSpy runs in a separate Python 3.13 environment (`scraper/jobs/.venv`). The backend stays on Python 3.9 and never imports it.
 - Exits with an error if JobSpy reports a block (429/403) or returns no rows, and does not retry.

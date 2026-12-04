@@ -73,7 +73,7 @@ scraper/jobs/.venv/bin/pip install -r scraper/jobs/requirements.txt
 scraper/jobs/.venv/bin/python scraper/jobs/collect_jobs.py --career software-engineer --limit 150
 ```
 
-The collector keeps a fixed record per posting (ID, title, company, location, posted date, description, URL, fetch time) and labels each one `entry`, `mid`, `senior` or `unknown` with simple rules in `seniority.py`. It writes `data/raw/indeed/software_engineer_<date>.jsonl`, which is git-ignored because raw postings stay local. It exits with an error if Indeed blocks the request or nothing is returned.
+The collector keeps a fixed record per posting (ID, title, company, location, posted date, description, URL, fetch time), replaces email addresses in descriptions with `[email]`, and labels each one `entry`, `mid`, `senior` or `unknown` with simple rules in `seniority.py`. It writes `data/raw/indeed/software_engineer_<date>.jsonl`, which is git-ignored because raw postings stay local. It exits with an error if Indeed blocks the request or nothing is returned.
 
 ## Recommendation Logic
 
