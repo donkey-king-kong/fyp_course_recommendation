@@ -225,16 +225,41 @@ Drafted, pending owner review.
 
 ### Step 5: Market factor in ranking
 
-- `market_score`: demand-weighted skill overlap, scaled from 0 to 1.
-- One capped factor alongside the existing ones, behind an on/off switch.
-- Hard filters, prerequisites, and slot rules stay unchanged.
-- Responses record which run IDs were used.
-- Ranking uses the most recent 3 successful runs so one unusual month does not swing results.
+Design adopted 2026-12-04 from the [independent design review](../evaluation/Market_Factor_Design_Review_2026-12-04.md). Values marked "judgement" come from the score scale and the sample size. They are not tuned to benchmark metrics.
+
+- **Bonus:** `market_bonus = round(5 × course_market)`, an integer from 0 to 5.
+- **Cap of 5 (judgement):** this is half the existing 10-point near-tie window (`DIVERSITY_RELEVANCE_TIE_THRESHOLD`). It is below the faculty boost (8), the MPE boost (12) and one preference match (21). It can only decide close contests.
+- **Course score:** `course_market` is the highest demand among the course's approved tags. Tags are not added up, so a course with more tags gains no advantage. Overlapping skills form one family and count once (the max); the first family is `sql` + `sql-databases`.
+- **Demand:** `demand = min(1, share / 0.30)`. Here `share` is the number of postings mentioning the skill, divided by all postings at the levels in `JOB_MARKET_SENIORITY_LEVELS`. A share of 30% or more counts as fully in demand (judgement), so very common skills cannot dominate.
+- **Depth:** depth is not weighted. Entry-level postings ask for working knowledge, which introductory courses provide. Depth stays stored for explanations, and is revisited if mid or senior levels are added.
+- **Runs:** the bonus uses up to the latest 3 successful runs for the career. Each run must have started within 120 days and use the same dictionary version. Counts and totals are summed across runs before the share is computed.
+- **Minimum evidence (judgement):**
+  - at least 50 postings at the selected levels;
+  - at least 5 postings for a skill to count.
+- **When the bonus is 0:** if a rule fails, the bonus is 0 and the response records the reason: `disabled`, `no-run`, `stale` or `insufficient-postings`.
+- **Placement:** the bonus is added after the `MIN_ASSIGNED_RECOMMENDATION_SCORE` gate and the strong-career-evidence check, so it can never create strong evidence or rescue a weak course. `recommendationConfidence` keeps using the pre-bonus score. The bonus is stored separately in the score breakdown, which is not shown in the UI.
+- **Scope:** career picks only. Interest picks get no bonus, because they are labelled as not tied to the career goal.
+- **Unchanged:** hard filters, prerequisites, slot rules and exclusions.
+- **Run IDs:** responses record which run IDs were used.
+- **Switch:** a backend setting that is **off by default** and turned on only after Step 6 passes. It stays permanently, so the factor can be compared off and on and turned off if data goes bad.
+- **Explanation:** when the bonus is at least 1, the backend may return a one-line, evidence-backed note, for example "teaches Python, asked for in 35% of 80 entry-level Software Engineer postings". It is not a score breakdown.
 
 ### Step 6: Evaluation
 
-- Counterfactual: a Python-heavy synthetic run and a C++-heavy synthetic run should move the expected courses in opposite directions while eligibility and slots stay identical.
-- Run the frozen benchmark with the factor off and on, and report both results.
+- **Off equals baseline:** with the switch off, the benchmark, coverage grid, positioned scenarios and counterfactuals must exactly match the 2026-11-03 baseline.
+- **Off vs on:** with the run IDs pinned, report every changed slot (before, after, tags and shares), and both sets of metrics. Metrics are reported, not used as a pass criterion.
+- **Counterfactuals:**
+  - Formula level: a Python-heavy synthetic run raises SC1015 and SC3021, and a C++-heavy run raises SC1008.
+  - Slot level: a networking-heavy vs ML-heavy pair. The Python vs C++ pair cannot change real picks, because SC1008 never appears in a benchmark candidate pool. In both cases eligibility and filled slots must stay identical.
+- **Stability:** bootstrap the entry postings and report how often Software Engineer picks change; also report levels `("entry", "mid")`.
+- **Proposed "safe to enable" checklist, for the owner to confirm at Step 6:**
+  - off reproduces the baseline exactly;
+  - zero contract violations;
+  - every changed pick is reviewed against course content, and none is judged clearly worse;
+  - about 15% of Software Engineer slots change at most;
+  - no untagged course is displaced without a stated reason;
+  - counterfactuals move in the expected direction;
+  - the bootstrap does not flip most picks.
 - Hand-label about 50 postings to measure extraction precision and recall.
 
 ### Later
@@ -265,6 +290,7 @@ Recommended order: tag drafting first, because course-skill tags are the main bo
 - **Database-only storage.** Aggregated skill demand is stored in `job_market_runs` and `job_market_skill_demand`, with the scraper start and finish time per career. No snapshot file is committed.
 - **Source:** Indeed Singapore through JobSpy; see the Step 0 results.
 - **Seniority:** store skill counts for every level and choose levels at read time with a hidden backend setting. The first phase uses entry-level postings only, for fresh graduates, with junior and graduate search terms added so the entry sample is large enough.
+- **Market factor design:** the owner adopted the Step 5 design from the independent design review, with two changes. The switch is kept permanently instead of being removed, and the slot-level counterfactual uses networking vs ML instead of Python vs C++. The main known limit is thin evidence: one run of 80 entry postings, and only courses with approved tags can gain.
 
 ## Decisions And Considerations (2026-12-02)
 
