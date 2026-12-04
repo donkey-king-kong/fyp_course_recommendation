@@ -14,5 +14,8 @@ sample_transcript.pdf
 .agent/
 .gemini/
 
+# Raw scraped job postings stay local; only aggregated snapshots are committed
+data/raw/
+
 # Local Agent Flow telemetry
 project-records/agent-observability/runtime/
