@@ -81,7 +81,28 @@ What this means:
 - This is one run from one IP at one time. It does not show whether the detail endpoint would have succeeded, and it does not prove LinkedIn is permanently blocked.
 - The probe's budget allowed no retry, so the result is inconclusive rather than a fail: one 429 after one success, not repeated 429s.
 
-Owner decision (2026-12-04): a hand-collected sample is ruled out. The next probe uses the JobSpy library (MIT licence) in a separate Python 3.13 environment, trying Indeed Singapore first, then JobStreet (SEEK), then a small LinkedIn run. Steps 2-6 still apply unchanged.
+#### Step 0 result (JobSpy probe, 2026-12-04): pass for Indeed, JobStreet blocked, LinkedIn not tested
+
+One `scrape_jobs` call per source with `python-jobspy` 1.5.0 in a separate Python 3.13 environment, 2-minute pauses between sources, no proxies, no login and no custom headers. Query: "software engineer", Singapore, postings from the last 30 days, plain-text descriptions. Raw rows (emails dropped) were kept outside the repo.
+
+| Source | Rows | Full descriptions (500+ chars) | In Singapore | Looks senior | Blocking | Result |
+| --- | --- | --- | --- | --- | --- | --- |
+| Indeed | 50 of 50 | 50 (median 2,726 chars) | 50 | 11 (22%) | None | Pass |
+| JobStreet (`seek`) | 0 | 0 | 0 | 0 | 403 ("blocked: use a proxy") | Fail |
+| LinkedIn | 0 | 0 | 0 | 0 | None: a local certificate error stopped the call before any request reached LinkedIn | Not tested |
+
+Indeed returned 50 distinct postings dated 2026-11-04 to 2026-12-03 in under a second, with no duplicates by title and company. The returned columns include no recruiter or poster name fields, and the `emails` column was dropped.
+
+JobSpy sends its own default, browser-like user agent. This differs from the honest user agent used in the LinkedIn probes, so the owner should judge it against the "no fingerprint spoofing" boundary above.
+
+What this means:
+
+- Indeed Singapore is workable for the pilot: full descriptions, all in Singapore, and no block in a single run. The 22% senior share is a flag for the collector to filter from titles and descriptions.
+- JobStreet blocked the request, so it is not usable without a proxy. It was not retried.
+- LinkedIn through JobSpy is unanswered. The Python 3.13 environment lacked a working certificate bundle, so this is a setup problem, not a LinkedIn result. The two earlier LinkedIn probes still stand.
+- Limitations: a single run, a single IP and a single time of day. JobSpy is a third-party scraper that may break when Indeed changes, and Indeed's terms of use have not been reviewed.
+
+Owner decision (2026-12-04): a hand-collected sample is ruled out. The recommended source for the collector is Indeed Singapore through JobSpy in a separate Python 3.13 environment, with LinkedIn as an optional second source after a fixed re-test. Steps 2-6 still apply unchanged.
 
 ### Step 1: Collector
 

@@ -292,3 +292,16 @@ Status: Documentation only on `linkedin-feasibility-probe`. No code, ranking, la
 - Limitations: a single run, a single IP and a single time of day. It is not proof that LinkedIn is permanently unusable, and the first probe's detail results (2 of 2 succeeded) still stand.
 - Labelled inconclusive rather than fail: the decision rule's fail case is repeated 429s, and this run had one 429 after one success.
 - Next (owner decision): no hand-collected sample. Probe the JobSpy library in a separate Python 3.13 environment, trying Indeed Singapore first, then JobStreet, then a small LinkedIn run. Steps 2-6 of the job-market plan do not depend on the source.
+
+## JobSpy Job Source Probe
+
+Date: 2026-12-04
+
+Status: Documentation only on `job-source-feasibility`. No code, ranking, labels or data changed, and JobSpy was not added to the repo.
+
+- Ran `python-jobspy` 1.5.0 once per source in a separate Python 3.13 environment outside the repo, with no proxies, login or custom headers and 2-minute pauses between sources. JobSpy sends its own default, browser-like user agent.
+- Indeed Singapore (50 requested): 50 rows, 50 with descriptions of 500+ characters (median 2,726), all 50 located in Singapore, 0 duplicates, 11 that look senior, dated 2026-11-04 to 2026-12-03. No errors. **Pass.**
+- JobStreet (`seek`, 50 requested): 0 rows, HTTP 403 ("blocked: use a proxy"). **Fail**, not retried.
+- LinkedIn (15 requested): 0 rows. The call failed with `CERTIFICATE_VERIFY_FAILED` before any request reached LinkedIn, because the new Python 3.13 environment had no working certificate bundle. **Not tested**; this is a local setup problem, not a block.
+- Limitations: a single run, a single IP and a single time of day; third-party scraper that may break when sites change; Indeed's terms of use were not reviewed.
+- Next: the owner decides whether to base the collector on Indeed through JobSpy, and whether to re-test LinkedIn once with a fixed certificate setup. Steps 2-6 of the job-market plan do not depend on the source.
