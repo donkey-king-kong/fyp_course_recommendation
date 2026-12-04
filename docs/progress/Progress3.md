@@ -319,3 +319,16 @@ Status: Implemented on `indeed-job-collector` (PR #66). No backend, frontend, ra
 - Limitations: a single run from one IP; seniority labels are first-pass heuristics and were not tuned; JobSpy is a third-party scraper that may break when Indeed changes; the owner accepted Indeed's terms-of-service risk. Raw postings stay in git-ignored `data/raw/`.
 - Not included: skill dictionary, extraction, snapshots, ranking change, LinkedIn, JobStreet, other careers, scheduling.
 - Next: Step 2, the Software Engineer skill dictionary.
+
+## Job Market Storage And LLM Roles
+
+Date: 2026-12-04
+
+Status: Documentation only on `job-market-data-flow-docs`. No code, database, ranking, label or benchmark change.
+
+- Decided that scraping never runs per recommendation request. Collection runs offline once a month, started by hand, and the recommender only reads stored results.
+- Decided on database-only storage (owner decision): `job_market_runs` (one row per scraper run per career, with `started_at` and `finished_at`) and `job_market_skill_demand` (skill counts and shares per run). No snapshot file is committed. Old runs are kept, so history is a query.
+- Recorded where an LLM may help: drafting course-skill tags for owner review, optional extraction into the fixed skill dictionary, and later pathway chat that explains backend results. An LLM never sets scores, thresholds or ranking.
+- Added a job-market data-flow diagram to `docs/architecture/Diagrams.md`, and replaced stale "LinkedIn first" wording in `AGENTS.md`, `README.md` and the development plan with Indeed Singapore through JobSpy.
+- Not included: the tables, loader, skill dictionary or any LLM integration.
+- Next: Step 2, the Software Engineer skill dictionary, starting by re-running the collector locally because the previous raw postings were removed with the old worktree.

@@ -29,7 +29,7 @@ The system should eventually support:
 - Curriculum guide upload and roadmap extraction
 - Transcript upload and completed course extraction
 - Chat-based course recommendations
-- Job-market-aware recommendations using scraped job postings (LinkedIn first)
+- Job-market-aware recommendations using scraped job postings (Indeed Singapore first)
 - Future integration with Neo4j, ChromaDB, LangGraph, and OpenAI
 
 ## Tech Stack
@@ -42,7 +42,7 @@ Backend:
 - LangGraph
 - Neo4j
 - ChromaDB
-- Job posting scraper (LinkedIn first)
+- Job posting scraper (Indeed Singapore through JobSpy first)
 - PDF curriculum guide parser
 - PDF transcript parser
 
@@ -189,7 +189,7 @@ Page -> Hook/Store -> API Client -> Backend -> Component UI
 
 - Read [docs/STATUS.md](docs/STATUS.md) for current capabilities, evidence boundaries, priorities, and deferred work. Update that file after a coherent work unit; replace outdated status rather than appending history.
 - Read [docs/plans/Development_Plan.md](docs/plans/Development_Plan.md) when milestone order, SSO design, or future evaluation planning is relevant. Do not start deferred integrations before the agreed prerequisite work is complete.
-- Follow the dependency-based plan without calendar deadlines: baseline/policy, student skills picture, job-market evidence, pathway chat, combined evaluation, then server sessions and server persistence (Google Sign-In already shipped ahead of the other steps). Job-market evidence is the active priority and may proceed before the skills picture is reviewed; follow [docs/plans/Job_Market_Plan.md](docs/plans/Job_Market_Plan.md), starting with Software Engineer and LinkedIn public job postings. The initial improvement pilot targets Software Engineer and Data Engineer; retain the other supported careers.
+- Follow the dependency-based plan without calendar deadlines: baseline/policy, student skills picture, job-market evidence, pathway chat, combined evaluation, then server sessions and server persistence (Google Sign-In already shipped ahead of the other steps). Job-market evidence is the active priority and may proceed before the skills picture is reviewed; follow [docs/plans/Job_Market_Plan.md](docs/plans/Job_Market_Plan.md), starting with Software Engineer and Indeed Singapore postings through JobSpy. The initial improvement pilot targets Software Engineer and Data Engineer; retain the other supported careers.
 - Read [docs/progress/README.md](docs/progress/README.md) to find the active progress log. Consult older logs only when their historical context is relevant.
 - Preserve closed progress logs as historical records. Old branch names, paths, and metrics in those logs describe their original work, not the current session.
 - Get the actual branch from Git; do not infer it from a documentation snapshot.

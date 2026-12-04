@@ -89,7 +89,7 @@ The collector keeps a fixed record per posting (ID, title, company, location, po
 - Missing prerequisites can be returned as planned prerequisite roadmap nodes and arrows when useful for planning.
 - Recommendation score breakdowns are returned by the API for inspection, but the roadmap UI does not display them yet.
 - Roadmap readiness is handled by `POST /roadmap/readiness`, including academic-standing requirements based on completed AU.
-- This project does not use Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, ML ranking, backend user persistence, or production auth yet. Job posting collection (LinkedIn first) is planned in [docs/plans/Job_Market_Plan.md](docs/plans/Job_Market_Plan.md).
+- This project does not use Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, ML ranking, backend user persistence, or production auth yet. Job posting collection (Indeed Singapore through JobSpy) has started; see the Job Collector section and [docs/plans/Job_Market_Plan.md](docs/plans/Job_Market_Plan.md).
 
 ## Pilot Student Skills Preview
 
