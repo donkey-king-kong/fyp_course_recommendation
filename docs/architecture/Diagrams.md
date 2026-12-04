@@ -98,7 +98,7 @@ flowchart TB
         Raw --> Loader["Loader<br/>skill extraction + aggregation"]
         Dictionary["Skill dictionary"] --> Loader
         Loader --> Runs[("job_market_runs<br/>career, source, started_at, finished_at")]
-        Loader --> Demand[("job_market_skill_demand<br/>skill, posting_count, demand_share")]
+        Loader --> Demand[("job_market_skill_demand<br/>skill, seniority, posting_count")]
         Catalog["Course catalog text"] --> Tags["Course-skill tags<br/>(owner reviewed)"]
     end
 

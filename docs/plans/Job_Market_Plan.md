@@ -1,6 +1,6 @@
 # Job Market Plan: Software Engineer Pilot
 
-Status: in progress. Step 1 (collector) implemented 2026-12-04; storage and LLM roles agreed 2026-12-04.
+Status: in progress. Steps 1 to 3 (collector, dictionary, loader) implemented 2026-12-04; storage and LLM roles agreed 2026-12-04.
 
 This plan replaces the November job-intelligence planning package (`project-records/swe-team/job-intelligence-llm-planner-20261110/`) as the working plan for job-market evidence. That package stays in the repo as a historical record. Its approval gates were sized for a production product, and it excluded job data from ranking. This plan is sized for the FYP and does use job data in ranking.
 
@@ -21,7 +21,7 @@ Collect postings -> Extract skills -> Aggregate per career -> Map skills to cour
 
 - Collect logged-out, public job postings only.
 - Do not collect personal data: no profiles, comments, emails, or recruiter and poster names.
-- Use low volume: about 150 postings per run, in a single JobSpy call that handles its own pacing for Indeed.
+- Use low volume: about 250 postings per career per run, across three searches with 30-second pauses between them.
 - Stop when blocked (login wall, 429, CAPTCHA). Do not use CAPTCHA solving or logged-in automation. JobSpy's default browser-like user agent is used (owner decision, 2026-12-04).
 - Keep raw postings local and git-ignored. Store only aggregated skill counts in the database.
 - Describe the data source and method honestly in the FYP report.
@@ -43,6 +43,18 @@ Online, per recommendation request
 
 Storage is the PostgreSQL database only (owner decision, 2026-12-04). There is no committed snapshot file. History is kept by never overwriting old runs: each month adds a new run.
 
+### Seniority: store every level, choose at read time
+
+Every posting keeps its seniority label (`entry`, `mid`, `senior`, `unknown`), and skill counts are stored per level. Nothing is filtered out when saving. The recommender chooses which levels to use through a backend setting that students never see (owner decision, 2026-12-04):
+
+```python
+JOB_MARKET_SENIORITY_LEVELS = ("entry",)  # fresh-graduate phase
+```
+
+A skill's demand share is then the sum of its counts for the chosen levels divided by the sum of postings for those levels. Changing the setting needs no new scrape, and old runs can be re-read with the new levels. Storing every level also allows comparing entry and senior shares on the same month, which is the evidence for deciding whether to include more levels later.
+
+To collect enough entry-level postings, each run also searches junior and graduate terms. This deliberately over-samples junior roles, so the combined all-levels mix is not a representative picture of the whole market. Comparing levels with each other is fine.
+
 ### Table: `job_market_runs`
 
 One row per scraper run for one career.
@@ -52,28 +64,30 @@ One row per scraper run for one career.
 | `id` | integer, primary key | Run identifier. |
 | `career_goal` | varchar(50), indexed | Career dropdown value, for example `software-engineer`. Same IDs as the recommendation request. |
 | `source` | varchar(30) | Job source, for example `indeed`. |
-| `search_term` | varchar(100) | Query sent to the source, for example `software engineer`. |
+| `search_terms` | varchar(255) | Queries sent to the source, comma-separated, for example `software engineer,junior software engineer,graduate software engineer`. |
 | `location` | varchar(50) | For example `Singapore`. |
-| `started_at` | timestamp with time zone | When the scraper started for this career. |
+| `started_at` | timestamp with time zone | When the scraper started for this career. Unique together with `career_goal` and `source`, so the same run cannot be loaded twice. |
 | `finished_at` | timestamp with time zone | When the scraper finished. |
 | `status` | varchar(20) | `success`, `blocked` or `failed`. Only `success` runs are used for ranking. |
-| `postings_collected` | integer | Postings after de-duplication by job ID. |
-| `postings_used` | integer | Postings kept after the seniority filter. The denominator for demand shares. |
-| `seniority_included` | varchar(50) | Seniority labels kept, for example `entry,mid,unknown`. Chosen in Step 3. |
+| `postings_collected` | integer | Postings after de-duplication by job ID across all search terms. |
+| `entry_postings` | integer | Postings labelled `entry`. |
+| `mid_postings` | integer | Postings labelled `mid`. |
+| `senior_postings` | integer | Postings labelled `senior`. |
+| `unknown_postings` | integer | Postings labelled `unknown`. |
 | `skill_dictionary_version` | varchar(30) | Version of the skill dictionary used, so runs can be compared fairly. |
 
 ### Table: `job_market_skill_demand`
 
-One row per skill found in a run.
+One row per skill per seniority level found in a run. Levels with zero postings for a skill have no row.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
 | `run_id` | integer, foreign key to `job_market_runs.id`, part of primary key | The run this count belongs to. |
 | `skill_id` | varchar(50), part of primary key | Skill from the dictionary, for example `python`. |
-| `posting_count` | integer | Number of used postings that mention the skill. |
-| `demand_share` | float | `posting_count / postings_used`, from 0 to 1. |
+| `seniority` | varchar(20), part of primary key | `entry`, `mid`, `senior` or `unknown`. |
+| `posting_count` | integer | Number of postings at this level that mention the skill at least once. |
 
-How the recommender reads it: find the most recent `success` runs for the student's `career_goal`, then read their `job_market_skill_demand` rows. The response records which run IDs were used, and the benchmark can pin specific run IDs so results are reproducible.
+How the recommender reads it: find the most recent `success` runs for the student's `career_goal`, sum `posting_count` for the configured levels, and divide by the matching `*_postings` totals. The response records which run IDs and levels were used (not shown in the UI), and the benchmark can pin specific run IDs so results are reproducible.
 
 Trade-offs of database-only storage: there is no file-based history to read in Git, and a fresh database starts with no market data until the loader runs. Old runs stay in the table, so month-to-month comparison is a query.
 
@@ -161,7 +175,7 @@ Implemented. A command-line collector fetches Software Engineer postings in Sing
 
 - Files in `scraper/jobs/`: `indeed_source.py` (calls JobSpy and builds the fixed record), `seniority.py` (rule-based `entry` / `mid` / `senior` / `unknown` label), `collect_jobs.py` (command-line entry point), and `requirements.txt` (pinned `python-jobspy==1.5.0`).
 - Record fields: `job_id`, `source`, `title`, `company`, `location`, `date_posted`, `description`, `job_url`, `fetched_at`, `seniority`. No emails or poster fields are kept, and email addresses inside descriptions are replaced with `[email]`.
-- Raw output goes to `data/raw/indeed/<career>_<date>.jsonl`, which is git-ignored.
+- Raw output goes to `data/raw/indeed/<career>_<run-time>.jsonl`, which is git-ignored. `<run-time>` is the run's UTC start time, for example `2026-12-04T090830Z`, so runs never overwrite each other.
 - JobSpy runs in a separate Python 3.13 environment (`scraper/jobs/.venv`). The backend stays on Python 3.9 and never imports it.
 - Exits with an error if JobSpy reports a block (429/403) or returns no rows, and does not retry.
 - LinkedIn and JobStreet could be added later as separate sources. Neither is part of this step.
@@ -180,10 +194,23 @@ Implemented as `v1` in `data/skills/swe_skill_taxonomy.json`: 88 Software Engine
 
 ### Step 3: Extraction and aggregation
 
-- Rule-based skill matching per posting, marking required or preferred where the text says so.
-- Deduplicate by job ID, and choose which seniority labels to keep.
-- The collector also records the run's start and finish time, search term and status so the loader can fill `job_market_runs`.
-- A loader in the backend environment writes one `job_market_runs` row and its `job_market_skill_demand` rows. It adds new runs and never overwrites old ones.
+Implemented.
+
+- The collector (`scraper/jobs/collect_jobs.py`) runs three searches for Software Engineer (`software engineer` 150, `junior software engineer` 50, `graduate software engineer` 50) with 30-second pauses, de-duplicates by job ID across them, and writes `data/raw/indeed/software_engineer_<run-time>.jsonl` plus `software_engineer_<run-time>.meta.json` (career, source, search terms, location, start and finish time, status, postings file, counts per search, error). A block or failure stops the run, writes the metadata with `blocked` or `failed`, and writes no postings file.
+- `backend/services/job_market_skill_matching.py` holds the pure helpers: the Step 2 matching rule, a per-posting skill match, and counts per seniority level. A skill counts at most once per posting. On the 150 Step 2 postings the helpers matched 149 (99.3%), the same as Step 2.
+- `backend/models/job_market.py` defines the `job_market_runs` and `job_market_skill_demand` models.
+- `backend/database/load_job_market.py` reads one metadata file, creates only the two tables if missing, skips a run that is already loaded, records non-success runs with zero counts, and otherwise inserts the run and all skill rows in one transaction.
+- Marking required versus preferred skills is deferred; the tables do not store it yet.
+
+Commands (repo root):
+
+```bash
+scraper/jobs/.venv/bin/python scraper/jobs/collect_jobs.py --career software-engineer
+source .venv/bin/activate
+python -m backend.database.load_job_market --meta data/raw/indeed/software_engineer_<run-time>.meta.json
+```
+
+First run (2026-12-04): 150 + 50 + 50 postings returned, 227 after de-duplication. Seniority: 80 entry, 32 mid, 53 senior, 62 unknown. Stored as run 1 with 327 skill rows covering all 88 dictionary skills. The combined mix over-samples junior roles, so compare levels with each other rather than reading the all-levels shares as the whole market.
 
 ### Step 4: Course-skill tags
 
@@ -230,6 +257,7 @@ Recommended order: tag drafting first, because course-skill tags are the main bo
 - **No scraping per request.** Collection runs offline once a month, started by hand; the recommender only reads stored results.
 - **Database-only storage.** Aggregated skill demand is stored in `job_market_runs` and `job_market_skill_demand`, with the scraper start and finish time per career. No snapshot file is committed.
 - **Source:** Indeed Singapore through JobSpy; see the Step 0 results.
+- **Seniority:** store skill counts for every level and choose levels at read time with a hidden backend setting. The first phase uses entry-level postings only, for fresh graduates, with junior and graduate search terms added so the entry sample is large enough.
 
 ## Decisions And Considerations (2026-12-02)
 
