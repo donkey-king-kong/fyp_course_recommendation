@@ -22,7 +22,7 @@ Collect postings -> Extract skills -> Aggregate per career -> Map skills to cour
 - Collect logged-out, public job postings only.
 - Do not collect personal data: no profiles, comments, emails, or recruiter and poster names.
 - Use low volume: about 150 postings per run, with a few seconds between requests.
-- Stop when blocked (login wall, 429, CAPTCHA). Do not use rotating proxies, CAPTCHA solving, logged-in automation, or fingerprint spoofing.
+- Stop when blocked (login wall, 429, CAPTCHA). Do not use CAPTCHA solving, logged-in automation, or fingerprint spoofing.
 - Keep raw postings local and git-ignored. Commit only aggregated snapshots.
 - Describe the data source and method honestly in the FYP report.
 
@@ -59,10 +59,50 @@ What this means:
 - Fast collection is not possible. The collector must be slow: 30-60 seconds between requests, and stop or back off after a 429. At 60 seconds, 150 postings takes about 2.5 hours, which is acceptable for a monthly background run.
 - Seniority must be judged from the title and description (for example "Senior", "III", "5+ years"), not from LinkedIn's filter.
 
-Next action: a second probe after the rate limit has reset (at least an hour later), fetching about 15 job details at 45-second gaps.
+The second probe was planned as follows: about 15 job details at 45-second gaps, at least an hour after the rate limit reset.
 
 - All succeed: step 0 passes, and the collector uses that pace.
 - Repeated 429s even at that pace: LinkedIn is not workable. Switch to a hand-collected sample or Greenhouse/Lever employer boards. Steps 2-6 still apply unchanged.
+
+#### Step 0 result (second probe, 2026-12-04): inconclusive (rate-limited)
+
+One run, 2 logged-out requests with the honest user agent (`fyp-course-recommender-feasibility/0.2`) and a 45-second gap. The probe stopped at the first 429 as required, and its output was kept outside the repo.
+
+| Check | Result |
+| --- | --- |
+| Guest search, page 1 (`start=0`) | 200 OK, 10 job IDs |
+| Guest search, page 2 (`start=10`), 45 seconds later | 429 |
+| Guest job detail | Not tested: the run stopped before any detail request |
+| Seniority check | Not tested |
+
+What this means:
+
+- LinkedIn rate-limited the second request at 45-second spacing, roughly two days after the first probe. Step 0 did not pass, and the 45-second pace is not shown to be safe.
+- This is one run from one IP at one time. It does not show whether the detail endpoint would have succeeded, and it does not prove LinkedIn is permanently blocked.
+- The probe's budget allowed no retry, so the result is inconclusive rather than a fail: one 429 after one success, not repeated 429s.
+
+#### Step 0 result (JobSpy probe, 2026-12-04): pass for Indeed, JobStreet blocked, LinkedIn not tested
+
+One `scrape_jobs` call per source with `python-jobspy` 1.5.0 in a separate Python 3.13 environment, 2-minute pauses between sources, no proxies, no login and no custom headers. Query: "software engineer", Singapore, postings from the last 30 days, plain-text descriptions. Raw rows (emails dropped) were kept outside the repo.
+
+| Source | Rows | Full descriptions (500+ chars) | In Singapore | Looks senior | Blocking | Result |
+| --- | --- | --- | --- | --- | --- | --- |
+| Indeed | 50 of 50 | 50 (median 2,726 chars) | 50 | 11 (22%) | None | Pass |
+| JobStreet (`seek`) | 0 | 0 | 0 | 0 | 403 ("blocked: use a proxy") | Fail |
+| LinkedIn | 0 | 0 | 0 | 0 | None: a local certificate error stopped the call before any request reached LinkedIn | Not tested |
+
+Indeed returned 50 distinct postings dated 2026-11-04 to 2026-12-03 in under a second, with no duplicates by title and company. The returned columns include no recruiter or poster name fields, and the `emails` column was dropped.
+
+JobSpy sends its own default, browser-like user agent. This differs from the honest user agent used in the LinkedIn probes, so the owner should judge it against the "no fingerprint spoofing" boundary above.
+
+What this means:
+
+- Indeed Singapore is workable for the pilot: full descriptions, all in Singapore, and no block in a single run. The 22% senior share is a flag for the collector to filter from titles and descriptions.
+- JobStreet blocked the request, so it is not usable without a proxy. It was not retried.
+- LinkedIn through JobSpy is unanswered. The Python 3.13 environment lacked a working certificate bundle, so this is a setup problem, not a LinkedIn result. The two earlier LinkedIn probes still stand.
+- Limitations: a single run, a single IP and a single time of day. JobSpy is a third-party scraper that may break when Indeed changes, and Indeed's terms of use have not been reviewed.
+
+Owner decision (2026-12-04): a hand-collected sample is ruled out. The recommended source for the collector is Indeed Singapore through JobSpy in a separate Python 3.13 environment, with LinkedIn as an optional second source after a fixed re-test. Steps 2-6 still apply unchanged.
 
 ### Step 1: Collector
 

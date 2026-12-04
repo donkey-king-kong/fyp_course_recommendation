@@ -279,3 +279,29 @@ Status: Implemented on `google-ntu-login`; real Google sign-in not yet tested (n
 - Not included: server sessions or cookies, authenticated other endpoints, a users table, migration of old profiles, Microsoft/MSAL login.
 - Next: return to the pilot skills ranking work; add server sessions and persistence after the chat phase.
 - Closeout (2026-12-04): merged to `main` in PR #61. The owner confirmed the work is complete, so the untracked execution plan `GOOGLE_NTU_LOGIN_PLAN.md` was deleted; it was never committed. The plan's decisions are recorded above and in `STATUS.md`.
+
+## LinkedIn Feasibility Probe 2
+
+Date: 2026-12-04
+
+Status: Documentation only on `linkedin-feasibility-probe`. No code, ranking, labels or data changed. Result: **inconclusive (rate-limited)**, blocked on the second request.
+
+- Ran one probe with the Python standard library, the honest user agent `fyp-course-recommender-feasibility/0.2`, logged-out requests only and 45-second gaps. The script and results stayed outside the repo.
+- Sent 2 requests. The first guest search (`start=0`) returned 200 with 10 job IDs. The second guest search (`start=10`, sent 45 seconds later to collect more IDs) returned 429, so the probe stopped as required. No job detail request was made.
+- The decision rule needs detail successes, so Step 0 did not pass. The result does not show whether the detail endpoint would have worked at this pace. The 45-second pace is not shown to be safe, even for search pages.
+- Limitations: a single run, a single IP and a single time of day. It is not proof that LinkedIn is permanently unusable, and the first probe's detail results (2 of 2 succeeded) still stand.
+- Labelled inconclusive rather than fail: the decision rule's fail case is repeated 429s, and this run had one 429 after one success.
+- Next (owner decision): no hand-collected sample. Probe the JobSpy library in a separate Python 3.13 environment, trying Indeed Singapore first, then JobStreet, then a small LinkedIn run. Steps 2-6 of the job-market plan do not depend on the source.
+
+## JobSpy Job Source Probe
+
+Date: 2026-12-04
+
+Status: Documentation only on `job-source-feasibility`. No code, ranking, labels or data changed, and JobSpy was not added to the repo.
+
+- Ran `python-jobspy` 1.5.0 once per source in a separate Python 3.13 environment outside the repo, with no proxies, login or custom headers and 2-minute pauses between sources. JobSpy sends its own default, browser-like user agent.
+- Indeed Singapore (50 requested): 50 rows, 50 with descriptions of 500+ characters (median 2,726), all 50 located in Singapore, 0 duplicates, 11 that look senior, dated 2026-11-04 to 2026-12-03. No errors. **Pass.**
+- JobStreet (`seek`, 50 requested): 0 rows, HTTP 403 ("blocked: use a proxy"). **Fail**, not retried.
+- LinkedIn (15 requested): 0 rows. The call failed with `CERTIFICATE_VERIFY_FAILED` before any request reached LinkedIn, because the new Python 3.13 environment had no working certificate bundle. **Not tested**; this is a local setup problem, not a block.
+- Limitations: a single run, a single IP and a single time of day; third-party scraper that may break when sites change; Indeed's terms of use were not reviewed.
+- Next: the owner decides whether to base the collector on Indeed through JobSpy, and whether to re-test LinkedIn once with a fixed certificate setup. Steps 2-6 of the job-market plan do not depend on the source.
