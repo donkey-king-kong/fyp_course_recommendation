@@ -22,7 +22,7 @@ Collect postings -> Extract skills -> Aggregate per career -> Map skills to cour
 - Collect logged-out, public job postings only.
 - Do not collect personal data: no profiles, comments, emails, or recruiter and poster names.
 - Use low volume: about 150 postings per run, with a few seconds between requests.
-- Stop when blocked (login wall, 429, CAPTCHA). Do not use rotating proxies, CAPTCHA solving, logged-in automation, or fingerprint spoofing.
+- Stop when blocked (login wall, 429, CAPTCHA). Do not use CAPTCHA solving, logged-in automation, or fingerprint spoofing.
 - Keep raw postings local and git-ignored. Commit only aggregated snapshots.
 - Describe the data source and method honestly in the FYP report.
 
