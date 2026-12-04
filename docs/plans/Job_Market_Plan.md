@@ -214,7 +214,14 @@ First run (2026-12-04): 150 + 50 + 50 postings returned, 227 after de-duplicatio
 
 ### Step 4: Course-skill tags
 
-Extend `data/student_skill_evidence.json` (currently 7 courses) to cover the relevant Software Engineer candidate courses. An LLM may draft tags from catalog text, and the owner reviews every tag. Market demand can only affect courses that have tags.
+Drafted, pending owner review.
+
+- Tags use the dictionary's fine-grained skill IDs (for example `sql`, `networking`), not the six broad ledger IDs, because broad IDs are too coarse for market demand to tell courses apart. They live in `data/course_skill_tags.json`. `data/student_skill_evidence.json` is unchanged, and the broad link stays available through each skill's `ledgerSkillId`.
+- Each tag has a depth, an exact excerpt from the course's catalog title or description that shows the course teaches the skill, and a note for borderline or disputed cases. At most 6 tags per course.
+- Every tag is `draft`. An AI session drafted them from catalog text alone, and only owner-approved tags will be used in Step 5. `SC4022`, `SC3040` and `SC4001` are flagged as disputed, not resolved.
+- Scope: the 80 `SC` courses with a catalog description. 45 courses have 63 draft tags; 35 have none (hardware, mathematics, ethics, or no dictionary skill named in the text).
+- The owner reviews [the review sheet](../evaluation/Course_Skill_Tags_Review_2026-12-04.md), which also lists the market gap: in-demand entry-level skills with no tagged course (for example Git, CI/CD, Docker, REST APIs, JavaScript, testing) and dictionary skills the catalog cannot support.
+- Market demand can only affect courses that have approved tags.
 
 ### Step 5: Market factor in ranking
 
