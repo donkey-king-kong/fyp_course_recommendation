@@ -310,12 +310,12 @@ Status: Documentation only on `job-source-feasibility`. No code, ranking, labels
 
 Date: 2026-12-04
 
-Status: Implemented on `indeed-job-collector`, uncommitted. No backend, frontend, ranking, label or benchmark change.
+Status: Implemented on `indeed-job-collector` (PR #66). No backend, frontend, ranking, label or benchmark change.
 
 - Created in `scraper/jobs/`: `indeed_source.py` (calls `scrape_jobs` for Indeed Singapore and builds the fixed record field by field, so emails and poster fields cannot leak in), `seniority.py` (visible rule constants and `classify_seniority`), `collect_jobs.py` (command-line entry point), and `requirements.txt` (`python-jobspy==1.5.0`). Also added `data/raw/` to `.gitignore` and a "Job collector" README section.
 - How it works: fetch about 150 postings, de-duplicate by `job_id`, add a `seniority` label to each, and write JSON Lines to `data/raw/indeed/software_engineer_<date>.jsonl`. It exits non-zero on a block or an empty result. JobSpy runs in its own Python 3.13 environment, and its default user agent is used (owner decision).
 - Run: `scraper/jobs/.venv/bin/python scraper/jobs/collect_jobs.py --career software-engineer --limit 150`.
-- Run results (one real run): 150 rows, 150 unique job IDs, every row has exactly the ten expected keys and no `emails` key, all 150 locations mention Singapore, all 150 descriptions have 500+ characters (median 2,640), posted 2026-11-04 to 2026-12-03, no JobSpy errors or warnings. Seniority: 45 senior, 27 mid, 21 entry, 57 unknown. 28 descriptions contain an email-like address, which is employer contact text inside the posting and was not stripped.
-- Limitations: a single run from one IP; seniority labels are first-pass heuristics and were not tuned; JobSpy is a third-party scraper that may break when Indeed changes; the owner accepted Indeed's terms-of-service risk. Raw postings, including those 28 email-like strings, stay in git-ignored `data/raw/`.
+- Run results (one real run): 150 rows, 150 unique job IDs, every row has exactly the ten expected keys and no `emails` key, all 150 locations mention Singapore, all 150 descriptions have 500+ characters (median 2,640), posted 2026-11-04 to 2026-12-03, no JobSpy errors or warnings. Seniority: 45 senior, 27 mid, 21 entry, 57 unknown. 28 descriptions contained an email-like address (usually recruiter contact text), so the collector now replaces email addresses in descriptions with `[email]`; a re-run gave the same 150 postings with 0 remaining addresses.
+- Limitations: a single run from one IP; seniority labels are first-pass heuristics and were not tuned; JobSpy is a third-party scraper that may break when Indeed changes; the owner accepted Indeed's terms-of-service risk. Raw postings stay in git-ignored `data/raw/`.
 - Not included: skill dictionary, extraction, snapshots, ranking change, LinkedIn, JobStreet, other careers, scheduling.
 - Next: Step 2, the Software Engineer skill dictionary.
