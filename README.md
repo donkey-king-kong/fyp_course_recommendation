@@ -63,6 +63,18 @@ python scraper/build_course_data.py
 
 This creates `data/course_catalog.json` for unique module details and `data/course_offerings.json` for where and when modules are offered. The backend seed script then loads normalized module data into PostgreSQL for the module catalog and recommendation APIs.
 
+## Job Collector
+
+`scraper/jobs/` collects recent Software Engineer postings in Singapore from Indeed through the JobSpy library. JobSpy needs Python 3.13, so it runs in its own virtual environment and is never imported by the backend (which stays on Python 3.9).
+
+```bash
+/opt/homebrew/bin/python3.13 -m venv scraper/jobs/.venv
+scraper/jobs/.venv/bin/pip install -r scraper/jobs/requirements.txt
+scraper/jobs/.venv/bin/python scraper/jobs/collect_jobs.py --career software-engineer --limit 150
+```
+
+The collector keeps a fixed record per posting (ID, title, company, location, posted date, description, URL, fetch time), replaces email addresses in descriptions with `[email]`, and labels each one `entry`, `mid`, `senior` or `unknown` with simple rules in `seniority.py`. It writes `data/raw/indeed/software_engineer_<date>.jsonl`, which is git-ignored because raw postings stay local. It exits with an error if Indeed blocks the request or nothing is returned.
+
 ## Recommendation Logic
 
 - Supported career goals: Software Engineer, AI/ML Engineer, Data Engineer, Cloud/Platform Engineer, Cybersecurity Engineer, and Data Scientist.

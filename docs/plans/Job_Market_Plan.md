@@ -21,8 +21,8 @@ Collect postings -> Extract skills -> Aggregate per career -> Map skills to cour
 
 - Collect logged-out, public job postings only.
 - Do not collect personal data: no profiles, comments, emails, or recruiter and poster names.
-- Use low volume: about 150 postings per run, with a few seconds between requests.
-- Stop when blocked (login wall, 429, CAPTCHA). Do not use CAPTCHA solving, logged-in automation, or fingerprint spoofing.
+- Use low volume: about 150 postings per run, in a single JobSpy call that handles its own pacing for Indeed.
+- Stop when blocked (login wall, 429, CAPTCHA). Do not use CAPTCHA solving or logged-in automation. JobSpy's default browser-like user agent is used (owner decision, 2026-12-04).
 - Keep raw postings local and git-ignored. Commit only aggregated snapshots.
 - Describe the data source and method honestly in the FYP report.
 
@@ -106,10 +106,14 @@ Owner decision (2026-12-04): a hand-collected sample is ruled out. The recommend
 
 ### Step 1: Collector
 
-- `scraper/linkedin_jobs.py`, behind a small source-adapter interface so other sources can be added later.
-- Stored fields: job ID, title, company, location, posted date, description text, fetch time, URL.
-- Raw output goes to `data/raw/linkedin/`, which is git-ignored.
-- Likely dependencies are `requests` and `beautifulsoup4`. Ask before adding them.
+Implemented. A command-line collector fetches Software Engineer postings in Singapore from Indeed through JobSpy.
+
+- Files in `scraper/jobs/`: `indeed_source.py` (calls JobSpy and builds the fixed record), `seniority.py` (rule-based `entry` / `mid` / `senior` / `unknown` label), `collect_jobs.py` (command-line entry point), and `requirements.txt` (pinned `python-jobspy==1.5.0`).
+- Record fields: `job_id`, `source`, `title`, `company`, `location`, `date_posted`, `description`, `job_url`, `fetched_at`, `seniority`. No emails or poster fields are kept, and email addresses inside descriptions are replaced with `[email]`.
+- Raw output goes to `data/raw/indeed/<career>_<date>.jsonl`, which is git-ignored.
+- JobSpy runs in a separate Python 3.13 environment (`scraper/jobs/.venv`). The backend stays on Python 3.9 and never imports it.
+- Exits with an error if JobSpy reports a block (429/403) or returns no rows, and does not retry.
+- LinkedIn and JobStreet could be added later as separate sources. Neither is part of this step.
 
 ### Step 2: Skill dictionary
 
