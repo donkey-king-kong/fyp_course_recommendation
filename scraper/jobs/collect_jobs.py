@@ -6,7 +6,7 @@ import statistics
 import sys
 import time
 from collections import Counter
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -41,8 +41,9 @@ def main() -> int:
     args = parser.parse_args()
 
     searches = CAREER_SEARCHES[args.career]
-    started_at = now_iso()
-    base_name = f"{args.career.replace('-', '_')}_{date.today().isoformat()}"
+    started = datetime.now(timezone.utc)
+    started_at = started.isoformat(timespec="seconds")
+    base_name = run_file_base_name(args.career, started)
     meta = {
         "career_goal": args.career,
         "source": SOURCE,
@@ -94,6 +95,10 @@ def run_searches(searches: list[tuple[str, int]], hours_old: int, per_search_cou
     if not postings:
         raise CollectionStopped("failed", "No postings returned.")
     return postings
+
+# The run's UTC start time is in the file name, so a second run on the same day never overwrites the first.
+def run_file_base_name(career: str, started: datetime) -> str:
+    return f"{career.replace('-', '_')}_{started.strftime('%Y-%m-%dT%H%M%SZ')}"
 
 def now_iso() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds")

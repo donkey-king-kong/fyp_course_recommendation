@@ -175,7 +175,7 @@ Implemented. A command-line collector fetches Software Engineer postings in Sing
 
 - Files in `scraper/jobs/`: `indeed_source.py` (calls JobSpy and builds the fixed record), `seniority.py` (rule-based `entry` / `mid` / `senior` / `unknown` label), `collect_jobs.py` (command-line entry point), and `requirements.txt` (pinned `python-jobspy==1.5.0`).
 - Record fields: `job_id`, `source`, `title`, `company`, `location`, `date_posted`, `description`, `job_url`, `fetched_at`, `seniority`. No emails or poster fields are kept, and email addresses inside descriptions are replaced with `[email]`.
-- Raw output goes to `data/raw/indeed/<career>_<date>.jsonl`, which is git-ignored.
+- Raw output goes to `data/raw/indeed/<career>_<run-time>.jsonl`, which is git-ignored. `<run-time>` is the run's UTC start time, for example `2026-12-04T090830Z`, so runs never overwrite each other.
 - JobSpy runs in a separate Python 3.13 environment (`scraper/jobs/.venv`). The backend stays on Python 3.9 and never imports it.
 - Exits with an error if JobSpy reports a block (429/403) or returns no rows, and does not retry.
 - LinkedIn and JobStreet could be added later as separate sources. Neither is part of this step.
@@ -196,7 +196,7 @@ Implemented as `v1` in `data/skills/swe_skill_taxonomy.json`: 88 Software Engine
 
 Implemented.
 
-- The collector (`scraper/jobs/collect_jobs.py`) runs three searches for Software Engineer (`software engineer` 150, `junior software engineer` 50, `graduate software engineer` 50) with 30-second pauses, de-duplicates by job ID across them, and writes `data/raw/indeed/software_engineer_<date>.jsonl` plus `software_engineer_<date>.meta.json` (career, source, search terms, location, start and finish time, status, postings file, counts per search, error). A block or failure stops the run, writes the metadata with `blocked` or `failed`, and writes no postings file.
+- The collector (`scraper/jobs/collect_jobs.py`) runs three searches for Software Engineer (`software engineer` 150, `junior software engineer` 50, `graduate software engineer` 50) with 30-second pauses, de-duplicates by job ID across them, and writes `data/raw/indeed/software_engineer_<run-time>.jsonl` plus `software_engineer_<run-time>.meta.json` (career, source, search terms, location, start and finish time, status, postings file, counts per search, error). A block or failure stops the run, writes the metadata with `blocked` or `failed`, and writes no postings file.
 - `backend/services/job_market_skill_matching.py` holds the pure helpers: the Step 2 matching rule, a per-posting skill match, and counts per seniority level. A skill counts at most once per posting. On the 150 Step 2 postings the helpers matched 149 (99.3%), the same as Step 2.
 - `backend/models/job_market.py` defines the `job_market_runs` and `job_market_skill_demand` models.
 - `backend/database/load_job_market.py` reads one metadata file, creates only the two tables if missing, skips a run that is already loaded, records non-success runs with zero counts, and otherwise inserts the run and all skill rows in one transaction.
@@ -207,7 +207,7 @@ Commands (repo root):
 ```bash
 scraper/jobs/.venv/bin/python scraper/jobs/collect_jobs.py --career software-engineer
 source .venv/bin/activate
-python -m backend.database.load_job_market --meta data/raw/indeed/software_engineer_<date>.meta.json
+python -m backend.database.load_job_market --meta data/raw/indeed/software_engineer_<run-time>.meta.json
 ```
 
 First run (2026-12-04): 150 + 50 + 50 postings returned, 227 after de-duplication. Seniority: 80 entry, 32 mid, 53 senior, 62 unknown. Stored as run 1 with 327 skill rows covering all 88 dictionary skills. The combined mix over-samples junior roles, so compare levels with each other rather than reading the all-levels shares as the whole market.
