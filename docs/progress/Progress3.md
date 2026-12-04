@@ -347,3 +347,18 @@ Status: Implemented on `swe-skill-dictionary`. No backend, frontend, database, r
 - Not included: extraction code, the loader, database tables, required versus preferred marking, a ranking change, other careers, or any LLM use.
 - Next: Step 3, extraction and the database loader.
 - Review fix: eight skills whose demand would otherwise boost unrelated course areas now have `ledgerSkillId: null` (machine learning, LLM/GenAI, SAP/ERP, RPA/low-code, responsive design, and the three security skills). The plan now records the exact synonym matching rule for Step 3. Near-universal skills stay in v1; their weight is a Step 5 decision.
+
+## Job Market Loader
+
+Date: 2026-12-04
+
+Status: Implemented on `job-market-loader`. No ranking, API, frontend, label or benchmark change.
+
+- Created: `backend/models/job_market.py` (the two table models), `backend/services/job_market_skill_matching.py` (pure matching and counting helpers), `backend/database/load_job_market.py` (the loader). Changed `scraper/jobs/collect_jobs.py` to run three searches and write a metadata file, and registered the models in `backend/models/__init__.py`. The `--limit` option was removed because each search now has its own limit.
+- How it works: the collector writes the postings file and a `.meta.json` file. The loader reads the metadata, matches dictionary skills with the Step 2 rule, counts postings per skill per seniority level, and inserts one run and its skill rows in one transaction. A run already loaded is skipped, and blocked or failed runs are recorded with zero counts.
+- Run: `scraper/jobs/.venv/bin/python scraper/jobs/collect_jobs.py --career software-engineer`, then `python -m backend.database.load_job_market --meta data/raw/indeed/software_engineer_<date>.meta.json`.
+- Run results: searches returned 150, 50 and 50 postings, 227 after de-duplication. Seniority: 80 entry, 32 mid, 53 senior, 62 unknown. 327 skill rows covering all 88 skills. Level totals add up to 227, and no skill count exceeds its level's posting total. Entry-level top skills: debugging 42%, Python 35%, Git 30%, cloud computing 26%, Linux 26%. All levels: debugging 49%, CI/CD 40%, Git 40%, Python 35%, React 33%. A second load reported "already loaded" and inserted nothing; `modules`, `faculties` and `module_prerequisites` counts were unchanged, and `GET /health` returned ok.
+- Limitations: a single month and one source; keyword matching cannot see paraphrases; seniority labels are untuned heuristics; junior over-sampling makes the combined mix unrepresentative; required versus preferred skills are not stored.
+- Not included: the read-time seniority setting, a ranking factor, an API endpoint, UI.
+- Notes for the next session: the new collector run overwrote the Step 2 raw file because the file name only carries the date (the 149/150 coverage check was done first). A blocked or failed run on the same day would overwrite that day's metadata file. `.venv/bin/uvicorn` points to an old checkout path, so start the backend with `python -m uvicorn backend.main:app`.
+- Next: Step 4 (course-skill tags) or Step 5 (market factor), for the owner to choose.

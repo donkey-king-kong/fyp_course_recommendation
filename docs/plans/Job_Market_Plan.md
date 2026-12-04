@@ -1,6 +1,6 @@
 # Job Market Plan: Software Engineer Pilot
 
-Status: in progress. Step 1 (collector) implemented 2026-12-04; storage and LLM roles agreed 2026-12-04.
+Status: in progress. Steps 1 to 3 (collector, dictionary, loader) implemented 2026-12-04; storage and LLM roles agreed 2026-12-04.
 
 This plan replaces the November job-intelligence planning package (`project-records/swe-team/job-intelligence-llm-planner-20261110/`) as the working plan for job-market evidence. That package stays in the repo as a historical record. Its approval gates were sized for a production product, and it excluded job data from ranking. This plan is sized for the FYP and does use job data in ranking.
 
@@ -21,7 +21,7 @@ Collect postings -> Extract skills -> Aggregate per career -> Map skills to cour
 
 - Collect logged-out, public job postings only.
 - Do not collect personal data: no profiles, comments, emails, or recruiter and poster names.
-- Use low volume: about 150 postings per run, in a single JobSpy call that handles its own pacing for Indeed.
+- Use low volume: about 250 postings per career per run, across three searches with 30-second pauses between them.
 - Stop when blocked (login wall, 429, CAPTCHA). Do not use CAPTCHA solving or logged-in automation. JobSpy's default browser-like user agent is used (owner decision, 2026-12-04).
 - Keep raw postings local and git-ignored. Store only aggregated skill counts in the database.
 - Describe the data source and method honestly in the FYP report.
@@ -194,10 +194,23 @@ Implemented as `v1` in `data/skills/swe_skill_taxonomy.json`: 88 Software Engine
 
 ### Step 3: Extraction and aggregation
 
-- The collector runs several search terms per career (for Software Engineer: `software engineer`, `junior software engineer`, `graduate software engineer`), de-duplicates by job ID across them, and writes a run metadata file next to the raw postings (career, source, search terms, location, start and finish time, status).
-- A loader in the backend environment matches dictionary skills in each posting using the Step 2 matching rule, counting a skill at most once per posting, and groups counts by seniority level.
-- It writes one `job_market_runs` row and its `job_market_skill_demand` rows, adds new runs, never overwrites old ones, and refuses to load the same run twice.
+Implemented.
+
+- The collector (`scraper/jobs/collect_jobs.py`) runs three searches for Software Engineer (`software engineer` 150, `junior software engineer` 50, `graduate software engineer` 50) with 30-second pauses, de-duplicates by job ID across them, and writes `data/raw/indeed/software_engineer_<date>.jsonl` plus `software_engineer_<date>.meta.json` (career, source, search terms, location, start and finish time, status, postings file, counts per search, error). A block or failure stops the run, writes the metadata with `blocked` or `failed`, and writes no postings file.
+- `backend/services/job_market_skill_matching.py` holds the pure helpers: the Step 2 matching rule, a per-posting skill match, and counts per seniority level. A skill counts at most once per posting. On the 150 Step 2 postings the helpers matched 149 (99.3%), the same as Step 2.
+- `backend/models/job_market.py` defines the `job_market_runs` and `job_market_skill_demand` models.
+- `backend/database/load_job_market.py` reads one metadata file, creates only the two tables if missing, skips a run that is already loaded, records non-success runs with zero counts, and otherwise inserts the run and all skill rows in one transaction.
 - Marking required versus preferred skills is deferred; the tables do not store it yet.
+
+Commands (repo root):
+
+```bash
+scraper/jobs/.venv/bin/python scraper/jobs/collect_jobs.py --career software-engineer
+source .venv/bin/activate
+python -m backend.database.load_job_market --meta data/raw/indeed/software_engineer_<date>.meta.json
+```
+
+First run (2026-12-04): 150 + 50 + 50 postings returned, 227 after de-duplication. Seniority: 80 entry, 32 mid, 53 senior, 62 unknown. Stored as run 1 with 327 skill rows covering all 88 dictionary skills. The combined mix over-samples junior roles, so compare levels with each other rather than reading the all-levels shares as the whole market.
 
 ### Step 4: Course-skill tags
 

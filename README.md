@@ -70,10 +70,19 @@ This creates `data/course_catalog.json` for unique module details and `data/cour
 ```bash
 /opt/homebrew/bin/python3.13 -m venv scraper/jobs/.venv
 scraper/jobs/.venv/bin/pip install -r scraper/jobs/requirements.txt
-scraper/jobs/.venv/bin/python scraper/jobs/collect_jobs.py --career software-engineer --limit 150
+scraper/jobs/.venv/bin/python scraper/jobs/collect_jobs.py --career software-engineer
 ```
 
-The collector keeps a fixed record per posting (ID, title, company, location, posted date, description, URL, fetch time), replaces email addresses in descriptions with `[email]`, and labels each one `entry`, `mid`, `senior` or `unknown` with simple rules in `seniority.py`. It writes `data/raw/indeed/software_engineer_<date>.jsonl`, which is git-ignored because raw postings stay local. It exits with an error if Indeed blocks the request or nothing is returned.
+The collector keeps a fixed record per posting (ID, title, company, location, posted date, description, URL, fetch time), replaces email addresses in descriptions with `[email]`, and labels each one `entry`, `mid`, `senior` or `unknown` with simple rules in `seniority.py`. It writes `data/raw/indeed/software_engineer_<date>.jsonl`, which is git-ignored because raw postings stay local. It runs three searches (`software engineer`, `junior software engineer`, `graduate software engineer`) with 30-second pauses, de-duplicates by job ID, and also writes `software_engineer_<date>.meta.json` with the run's start and finish time, status and counts. It exits with an error if Indeed blocks a search or nothing is returned, and then writes only the metadata file.
+
+To store the run's skill demand in PostgreSQL, run the loader from the repo root with the backend environment:
+
+```bash
+source .venv/bin/activate
+python -m backend.database.load_job_market --meta data/raw/indeed/software_engineer_<date>.meta.json
+```
+
+The loader creates `job_market_runs` and `job_market_skill_demand` if missing, counts dictionary skills per seniority level, and refuses to load the same run twice. Nothing reads these tables yet, so recommendations are unchanged.
 
 ## Recommendation Logic
 
