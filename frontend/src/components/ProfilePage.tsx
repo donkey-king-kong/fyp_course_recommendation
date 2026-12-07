@@ -1,7 +1,7 @@
 import { useMemo, useState, type ReactNode } from 'react'
 import { uploadCurriculumGuide } from '../api/curriculumApi'
 import { matchTranscriptToCurriculum, uploadTranscript } from '../api/transcriptApi'
-import { useProfileStore } from '../store/useProfileStore'
+import { useProfileStore, type SignedInAccount } from '../store/useProfileStore'
 import './ProfilePage.css'
 
 function formatAcademicUnits(academicUnits: number) {
@@ -38,6 +38,17 @@ function ExpandableList<T>({
 }
 
 // Transcripts print the programme in capitals; show it in normal title case.
+// Returns the text between the first and last # in the first name field that has them, or the display name.
+function extractNtuName(account: SignedInAccount | null): string {
+  if (!account) return ''
+  for (const field of [account.name, account.givenName, account.familyName]) {
+    const first = field?.indexOf('#') ?? -1
+    const last = field?.lastIndexOf('#') ?? -1
+    if (field && first !== -1 && last > first) return field.slice(first + 1, last).trim()
+  }
+  return account.name.trim()
+}
+
 function formatProgramme(programme: string) {
   return programme.toLowerCase().replace(/(^|[\s(])([a-z])/g, (_, lead: string, letter: string) => lead + letter.toUpperCase())
 }
@@ -122,15 +133,11 @@ function ProfilePage({
   // Update profile fields
   const updateProfile = useProfileStore((state) => state.updateProfile)
 
-  // Identity details come from the Google sign-in. NTU wraps the name in # characters
-  // (for example "#LAU ZHAN YOU#"); they are kept. NTU lists the family name first, so the
-  // display is "family, given". When Google sends no separate names, the first word of the
-  // display name is the family name and the rest is the given name.
+  // Identity details come from the Google sign-in. NTU puts the real name between # characters
+  // (for example "#LAU ZHAN YOU#") and may add filler such as ".," around it, so only the text
+  // between the first and last # is shown. Without # marks, the Google display name is used as is.
   const account = useProfileStore((state) => state.account)
-  const [firstWord, ...otherWords] = (account?.name ?? '').trim().split(' ')
-  const familyName = (account?.familyName || firstWord || '').trim()
-  const givenName = (account?.givenName || otherWords.join(' ')).trim()
-  const displayName = [familyName, givenName].filter(Boolean).join(', ')
+  const displayName = extractNtuName(account)
   // The Student ID is the part of the email before the @.
   const studentId = (account?.email ?? '').split('@')[0].toUpperCase()
 
