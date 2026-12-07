@@ -9,11 +9,13 @@ See the [documentation guide](docs/README.md) for architecture, evaluation, prog
 From the project root:
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r backend/requirements.txt
-uvicorn backend.main:app --reload
+# Python 3.12 (for example from `uv python install 3.12` or Homebrew)
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r backend/requirements.txt
+.venv/bin/python -m uvicorn backend.main:app --reload --reload-dir backend
 ```
+
+`--reload-dir backend` restarts the server only when backend code changes, not when files elsewhere in the repo (such as `scraper/jobs/.venv`) change. Library versions are pinned in `backend/requirements.txt`; upgrade them deliberately.
 
 Backend runs at `http://127.0.0.1:8000`. Health check:
 
@@ -65,7 +67,7 @@ This creates `data/course_catalog.json` for unique module details and `data/cour
 
 ## Job Collector
 
-`scraper/jobs/` collects recent Software Engineer postings in Singapore from Indeed through the JobSpy library. JobSpy needs Python 3.13, so it runs in its own virtual environment and is never imported by the backend (which stays on Python 3.9).
+`scraper/jobs/` collects recent Software Engineer postings in Singapore from Indeed through the JobSpy library. JobSpy needs Python 3.13, so it runs in its own virtual environment and is never imported by the backend (which runs on Python 3.12).
 
 ```bash
 /opt/homebrew/bin/python3.13 -m venv scraper/jobs/.venv

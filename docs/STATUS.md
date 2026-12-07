@@ -61,6 +61,7 @@ The [development plan](plans/Development_Plan.md) replaces the old SSO-first seq
 
 ## Documentation And Workflows
 
+- The backend runs on Python 3.12 with exact versions pinned in `backend/requirements.txt`; start it with `.venv/bin/python -m uvicorn backend.main:app --reload --reload-dir backend`. The job collector keeps its own Python 3.13 environment.
 - [AGENTS.md](../AGENTS.md) contains lasting project rules and the startup reading order.
 - [Progress3.md](progress/Progress3.md) is the active log; closed logs preserve previous work.
 - The [PR skill](../.agents/skills/create-project-pr/SKILL.md) reads the single [PR template](workflows/PR_template.md). It does not authorize publication by itself.
