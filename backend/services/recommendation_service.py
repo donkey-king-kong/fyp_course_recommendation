@@ -22,6 +22,7 @@ from backend.schemas.recommendation import (
     RecommendationScoreBreakdown,
 )
 from backend.services.career_skill_mappings import CAREER_SKILL_MAPPINGS, CareerSkillMapping, SkillTagRelationship
+from backend.services.recommendation_explanations import build_career_pick_facts, build_interest_pick_facts, build_market_detail
 from backend.services.faculty_service import list_active_faculty_names
 from backend.services.job_market_factor import (
     MarketFactorData,
@@ -504,6 +505,32 @@ def recommend_courses(
                         market_factor,
                         format_career_goal_label(career_goal),
                     ),
+                    explanationFacts=build_career_pick_facts(
+                        career_label=format_career_goal_label(career_goal),
+                        career_skill=(
+                            (
+                                career_match.top_skill_contribution.mapping.skill,
+                                career_match.top_skill_contribution.mapping.rationale,
+                            )
+                            if career_match.top_skill_contribution
+                            else None
+                        ),
+                        fallback_signals=[
+                            signal for signal in career_match.matched_signals
+                            if not signal.startswith("skill:")
+                        ][:3],
+                        preference_boost=preference_boost,
+                        faculty_boost=faculty_boost,
+                        mpe_specialisation_boost=mpe_specialisation_boost,
+                        readiness_status=readiness.status,
+                        prerequisite_course_codes=readiness.prerequisite_course_codes,
+                        existing_prerequisite_codes=readiness.existing_prerequisite_course_codes,
+                        planned_prerequisite_codes=readiness.planned_prerequisite_course_codes,
+                        unlock_value=readiness.unlock_value,
+                        market_result=market_result,
+                        market=market_factor,
+                    ),
+                    marketDetail=build_market_detail(market_result, market_factor),
                 )
             )
 
@@ -1478,6 +1505,14 @@ def fill_interest_slots(
                 reason=(
                     f"Interest pick: matches your selected topic preference(s) "
                     f"({', '.join(matched_tags)}). Not directly tied to your career goal."
+                ),
+                explanationFacts=build_interest_pick_facts(
+                    matched_tags=matched_tags,
+                    readiness_status=readiness.status,
+                    prerequisite_course_codes=readiness.prerequisite_course_codes,
+                    existing_prerequisite_codes=readiness.existing_prerequisite_course_codes,
+                    planned_prerequisite_codes=readiness.planned_prerequisite_course_codes,
+                    unlock_value=readiness.unlock_value,
                 ),
                 recommendationSource="interest",
             )))

@@ -260,6 +260,32 @@ class RecommendationScoreBreakdown(BaseModel):
         examples=[53],
     )
 
+RecommendationExplanationFactKind = Literal[
+    "career", "interest", "faculty", "mpe", "readiness", "unlock", "job-market"
+]
+
+class RecommendationExplanationFact(BaseModel):
+    kind: RecommendationExplanationFactKind = Field(
+        description="What this fact is about. Used by the chat to keep facts in a fixed order.",
+        examples=["career"],
+    )
+    text: str = Field(
+        description="One plain-English sentence written to the student. Never contains scores or weights.",
+        examples=["You have completed its prerequisites (SC2002)."],
+    )
+
+class RecommendationMarketDetail(BaseModel):
+    skillLabel: str = Field(description="Job-market skill taught by the course.", examples=["Python"])
+    skillPostings: int = Field(description="Pooled postings that mention the skill.", examples=[7])
+    postings: int = Field(description="Pooled postings at the selected seniority levels.", examples=[80])
+    seniorityLevels: list[str] = Field(description="Seniority levels counted in the postings.", examples=[["entry"]])
+    source: str = Field(description="Where the postings were collected from.", examples=["Indeed Singapore"])
+    collectedAt: Optional[str] = Field(
+        default=None,
+        description="Date (YYYY-MM-DD) of the newest pooled scrape run.",
+        examples=["2026-12-01"],
+    )
+
 class CourseRecommendation(BaseModel):
     courseCode: str
     title: str
@@ -327,6 +353,17 @@ class CourseRecommendation(BaseModel):
             "Catalog text teaches Python, which appears in 35% of 80 entry-level "
             "Software Engineer postings (Indeed Singapore)."
         ],
+    )
+    explanationFacts: list[RecommendationExplanationFact] = Field(
+        default_factory=list,
+        description=(
+            "Plain-English reasons this module was recommended, in display order. The chat "
+            "stub re-emits them and a later language model will receive the same facts."
+        ),
+    )
+    marketDetail: Optional[RecommendationMarketDetail] = Field(
+        default=None,
+        description="Structured job-market numbers behind the job-market fact. Set only when marketBonus is at least 1.",
     )
     recommendationSource: str = Field(
         default="career",
