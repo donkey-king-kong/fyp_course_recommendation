@@ -195,3 +195,26 @@
 .module-detail-error {
   color: var(--danger-text);
 }
+
+.module-detail-recommendation {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.module-detail-recommendation h4 {
+  margin: 0;
+}
+
+.module-detail-recommendation-label {
+  justify-self: start;
+  color: var(--accent-text);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.module-detail-market strong {
+  color: var(--faint-text);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}

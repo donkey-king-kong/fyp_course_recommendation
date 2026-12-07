@@ -445,3 +445,15 @@ Status: Docs only. No code, ranking, label or benchmark change.
 - Result: the factor stays on. Showing `marketEvidence` in the roadmap UI is added to the plan's Later list. The counterfactual, bootstrap, mid-level and hand-labelling checks are optional.
 - Limitations: one owner judgment per pick, without supervisor or TA review; one run of 80 entry postings.
 - Next: show `marketEvidence` in the UI when it is scheduled; otherwise move to the next priority (pathway chat or the prior-learning ranking change).
+
+## Recommendation Reason Display
+
+Date: 2026-12-07
+
+Status: Frontend and docs only. No backend, ranking, benchmark or data change.
+
+- Changed files: `frontend/src/types/recommendation.ts` (optional `marketEvidence`), `frontend/src/components/SemesterRoadmap.tsx` (carries `reason` and `marketEvidence` in `AssignedRecommendation` and remembers the selected recommendation), `frontend/src/components/ModuleDetailPanel.tsx` and `.css` (optional `recommendation` prop and section), plus `docs/STATUS.md` and `docs/plans/Job_Market_Plan.md`.
+- How it works: opening a recommended course from a choice slot passes its label, reason and market evidence to the popup, which shows a "Why this is recommended" section above "About this module". The state clears on close and when a normal course card opens. Without the prop (Modules page, normal cards) the panel is unchanged. No scores are rendered.
+- Verification: `npm run build` and `npm run lint` pass. Manual browser checks were **not done** in this session (no signed-in profile or running servers), so the popup behaviour above is untested visually.
+- Limitations: the reason wording is technical and is refined later; recommendations saved in localStorage before this change show no market line until regenerated.
+- Next: the chat stub.

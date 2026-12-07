@@ -263,7 +263,7 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 
 ### Later
 
-- Show the `marketEvidence` line with the recommendation in the roadmap UI. The owner requires this as the justification for market-driven picks (2026-12-07 review). It is an evidence sentence, not a score breakdown.
+- Done (2026-12-07): the roadmap detail popup shows the `marketEvidence` line with the reason, without scores. The owner required this as the justification for market-driven picks (2026-12-07 review). It is an evidence sentence, not a score breakdown.
 - A job-market panel in the UI.
 - A scheduled monthly run.
 - More careers, starting with Data Engineer.
