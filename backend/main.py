@@ -2,6 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from backend.routers.auth import router as auth_router
+from backend.routers.chat import router as chat_router
 from backend.routers.curriculum import router as curriculum_router
 from backend.routers.faculties import router as faculties_router
 from backend.routers.health import router as health_router
@@ -40,3 +41,4 @@ app.include_router(faculties_router)
 app.include_router(modules_router)
 app.include_router(recommendations_router)
 app.include_router(student_skills_router)
+app.include_router(chat_router)
