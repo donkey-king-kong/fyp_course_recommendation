@@ -241,8 +241,22 @@ class RecommendationScoreBreakdown(BaseModel):
         description="Small pathway boost from unlocking later fixed curriculum modules.",
         examples=[1],
     )
+    marketBonus: int = Field(
+        default=0,
+        ge=0,
+        le=5,
+        description=(
+            "Capped job-market bonus (0-5) already included in finalScore. It is added after the "
+            "minimum-score and strong-career-evidence checks, so it never rescues a weak course. "
+            "Always 0 for interest picks, and when the market factor is off or has too little evidence."
+        ),
+        examples=[3],
+    )
     finalScore: int = Field(
-        description="Final score used for ranking after all deterministic components are applied.",
+        description=(
+            "Final score used for ranking after all deterministic components are applied, "
+            "including marketBonus."
+        ),
         examples=[53],
     )
 
@@ -303,6 +317,17 @@ class CourseRecommendation(BaseModel):
     )
     scoreBreakdown: RecommendationScoreBreakdown
     reason: str
+    marketEvidence: Optional[str] = Field(
+        default=None,
+        description=(
+            "One evidence line from stored job postings, set only when marketBonus is at least 1. "
+            "It quotes the skill, the posting share and the posting count."
+        ),
+        examples=[
+            "Catalog text teaches Python, which appears in 35% of 80 entry-level "
+            "Software Engineer postings (Indeed Singapore)."
+        ],
+    )
     recommendationSource: str = Field(
         default="career",
         description=(
@@ -323,6 +348,35 @@ class RecommendationOpenSlot(BaseModel):
         description="Student-facing explanation; does not certify registration eligibility or course offering.",
     )
 
+RecommendationMarketFactorStatus = Literal[
+    "disabled", "no-run", "stale", "insufficient-postings", "applied"
+]
+
+class RecommendationMarketFactor(BaseModel):
+    status: RecommendationMarketFactorStatus = Field(
+        description=(
+            "'applied' when the capped job-market bonus was used. Otherwise the reason it was not: "
+            "'disabled' (backend switch off), 'no-run' (no successful scrape for this career), "
+            "'stale' (all runs older than 120 days) or 'insufficient-postings' (fewer than 50 postings)."
+        ),
+        examples=["applied"],
+    )
+    runIds: list[int] = Field(
+        default_factory=list,
+        description="Job-market run IDs pooled for this response. Empty when no runs were used.",
+        examples=[[1]],
+    )
+    postings: int = Field(
+        default=0,
+        description="Pooled postings at the selected seniority levels, used as the share denominator.",
+        examples=[80],
+    )
+    seniorityLevels: list[str] = Field(
+        default_factory=list,
+        description="Seniority levels counted in the pooled postings.",
+        examples=[["entry"]],
+    )
+
 class RecommendationResponse(BaseModel):
     careerGoal: str
     recommendations: list[CourseRecommendation] = Field(
@@ -334,6 +388,13 @@ class RecommendationResponse(BaseModel):
     openChoiceSlots: list[RecommendationOpenSlot] = Field(
         default_factory=list,
         description="Unassigned requested slots, with backend-owned reasons distinct from assigned courses.",
+    )
+    marketFactor: Optional[RecommendationMarketFactor] = Field(
+        default=None,
+        description=(
+            "How the job-market bonus was handled for this response. Omitted (null) only when the "
+            "request returned early, for example for an unsupported career goal."
+        ),
     )
 
     model_config = ConfigDict(
@@ -395,6 +456,12 @@ class RecommendationResponse(BaseModel):
                     }
                 ],
                 "openChoiceSlots": [],
+                "marketFactor": {
+                    "status": "applied",
+                    "runIds": [1],
+                    "postings": 80,
+                    "seniorityLevels": ["entry"],
+                },
             }
         }
     )
