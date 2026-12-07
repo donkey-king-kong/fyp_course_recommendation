@@ -114,10 +114,16 @@ def validate_response(request: dict[str, Any], response: dict[str, Any]) -> dict
                     if slot.get(request_key) is not None and rec.get(response_key) != slot[request_key]:
                         slot_failures.append(f"{code}: {response_key} differs from request slot {slot_id}.")
         breakdown = rec.get("scoreBreakdown") or {}
-        if not all(is_number(breakdown.get(key)) for key in (*SCORE_COMPONENTS, "finalScore")) or not is_number(rec.get("score")):
+        # marketBonus is added after the floor and is absent from older saved responses, so default it to 0.
+        market_bonus = breakdown.get("marketBonus", 0)
+        if (
+            not all(is_number(breakdown.get(key)) for key in (*SCORE_COMPONENTS, "finalScore"))
+            or not is_number(rec.get("score"))
+            or not is_number(market_bonus)
+        ):
             score_skipped += 1
         else:
-            expected = max(1, sum(breakdown[key] for key in SCORE_COMPONENTS))
+            expected = max(1, sum(breakdown[key] for key in SCORE_COMPONENTS)) + market_bonus
             if breakdown["finalScore"] != expected or rec["score"] != breakdown["finalScore"]:
                 score_failures.append(
                     f"{code}: score={rec['score']}, finalScore={breakdown['finalScore']}, "

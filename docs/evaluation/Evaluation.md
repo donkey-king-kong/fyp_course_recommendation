@@ -204,6 +204,10 @@ Data Engineer case `001` now selects Big Data Management; the cloud-preferring c
 
 The full follow-up captures remain temporary under `/private/tmp/recommendation-career-relevance/`, and no fresh full-database fingerprint was taken after the targeted row update. [Progress2.md](../progress/Progress2.md) records the course-content rationale and the deferred review of Software Engineer keyword credit and interest scaling. That ranking-quality review does not block other project work.
 
+### 4.4 Job-market factor is on by default
+
+Since 2026-12-07 the backend adds a capped job-market bonus (at most 5 points) to Software Engineer career picks, and the factor is on by default. The frozen baseline is the factor-**off** result, so to reproduce it start the backend with `JOB_MARKET_FACTOR_ENABLED=false` (for example `JOB_MARKET_FACTOR_ENABLED=false .venv/bin/python -m uvicorn backend.main:app --port 8000`) before running the scripts above. With the factor on, the evaluator's score-consistency check includes `scoreBreakdown.marketBonus`; saved responses without that field are still checked as before.
+
 ---
 
 ## 5. Counterfactual Sensitivity Results

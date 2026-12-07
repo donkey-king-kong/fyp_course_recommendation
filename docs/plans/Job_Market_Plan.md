@@ -227,6 +227,8 @@ Drafted, pending owner review.
 
 Design adopted 2026-12-04 from the [independent design review](../evaluation/Market_Factor_Design_Review_2026-12-04.md). Values marked "judgement" come from the score scale and the sample size. They are not tuned to benchmark metrics.
 
+Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are in `backend/services/job_market_settings.py`; the read-only database read, pure demand/family/bonus helpers and the evidence line are in `backend/services/job_market_factor.py`; `recommend_courses` adds the bonus after the score gate. New optional response fields: `scoreBreakdown.marketBonus`, `marketEvidence` and `marketFactor`. The frontend does not show them. The switch is the environment variable `JOB_MARKET_FACTOR_ENABLED`.
+
 - **Bonus:** `market_bonus = round(5 × course_market)`, an integer from 0 to 5.
 - **Cap of 5 (judgement):** this is half the existing 10-point near-tie window (`DIVERSITY_RELEVANCE_TIE_THRESHOLD`). It is below the faculty boost (8), the MPE boost (12) and one preference match (21). It can only decide close contests.
 - **Course score:** `course_market` is the highest demand among the course's approved tags. Tags are not added up, so a course with more tags gains no advantage. Overlapping skills form one family and count once (the max); the first family is `sql` + `sql-databases`.
@@ -241,7 +243,7 @@ Design adopted 2026-12-04 from the [independent design review](../evaluation/Mar
 - **Scope:** career picks only. Interest picks get no bonus, because they are labelled as not tied to the career goal.
 - **Unchanged:** hard filters, prerequisites, slot rules and exclusions.
 - **Run IDs:** responses record which run IDs were used.
-- **Switch:** a backend setting that is **off by default** and turned on only after Step 6 passes. It stays permanently, so the factor can be compared off and on and turned off if data goes bad.
+- **Switch:** the environment variable `JOB_MARKET_FACTOR_ENABLED`, read at call time. The owner decided on 2026-12-07 to ship the factor **on by default**, before Step 6; only the value `false` turns it off. It stays permanently, so the factor can be compared off and on and turned off if data goes bad.
 - **Explanation:** when the bonus is at least 1, the backend may return a one-line, evidence-backed note, for example "teaches Python, asked for in 35% of 80 entry-level Software Engineer postings". It is not a score breakdown.
 
 ### Step 6: Evaluation
@@ -291,6 +293,7 @@ Recommended order: tag drafting first, because course-skill tags are the main bo
 - **Source:** Indeed Singapore through JobSpy; see the Step 0 results.
 - **Seniority:** store skill counts for every level and choose levels at read time with a hidden backend setting. The first phase uses entry-level postings only, for fresh graduates, with junior and graduate search terms added so the entry sample is large enough.
 - **Market factor design:** the owner adopted the Step 5 design from the independent design review, with two changes. The switch is kept permanently instead of being removed, and the slot-level counterfactual uses networking vs ML instead of Python vs C++. The main known limit is thin evidence: one run of 80 entry postings, and only courses with approved tags can gain.
+- **Market factor on by default (2026-12-07):** the owner decided to ship the factor on by default instead of off until Step 6 passes. Default Software Engineer responses therefore differ from the frozen baseline; `JOB_MARKET_FACTOR_ENABLED=false` reproduces it. Step 6 now evaluates a factor that is already live, and switching it off remains the fallback.
 
 ## Decisions And Considerations (2026-12-02)
 

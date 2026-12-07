@@ -12,6 +12,7 @@ from backend.schemas.recommendation import (
     RecommendationCareerSkillEvidence,
     RecommendationChoiceSlot,
     RecommendationCurriculumCourse,
+    RecommendationMarketFactor,
     RecommendationOpenSlot,
     RecommendationPlannedRoadmapEdge,
     RecommendationPlannedRoadmapNode,
@@ -22,6 +23,11 @@ from backend.schemas.recommendation import (
 )
 from backend.services.career_skill_mappings import CAREER_SKILL_MAPPINGS, CareerSkillMapping, SkillTagRelationship
 from backend.services.faculty_service import list_active_faculty_names
+from backend.services.job_market_factor import (
+    MarketFactorData,
+    build_market_evidence,
+    load_market_factor,
+)
 from backend.services.module_service import get_prerequisites_by_module, get_unlocks_by_module
 from backend.services.prerequisite_rules import (
     PREREQUISITE_EQUIVALENTS,
@@ -295,9 +301,15 @@ def recommend_courses(
     has_bde_slot = any(slot.courseCode.upper() == "BDE" for slot in candidate_slots)
     active_faculties = list_active_faculty_names(db)
     slot_filters = build_slot_filters(mpe_levels, has_bde_slot)
+    market_factor = load_market_factor(db, career_goal)
+    market_factor_summary = build_market_factor_summary(market_factor)
 
     if not candidate_slots or not slot_filters:
-        return RecommendationResponse(careerGoal=career_goal, recommendations=[])
+        return RecommendationResponse(
+            careerGoal=career_goal,
+            recommendations=[],
+            marketFactor=market_factor_summary,
+        )
 
     # Filter by keywords, tags, and mapped career skills so BDE does not load the entire catalog.
     query = db.query(ModuleModel).filter(
@@ -423,6 +435,11 @@ def recommend_courses(
             if adjusted_score < minimum_assignment_score:
                 continue
 
+            # The market bonus is added only after the gate, so it can never rescue a weak course.
+            market_result = market_factor.get_course_result(module.code)
+            market_bonus = market_result.bonus
+            ranked_score = adjusted_score + market_bonus
+
             score_breakdown = RecommendationScoreBreakdown(
                 careerTagScore=career_match.career_tag_score,
                 careerSkillScore=career_match.career_skill_score,
@@ -439,7 +456,8 @@ def recommend_courses(
                 defaultProfileAdjustment=default_profile_adjustment,
                 prerequisitePlanningPenalty=readiness.prerequisite_planning_penalty,
                 unlockContribution=unlock_contribution,
-                finalScore=adjusted_score,
+                marketBonus=market_bonus,
+                finalScore=ranked_score,
             )
             slot_key = get_choice_slot_identity(slot)
             recommendations_by_slot.setdefault(slot_key, []).append(
@@ -468,7 +486,7 @@ def recommend_courses(
                     ),
                     readinessStatus=readiness.status,
                     unlockValue=readiness.unlock_value,
-                    score=adjusted_score,
+                    score=ranked_score,
                     recommendationConfidence=get_recommendation_confidence(slot, adjusted_score),
                     scoreBreakdown=score_breakdown,
                     reason=build_recommendation_reason(
@@ -480,6 +498,11 @@ def recommend_courses(
                         preference_boost,
                         faculty_boost,
                         mpe_specialisation_boost,
+                    ),
+                    marketEvidence=build_market_evidence(
+                        market_result,
+                        market_factor,
+                        format_career_goal_label(career_goal),
                     ),
                 )
             )
@@ -558,6 +581,16 @@ def recommend_courses(
         careerGoal=career_goal,
         recommendations=final_recommendations,
         openChoiceSlots=open_slots,
+        marketFactor=market_factor_summary,
+    )
+
+# Converts the internal market data into the small block returned in the API response.
+def build_market_factor_summary(market_factor: MarketFactorData) -> RecommendationMarketFactor:
+    return RecommendationMarketFactor(
+        status=market_factor.status,
+        runIds=market_factor.run_ids,
+        postings=market_factor.postings,
+        seniorityLevels=market_factor.seniority_levels,
     )
 
 def has_strong_career_evidence(career_match: CareerMatchScore) -> bool:

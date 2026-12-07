@@ -411,3 +411,23 @@ Status: Design adopted on `market-factor-design`. No code, ranking, label or ben
     - then load the run with `python -m backend.database.load_job_market --meta <file>`.
     The expected bonus values in the design review come from run 1, so compare against them only when run 1 is loaded.
 - Next: the owner answers the checklist question, then Step 5 is implemented with the switch off, then the Step 6 evaluation runs.
+
+## Market Factor In Ranking
+
+Date: 2026-12-07
+
+Status: Implemented on `market-factor-ranking`; **on by default** by owner decision. No frontend, label, benchmark-case, tag, dictionary or database-schema change. Step 6 evaluation has not been done.
+
+- Created: `backend/services/job_market_settings.py` (fixed constants and `is_market_factor_enabled()`) and `backend/services/job_market_factor.py` (pure demand, family, course and bonus helpers; one read-only function that pools the runs; the evidence line).
+- Changed: `backend/services/recommendation_service.py` (computes the market data once per request and adds the bonus after the score gate), `backend/schemas/recommendation.py` (optional `scoreBreakdown.marketBonus`, `marketEvidence`, `marketFactor`), and `scripts/evaluate_recommendation_benchmark.py` (the score-consistency check now adds `marketBonus`, defaulting to 0, so older saved files still pass).
+- How it works: a skill's demand is its share of the pooled entry-level postings divided by 0.30, capped at 1, and 0 if fewer than 5 postings mention it. A course takes its single best approved skill family (`sql` and `sql-databases` count once), and `bonus = round(5 x demand)`. The bonus is added **after** the minimum-score and strong-evidence checks, so it can reorder close picks but cannot create or rescue a candidate. `recommendationConfidence` uses the pre-bonus score. Interest picks get no bonus. The response lists the status (`applied`, `disabled`, `no-run`, `stale`, `insufficient-postings`) and the run IDs.
+- Owner decision: the design said off by default until Step 6. On 2026-12-07 the owner chose on by default; only `JOB_MARKET_FACTOR_ENABLED=false` turns it off.
+- Verification:
+  - Pure checks passed: demand 28/80 = 1.0, 18/80 = 0.75, 4/80 = 0, 5/80 = 0.208; `round_positive_score(2.5)` is 3; the SQL family takes the max; an untagged course gets 0. The 27 run-1 bonuses checked match design section 3.2 (SC1015 and SC3021 get 5; SC4052, SC3103 and SC2207 get 4; SC1008 gets 3; SC2006 and SC3040 get 0).
+  - Factor off: benchmark, grid, positioned scenarios, counterfactuals and evaluator output were compared with an unmodified `main` run on the same database and showed **0 differences** apart from the new fields. Headline numbers equal the baseline: 24 cases, 53 picks, nDCG@returned 0.7413, precision@returned 0.7778, 0 violations. Compared with the stored 2026-11-03 files, current `main` already differs independently of this work: the `openChoiceSlots` field is absent from those files, benchmark case `ai-ml-engineer-csc-001` picks `SC3021` instead of `SC3020` (both score 19), 28 of 180 grid cells differ, and 3 counterfactual captures differ.
+  - Factor on (default), benchmark only: status `applied`, run 1, 80 postings. Two of 31 Software Engineer picks changed: `software-engineer-csc-003` BDE slot `SC4012` to `SC4063` (+3), and `software-engineer-csc-014` MPE slot `SC4050` to `SC4052` (+4). Filled-slot sets are identical, no interest pick has a bonus, and the other five careers show `no-run` and are unchanged. Metrics with the factor on: nDCG@returned 0.7328, precision@returned 0.7778, 0 violations. These are reported, not judged. Positioned scenarios: 8 PASS / 1 INCONCLUSIVE, 0 violations.
+  - Fallback statuses: `stale` (far-future clock), `no-run` (unknown career and Data Engineer), `disabled` (variable set to `false`) and `insufficient-postings` (49 postings, pure function) behave as designed.
+  - Finding fixed: the evaluator's score check did not know `marketBonus` and flagged 19 false violations on the factor-on run. It now adds the bonus and reports 0 on both runs and on the frozen baseline file.
+- Limitations: one run of 80 entry postings (about +/-0.1 uncertainty per share); only the 39 courses with approved tags can gain; the cap, saturation and minimums are judgement values. The factor changes default Software Engineer picks before the Step 6 course-content review of those changes.
+- Not included: Step 6 evaluation, any UI for the bonus or evidence, other careers, mid or senior levels.
+- Next: Step 6 evaluation: off vs on with pinned run IDs, the counterfactuals, the bootstrap, and owner review of each changed pick against course content.
