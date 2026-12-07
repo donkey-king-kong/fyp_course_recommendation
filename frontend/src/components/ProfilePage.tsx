@@ -38,6 +38,23 @@ function ExpandableList<T>({
 }
 
 // Transcripts print the programme in capitals; show it in normal title case.
+// Failure notice for uploads: role="alert" makes screen readers announce it, and the icon, border
+// and tinted background make it hard to miss. The text names the problem and the recovery.
+function UploadError({ title, message }: { title: string; message: string }) {
+  return (
+    <div className="upload-error" role="alert">
+      <svg className="upload-error-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="2" />
+        <path d="M12 7v6M12 16.5v.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+      </svg>
+      <div>
+        <strong>{title}</strong>
+        <p>{message}</p>
+      </div>
+    </div>
+  )
+}
+
 // Returns the text between the first and last # in the first name field that has them, or the display name.
 function extractNtuName(account: SignedInAccount | null): string {
   if (!account) return ''
@@ -254,7 +271,9 @@ function ProfilePage({
       if (controller.signal.aborted) {
         setCurriculumUploadMessage('Curriculum guide upload cancelled.')
       } else {
-        setCurriculumUploadError('Could not process curriculum guide. Make sure the backend is running.')
+        // Drop the "Uploading..." line so it does not sit next to the failure.
+        setCurriculumUploadMessage('')
+        setCurriculumUploadError('The curriculum guide could not be processed. Check that the backend is running, then choose the file again.')
       }
     } finally {
       curriculumAbortRef.current = null
@@ -333,7 +352,8 @@ function ProfilePage({
       if (controller.signal.aborted) {
         setUploadMessage('Transcript upload cancelled.')
       } else {
-        setUploadError('Could not process transcript. Make sure the backend is running.')
+        setUploadMessage('')
+        setUploadError('The transcript could not be processed. Check that the backend is running, then choose the file again.')
       }
     } finally {
       transcriptAbortRef.current = null
@@ -553,7 +573,7 @@ function ProfilePage({
           <button className="profile-roadmap-link" type="button" onClick={onGoToRoadmap}>
             Go to roadmap
           </button>
-          {recommendationError && <p className="upload-error">{recommendationError}</p>}
+          {recommendationError && <UploadError title="Recommendations unavailable" message={recommendationError} />}
         </div>
       </form>
 
@@ -631,7 +651,7 @@ function ProfilePage({
               Transcript results are still saved. Upload a curriculum guide again to rebuild the roadmap and re-apply transcript matches automatically.
             </p>
           )}
-          {curriculumUploadError && <p className="upload-error">{curriculumUploadError}</p>}
+          {curriculumUploadError && <UploadError title="Curriculum guide upload failed" message={curriculumUploadError} />}
           {hasCurriculumGuide && (
             <>
               {standingRequirements.length > 0 && (
@@ -741,7 +761,7 @@ function ProfilePage({
               <strong>Transcript re-applied</strong>
             </div>
           )}
-          {uploadError && <p className="upload-error">{uploadError}</p>}
+          {uploadError && <UploadError title="Transcript upload failed" message={uploadError} />}
 
           {hasTranscriptResults && (
             <div className="transcript-summary">
