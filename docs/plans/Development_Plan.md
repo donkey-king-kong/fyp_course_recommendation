@@ -130,6 +130,10 @@ See [Evaluation.md](../evaluation/Evaluation.md) for existing tools and evidence
 - Treat external text as untrusted data, validate structured model outputs and prevent instructions in source content from controlling tools.
 - Require confirmation before applying preference changes; the backend recalculates the pathway. An LLM does not waive eligibility or silently replace courses.
 - Chat stub implemented 2026-12-07: `backend/services/recommendation_explanations.py` builds short plain-English `explanationFacts` (kinds `career`, `interest`, `job-market`, `readiness`, `mpe`, `faculty`, `unlock`) and a `marketDetail` for each recommendation; `POST /chat` (`backend/routers/chat.py`, `backend/services/chat_service.py`) answers from those facts with fixed templates (`replySource: "template"`); the frontend adds `ChatPanel`, `useChatStore` and a "Why is this recommended?" button in the module popup that opens the chat and asks automatically. The same facts are the fact sheet the model will reuse. Next comes DeepSeek behind the same endpoint.
+- **Next: DeepSeek behind `POST /chat` (paused 2026-12-07; resume here).** Open items before writing the implementation handoff:
+  - Owner adds `DEEPSEEK_API_KEY=...` to the git-ignored root `.env`. Never paste the key into chat, code or docs.
+  - Owner chooses the client. The recommendation is the existing `requests` dependency, which means no new package; the alternative is the `openai` package against DeepSeek's OpenAI-compatible API.
+  - Planned behaviour: the model receives the same anonymised `explanationFacts` and `marketDetail` as a fact sheet, and answers only from it. On any model error or timeout, or with no key, the endpoint returns the current template reply (`replySource` becomes `"model"` or `"template"`). The career facts currently reuse developer-facing mapping rationales, so the model prompt (or rewritten rationales) should make them read naturally.
 - Keep deterministic explanations available if the model fails. LLM reranking is optional later research, not a requirement for this pilot.
 
 ### Step 5: Combined Evaluation
