@@ -5,7 +5,7 @@ Last updated: 2026-12-07. This is the session handoff; detailed history is in th
 ## What Works
 
 - One FastAPI backend with router, schema, service, and data-access layers; PostgreSQL module catalog and faculty controls.
-- React / TypeScript frontend with profile setup, uploaded curriculum roadmap, transcript extraction and matching, roadmap readiness, and exact-slot recommendations.
+- React / TypeScript frontend with profile setup, uploaded curriculum roadmap, transcript extraction and matching, roadmap readiness, and exact-slot recommendations. The Profile page shows the NTU name from Google sign-in without its `#` marks, lets uploads be cancelled and shows failures in a clear alert box.
 - Uploaded curriculum defines the student's roadmap; transcript completions are stored and matched separately. Without a curriculum guide, the roadmap shows an empty state.
 - Deterministic backend scoring for six career goals: Software Engineer, AI/ML Engineer, Data Engineer, Cloud/Platform Engineer, Cybersecurity Engineer, and Data Scientist.
 - Two-pass assignment: mapped-evidence career recommendations first, then explicit-interest picks for remaining slots. Unassigned slots receive backend explanations and interest picks are labelled in the roadmap. Reviewed prerequisite rules and earlier planning nodes enforce the supported response contract.
