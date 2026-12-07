@@ -1,9 +1,11 @@
-fastapi
-PyMuPDF
-python-multipart
-python-dotenv
-psycopg2-binary
-SQLAlchemy
-uvicorn[standard]
-google-auth
-requests
+# Exact versions keep installs reproducible. An unpinned install pulled SQLAlchemy 2.1,
+# whose new default PostgreSQL driver broke the database connection. Upgrade deliberately.
+fastapi==0.128.8
+PyMuPDF==1.26.5
+python-multipart==0.0.20
+python-dotenv==1.2.1
+psycopg2-binary==2.9.12
+SQLAlchemy==2.0.52
+uvicorn[standard]==0.39.0
+google-auth==2.50.0
+requests==2.32.5
