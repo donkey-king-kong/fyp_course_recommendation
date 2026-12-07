@@ -81,6 +81,7 @@ export interface CourseRecommendation {
   recommendationConfidence?: RecommendationConfidence
   scoreBreakdown: RecommendationScoreBreakdown
   reason: string
+  marketEvidence?: string | null
   recommendationSource?: 'career' | 'interest'
 }
 

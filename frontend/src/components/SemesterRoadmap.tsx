@@ -53,6 +53,8 @@ interface AssignedRecommendation {
   courseCode: string
   title: string
   label: string
+  reason: string
+  marketEvidence: string | null
   missingPrerequisites: string[]
   existingPrerequisiteCourseCodes: string[]
   plannedPrerequisiteCourseCodes: string[]
@@ -204,6 +206,8 @@ function assignRecommendationsToChoiceSlots(
         label: recommendation.recommendationSource === 'interest'
           ? 'Interest alternative'
           : 'Recommended option',
+        reason: recommendation.reason,
+        marketEvidence: recommendation.marketEvidence ?? null,
         missingPrerequisites: recommendation.missingPrerequisites,
         existingPrerequisiteCourseCodes: recommendation.existingPrerequisiteCourseCodes,
         plannedPrerequisiteCourseCodes: recommendation.plannedPrerequisiteCourseCodes,
@@ -381,6 +385,7 @@ function SemesterRoadmap({
   const [showAllArrows, setShowAllArrows] = useState(true)
   const [arrowPaths, setArrowPaths] = useState<ArrowPath[]>([])
   const [selectedModule, setSelectedModule] = useState<ModuleSummary | null>(null)
+  const [selectedRecommendation, setSelectedRecommendation] = useState<AssignedRecommendation | null>(null)
   const [isDetailOpen, setIsDetailOpen] = useState(false)
   const [isDetailLoading, setIsDetailLoading] = useState(false)
   const [detailError, setDetailError] = useState('')
@@ -524,9 +529,10 @@ function SemesterRoadmap({
     }
   }, [completedAcademicUnits, displayCourses, effectiveCompletedCourseIds, standingRequirements])
 
-  async function openRecommendedModuleDetail(courseCode: string) {
+  async function openRecommendedModuleDetail(courseCode: string, recommendation?: AssignedRecommendation) {
     try {
       setSelectedModule(null)
+      setSelectedRecommendation(recommendation ?? null)
       setDetailError('')
       setIsDetailOpen(true)
       setIsDetailLoading(true)
@@ -542,6 +548,7 @@ function SemesterRoadmap({
   function closeRecommendedModuleDetail() {
     setIsDetailOpen(false)
     setSelectedModule(null)
+    setSelectedRecommendation(null)
     setDetailError('')
   }
 
@@ -553,7 +560,7 @@ function SemesterRoadmap({
     const moduleCode = getModuleCodeForDetail(course, slotRecommendation)
 
     if (moduleCode) {
-      void openRecommendedModuleDetail(moduleCode)
+      void openRecommendedModuleDetail(moduleCode, slotRecommendation)
     }
   }
 
@@ -726,6 +733,7 @@ function SemesterRoadmap({
       {isDetailOpen && (
         <ModuleDetailPanel
           module={selectedModule}
+          recommendation={selectedRecommendation ?? undefined}
           isLoading={isDetailLoading}
           error={detailError}
           onClose={closeRecommendedModuleDetail}
@@ -876,7 +884,7 @@ function SemesterRoadmap({
                           className="choice-slot-recommendations"
                           onClick={(event) => {
                             event.stopPropagation()
-                            void openRecommendedModuleDetail(slotRecommendation.courseCode)
+                            void openRecommendedModuleDetail(slotRecommendation.courseCode, slotRecommendation)
                           }}
                         >
                           <span className="recommendation-label-row">
