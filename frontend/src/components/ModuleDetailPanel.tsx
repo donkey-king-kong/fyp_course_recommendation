@@ -72,11 +72,12 @@ interface ModuleDetailPanelProps {
   error?: string | null
   onClose: () => void
   ariaLabel: string
-  recommendation?: { label: string; reason: string; marketEvidence: string | null }
+  // Present for recommended courses; the button hands the question to the chat panel.
+  onAskWhyRecommended?: () => void
 }
 
 // Shared module popup used by the roadmap and the Modules page. Parents own open/close and Esc handling.
-export default function ModuleDetailPanel({ module, isLoading, error, onClose, ariaLabel, recommendation }: ModuleDetailPanelProps) {
+export default function ModuleDetailPanel({ module, isLoading, error, onClose, ariaLabel, onAskWhyRecommended }: ModuleDetailPanelProps) {
   const description = module
     ? parseModuleDescription(module.description ?? 'No description available yet.')
     : null
@@ -95,17 +96,10 @@ export default function ModuleDetailPanel({ module, isLoading, error, onClose, a
               </button>
             </div>
             <h3>{module.title}</h3>
-            {recommendation && (
-              <section className="module-detail-section module-detail-recommendation">
-                <h4>Why this is recommended</h4>
-                <span className="module-detail-recommendation-label">{recommendation.label}</span>
-                <p>{recommendation.reason}</p>
-                {recommendation.marketEvidence && (
-                  <p className="module-detail-market">
-                    <strong>Job market</strong> {recommendation.marketEvidence}
-                  </p>
-                )}
-              </section>
+            {onAskWhyRecommended && (
+              <button type="button" className="module-detail-ask-why" onClick={onAskWhyRecommended}>
+                Why is this recommended?
+              </button>
             )}
             <section className="module-detail-section">
               <h4>About this module</h4>

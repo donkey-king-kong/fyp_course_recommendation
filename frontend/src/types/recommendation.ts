@@ -56,6 +56,29 @@ export interface RecommendationScoreBreakdown {
   finalScore: number
 }
 
+export type RecommendationExplanationFactKind =
+  | 'career'
+  | 'interest'
+  | 'faculty'
+  | 'mpe'
+  | 'readiness'
+  | 'unlock'
+  | 'job-market'
+
+export interface RecommendationExplanationFact {
+  kind: RecommendationExplanationFactKind
+  text: string
+}
+
+export interface RecommendationMarketDetail {
+  skillLabel: string
+  skillPostings: number
+  postings: number
+  seniorityLevels: string[]
+  source: string
+  collectedAt: string | null
+}
+
 export interface CourseRecommendation {
   courseCode: string
   title: string
@@ -82,6 +105,9 @@ export interface CourseRecommendation {
   scoreBreakdown: RecommendationScoreBreakdown
   reason: string
   marketEvidence?: string | null
+  // Optional because recommendations saved in localStorage before explanations were added lack them.
+  explanationFacts?: RecommendationExplanationFact[]
+  marketDetail?: RecommendationMarketDetail | null
   recommendationSource?: 'career' | 'interest'
 }
 
