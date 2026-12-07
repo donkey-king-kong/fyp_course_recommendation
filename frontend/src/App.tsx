@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { googleLogout } from '@react-oauth/google'
 import './App.css'
+import ChatPanel from './components/ChatPanel'
 import CourseList from './components/CourseList'
 import LoginPage from './components/LoginPage'
 import ModulesPage from './components/ModulesPage'
@@ -8,6 +9,7 @@ import SemesterRoadmap from './components/SemesterRoadmap'
 import ProfilePage from './components/ProfilePage'
 import { fetchRecommendations } from './api/recommendationsApi'
 import { fetchPersonalizedRoadmap } from './api/roadmapApi'
+import { useChatStore } from './store/useChatStore'
 import { useProfileStore } from './store/useProfileStore'
 import type { CurriculumGuideResponse } from './types/curriculum'
 import type { RoadmapResponse } from './types/roadmap'
@@ -115,6 +117,8 @@ function App() {
   const setRoadmapRecommendations = useProfileStore((state) => state.setRoadmapRecommendations)
   const clearRoadmapRecommendations = useProfileStore((state) => state.clearRoadmapRecommendations)
   const logout = useProfileStore((state) => state.logout)
+  const isChatOpen = useChatStore((state) => state.isOpen)
+  const toggleChat = useChatStore((state) => state.toggle)
   const hasLoadedRoadmapRecommendations = recommendations.length > 0 || openRecommendationSlots.length > 0
   const recommendationNotice = getRecommendationNotice(
     roadmapRecommendationStaleReasons,
@@ -332,6 +336,17 @@ function App() {
             >
               Profile
             </button>
+            <button
+              className={`nav-button ${isChatOpen ? 'active' : ''}`}
+              onClick={toggleChat}
+              aria-expanded={isChatOpen}
+              aria-label="Toggle chat"
+            >
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden="true" style={{ marginRight: '0.375rem', verticalAlign: '-2px' }}>
+                <path d="M2 3.5A1.5 1.5 0 0 1 3.5 2h9A1.5 1.5 0 0 1 14 3.5v6a1.5 1.5 0 0 1-1.5 1.5H7l-3 3v-3h-.5A1.5 1.5 0 0 1 2 9.5z" />
+              </svg>
+              Ask
+            </button>
             <button className="nav-button logout-button" onClick={handleLogout}>
               Log out
             </button>
@@ -439,6 +454,7 @@ function App() {
           onClearRecommendations={clearRoadmapRecommendations}
         />
       )}
+      <ChatPanel />
     </main>
   )
 }

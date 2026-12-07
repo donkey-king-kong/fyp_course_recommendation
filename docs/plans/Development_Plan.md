@@ -129,6 +129,7 @@ See [Evaluation.md](../evaluation/Evaluation.md) for existing tools and evidence
 - Supply bounded recommendation results and supporting course/job evidence, built into a fact sheet by the backend. The model answers only from that fact sheet and says when it lacks the information.
 - Treat external text as untrusted data, validate structured model outputs and prevent instructions in source content from controlling tools.
 - Require confirmation before applying preference changes; the backend recalculates the pathway. An LLM does not waive eligibility or silently replace courses.
+- Chat stub implemented 2026-12-07: `backend/services/recommendation_explanations.py` builds short plain-English `explanationFacts` (kinds `career`, `interest`, `job-market`, `readiness`, `mpe`, `faculty`, `unlock`) and a `marketDetail` for each recommendation; `POST /chat` (`backend/routers/chat.py`, `backend/services/chat_service.py`) answers from those facts with fixed templates (`replySource: "template"`); the frontend adds `ChatPanel`, `useChatStore` and a "Why is this recommended?" button in the module popup that opens the chat and asks automatically. The same facts are the fact sheet the model will reuse. Next comes DeepSeek behind the same endpoint.
 - Keep deterministic explanations available if the model fails. LLM reranking is optional later research, not a requirement for this pilot.
 
 ### Step 5: Combined Evaluation

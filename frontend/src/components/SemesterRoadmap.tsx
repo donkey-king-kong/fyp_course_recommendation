@@ -6,9 +6,17 @@ import type { ModuleSummary } from '../types/module'
 import type { CourseNode, RoadmapEdge } from '../types/roadmap'
 import { useProfileStore } from '../store/useProfileStore'
 import type { StandingRequirement } from '../types/curriculum'
-import type { CourseRecommendation, RecommendationConfidence, RecommendationOpenSlot } from '../types/recommendation'
+import type {
+  CourseRecommendation,
+  RecommendationConfidence,
+  RecommendationExplanationFact,
+  RecommendationMarketDetail,
+  RecommendationOpenSlot,
+} from '../types/recommendation'
 import ClassicLoader from './ClassicLoader'
 import ModuleDetailPanel from './ModuleDetailPanel'
+import { useChatStore } from '../store/useChatStore'
+import type { ChatCourseContext } from '../types/chat'
 
 // Pass courses and prerequisite links into this component
 interface SemesterRoadmapProps {
@@ -49,12 +57,22 @@ interface ChoiceSlotCandidate {
   slotKey: string
 }
 
+const CAREER_GOAL_LABELS: Record<string, string> = {
+  'software-engineer': 'Software Engineer',
+  'data-scientist': 'Data Scientist',
+  'cybersecurity-engineer': 'Cybersecurity Engineer',
+  'ai-ml-engineer': 'AI / ML Engineer',
+  'data-engineer': 'Data Engineer',
+  'cloud-platform-engineer': 'Cloud / Platform Engineer',
+}
+
 interface AssignedRecommendation {
   courseCode: string
   title: string
   label: string
-  reason: string
-  marketEvidence: string | null
+  source: 'career' | 'interest'
+  explanationFacts: RecommendationExplanationFact[]
+  marketDetail: RecommendationMarketDetail | null
   missingPrerequisites: string[]
   existingPrerequisiteCourseCodes: string[]
   plannedPrerequisiteCourseCodes: string[]
@@ -206,8 +224,9 @@ function assignRecommendationsToChoiceSlots(
         label: recommendation.recommendationSource === 'interest'
           ? 'Interest alternative'
           : 'Recommended option',
-        reason: recommendation.reason,
-        marketEvidence: recommendation.marketEvidence ?? null,
+        source: recommendation.recommendationSource === 'interest' ? 'interest' : 'career',
+        explanationFacts: recommendation.explanationFacts ?? [],
+        marketDetail: recommendation.marketDetail ?? null,
         missingPrerequisites: recommendation.missingPrerequisites,
         existingPrerequisiteCourseCodes: recommendation.existingPrerequisiteCourseCodes,
         plannedPrerequisiteCourseCodes: recommendation.plannedPrerequisiteCourseCodes,
@@ -386,6 +405,8 @@ function SemesterRoadmap({
   const [arrowPaths, setArrowPaths] = useState<ArrowPath[]>([])
   const [selectedModule, setSelectedModule] = useState<ModuleSummary | null>(null)
   const [selectedRecommendation, setSelectedRecommendation] = useState<AssignedRecommendation | null>(null)
+  const careerGoal = useProfileStore((state) => state.profile.careerGoal)
+  const askAboutCourse = useChatStore((state) => state.askAboutCourse)
   const [isDetailOpen, setIsDetailOpen] = useState(false)
   const [isDetailLoading, setIsDetailLoading] = useState(false)
   const [detailError, setDetailError] = useState('')
@@ -550,6 +571,21 @@ function SemesterRoadmap({
     setSelectedModule(null)
     setSelectedRecommendation(null)
     setDetailError('')
+  }
+
+  // Closes the popup, then opens the chat and asks why. Only anonymised course data is sent.
+  function askWhyRecommended(recommendation: AssignedRecommendation) {
+    const courseContext: ChatCourseContext = {
+      courseCode: recommendation.courseCode,
+      title: recommendation.title,
+      careerGoal: CAREER_GOAL_LABELS[careerGoal] ?? careerGoal,
+      recommendationSource: recommendation.source,
+      explanationFacts: recommendation.explanationFacts,
+      marketDetail: recommendation.marketDetail,
+    }
+
+    closeRecommendedModuleDetail()
+    void askAboutCourse(courseContext)
   }
 
   function getModuleCodeForDetail(course: CourseNode, slotRecommendation?: AssignedRecommendation) {
@@ -733,7 +769,9 @@ function SemesterRoadmap({
       {isDetailOpen && (
         <ModuleDetailPanel
           module={selectedModule}
-          recommendation={selectedRecommendation ?? undefined}
+          onAskWhyRecommended={
+            selectedRecommendation ? () => askWhyRecommended(selectedRecommendation) : undefined
+          }
           isLoading={isDetailLoading}
           error={detailError}
           onClose={closeRecommendedModuleDetail}

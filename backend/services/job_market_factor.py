@@ -57,6 +57,7 @@ class MarketFactorData:
     postings: int = 0
     seniority_levels: list[str] = field(default_factory=list)
     source: Optional[str] = None
+    collected_at: Optional[str] = None
     skill_counts: dict[str, int] = field(default_factory=dict)
     skill_demand: dict[str, float] = field(default_factory=dict)
     courses: dict[str, CourseMarketResult] = field(default_factory=dict)
@@ -253,6 +254,7 @@ def load_market_factor(
         postings=total_postings,
         seniority_levels=levels,
         source=pooled_runs[0].source,
+        collected_at=as_aware_utc(pooled_runs[0].started_at).date().isoformat(),
         skill_counts=skill_counts,
         skill_demand=skill_demand,
         courses=build_course_results(skill_demand, skill_counts),

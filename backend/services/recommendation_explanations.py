@@ -1,0 +1,188 @@
+from datetime import datetime
+from typing import Optional
+
+from backend.schemas.recommendation import RecommendationExplanationFact, RecommendationMarketDetail
+from backend.services.job_market_factor import SOURCE_LABELS, CourseMarketResult, MarketFactorData
+
+# Small pure helpers that turn the ranking inputs into plain-English facts for the student.
+# Each fact reuses the same condition as build_recommendation_reason, so a fact never claims
+# something the reason string does not. Facts never contain scores, weights or internal tag IDs.
+
+def make_fact(kind: str, text: str) -> RecommendationExplanationFact:
+    return RecommendationExplanationFact(kind=kind, text=text)
+
+# Tag names such as "backend-engineering" become "backend engineering".
+def humanise_tag(tag: str) -> str:
+    return tag.replace("-", " ").replace("_", " ").strip()
+
+def join_plain(items: list[str]) -> str:
+    return ", ".join(items)
+
+def format_collected_month(collected_at: Optional[str]) -> Optional[str]:
+    if not collected_at:
+        return None
+
+    try:
+        return datetime.strptime(collected_at, "%Y-%m-%d").strftime("%b %Y")
+    except ValueError:
+        return None
+
+# career_skill: (skill area, rationale) of the top skill contribution, or None.
+# fallback_signals: matched_signals without the "skill:" entries, as in the reason string.
+def build_career_fact(
+    career_label: str,
+    career_skill: Optional[tuple[str, str]],
+    fallback_signals: list[str],
+) -> Optional[RecommendationExplanationFact]:
+    if career_skill:
+        skill_area, rationale = career_skill
+
+        return make_fact(
+            "career",
+            f"Builds {skill_area} for {career_label} roles: {rationale}",
+        )
+
+    plain_signals = [humanise_tag(signal.removeprefix("tag:")) for signal in fallback_signals[:3]]
+
+    if plain_signals:
+        return make_fact(
+            "career",
+            f"Its content matches {career_label} topics: {join_plain(plain_signals)}.",
+        )
+
+    return None
+
+# Interest picks are chosen by the student's selected topics only, not by the career goal.
+def build_interest_pick_fact(matched_tags: list[str]) -> RecommendationExplanationFact:
+    interests = join_plain([humanise_tag(tag) for tag in matched_tags])
+
+    return make_fact(
+        "interest",
+        f"Matches the interests you selected ({interests}). It is not directly tied to your career goal.",
+    )
+
+def build_market_fact(
+    result: CourseMarketResult,
+    market: MarketFactorData,
+    career_label: str,
+) -> Optional[RecommendationExplanationFact]:
+    if result.bonus < 1 or not result.skill_label or market.postings <= 0:
+        return None
+
+    source = SOURCE_LABELS.get(market.source or "", market.source or "job ads")
+    levels = "/".join(market.seniority_levels)
+    month = format_collected_month(market.collected_at)
+    collected = f" (collected {month})" if month else ""
+
+    return make_fact(
+        "job-market",
+        f"{result.skill_count} of {market.postings} {levels}-level {career_label} job ads "
+        f"on {source} mention {result.skill_label}{collected}.",
+    )
+
+def build_market_detail(
+    result: CourseMarketResult,
+    market: MarketFactorData,
+) -> Optional[RecommendationMarketDetail]:
+    if result.bonus < 1 or not result.skill_label or market.postings <= 0:
+        return None
+
+    return RecommendationMarketDetail(
+        skillLabel=result.skill_label,
+        skillPostings=result.skill_count,
+        postings=market.postings,
+        seniorityLevels=list(market.seniority_levels),
+        source=SOURCE_LABELS.get(market.source or "", market.source or "job postings"),
+        collectedAt=market.collected_at,
+    )
+
+def build_readiness_fact(
+    readiness_status: str,
+    prerequisite_course_codes: list[str],
+    existing_prerequisite_codes: list[str],
+    planned_prerequisite_codes: list[str],
+) -> RecommendationExplanationFact:
+    if readiness_status == "needs-prerequisite-planning":
+        needed = existing_prerequisite_codes + planned_prerequisite_codes
+
+        if needed:
+            return make_fact(
+                "readiness",
+                f"Needs {join_plain(needed)} first; your roadmap plans them earlier.",
+            )
+
+    if prerequisite_course_codes:
+        return make_fact(
+            "readiness",
+            f"You have completed its prerequisites ({join_plain(prerequisite_course_codes)}).",
+        )
+
+    return make_fact("readiness", "Has no prerequisites.")
+
+def build_unlock_fact(unlock_value: int) -> Optional[RecommendationExplanationFact]:
+    if unlock_value <= 0:
+        return None
+
+    noun = "course" if unlock_value == 1 else "courses"
+
+    return make_fact("unlock", f"Opens up {unlock_value} later {noun} in your curriculum.")
+
+# Order: career or interest, job-market, readiness, mpe, faculty, unlock.
+def build_career_pick_facts(
+    career_label: str,
+    career_skill: Optional[tuple[str, str]],
+    fallback_signals: list[str],
+    preference_boost: int,
+    faculty_boost: int,
+    mpe_specialisation_boost: int,
+    readiness_status: str,
+    prerequisite_course_codes: list[str],
+    existing_prerequisite_codes: list[str],
+    planned_prerequisite_codes: list[str],
+    unlock_value: int,
+    market_result: CourseMarketResult,
+    market: MarketFactorData,
+) -> list[RecommendationExplanationFact]:
+    facts = [build_career_fact(career_label, career_skill, fallback_signals)]
+
+    if preference_boost > 0:
+        facts.append(make_fact("interest", "Also matches the interests you selected."))
+
+    facts.append(build_market_fact(market_result, market, career_label))
+    facts.append(build_readiness_fact(
+        readiness_status,
+        prerequisite_course_codes,
+        existing_prerequisite_codes,
+        planned_prerequisite_codes,
+    ))
+
+    if mpe_specialisation_boost > 0:
+        facts.append(make_fact("mpe", f"Part of an official MPE specialisation for {career_label}."))
+
+    if faculty_boost > 0:
+        facts.append(make_fact("faculty", "Offered by your faculty."))
+
+    facts.append(build_unlock_fact(unlock_value))
+
+    return [fact for fact in facts if fact is not None]
+
+def build_interest_pick_facts(
+    matched_tags: list[str],
+    readiness_status: str,
+    prerequisite_course_codes: list[str],
+    existing_prerequisite_codes: list[str],
+    planned_prerequisite_codes: list[str],
+    unlock_value: int,
+) -> list[RecommendationExplanationFact]:
+    facts = [
+        build_interest_pick_fact(matched_tags),
+        build_readiness_fact(
+            readiness_status,
+            prerequisite_course_codes,
+            existing_prerequisite_codes,
+            planned_prerequisite_codes,
+        ),
+        build_unlock_fact(unlock_value),
+    ]
+
+    return [fact for fact in facts if fact is not None]
