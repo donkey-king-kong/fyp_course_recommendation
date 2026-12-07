@@ -254,18 +254,16 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
   - Formula level: a Python-heavy synthetic run raises SC1015 and SC3021, and a C++-heavy run raises SC1008.
   - Slot level: a networking-heavy vs ML-heavy pair. The Python vs C++ pair cannot change real picks, because SC1008 never appears in a benchmark candidate pool. In both cases eligibility and filled slots must stay identical.
 - **Stability:** bootstrap the entry postings and report how often Software Engineer picks change; also report levels `("entry", "mid")`.
-- **Proposed "safe to enable" checklist, for the owner to confirm at Step 6:**
-  - off reproduces the baseline exactly;
-  - zero contract violations;
-  - every changed pick is reviewed against course content, and none is judged clearly worse;
-  - about 15% of Software Engineer slots change at most;
-  - no untagged course is displaced without a stated reason;
-  - counterfactuals move in the expected direction;
-  - the bootstrap does not flip most picks.
+- **Owner review (2026-12-07), replacing the proposed "safe to enable" checklist:** the factor was already on by default, so the owner dropped the formal checklist and reviewed the changed picks instead. With run 1 (80 entry postings), 2 of 53 benchmark picks change, both Software Engineer, and the owner judged both acceptable:
+  - `software-engineer-csc-003` BDE slot, `SC4012` Software Security to `SC4063` Network Security (tied at 43 before the bonus; networking is in 19% of entry postings). Accepted **on condition** that students see the reason, which is the `marketEvidence` line; showing it in the UI is planned below.
+  - `software-engineer-csc-014` MPE slot, `SC4050` Parallel Computing to `SC4052` Cloud Computing (cloud computing is in 26% of entry postings). Accepted.
+  The factor stays on. Repeat this review of changed picks after each new run is loaded.
+- **Optional, not scheduled:** the counterfactual runs, the bootstrap stability check, the `("entry", "mid")` comparison and the hand-labelling below. They would strengthen the evidence for the report but do not block other work.
 - Hand-label about 50 postings to measure extraction precision and recall.
 
 ### Later
 
+- Show the `marketEvidence` line with the recommendation in the roadmap UI. The owner requires this as the justification for market-driven picks (2026-12-07 review). It is an evidence sentence, not a score breakdown.
 - A job-market panel in the UI.
 - A scheduled monthly run.
 - More careers, starting with Data Engineer.
