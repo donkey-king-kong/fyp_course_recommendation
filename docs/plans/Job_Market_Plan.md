@@ -282,7 +282,7 @@ An LLM helps with language. It never sets scores, thresholds, eligibility or ran
 | Skill extraction (later, optional) | Offline, during the monthly run | Maps phrasing such as "container orchestration" to dictionary skills such as `kubernetes`. | Only dictionary skills are allowed. Adopted only if it beats the rule-based extractor on hand-labelled postings. |
 | Pathway chat (development plan Step 4) | Online, when a student asks | Explains backend results with stored evidence, and turns requests such as "I prefer data topics" into a proposed preference change. | The student confirms changes and the backend recalculates. Deterministic explanations remain if the model fails. |
 
-Recommended order: tag drafting first, because course-skill tags are the main bottleneck. Chat comes after the market factor works, following chat stub, then LangGraph, then model integration. LLM extraction is tried only if rule-based extraction proves weak.
+Recommended order: tag drafting first, because course-skill tags are the main bottleneck. Chat comes after the market factor works: first show the reasons and `marketEvidence` in the UI, then a chat stub, then the DeepSeek model (see Step 4 of the development plan). LangGraph is not used unless chat becomes multi-step. LLM extraction is tried only if rule-based extraction proves weak.
 
 ## Decisions And Considerations (2026-12-04)
 
