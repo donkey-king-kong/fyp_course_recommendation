@@ -475,7 +475,7 @@ Status: Merged with owner browser check. Frontend only.
 
 Date: 2026-12-07
 
-Status: Implemented on `chat-stub`; owner browser check pending. No LLM, no new dependency, no ranking change.
+Status: Implemented on `chat-stub`; the owner checked it in the browser on 2026-12-07. No LLM, no new dependency, no ranking change.
 
 - Created: `backend/services/recommendation_explanations.py` (pure fact builders), `backend/schemas/chat.py`, `backend/services/chat_service.py`, `backend/routers/chat.py`, `frontend/src/types/chat.ts`, `frontend/src/api/chatApi.ts`, `frontend/src/store/useChatStore.ts`, `frontend/src/components/ChatPanel.tsx` and `.css`.
 - Changed: `backend/schemas/recommendation.py` (`RecommendationExplanationFact`, `RecommendationMarketDetail`, and the `explanationFacts` and `marketDetail` fields), `backend/services/recommendation_service.py` (calls the builders), `backend/services/job_market_factor.py` (`collected_at`, the newest pooled run's date), `backend/main.py`, `frontend/src/App.tsx` (panel and "Ask" header button), `SemesterRoadmap.tsx`, `ModuleDetailPanel.tsx` and `.css` (the old reason section is replaced by one button), `frontend/src/types/recommendation.ts`, plus the plan and status docs.
@@ -483,3 +483,4 @@ Status: Implemented on `chat-stub`; owner browser check pending. No LLM, no new 
 - Verification: benchmark predictions from `main` and this branch (24 cases, same database, market factor on) are identical once `explanationFacts` and `marketDetail` are removed; the evaluator reports 0 contract violations; `/chat` curl cases pass (context, no context, empty and 501-character messages give 422, no facts); `npm run build` and `npm run lint` pass.
 - Limitations: replies are templates only and answer only "why" questions; chat is not persisted; facts come from browser state and are untrusted, so they are only re-emitted; the job-market fact reads "<k> of <N> entry-level <Career> job ads on <source> mention <skill> (collected <Mon YYYY>)".
 - Next: DeepSeek behind the same endpoint, using these facts as the fact sheet.
+- Known wording issue: the career fact reuses the developer-facing mapping rationale (for example "Directly represents structured software design and delivery practice."), which reads stiffly. Refine with the DeepSeek step or by rewriting the rationales.
