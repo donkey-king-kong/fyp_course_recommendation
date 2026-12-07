@@ -37,7 +37,6 @@ function ExpandableList<T>({
   )
 }
 
-// Transcripts print the programme in capitals; show it in normal title case.
 // Failure notice for uploads: role="alert" makes screen readers announce it, and the icon, border
 // and tinted background make it hard to miss. The text names the problem and the recovery.
 function UploadError({ title, message }: { title: string; message: string }) {
@@ -66,6 +65,7 @@ function extractNtuName(account: SignedInAccount | null): string {
   return account.name.trim()
 }
 
+// Transcripts print the programme in capitals; show it in normal title case.
 function formatProgramme(programme: string) {
   return programme.toLowerCase().replace(/(^|[\s(])([a-z])/g, (_, lead: string, letter: string) => lead + letter.toUpperCase())
 }
