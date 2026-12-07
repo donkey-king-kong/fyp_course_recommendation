@@ -415,6 +415,11 @@
   cursor: pointer;
 }
 
+.file-cancel-button {
+  order: 2;
+  margin: 0 -0.25rem 0 auto;
+}
+
 .file-remove-button:hover {
   color: var(--danger-text);
   background: color-mix(in srgb, var(--danger-text) 12%, transparent);

@@ -1,4 +1,4 @@
-import { useMemo, useState, type ReactNode } from 'react'
+import { useMemo, useRef, useState, type ReactNode } from 'react'
 import { uploadCurriculumGuide } from '../api/curriculumApi'
 import { matchTranscriptToCurriculum, uploadTranscript } from '../api/transcriptApi'
 import { useProfileStore, type SignedInAccount } from '../store/useProfileStore'
@@ -159,12 +159,13 @@ function ProfilePage({
   const clearCurriculumGuide = useProfileStore((state) => state.clearCurriculumGuide)
   const setTranscriptResults = useProfileStore((state) => state.setTranscriptResults)
   const clearTranscriptResults = useProfileStore((state) => state.clearTranscriptResults)
-  const [uploadingCurriculumGuideFileName, setUploadingCurriculumGuideFileName] = useState('')
-  const [uploadingTranscriptFileName, setUploadingTranscriptFileName] = useState('')
   const [curriculumGuideInputKey, setCurriculumGuideInputKey] = useState(0)
   const [transcriptInputKey, setTranscriptInputKey] = useState(0)
   const [isUploadingCurriculumGuide, setIsUploadingCurriculumGuide] = useState(false)
   const [isUploading, setIsUploading] = useState(false)
+  // Lets the student cancel a slow upload; aborting also stops the follow-up matching request.
+  const curriculumAbortRef = useRef<AbortController | null>(null)
+  const transcriptAbortRef = useRef<AbortController | null>(null)
   const [isReapplyingTranscript, setIsReapplyingTranscript] = useState(false)
   const [curriculumUploadMessage, setCurriculumUploadMessage] = useState('')
   const [curriculumUploadError, setCurriculumUploadError] = useState('')
@@ -183,8 +184,9 @@ function ProfilePage({
     transcriptCompletedCourses.length > 0 &&
     !isTranscriptAppliedToRoadmap
   const standingRequirements = curriculumGuide?.standingRequirements ?? []
-  const displayedCurriculumGuideFileName = uploadingCurriculumGuideFileName || curriculumGuideFileName
-  const displayedTranscriptFileName = uploadingTranscriptFileName || transcriptFileName
+  // The file name is hidden while uploading so it does not look like the upload has finished.
+  const displayedCurriculumGuideFileName = isUploadingCurriculumGuide ? '' : curriculumGuideFileName
+  const displayedTranscriptFileName = isUploading ? '' : transcriptFileName
   const hasStaleRecommendations = Boolean(recommendationNotice)
   const canLoadRoadmap =
     hasCurriculumGuide &&
@@ -222,20 +224,23 @@ function ProfilePage({
   }
 
   async function handleCurriculumGuideUpload(file: File) {
+    const controller = new AbortController()
+    curriculumAbortRef.current = controller
+
     try {
       setIsUploadingCurriculumGuide(true)
-      setUploadingCurriculumGuideFileName(file.name)
       setCurriculumUploadError('')
       setCurriculumUploadMessage('Uploading and parsing selected curriculum guide...')
       setCurriculumReappliedTranscriptCount(null)
 
-      const result = await uploadCurriculumGuide(file)
+      const result = await uploadCurriculumGuide(file, controller.signal)
       const transcriptMatch =
         transcriptCompletedCourseCodes.length > 0
           ? await matchTranscriptToCurriculum(
               transcriptCompletedCourseCodes,
               transcriptCompletedCourses,
               result,
+              controller.signal,
             )
           : undefined
 
@@ -246,10 +251,15 @@ function ProfilePage({
         `Parsed ${result.nodes.length} curriculum row(s) across ${result.semesters.length} semester(s).`,
       )
     } catch {
-      setCurriculumUploadError('Could not process curriculum guide. Make sure the backend is running.')
+      if (controller.signal.aborted) {
+        setCurriculumUploadMessage('Curriculum guide upload cancelled.')
+      } else {
+        setCurriculumUploadError('Could not process curriculum guide. Make sure the backend is running.')
+      }
     } finally {
+      curriculumAbortRef.current = null
+      setCurriculumGuideInputKey((currentKey) => currentKey + 1)
       setIsUploadingCurriculumGuide(false)
-      setUploadingCurriculumGuideFileName('')
     }
   }
 
@@ -263,7 +273,6 @@ function ProfilePage({
     }
 
     clearCurriculumGuide()
-    setUploadingCurriculumGuideFileName('')
     setCurriculumGuideInputKey((currentKey) => currentKey + 1)
     setCurriculumUploadError('')
     setCurriculumReappliedTranscriptCount(null)
@@ -271,15 +280,17 @@ function ProfilePage({
   }
 
   async function handleTranscriptUpload(file: File) {
+    const controller = new AbortController()
+    transcriptAbortRef.current = controller
+
     try {
       // Reset previous upload feedback before starting a new upload
       setIsUploading(true)
-      setUploadingTranscriptFileName(file.name)
       setUploadError('')
       setUploadMessage('Uploading and parsing selected transcript...')
 
       // Send the selected PDF to the backend transcript parser
-      const result = await uploadTranscript(file)
+      const result = await uploadTranscript(file, controller.signal)
 
       // The programme is printed on the transcript; show it with the upload summary.
       updateProfile({ transcriptProgramme: result.programme ?? '' })
@@ -294,6 +305,7 @@ function ProfilePage({
             completedCourseCodesFromTranscript,
             result.completed_transcript_courses,
             curriculumGuide,
+            controller.signal,
           )
         : undefined
 
@@ -318,11 +330,15 @@ function ProfilePage({
       }
     } catch {
       // Keeping error message simple because failures can come from network or parsing
-      setUploadError('Could not process transcript. Make sure the backend is running.')
+      if (controller.signal.aborted) {
+        setUploadMessage('Transcript upload cancelled.')
+      } else {
+        setUploadError('Could not process transcript. Make sure the backend is running.')
+      }
     } finally {
+      transcriptAbortRef.current = null
       // Always stop the loading state after success, validation, or failure
       setIsUploading(false)
-      setUploadingTranscriptFileName('')
       setTranscriptInputKey((currentKey) => currentKey + 1)
     }
   }
@@ -338,7 +354,6 @@ function ProfilePage({
 
     clearTranscriptResults()
     updateProfile({ transcriptProgramme: '' })
-    setUploadingTranscriptFileName('')
     setTranscriptInputKey((currentKey) => currentKey + 1)
     setUploadError('')
     setUploadMessage('Cleared stored transcript results for this profile.')
@@ -572,6 +587,20 @@ function ProfilePage({
               disabled={isUploadingCurriculumGuide}
             />
             <span className="file-picker-row">
+          {isUploadingCurriculumGuide && (
+            <button
+              type="button"
+              className="file-remove-button file-cancel-button"
+              aria-label="Cancel curriculum guide upload"
+              title="Cancel upload"
+              onClick={(event) => {
+                event.preventDefault()
+                curriculumAbortRef.current?.abort()
+              }}
+            >
+              ×
+            </button>
+          )}
               <span className="file-picker-button">
                 {isUploadingCurriculumGuide ? 'Uploading' : 'Choose file'}
               </span>
@@ -653,6 +682,20 @@ function ProfilePage({
               disabled={isUploading}
             />
             <span className="file-picker-row">
+          {isUploading && (
+            <button
+              type="button"
+              className="file-remove-button file-cancel-button"
+              aria-label="Cancel transcript upload"
+              title="Cancel upload"
+              onClick={(event) => {
+                event.preventDefault()
+                transcriptAbortRef.current?.abort()
+              }}
+            >
+              ×
+            </button>
+          )}
               <span className="file-picker-button">
                 {isUploading ? 'Uploading' : 'Choose file'}
               </span>
