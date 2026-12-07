@@ -431,3 +431,17 @@ Status: Implemented on `market-factor-ranking`; **on by default** by owner decis
 - Limitations: one run of 80 entry postings (about +/-0.1 uncertainty per share); only the 39 courses with approved tags can gain; the cap, saturation and minimums are judgement values. The factor changes default Software Engineer picks before the Step 6 course-content review of those changes.
 - Not included: Step 6 evaluation, any UI for the bonus or evidence, other careers, mid or senior levels.
 - Next: Step 6 evaluation: off vs on with pinned run IDs, the counterfactuals, the bootstrap, and owner review of each changed pick against course content.
+
+## Market Factor Owner Review
+
+Date: 2026-12-07
+
+Status: Docs only. No code, ranking, label or benchmark change.
+
+- Reviewed in this session after merging PR #72: with the factor off, the benchmark, coverage grid, positioned scenarios and counterfactual outputs match unmodified `main` exactly, apart from the new fields, timestamps and API URL. With it on, only 2 of 53 benchmark picks change; in the grid, positioned and counterfactual runs only scores change.
+- The owner dropped the formal "safe to enable" checklist, because the factor was already on by default, and reviewed the two changed picks instead:
+  - `software-engineer-csc-003` BDE: `SC4012` Software Security to `SC4063` Network Security. Accepted on condition that students see the justification (the `marketEvidence` line).
+  - `software-engineer-csc-014` MPE: `SC4050` Parallel Computing to `SC4052` Cloud Computing. Accepted.
+- Result: the factor stays on. Showing `marketEvidence` in the roadmap UI is added to the plan's Later list. The counterfactual, bootstrap, mid-level and hand-labelling checks are optional.
+- Limitations: one owner judgment per pick, without supervisor or TA review; one run of 80 entry postings.
+- Next: show `marketEvidence` in the UI when it is scheduled; otherwise move to the next priority (pathway chat or the prior-learning ranking change).
