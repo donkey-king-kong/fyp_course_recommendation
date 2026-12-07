@@ -122,8 +122,11 @@ See [Evaluation.md](../evaluation/Evaluation.md) for existing tools and evidence
 ### Step 4: Pathway Chat
 
 - Support explanations, course comparisons, likely skill development and exploration of different preferences.
-- Follow the existing prerequisite order: working chat stub, understood LangGraph structure, then OpenAI/model integration. Ask before new dependencies.
-- Supply bounded recommendation results and supporting course/job evidence. Do not send raw transcripts or unnecessary student identifiers.
+- Order (owner decision 2026-12-07): show the existing recommendation reasons and `marketEvidence` in the roadmap UI first, then a chat stub (right-side panel plus a backend chat endpoint that answers from a deterministic fact sheet, no model), then a model behind that endpoint. Answer quality and presentation are refined afterwards.
+- Model: the DeepSeek API, called directly from the backend (owner decision 2026-12-07, chosen for cost). Its API is OpenAI-compatible. The API key stays in the backend environment and never reaches the frontend. Ask before adding the client dependency.
+- LangGraph is not used for question-and-answer chat. It is reconsidered only if chat becomes a multi-step workflow, for example proposing a preference change, waiting for confirmation and then recalculating.
+- Data sent to the model (owner decision 2026-12-07): anonymised course and recommendation data only, such as course codes, titles, slots, career goal, interests, reasons and job-market evidence. Never send names, emails, matriculation numbers, Google IDs, raw transcripts or other confidential or identifying information. The model provider's servers are outside Singapore.
+- Supply bounded recommendation results and supporting course/job evidence, built into a fact sheet by the backend. The model answers only from that fact sheet and says when it lacks the information.
 - Treat external text as untrusted data, validate structured model outputs and prevent instructions in source content from controlling tools.
 - Require confirmation before applying preference changes; the backend recalculates the pathway. An LLM does not waive eligibility or silently replace courses.
 - Keep deterministic explanations available if the model fails. LLM reranking is optional later research, not a requirement for this pilot.

@@ -30,7 +30,7 @@ The system should eventually support:
 - Transcript upload and completed course extraction
 - Chat-based course recommendations
 - Job-market-aware recommendations using scraped job postings (Indeed Singapore first)
-- Future integration with Neo4j, ChromaDB, LangGraph, and OpenAI
+- Future integration with Neo4j, ChromaDB, and an LLM (DeepSeek) for grounded explanation chat
 
 ## Tech Stack
 
@@ -39,7 +39,7 @@ Backend:
 - Python
 - FastAPI
 - Pydantic
-- LangGraph
+- DeepSeek API for explanation chat (later; LangGraph only if chat becomes multi-step)
 - Neo4j
 - ChromaDB
 - Job posting scraper (Indeed Singapore through JobSpy first)
@@ -80,8 +80,8 @@ After each milestone, explain:
 
 - Do not add Neo4j until the static roadmap API works.
 - Do not add ChromaDB until the basic recommendation flow exists.
-- Do not add LangGraph until the chat stub works.
-- Do not add OpenAI until the LangGraph structure is understood.
+- Do not add an LLM client until the chat stub works. The chat model is DeepSeek, called directly from the backend; do not add LangGraph unless chat becomes a multi-step workflow.
+- Send the chat model only anonymised course and recommendation data; never names, emails, matriculation numbers, Google IDs, raw transcripts or other identifying or confidential information.
 - Do not add frontend before the minimal backend is working.
 - Do not over-engineer early milestones.
 - Prefer simple working code over complex architecture.
@@ -206,7 +206,7 @@ Page -> Hook/Store -> API Client -> Backend -> Component UI
 - Do not show score breakdowns in the roadmap UI unless explicitly requested.
 - Do not add automated recommender tests yet. Existing benchmark, coverage, and counterfactual scripts remain the evaluation tools.
 - Use completed AU from the transcript for academic-standing requirements, not self-declared profile year.
-- During baseline/policy work, do not add Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, or ML logic. Later integrations follow the development plan and separate work-unit approval.
+- During baseline/policy work, do not add Neo4j, ChromaDB, LangGraph, an LLM client, embeddings, or ML logic. Later integrations follow the development plan and separate work-unit approval.
 - Keep future pathway chat grounded in recommendation evidence. Confirm preference changes before applying them and have the backend recalculate; LLM-controlled scoring is not part of the pilot.
 - Do not change benchmark labels without explicit course-content evidence or supervisor / TA review. Do not tune constants solely to improve draft-label metrics.
 - Preserve frozen Software Engineer benchmark cases 001-005 unchanged; record review findings and new scenarios separately.
