@@ -9,7 +9,7 @@ import type {
 const TRANSCRIPT_API_URL = 'http://127.0.0.1:8000/transcript'
 const TRANSCRIPT_MATCH_API_URL = 'http://127.0.0.1:8000/transcript/match-curriculum'
 
-export async function uploadTranscript(file: File): Promise<TranscriptUploadResponse> {
+export async function uploadTranscript(file: File, signal?: AbortSignal): Promise<TranscriptUploadResponse> {
   // File uploads must be sent as multipart/form-data, not JSON
   const formData = new FormData()
 
@@ -19,6 +19,7 @@ export async function uploadTranscript(file: File): Promise<TranscriptUploadResp
   const response = await fetch(TRANSCRIPT_API_URL, {
     method: 'POST',
     body: formData,
+    signal,
   })
 
   if (!response.ok) {
@@ -34,6 +35,7 @@ export async function matchTranscriptToCurriculum(
   completedCourseCodes: string[],
   transcriptCompletedCourses: TranscriptCourse[],
   curriculumGuide: CurriculumGuideResponse,
+  signal?: AbortSignal,
 ): Promise<TranscriptCurriculumMatchResponse> {
   const response = await fetch(TRANSCRIPT_MATCH_API_URL, {
     method: 'POST',
@@ -45,6 +47,7 @@ export async function matchTranscriptToCurriculum(
       transcriptCompletedCourses,
       curriculumCourses: curriculumGuide.nodes,
     }),
+    signal,
   })
 
   if (!response.ok) {

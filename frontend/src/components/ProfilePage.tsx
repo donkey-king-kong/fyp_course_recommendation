@@ -1,7 +1,7 @@
-import { useMemo, useState, type ReactNode } from 'react'
+import { useMemo, useRef, useState, type ReactNode } from 'react'
 import { uploadCurriculumGuide } from '../api/curriculumApi'
 import { matchTranscriptToCurriculum, uploadTranscript } from '../api/transcriptApi'
-import { useProfileStore } from '../store/useProfileStore'
+import { useProfileStore, type SignedInAccount } from '../store/useProfileStore'
 import './ProfilePage.css'
 
 function formatAcademicUnits(academicUnits: number) {
@@ -35,6 +35,34 @@ function ExpandableList<T>({
       )}
     </>
   )
+}
+
+// Failure notice for uploads: role="alert" makes screen readers announce it, and the icon, border
+// and tinted background make it hard to miss. The text names the problem and the recovery.
+function UploadError({ title, message }: { title: string; message: string }) {
+  return (
+    <div className="upload-error" role="alert">
+      <svg className="upload-error-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" strokeWidth="2" />
+        <path d="M12 7v6M12 16.5v.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
+      </svg>
+      <div>
+        <strong>{title}</strong>
+        <p>{message}</p>
+      </div>
+    </div>
+  )
+}
+
+// Returns the text between the first and last # in the first name field that has them, or the display name.
+function extractNtuName(account: SignedInAccount | null): string {
+  if (!account) return ''
+  for (const field of [account.name, account.givenName, account.familyName]) {
+    const first = field?.indexOf('#') ?? -1
+    const last = field?.lastIndexOf('#') ?? -1
+    if (field && first !== -1 && last > first) return field.slice(first + 1, last).trim()
+  }
+  return account.name.trim()
 }
 
 // Transcripts print the programme in capitals; show it in normal title case.
@@ -122,15 +150,11 @@ function ProfilePage({
   // Update profile fields
   const updateProfile = useProfileStore((state) => state.updateProfile)
 
-  // Identity details come from the Google sign-in. NTU wraps the name in # characters
-  // (for example "#LAU ZHAN YOU#"); they are kept. NTU lists the family name first, so the
-  // display is "family, given". When Google sends no separate names, the first word of the
-  // display name is the family name and the rest is the given name.
+  // Identity details come from the Google sign-in. NTU puts the real name between # characters
+  // (for example "#LAU ZHAN YOU#") and may add filler such as ".," around it, so only the text
+  // between the first and last # is shown. Without # marks, the Google display name is used as is.
   const account = useProfileStore((state) => state.account)
-  const [firstWord, ...otherWords] = (account?.name ?? '').trim().split(' ')
-  const familyName = (account?.familyName || firstWord || '').trim()
-  const givenName = (account?.givenName || otherWords.join(' ')).trim()
-  const displayName = [familyName, givenName].filter(Boolean).join(', ')
+  const displayName = extractNtuName(account)
   // The Student ID is the part of the email before the @.
   const studentId = (account?.email ?? '').split('@')[0].toUpperCase()
 
@@ -152,12 +176,13 @@ function ProfilePage({
   const clearCurriculumGuide = useProfileStore((state) => state.clearCurriculumGuide)
   const setTranscriptResults = useProfileStore((state) => state.setTranscriptResults)
   const clearTranscriptResults = useProfileStore((state) => state.clearTranscriptResults)
-  const [uploadingCurriculumGuideFileName, setUploadingCurriculumGuideFileName] = useState('')
-  const [uploadingTranscriptFileName, setUploadingTranscriptFileName] = useState('')
   const [curriculumGuideInputKey, setCurriculumGuideInputKey] = useState(0)
   const [transcriptInputKey, setTranscriptInputKey] = useState(0)
   const [isUploadingCurriculumGuide, setIsUploadingCurriculumGuide] = useState(false)
   const [isUploading, setIsUploading] = useState(false)
+  // Lets the student cancel a slow upload; aborting also stops the follow-up matching request.
+  const curriculumAbortRef = useRef<AbortController | null>(null)
+  const transcriptAbortRef = useRef<AbortController | null>(null)
   const [isReapplyingTranscript, setIsReapplyingTranscript] = useState(false)
   const [curriculumUploadMessage, setCurriculumUploadMessage] = useState('')
   const [curriculumUploadError, setCurriculumUploadError] = useState('')
@@ -176,8 +201,9 @@ function ProfilePage({
     transcriptCompletedCourses.length > 0 &&
     !isTranscriptAppliedToRoadmap
   const standingRequirements = curriculumGuide?.standingRequirements ?? []
-  const displayedCurriculumGuideFileName = uploadingCurriculumGuideFileName || curriculumGuideFileName
-  const displayedTranscriptFileName = uploadingTranscriptFileName || transcriptFileName
+  // The file name is hidden while uploading so it does not look like the upload has finished.
+  const displayedCurriculumGuideFileName = isUploadingCurriculumGuide ? '' : curriculumGuideFileName
+  const displayedTranscriptFileName = isUploading ? '' : transcriptFileName
   const hasStaleRecommendations = Boolean(recommendationNotice)
   const canLoadRoadmap =
     hasCurriculumGuide &&
@@ -215,20 +241,23 @@ function ProfilePage({
   }
 
   async function handleCurriculumGuideUpload(file: File) {
+    const controller = new AbortController()
+    curriculumAbortRef.current = controller
+
     try {
       setIsUploadingCurriculumGuide(true)
-      setUploadingCurriculumGuideFileName(file.name)
       setCurriculumUploadError('')
       setCurriculumUploadMessage('Uploading and parsing selected curriculum guide...')
       setCurriculumReappliedTranscriptCount(null)
 
-      const result = await uploadCurriculumGuide(file)
+      const result = await uploadCurriculumGuide(file, controller.signal)
       const transcriptMatch =
         transcriptCompletedCourseCodes.length > 0
           ? await matchTranscriptToCurriculum(
               transcriptCompletedCourseCodes,
               transcriptCompletedCourses,
               result,
+              controller.signal,
             )
           : undefined
 
@@ -239,10 +268,17 @@ function ProfilePage({
         `Parsed ${result.nodes.length} curriculum row(s) across ${result.semesters.length} semester(s).`,
       )
     } catch {
-      setCurriculumUploadError('Could not process curriculum guide. Make sure the backend is running.')
+      if (controller.signal.aborted) {
+        setCurriculumUploadMessage('Curriculum guide upload cancelled.')
+      } else {
+        // Drop the "Uploading..." line so it does not sit next to the failure.
+        setCurriculumUploadMessage('')
+        setCurriculumUploadError('The curriculum guide could not be processed. Check that the backend is running, then choose the file again.')
+      }
     } finally {
+      curriculumAbortRef.current = null
+      setCurriculumGuideInputKey((currentKey) => currentKey + 1)
       setIsUploadingCurriculumGuide(false)
-      setUploadingCurriculumGuideFileName('')
     }
   }
 
@@ -256,7 +292,6 @@ function ProfilePage({
     }
 
     clearCurriculumGuide()
-    setUploadingCurriculumGuideFileName('')
     setCurriculumGuideInputKey((currentKey) => currentKey + 1)
     setCurriculumUploadError('')
     setCurriculumReappliedTranscriptCount(null)
@@ -264,15 +299,17 @@ function ProfilePage({
   }
 
   async function handleTranscriptUpload(file: File) {
+    const controller = new AbortController()
+    transcriptAbortRef.current = controller
+
     try {
       // Reset previous upload feedback before starting a new upload
       setIsUploading(true)
-      setUploadingTranscriptFileName(file.name)
       setUploadError('')
       setUploadMessage('Uploading and parsing selected transcript...')
 
       // Send the selected PDF to the backend transcript parser
-      const result = await uploadTranscript(file)
+      const result = await uploadTranscript(file, controller.signal)
 
       // The programme is printed on the transcript; show it with the upload summary.
       updateProfile({ transcriptProgramme: result.programme ?? '' })
@@ -287,6 +324,7 @@ function ProfilePage({
             completedCourseCodesFromTranscript,
             result.completed_transcript_courses,
             curriculumGuide,
+            controller.signal,
           )
         : undefined
 
@@ -311,11 +349,16 @@ function ProfilePage({
       }
     } catch {
       // Keeping error message simple because failures can come from network or parsing
-      setUploadError('Could not process transcript. Make sure the backend is running.')
+      if (controller.signal.aborted) {
+        setUploadMessage('Transcript upload cancelled.')
+      } else {
+        setUploadMessage('')
+        setUploadError('The transcript could not be processed. Check that the backend is running, then choose the file again.')
+      }
     } finally {
+      transcriptAbortRef.current = null
       // Always stop the loading state after success, validation, or failure
       setIsUploading(false)
-      setUploadingTranscriptFileName('')
       setTranscriptInputKey((currentKey) => currentKey + 1)
     }
   }
@@ -331,7 +374,6 @@ function ProfilePage({
 
     clearTranscriptResults()
     updateProfile({ transcriptProgramme: '' })
-    setUploadingTranscriptFileName('')
     setTranscriptInputKey((currentKey) => currentKey + 1)
     setUploadError('')
     setUploadMessage('Cleared stored transcript results for this profile.')
@@ -531,7 +573,7 @@ function ProfilePage({
           <button className="profile-roadmap-link" type="button" onClick={onGoToRoadmap}>
             Go to roadmap
           </button>
-          {recommendationError && <p className="upload-error">{recommendationError}</p>}
+          {recommendationError && <UploadError title="Recommendations unavailable" message={recommendationError} />}
         </div>
       </form>
 
@@ -565,6 +607,20 @@ function ProfilePage({
               disabled={isUploadingCurriculumGuide}
             />
             <span className="file-picker-row">
+          {isUploadingCurriculumGuide && (
+            <button
+              type="button"
+              className="file-remove-button file-cancel-button"
+              aria-label="Cancel curriculum guide upload"
+              title="Cancel upload"
+              onClick={(event) => {
+                event.preventDefault()
+                curriculumAbortRef.current?.abort()
+              }}
+            >
+              ×
+            </button>
+          )}
               <span className="file-picker-button">
                 {isUploadingCurriculumGuide ? 'Uploading' : 'Choose file'}
               </span>
@@ -595,7 +651,7 @@ function ProfilePage({
               Transcript results are still saved. Upload a curriculum guide again to rebuild the roadmap and re-apply transcript matches automatically.
             </p>
           )}
-          {curriculumUploadError && <p className="upload-error">{curriculumUploadError}</p>}
+          {curriculumUploadError && <UploadError title="Curriculum guide upload failed" message={curriculumUploadError} />}
           {hasCurriculumGuide && (
             <>
               {standingRequirements.length > 0 && (
@@ -646,6 +702,20 @@ function ProfilePage({
               disabled={isUploading}
             />
             <span className="file-picker-row">
+          {isUploading && (
+            <button
+              type="button"
+              className="file-remove-button file-cancel-button"
+              aria-label="Cancel transcript upload"
+              title="Cancel upload"
+              onClick={(event) => {
+                event.preventDefault()
+                transcriptAbortRef.current?.abort()
+              }}
+            >
+              ×
+            </button>
+          )}
               <span className="file-picker-button">
                 {isUploading ? 'Uploading' : 'Choose file'}
               </span>
@@ -691,7 +761,7 @@ function ProfilePage({
               <strong>Transcript re-applied</strong>
             </div>
           )}
-          {uploadError && <p className="upload-error">{uploadError}</p>}
+          {uploadError && <UploadError title="Transcript upload failed" message={uploadError} />}
 
           {hasTranscriptResults && (
             <div className="transcript-summary">

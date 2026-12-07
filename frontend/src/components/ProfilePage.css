@@ -415,6 +415,11 @@
   cursor: pointer;
 }
 
+.file-cancel-button {
+  order: 2;
+  margin: 0 -0.25rem 0 auto;
+}
+
 .file-remove-button:hover {
   color: var(--danger-text);
   background: color-mix(in srgb, var(--danger-text) 12%, transparent);
@@ -496,7 +501,33 @@
 }
 
 .upload-error {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--danger-text);
+  border-radius: 0.5rem;
   color: var(--danger-text);
+  background: color-mix(in srgb, var(--danger-text) 8%, transparent);
+}
+
+.upload-error-icon {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.125rem;
+}
+
+.upload-error strong {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.upload-error p {
+  margin: 0.125rem 0 0;
+  color: var(--page-text);
+  font-size: 0.875rem;
 }
 
 .transcript-reapplied-notice {

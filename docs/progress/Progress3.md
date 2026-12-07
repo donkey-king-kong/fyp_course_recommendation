@@ -454,6 +454,19 @@ Status: Frontend and docs only. No backend, ranking, benchmark or data change.
 
 - Changed files: `frontend/src/types/recommendation.ts` (optional `marketEvidence`), `frontend/src/components/SemesterRoadmap.tsx` (carries `reason` and `marketEvidence` in `AssignedRecommendation` and remembers the selected recommendation), `frontend/src/components/ModuleDetailPanel.tsx` and `.css` (optional `recommendation` prop and section), plus `docs/STATUS.md` and `docs/plans/Job_Market_Plan.md`.
 - How it works: opening a recommended course from a choice slot passes its label, reason and market evidence to the popup, which shows a "Why this is recommended" section above "About this module". The state clears on close and when a normal course card opens. Without the prop (Modules page, normal cards) the panel is unchanged. No scores are rendered.
-- Verification: `npm run build` and `npm run lint` pass. Manual browser checks were **not done** in this session (no signed-in profile or running servers), so the popup behaviour above is untested visually.
+- Verification: `npm run build` and `npm run lint` pass. Manual browser checks were not done by the implementing session; the owner checked the popup in the browser on 2026-12-07 and confirmed it works (recommended course shows the section and market line; normal courses and the Modules page do not).
 - Limitations: the reason wording is technical and is refined later; recommendations saved in localStorage before this change show no market line until regenerated.
 - Next: the chat stub.
+
+## Profile Page Fixes
+
+Date: 2026-12-07
+
+Status: Merged with owner browser check. Frontend only.
+
+- Name: NTU Google accounts carry the name between `#` marks with filler (the Profile page showed ".,  #LAU ZHAN YOU#"). `extractNtuName()` in `ProfilePage.tsx` shows only the text between the first and last `#` from the first name field that has them, otherwise the Google display name.
+- Cancel upload: curriculum and transcript uploads, including the follow-up matching request, take an `AbortSignal`. While uploading, an "x" cancels and the message says the upload was cancelled. Only the browser stops waiting; the backend may finish parsing.
+- Clearer errors: an `UploadError` box (icon, title, `role="alert"`, recovery advice) replaces plain red text for curriculum, transcript, re-apply and recommendation errors. The stale "Uploading..." line is cleared on failure.
+- Verification: build and lint pass; the owner checked the name, cancel, error box and normal-course behaviour in the browser on 2026-12-07.
+- Limitations: the name rule is based on one NTU account; the re-apply failure shows under the "Transcript upload failed" title.
+- Next: owner-requested refinements, then the chat stub.
