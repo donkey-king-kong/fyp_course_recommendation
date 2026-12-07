@@ -470,3 +470,16 @@ Status: Merged with owner browser check. Frontend only.
 - Verification: build and lint pass; the owner checked the name, cancel, error box and normal-course behaviour in the browser on 2026-12-07.
 - Limitations: the name rule is based on one NTU account; the re-apply failure shows under the "Transcript upload failed" title.
 - Next: owner-requested refinements, then the chat stub.
+
+## Chat Stub
+
+Date: 2026-12-07
+
+Status: Implemented on `chat-stub`; owner browser check pending. No LLM, no new dependency, no ranking change.
+
+- Created: `backend/services/recommendation_explanations.py` (pure fact builders), `backend/schemas/chat.py`, `backend/services/chat_service.py`, `backend/routers/chat.py`, `frontend/src/types/chat.ts`, `frontend/src/api/chatApi.ts`, `frontend/src/store/useChatStore.ts`, `frontend/src/components/ChatPanel.tsx` and `.css`.
+- Changed: `backend/schemas/recommendation.py` (`RecommendationExplanationFact`, `RecommendationMarketDetail`, and the `explanationFacts` and `marketDetail` fields), `backend/services/recommendation_service.py` (calls the builders), `backend/services/job_market_factor.py` (`collected_at`, the newest pooled run's date), `backend/main.py`, `frontend/src/App.tsx` (panel and "Ask" header button), `SemesterRoadmap.tsx`, `ModuleDetailPanel.tsx` and `.css` (the old reason section is replaced by one button), `frontend/src/types/recommendation.ts`, plus the plan and status docs.
+- How it works: each recommendation gets short facts using the same conditions as `reason`, in the order career or interest, job-market, readiness, MPE, faculty, unlock. The popup button closes the popup, opens the chat and sends "Why is <CODE> recommended for me?" with the course context. `POST /chat` replies with a header line and one bullet per fact. With no context it returns a fixed message, and with no facts (old saved results) it asks the student to regenerate recommendations. Facts contain no scores or weights, and only course data is sent.
+- Verification: benchmark predictions from `main` and this branch (24 cases, same database, market factor on) are identical once `explanationFacts` and `marketDetail` are removed; the evaluator reports 0 contract violations; `/chat` curl cases pass (context, no context, empty and 501-character messages give 422, no facts); `npm run build` and `npm run lint` pass.
+- Limitations: replies are templates only and answer only "why" questions; chat is not persisted; facts come from browser state and are untrusted, so they are only re-emitted; the job-market fact reads "<k> of <N> entry-level <Career> job ads on <source> mention <skill> (collected <Mon YYYY>)".
+- Next: DeepSeek behind the same endpoint, using these facts as the fact sheet.
