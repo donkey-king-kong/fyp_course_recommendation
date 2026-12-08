@@ -39,7 +39,7 @@ Backend:
 - Python
 - FastAPI
 - Pydantic
-- DeepSeek API for explanation chat (later; LangGraph only if chat becomes multi-step)
+- DeepSeek API for explanation chat, through the OpenAI Python SDK pointed at DeepSeek (chat only; LangGraph only if chat becomes multi-step)
 - Neo4j
 - ChromaDB
 - Job posting scraper (Indeed Singapore through JobSpy first)

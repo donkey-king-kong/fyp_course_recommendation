@@ -25,6 +25,10 @@ curl http://127.0.0.1:8000/health
 
 Login needs `GOOGLE_CLIENT_ID` in the root `.env` (see `.env.example`). Without it the rest of the app starts, but `POST /auth/google` returns 503.
 
+## Chat Model
+
+`POST /chat` uses DeepSeek through the `openai` package. Set these in the root `.env` (names only; see `.env.example`): `DEEPSEEK_API_KEY` (required), `DEEPSEEK_BASE_URL`, `DEEPSEEK_MODEL`, `CHAT_MODEL_ENABLED`. Set `CHAT_MODEL_ENABLED=false` to turn the model off; chat then returns the fixed template replies. Without a key, or if the call fails, chat also falls back to templates.
+
 ## Start Frontend
 
 In a second terminal:
