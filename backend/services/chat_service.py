@@ -1,9 +1,14 @@
 import logging
+from typing import Optional
+
+from sqlalchemy.exc import SQLAlchemyError
+from sqlalchemy.orm import Session
 
 from backend.clients.chat_model_client import ChatModelError, generate_reply
 from backend.schemas.chat import ChatCourseContext, ChatRequest, ChatResponse
 from backend.services.chat_model_settings import can_use_chat_model
-from backend.services.chat_prompt import build_messages
+from backend.services.chat_prompt import CatalogDetails, build_messages
+from backend.services.module_service import get_module_by_code
 
 logger = logging.getLogger(__name__)
 
@@ -33,8 +38,28 @@ def build_course_reply(context: ChatCourseContext) -> str:
 
     return "\n".join([header] + bullets)
 
+# Official catalog details come from the database by course code, not from the browser.
+# If the lookup fails or finds nothing, the model still answers from the fact sheet alone.
+def load_catalog_details(db: Session, course_code: str) -> Optional[CatalogDetails]:
+    try:
+        module = get_module_by_code(db, course_code)
+    except SQLAlchemyError:
+        logger.warning("Catalog lookup failed; answering without the course description.")
+        return None
+
+    if module is None:
+        logger.warning("Course not found in the catalog; answering without the course description.")
+        return None
+
+    return CatalogDetails(
+        title=module.title,
+        academic_units=module.au,
+        prerequisites=module.prerequisites,
+        description=module.description,
+    )
+
 # The model only explains the facts it is given. Any failure falls back to the template reply.
-def answer_chat(request: ChatRequest) -> ChatResponse:
+def answer_chat(request: ChatRequest, db: Session) -> ChatResponse:
     context = request.courseContext
 
     if context is None:
@@ -42,7 +67,8 @@ def answer_chat(request: ChatRequest) -> ChatResponse:
 
     if context.explanationFacts and can_use_chat_model():
         try:
-            messages = build_messages(context, request.history, request.message)
+            catalog = load_catalog_details(db, context.courseCode)
+            messages = build_messages(context, request.history, request.message, catalog)
             return ChatResponse(reply=generate_reply(messages), replySource="model")
         except ChatModelError as error:
             logger.warning("Chat model call failed (%s); using template reply.", error)
