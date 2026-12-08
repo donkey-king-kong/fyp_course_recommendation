@@ -47,10 +47,11 @@ def build_career_fact(
                 f"Covers {tag_label}, a core part of {skill_area} for {career_label} roles.",
             )
 
+        # The relationship weight says how central the tag is to the skill area, not what the
+        # course mainly teaches, so this wording makes no claim about the course's main focus.
         return make_fact(
             "career",
-            f"Involves {tag_label}, which is one part of {skill_area} for {career_label} roles. "
-            "This is a general link rather than the course's main focus.",
+            f"Involves {tag_label}, which supports {skill_area} for {career_label} roles.",
         )
 
     plain_signals = [humanise_tag(signal.removeprefix("tag:")) for signal in fallback_signals[:3]]
