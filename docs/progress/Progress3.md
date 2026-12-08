@@ -551,5 +551,5 @@ Status: Implemented on `broad-tag-strong-gate`; not pushed. Supervisor/TA review
   - Benchmark, grid, positioned scenarios and counterfactuals: identical picks and scores; no pick changed, so frozen cases 001-005 are unchanged. nDCG@returned 0.7328, precision@returned 0.7778, fill 1.0, 0 violations on both. Positioned 8/0/1 and counterfactuals 7/0/1 pass/fail/inconclusive on both.
   - Fact text changed for two picks: SC4012 (programming -> cybersecurity) and SC4050 (programming -> networks).
   - Probes: SC4061 -> SC4016 in the two-slot request; SC3021 -> SC4051 in the 6/8-slot probe; in the one-slot computer-vision probe SC4055 is no longer a career pick, SC4012 stays, and SC4061 returns as an interest alternative at step 19 (before: career pick at step 10). AI/ML SC3021 stays a career pick via `data-science`.
-- Limitations: supervisor/TA review not done; the gate looks at the best contribution per skill area; SC3103 and SC4064 not probed; one database snapshot.
+- Limitations: supervisor/TA review not done; the gate looks at the best contribution per skill area (a full scan of 1,708 module-career pairs found 0 cases where a broad tag hides a gate-passing tag, so no effect today); SC3103 and SC4064 not probed; one database snapshot.
 - Next: supervisor/TA review of the rule, then the remaining weak-fit threshold decisions.
