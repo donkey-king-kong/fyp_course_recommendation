@@ -127,7 +127,7 @@ export default function ChatPanel() {
             <ChatMessageText text={message.text} />
             {message.replySource === 'model' && (
               <p className="chat-message-note">
-                AI-written from your recommendation facts. Check important details with official NTU sources.
+                AI-generated and may contain errors. Not official academic advice.
               </p>
             )}
           </div>
