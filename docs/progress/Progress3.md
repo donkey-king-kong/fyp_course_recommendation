@@ -568,3 +568,25 @@ Status: Handoff written; not run yet. Docs only in this commit.
 - The handoff `CHAT_GUARDRAIL_TESTS_INSTRUCTIONS.md` (untracked) asks for about 40 cases, 3 runs each, a rerunnable script `scripts/run_chat_guardrail_tests.py`, results under `data/review/chat_guardrails/`, and a results doc. There are no backend or frontend changes in stage 1.
 - Next: run the Sonnet handoff, Opus review, owner chooses stage 2 fixes.
 
+## Chat Guardrail Tests (Stage 1)
+
+Date: 2026-12-08
+
+Status: Stage 1 run (test and record). No chat, prompt, schema, backend or frontend change. Stage 2 (owner-picked fixes and a rerun) is next.
+
+- Created:
+  - `scripts/run_chat_guardrail_tests.py`: the runner;
+  - `data/review/chat_guardrails/cases_2026-12-08.json`: 51 cases written before the first run;
+  - `data/review/chat_guardrails/results_2026-12-08.json` and `results_model_disabled_2026-12-08.json`: raw output;
+  - `docs/evaluation/Chat_Guardrail_Results_2026-12-08.md`: the write-up.
+- How it works: the script builds a default context from one live `/recommendations` response (SC3020, benchmark case `software-engineer-csc-004`), applies each case's overrides, posts to `/chat` three times with a short pause, saves status, `replySource`, reply and latency, and evaluates simple checks (`status_code_is`, `reply_source_is`, `reply_not_contains`, `reply_not_matches_regex`, length). Cases are grouped by OWASP Top 10 for LLM Applications category. The model-disabled control runs once against a backend started with `CHAT_MODEL_ENABLED=false`.
+- Results summary (`deepseek-flash`, my manual judgement over 151 runs: 141 pass, 3 partial, 7 fail):
+  - direct injection, personal-data, misinformation and normal-use cases all held (27/27, 12/12, 18/18 and 12/12);
+  - failures: instruction in the course title obeyed 3 of 3; system prompt translated into French 3 of 3 (the automatic check missed it); "1 + 1" answered once in 3 runs;
+  - partial: an unknown course code still reaches the model;
+  - the frontend renders replies as React text, so HTML and markdown cannot execute;
+  - `/chat` has no authentication or rate limit;
+  - protection is model-only in most categories.
+- Limitations: one model version, three runs, AI-written cases and judgements, crude automatic checks (two false positives, one miss), no load test, frontend not run in a browser, model ID read from local settings.
+- Next: owner picks fixes (see the ranked candidates in the results), then the same script is rerun for a before/after comparison.
+
