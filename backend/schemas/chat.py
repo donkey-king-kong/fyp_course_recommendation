@@ -30,6 +30,10 @@ class ChatCourseContext(BaseModel):
         description="Optional job-market numbers from the recommendation response.",
     )
 
+class ChatHistoryMessage(BaseModel):
+    role: Literal["student", "assistant"] = Field(description="Who wrote the earlier message.", examples=["student"])
+    text: str = Field(max_length=2000, description="Earlier message text.", examples=["Why is SC4063 recommended for me?"])
+
 class ChatRequest(BaseModel):
     message: str = Field(
         min_length=1,
@@ -40,6 +44,11 @@ class ChatRequest(BaseModel):
     courseContext: Optional[ChatCourseContext] = Field(
         default=None,
         description="The recommended course the student is asking about. Contains no personal data.",
+    )
+    history: list[ChatHistoryMessage] = Field(
+        default_factory=list,
+        max_length=6,
+        description="Up to 6 earlier messages, oldest first, so follow-ups keep context. Optional.",
     )
 
     @field_validator("message")
@@ -57,7 +66,7 @@ class ChatResponse(BaseModel):
         description="Assistant reply. Bullet lines start with '- '.",
         examples=["Here's why SC4063 Information Security is recommended for your Software Engineer goal:\n- Has no prerequisites."],
     )
-    replySource: Literal["template"] = Field(
-        description="How the reply was produced. 'template' means fixed sentence templates, no AI model.",
-        examples=["template"],
+    replySource: Literal["template", "model"] = Field(
+        description="How the reply was produced. 'template' means fixed sentence templates; 'model' means AI-written from the recommendation facts.",
+        examples=["model"],
     )

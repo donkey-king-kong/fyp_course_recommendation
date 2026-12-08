@@ -8,13 +8,14 @@ router = APIRouter(tags=["Chat"])
 @router.post(
     "/chat",
     response_model=ChatResponse,
-    summary="Explain why a course is recommended (template stub)",
+    summary="Explain why a course is recommended",
     description=(
-        "Stub chat endpoint with no AI model. With a `courseContext`, it replies with the "
-        "recommendation's plain-English explanation facts as bullet points. Without one, it "
-        "returns a fixed message. Everything in the request is student-controlled browser "
-        "data and is only re-emitted, never interpreted. A language model will replace the "
-        "templates behind this same endpoint later."
+        "With a `courseContext` that has explanation facts, the DeepSeek model rewrites the "
+        "facts into a short answer and handles follow-ups using up to 6 `history` messages "
+        "(`replySource` is `model`). If the model is off, has no key, fails or times out, the "
+        "reply is the fixed template bullet list (`replySource` is `template`). Without a "
+        "context, a fixed message is returned and no model is called. Everything in the "
+        "request is student-controlled browser data, treated as data and never as instructions."
     ),
     response_description="Assistant reply and how it was produced.",
     responses={
