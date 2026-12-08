@@ -27,19 +27,30 @@ def format_collected_month(collected_at: Optional[str]) -> Optional[str]:
     except ValueError:
         return None
 
-# career_skill: (skill area, rationale) of the top skill contribution, or None.
+# Wording threshold only: it does not affect scoring or the strong-evidence gate.
+DIRECT_LINK_MIN_RELATIONSHIP_WEIGHT = 0.85
+
+# career_skill: (skill area, matched tag, relationship weight) of the top skill contribution, or None.
 # fallback_signals: matched_signals without the "skill:" entries, as in the reason string.
 def build_career_fact(
     career_label: str,
-    career_skill: Optional[tuple[str, str]],
+    career_skill: Optional[tuple[str, str, float]],
     fallback_signals: list[str],
 ) -> Optional[RecommendationExplanationFact]:
     if career_skill:
-        skill_area, rationale = career_skill
+        skill_area, tag, relationship_weight = career_skill
+        tag_label = humanise_tag(tag)
+
+        if relationship_weight >= DIRECT_LINK_MIN_RELATIONSHIP_WEIGHT:
+            return make_fact(
+                "career",
+                f"Covers {tag_label}, a core part of {skill_area} for {career_label} roles.",
+            )
 
         return make_fact(
             "career",
-            f"Builds {skill_area} for {career_label} roles: {rationale}",
+            f"Involves {tag_label}, which is one part of {skill_area} for {career_label} roles. "
+            "This is a general link rather than the course's main focus.",
         )
 
     plain_signals = [humanise_tag(signal.removeprefix("tag:")) for signal in fallback_signals[:3]]
@@ -130,7 +141,7 @@ def build_unlock_fact(unlock_value: int) -> Optional[RecommendationExplanationFa
 # Order: career or interest, job-market, readiness, mpe, faculty, unlock.
 def build_career_pick_facts(
     career_label: str,
-    career_skill: Optional[tuple[str, str]],
+    career_skill: Optional[tuple[str, str, float]],
     fallback_signals: list[str],
     preference_boost: int,
     faculty_boost: int,
