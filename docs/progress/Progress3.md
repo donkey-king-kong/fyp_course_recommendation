@@ -543,7 +543,7 @@ Status: Docs only.
 
 Date: 2026-12-08
 
-Status: Implemented on `broad-tag-strong-gate`; not pushed. Supervisor/TA review not done.
+Status: Implemented on `broad-tag-strong-gate`. Owner review done 2026-12-08 (agreed with all five removed courses, both replacements and the rule); independent supervisor/TA review not done.
 
 - Changed: `backend/services/recommendation_service.py` (`BROAD_CAREER_TAGS`, `is_strong_contribution`, `get_fact_skill_contribution`); docs listed below. No weight, threshold, tag, mapping or benchmark change.
 - How it works: a contribution whose tag is `programming` no longer counts in `has_strong_career_evidence`; it still counts in scores. The career fact uses the strongest specific gate-passing contribution when the top one is broad. `top_skill_contribution`, `reason` and `scoreBreakdown.careerSkillEvidence` are unchanged. The interest pass has no career gate, so these courses can return as labelled interest alternatives.

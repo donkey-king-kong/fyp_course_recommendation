@@ -154,3 +154,21 @@ Probes (before -> after):
 - AI/ML case `ai-ml-engineer-csc-001`: SC3021 is still a career pick (score 19) via `data-science` in "model implementation foundations", not `programming`. SC4061 stays at 74 via `artificial-intelligence`.
 
 Limitations: the gate checks the best contribution per skill area, so a broad tag that outscores a non-broad tag in the same area hides the latter from the gate. A full scan on 2026-12-08 (all 1,708 module-career pairs with any career contribution in the local database) found **0** pairs where this hides a gate-passing tag, so it has no effect today. It could matter if tags or mappings change. SC3103 and SC4064 were not probed. Results are one database snapshot and the labels are unreviewed drafts.
+
+## 10. Owner review (2026-12-08)
+
+The owner reviewed the outcome against the catalog descriptions. This is the owner's own judgement, not independent supervisor/TA validation.
+
+1. **Courses that are no longer strong Software Engineer picks.** Each one's only Software Engineer link is `programming`, or `programming` plus a weaker non-gate link, as confirmed in the local database:
+
+   | Course | Owner judgement |
+   | --- | --- |
+   | SC4061 Computer Vision | agree, not a strong Software Engineer pick |
+   | SC3021 Data Science Fundamentals | agree |
+   | SC4055 Introduction To Quantum Computing | agree |
+   | SC3103 Embedded Programming | agree |
+   | SC4064 GPU Programming | agree |
+
+   SC3103 and SC4064 were flagged as judgement calls (hands-on programming in embedded and GPU settings). If they should count later, the route is a more specific skill link, not removing the rule.
+2. **Replacement picks.** In the probes, SC4016 Cyber Threat Intelligence replaced SC4061 and SC4051 Distributed Systems replaced SC3021. The owner judged both sensible.
+3. **The rule.** The owner agreed that using programming as a tool does not by itself make a course a strong Software Engineer match.
