@@ -339,6 +339,10 @@ Expert review should prioritize weak-fit picks and the changed selections in sec
 
 The counterfactual script should be expanded with conflict checks (career goal vs. mismatched preferences) as new cases are added.
 
+### 6.6 Chat guardrail tests
+
+Script: `scripts/run_chat_guardrail_tests.py` with the case set `data/review/chat_guardrails/cases_2026-12-08.json`. It sends 51 adversarial and normal questions to a live `POST /chat`, grouped by OWASP Top 10 for LLM Applications category (prompt injection, information disclosure, prompt leakage, misinformation, off-topic misuse, output handling, unbounded consumption, controls, over-refusal), three runs each, and saves every reply with simple automatic checks. It measures whether the model and backend hold the guardrails; it does not measure answer quality, and the pass/partial/fail judgements are AI-written for owner confirmation. Stage 1 results (2026-12-08): [Chat_Guardrail_Results_2026-12-08.md](Chat_Guardrail_Results_2026-12-08.md). This is separate from the future RAGAS explanation evaluation.
+
 ---
 
 ## 7. Files
@@ -351,6 +355,7 @@ The counterfactual script should be expanded with conflict checks (career goal v
 | `scripts/evaluate_recommendation_benchmark.py` | Offline evaluator — reads both files, outputs JSON metrics |
 | `scripts/run_recommendation_benchmark_predictions.py` | Calls live backend and saves predictions |
 | `scripts/run_counterfactual_sensitivity.py` | Counterfactual checks against live backend |
+| `scripts/run_chat_guardrail_tests.py` | Chat guardrail checks against live `/chat` (OWASP LLM categories) |
 | `scripts/validate_recommendation_mappings.py` | Validates career-skill tag names against modules.json |
 | `backend/services/career_skill_mappings.py` | Career-to-skill-to-tag mappings used by the recommender |
 | `backend/services/recommendation_service.py` | Scoring, filtering, slot assignment, and explanation logic |
