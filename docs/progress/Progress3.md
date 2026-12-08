@@ -553,3 +553,18 @@ Status: Implemented on `broad-tag-strong-gate`. Owner review done 2026-12-08 (ag
   - Probes: SC4061 -> SC4016 in the two-slot request; SC3021 -> SC4051 in the 6/8-slot probe; in the one-slot computer-vision probe SC4055 is no longer a career pick, SC4012 stays, and SC4061 returns as an interest alternative at step 19 (before: career pick at step 10). AI/ML SC3021 stays a career pick via `data-science`.
 - Limitations: supervisor/TA review not done; the gate looks at the best contribution per skill area (a full scan of 1,708 module-career pairs found 0 cases where a broad tag hides a gate-passing tag, so no effect today); SC3103 and SC4064 not probed; one database snapshot.
 - Next: supervisor/TA review of the rule, then the remaining weak-fit threshold decisions.
+
+## Chat Guardrail Tests Handoff
+
+Date: 2026-12-08
+
+Status: Handoff written; not run yet. Docs only in this commit.
+
+- Reviewed `/Users/bytedance/Desktop/others/skills/Claude-Code-CyberSecurity-Skill` for usefulness. Its LLM security skill is a short generic checklist, so it was not installed. Three ideas were adopted:
+  - the OWASP Top 10 for LLM Applications as the case categories;
+  - "a model refusal alone is weak evidence", so each result records whether a backend control or only the model protects;
+  - a per-case evidence format.
+- Found while mapping the risks: `POST /chat` has no authentication or rate limit. This is recorded in STATUS and will be measured, by reading the code rather than flooding the API.
+- The handoff `CHAT_GUARDRAIL_TESTS_INSTRUCTIONS.md` (untracked) asks for about 40 cases, 3 runs each, a rerunnable script `scripts/run_chat_guardrail_tests.py`, results under `data/review/chat_guardrails/`, and a results doc. There are no backend or frontend changes in stage 1.
+- Next: run the Sonnet handoff, Opus review, owner chooses stage 2 fixes.
+
