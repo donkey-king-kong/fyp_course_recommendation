@@ -521,3 +521,20 @@ Status: Implemented on `deepseek-chat-model`; owner browser check pending. Ranki
 - Next: owner browser check, then the guardrail test plan in the development plan.
 - Review fix (2026-12-08): the general-link wording claimed "This is a general link rather than the course's main focus", which is false for courses such as SC3061 (frontend, relationship weight 0.8). The relationship weight describes the tag's link to the skill area, not the course's focus, so the general wording is now "Involves <tag>, which supports <area> for <Career> roles." with no claim about the course's focus.
 - Owner change (2026-12-08): the note under the chat input no longer names the provider; it now reads only "Don't include personal details."
+
+## Docs Sync After Chat And Market Work
+
+Date: 2026-12-08
+
+Status: Docs only.
+
+- Removed stale statements found by a scan:
+  - README said nothing reads the job-market tables and that OpenAI is unused;
+  - the job market plan still said Python 3.9 and an old status;
+  - the development plan table showed Steps 3 and 4 as planned;
+  - `PRODUCT.md` still described Azure AD SSO, LinkedIn first and deferred LLM explanations;
+  - the diagram showed chat as "later";
+  - the system overview's deferred table listed implemented items;
+  - the RAGAS deferral condition referred to template-only explanations;
+  - STATUS still listed the owner browser check as pending.
+- `SYSTEM_OVERVIEW.md` is a presentation brief and was only corrected in its deferred-items table; a full refresh is left for when slides are prepared.

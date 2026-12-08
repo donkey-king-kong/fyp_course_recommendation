@@ -321,7 +321,7 @@ The explanation quality metrics (coverage, fidelity) are currently rule-based â€
 - **Faithfulness**: does the explanation only cite facts present in the student's profile and curriculum?
 - **Answer relevancy**: does the explanation actually address the student's career goal?
 
-**Deferred until:** The recommendation system has LLM-generated explanations (currently deterministic templates).
+**Deferred until:** the chat is stable. Since 2026-12-08 the explanation chat produces LLM-generated answers (DeepSeek, from fixed facts and catalog text), so the original condition is partly met; run RAGAS after the planned chat guardrail test plan.
 
 ### 6.4 A/B or interleaving test
 

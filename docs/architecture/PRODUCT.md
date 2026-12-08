@@ -51,9 +51,9 @@ Confirmed constraints:
 - Browser `localStorage` is prototype persistence only and must not be treated as trusted production storage.
 - If no curriculum guide is uploaded, the roadmap page should show an empty state rather than defaulting to static sample data as the student's roadmap.
 - The static roadmap JSON is sample/test data, not the final source of truth for a student's uploaded roadmap.
-- NTU SSO is planned through Microsoft Azure AD OAuth using MSAL, with Azure Object ID (`oid`) as the stable internal user identity.
-- Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, ML ranking, and LLM explanation generation are intentionally deferred.
-- Job-market evidence from scraped job postings (LinkedIn first, Software Engineer pilot) is the active priority; see [Job_Market_Plan.md](../plans/Job_Market_Plan.md).
+- Login uses Google Sign-In restricted to verified `@e.ntu.edu.sg` emails, enforced in the backend, with the Google `sub` claim as the stable user identity.
+- Neo4j, ChromaDB, LangGraph, embeddings and ML ranking are intentionally deferred. An LLM (DeepSeek) is used only in the explanation chat, where it rewrites backend facts and catalog text; it never ranks or scores.
+- Job-market evidence from scraped job postings (Indeed Singapore through JobSpy, Software Engineer pilot) feeds a capped ranking bonus; see [Job_Market_Plan.md](../plans/Job_Market_Plan.md).
 
 Open decisions:
 
