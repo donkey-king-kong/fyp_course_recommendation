@@ -130,3 +130,27 @@ curl -s -X POST http://127.0.0.1:8765/recommendations -H 'Content-Type: applicat
 ```
 
 In each pick, `scoreBreakdown.careerSkillEvidence` gives `skillArea`, `tag`, `relationshipWeight`, `tagConfidence` and `contributionScore`. The catalog-wide counts import `get_career_skill_evidence_contributions` from `backend/services/recommendation_service.py` and score the tags in `data/modules.json`, with `PYTHONPATH=.`. The 8-slot probe starts from the `software-engineer-csc-004` request in `/tmp/cf/bench.json`, sets `choiceSlotCodes` to six `SC3xxx` or eight `SC4xxx`, clears `choiceSlots` and `preferredRecommendationTags`, and sets `limit` to 8.
+
+## 9. Decision and result (2026-12-08)
+
+The owner chose option 2 on 2026-12-08, with `programming` as the only broad tag (`BROAD_CAREER_TAGS`). `web-development` was not added because the review found no evidence for it. The rule applies to all six careers. A broad tag still counts towards scores, so a course with other strong evidence keeps its score. The career fact now names the strongest specific, gate-passing contribution when the top contribution is broad. Supervisor/TA review was recommended but **not done**; this stays an open limitation.
+
+Before/after comparison (clean `main` and this branch, same database, market factor on):
+
+| Output | Before | After |
+| --- | --- | --- |
+| Frozen benchmark (24 cases, 106 picks) | nDCG@returned 0.7328, precision@returned 0.7778, fill 1.0, 0 violations | identical; no pick, score or reason changed; frozen Software Engineer cases 001-005 unchanged |
+| Coverage grid (180 cells) | 0 violations | identical picks; 0 violations |
+| Positioned scenarios | 8 pass / 0 fail / 1 inconclusive | identical picks; one fact text changed (SC4012) |
+| Counterfactuals | 7 pass / 0 fail / 1 inconclusive | identical picks; one fact text changed (SC4050) |
+
+As the review expected, no frozen pick changed. Only two fact texts changed: SC4012 now reads "Covers cybersecurity, a core part of secure software practice for Software Engineer roles." (was programming), and SC4050 now reads "Involves networks, which supports systems and infrastructure for Software Engineer roles." (was programming).
+
+Probes (before -> after):
+
+- `{"careerGoal":"software-engineer","studentFaculty":"CSC","choiceSlotCodes":["SC4xxx","SC3xxx"]}`: SC4061 (career, 19) -> SC4016 (career, 17, cybersecurity). SC3061 is unchanged.
+- 6 SC3xxx + 8 SC4xxx probe from case `software-engineer-csc-004`, preferences cleared, limit 8: SC3021 (career, 20) -> dropped, SC4051 (career, 49) took the slot. SC4055 and SC4012 were not in this run's top 8 even before the change (stronger picks filled the slots, unlike the review's snapshot), so their loss or retention is shown by the next probe.
+- One SC4xxx slot with interest `computer-vision`, completing each returned pick in turn: before, SC4055 (step 6) and SC4061 (step 10, career 29) were career picks. After, SC4055 is gone; SC4012 stays a career pick (27) with a cybersecurity fact; SC4061 only returns at step 19 as a labelled interest alternative (score 21), after 18 other career picks.
+- AI/ML case `ai-ml-engineer-csc-001`: SC3021 is still a career pick (score 19) via `data-science` in "model implementation foundations", not `programming`. SC4061 stays at 74 via `artificial-intelligence`.
+
+Limitations: the gate checks the best contribution per skill area, so a broad tag that outscores a non-broad tag in the same area hides the latter from the gate. I did not find such a case here but did not scan the catalog. SC3103 and SC4064 were not probed. Results are one database snapshot and the labels are unreviewed drafts.

@@ -208,6 +208,10 @@ The full follow-up captures remain temporary under `/private/tmp/recommendation-
 
 Since 2026-12-07 the backend adds a capped job-market bonus (at most 5 points) to Software Engineer career picks, and the factor is on by default. The frozen baseline is the factor-**off** result, so to reproduce it start the backend with `JOB_MARKET_FACTOR_ENABLED=false` (for example `JOB_MARKET_FACTOR_ENABLED=false .venv/bin/python -m uvicorn backend.main:app --port 8000`) before running the scripts above. With the factor on, the evaluator's score-consistency check includes `scoreBreakdown.marketBonus`; saved responses without that field are still checked as before.
 
+### 4.5 Broad-tag strong gate (2026-12-08)
+
+A broad tag (`programming`) can no longer pass the strong career gate alone. Against clean `main` on the same database with the market factor on, the 24-case benchmark (106 picks), 180-cell grid, positioned scenarios and counterfactuals have identical picks and scores. nDCG@returned stays 0.7328, precision@returned 0.7778, fill rate 1.0 and contract violations 0; positioned stays 8 pass / 1 inconclusive and counterfactuals 7 pass / 1 inconclusive. Frozen results did not change. Only two career fact texts changed (SC4012, SC4050). Details are in section 9 of the [broad-tag review](Career_Fit_Broad_Tag_Review_2026-12-08.md). Supervisor/TA review is not done.
+
 ---
 
 ## 5. Counterfactual Sensitivity Results
