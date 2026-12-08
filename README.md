@@ -88,7 +88,7 @@ source .venv/bin/activate
 python -m backend.database.load_job_market --meta data/raw/indeed/software_engineer_<run-time>.meta.json
 ```
 
-The loader creates `job_market_runs` and `job_market_skill_demand` if missing, counts dictionary skills per seniority level, and refuses to load the same run twice. Nothing reads these tables yet, so recommendations are unchanged.
+The loader creates `job_market_runs` and `job_market_skill_demand` if missing, counts dictionary skills per seniority level, and refuses to load the same run twice. The recommendation service reads them for the capped job-market bonus (on by default; `JOB_MARKET_FACTOR_ENABLED=false` turns it off).
 
 ## Recommendation Logic
 
@@ -104,7 +104,7 @@ The loader creates `job_market_runs` and `job_market_skill_demand` if missing, c
 - Missing prerequisites can be returned as planned prerequisite roadmap nodes and arrows when useful for planning.
 - Recommendation score breakdowns are returned by the API for inspection, but the roadmap UI does not display them yet.
 - Roadmap readiness is handled by `POST /roadmap/readiness`, including academic-standing requirements based on completed AU.
-- This project does not use Neo4j, ChromaDB, LangGraph, OpenAI, embeddings, ML ranking, backend user persistence, or production auth yet. Job posting collection (Indeed Singapore through JobSpy) has started; see the Job Collector section and [docs/plans/Job_Market_Plan.md](docs/plans/Job_Market_Plan.md).
+- This project does not use Neo4j, ChromaDB, LangGraph, embeddings, ML ranking, backend user persistence or server sessions yet. The `openai` package is used only to call DeepSeek for the explanation chat. Job posting collection (Indeed Singapore through JobSpy) has started; see the Job Collector section and [docs/plans/Job_Market_Plan.md](docs/plans/Job_Market_Plan.md).
 
 ## Pilot Student Skills Preview
 

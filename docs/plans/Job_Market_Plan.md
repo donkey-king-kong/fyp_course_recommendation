@@ -1,6 +1,6 @@
 # Job Market Plan: Software Engineer Pilot
 
-Status: in progress. Steps 1 to 3 (collector, dictionary, loader) implemented 2026-12-04; storage and LLM roles agreed 2026-12-04.
+Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07. Next: Data Engineer and repeat monthly runs.
 
 This plan replaces the November job-intelligence planning package (`project-records/swe-team/job-intelligence-llm-planner-20261110/`) as the working plan for job-market evidence. That package stays in the repo as a historical record. Its approval gates were sized for a production product, and it excluded job data from ranking. This plan is sized for the FYP and does use job data in ranking.
 
@@ -33,7 +33,7 @@ The scraper never runs when a student asks for recommendations. Scraping per req
 ```text
 Offline, monthly, started by hand
   collect_jobs.py (Python 3.13, JobSpy) -> raw postings in data/raw/ (local, git-ignored)
-  loader (backend Python 3.9) -> extract skills with the skill dictionary -> aggregate
+  loader (backend Python 3.12) -> extract skills with the skill dictionary -> aggregate
                               -> one job_market_runs row + its job_market_skill_demand rows
 
 Online, per recommendation request
@@ -176,7 +176,7 @@ Implemented. A command-line collector fetches Software Engineer postings in Sing
 - Files in `scraper/jobs/`: `indeed_source.py` (calls JobSpy and builds the fixed record), `seniority.py` (rule-based `entry` / `mid` / `senior` / `unknown` label), `collect_jobs.py` (command-line entry point), and `requirements.txt` (pinned `python-jobspy==1.5.0`).
 - Record fields: `job_id`, `source`, `title`, `company`, `location`, `date_posted`, `description`, `job_url`, `fetched_at`, `seniority`. No emails or poster fields are kept, and email addresses inside descriptions are replaced with `[email]`.
 - Raw output goes to `data/raw/indeed/<career>_<run-time>.jsonl`, which is git-ignored. `<run-time>` is the run's UTC start time, for example `2026-12-04T090830Z`, so runs never overwrite each other.
-- JobSpy runs in a separate Python 3.13 environment (`scraper/jobs/.venv`). The backend stays on Python 3.9 and never imports it.
+- JobSpy runs in a separate Python 3.13 environment (`scraper/jobs/.venv`). The backend runs on Python 3.12 and never imports it.
 - Exits with an error if JobSpy reports a block (429/403) or returns no rows, and does not retry.
 - LinkedIn and JobStreet could be added later as separate sources. Neither is part of this step.
 
@@ -263,7 +263,7 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 
 ### Later
 
-- Done (2026-12-07): the roadmap detail popup shows the `marketEvidence` line with the reason, without scores. The owner required this as the justification for market-driven picks (2026-12-07 review). It is an evidence sentence, not a score breakdown.
+- Done (2026-12-07): students can see the market justification. It first appeared as a line in the roadmap popup; since the chat stub (2026-12-07) it is a job-market fact in the "Why is this recommended?" chat answer, without scores. The owner required this as the justification for market-driven picks (2026-12-07 review). It is an evidence sentence, not a score breakdown.
 - A job-market panel in the UI.
 - A scheduled monthly run.
 - More careers, starting with Data Engineer.

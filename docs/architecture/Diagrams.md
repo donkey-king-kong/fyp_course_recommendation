@@ -58,7 +58,7 @@ The `Transcript Parser` is a tool. It reads the transcript and outputs `Complete
 
 The `Completed Courses` then become part of `Student Context`.
 
-`Tools` is a placeholder for future helpers such as job market data, course graph search, semantic search, AI workflow, or LLM response generation.
+`Tools` stands for helpers. Job-market data and LLM response generation for the explanation chat exist; course graph search and semantic search are future options.
 
 The recommendation logic should eventually use this context to answer:
 
@@ -116,8 +116,8 @@ flowchart TB
 
     LLMTags["LLM drafts tags"] -. later .-> Tags
     LLMExtract["LLM extraction"] -. optional .-> Loader
-    Chat["Pathway chat (LLM explains)"] -. later .-> Frontend
-    Service -. evidence .-> Chat
+    Chat["Explanation chat (DeepSeek explains facts)"] --> Frontend
+    Service -- evidence --> Chat
 ```
 
 See [Job_Market_Plan.md](../plans/Job_Market_Plan.md) for the table columns and the LLM guardrails.

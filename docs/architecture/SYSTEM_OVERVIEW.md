@@ -429,12 +429,12 @@ management; a benchmark test suite for ranking quality
 
 | Deferred item | Where it plugs in |
 |---|---|
-| More career goals beyond Software Engineer | New entries in `CAREER_SKILL_MAPPINGS` |
-| Job-market data (real posting skill demand) | Replace hand-tuned weights in `career_skill_mappings.py` |
+| More career goals | Six careers now exist; more would be new entries in `CAREER_SKILL_MAPPINGS` |
+| Job-market data (real posting skill demand) | Implemented for Software Engineer as a capped bonus (at most 5 points) added after the score gates (2026-12-07) |
 | ML / embedding ranking, semantic search | Sits beside the current SQL relevance filter |
-| LLM-generated advice / conversational queries | New service consuming the same Student Context |
+| LLM-generated advice / conversational queries | Explanation chat implemented (DeepSeek behind `POST /chat`, 2026-12-08); preference changes through chat remain deferred |
 | Backend user accounts & persistence | Currently browser-side (Zustand); move to DB |
-| Production authentication | Not yet implemented |
+| Production authentication | Google Sign-In (NTU emails) exists; server sessions are not yet implemented |
 | More majors beyond CSC | Roadmap data + profile `major` union type |
 
 The deterministic core is the **baseline** these enhancements will be measured against.

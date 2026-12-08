@@ -115,7 +115,7 @@ The project should be organized into clear responsibility layers:
 - Frontend layer: React pages, components, hooks, state, and API calls
 - API layer: FastAPI routers that receive requests and return responses
 - Service layer: business logic such as roadmap handling, transcript processing, student context building, and recommendation logic
-- Data access/tools layer: clients and utilities for Neo4j, ChromaDB, job posting sources, transcript parsing, and OpenAI
+- Data access/tools layer: clients and utilities for Neo4j, ChromaDB, job posting sources, transcript parsing, and the chat model (DeepSeek through the OpenAI SDK)
 - Data layer: static JSON files, databases, uploaded files, and external APIs
 
 Do not use a microservice architecture.
