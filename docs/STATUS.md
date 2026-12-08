@@ -60,6 +60,8 @@ The [development plan](plans/Development_Plan.md) replaces the old SSO-first seq
 - The pilot introductory/advanced course-depth judgments and weak-fit evidence threshold are provisional, not expert-calibrated. The first job source is Indeed Singapore via JobSpy, and the collector exists. Raw postings are git-ignored under `data/raw/`; seniority labels are untuned heuristics; JobSpy is a third-party scraper that may break; Indeed's terms are accepted by the owner but unreviewed. LinkedIn probes were rate-limited (two direct probes) or untested (JobSpy), and JobStreet returned 403.
 - The job-market ranking factor is on by default. It has been checked only by owner review of the two changed picks: no counterfactual, bootstrap or hand-labelling evaluation has been done, and the evidence is one run of 80 entry postings. Its evidence is shown in the chat stub answer, without scores. No skills-gap ranking model has been implemented. The DeepSeek chat explains only; it has had no evaluation beyond a handful of manual checks, and the owner browser check is pending. It receives only anonymised course facts; LangGraph only if chat becomes multi-step. RAGAS follows generated explanations. Keep the existing offline evaluator.
 - Neo4j, ChromaDB, embeddings, ML/LLM ranking and A/B infrastructure are not required for the pilot and remain deferred.
+- Weak Software Engineer career picks via the broad `programming` tag (for example SC4061 Computer Vision) and their overstated explanation fact are reviewed in [Career_Fit_Broad_Tag_Review_2026-12-08.md](evaluation/Career_Fit_Broad_Tag_Review_2026-12-08.md); fixes await the owner's decision.
+
 
 ## Documentation And Workflows
 
