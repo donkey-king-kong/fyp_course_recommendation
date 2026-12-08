@@ -162,7 +162,7 @@ export default function ChatPanel() {
         </button>
       </form>
       <p className="chat-panel-privacy">
-        Messages are sent to an external AI service (DeepSeek). Don't include personal details.
+        Don't include personal details.
       </p>
     </aside>
   )
