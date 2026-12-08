@@ -159,3 +159,16 @@
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+.chat-message .chat-message-note {
+  margin-top: 0.5rem;
+  color: var(--muted-text);
+  font-size: 0.75rem;
+}
+
+.chat-panel-privacy {
+  margin: 0;
+  padding: 0 1rem 0.75rem;
+  color: var(--muted-text);
+  font-size: 0.75rem;
+}

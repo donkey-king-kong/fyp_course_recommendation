@@ -125,6 +125,11 @@ export default function ChatPanel() {
             ].filter(Boolean).join(' ')}
           >
             <ChatMessageText text={message.text} />
+            {message.replySource === 'model' && (
+              <p className="chat-message-note">
+                AI-written from your recommendation facts. Check important details with official NTU sources.
+              </p>
+            )}
           </div>
         ))}
         {isSending && (
@@ -156,6 +161,9 @@ export default function ChatPanel() {
           Send
         </button>
       </form>
+      <p className="chat-panel-privacy">
+        Messages are sent to an external AI service (DeepSeek). Don't include personal details.
+      </p>
     </aside>
   )
 }

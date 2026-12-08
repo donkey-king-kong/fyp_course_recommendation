@@ -1,7 +1,7 @@
 import type { ChatRequest, ChatResponse } from '../types/chat'
 
 const CHAT_API_URL = 'http://127.0.0.1:8000/chat'
-const CHAT_TIMEOUT_MS = 15000
+const CHAT_TIMEOUT_MS = 30000 // longer than the backend's 20 s model timeout, so its fallback can arrive
 
 export async function sendChatMessage(request: ChatRequest): Promise<ChatResponse> {
   const controller = new AbortController()
