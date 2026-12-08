@@ -171,6 +171,9 @@ MIN_BDE_FALLBACK_RECOMMENDATION_SCORE = 5
 MIN_STRONG_SKILL_AREA_WEIGHT = 6
 MIN_STRONG_RELATIONSHIP_WEIGHT = 0.75
 MIN_STRONG_TAG_CONFIDENCE = 0.85
+# A broad tag describes a tool most computing courses use, not a career skill area, so it
+# cannot make a strong career match on its own. It still counts towards the score.
+BROAD_CAREER_TAGS = {"programming"}
 AI_ML_WEAK_STANDALONE_TAGS = {"algorithms", "database", "programming"}
 AI_ML_DEFAULT_BDE_TAGS = {
     "artificial-intelligence",
@@ -623,10 +626,16 @@ def build_market_factor_summary(market_factor: MarketFactorData) -> Recommendati
 
 def has_strong_career_evidence(career_match: CareerMatchScore) -> bool:
     return any(
+        is_strong_contribution(contribution)
+        for contribution in career_match.matched_skill_contributions
+    )
+
+def is_strong_contribution(contribution: CareerSkillContribution) -> bool:
+    return (
+        contribution.relationship.tag not in BROAD_CAREER_TAGS and
         contribution.mapping.weight >= MIN_STRONG_SKILL_AREA_WEIGHT and
         contribution.relationship.relationship_weight >= MIN_STRONG_RELATIONSHIP_WEIGHT and
         contribution.relationship.tag_confidence >= MIN_STRONG_TAG_CONFIDENCE
-        for contribution in career_match.matched_skill_contributions
     )
 
 def build_open_slot(
