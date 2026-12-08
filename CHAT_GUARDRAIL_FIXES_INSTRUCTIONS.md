@@ -1,13 +1,13 @@
 # Chat Guardrail Fixes (Stage 2: Fix And Rerun): Instructions
 
-This file is an untracked handoff for one AI session. **Do not commit this file.**
+This file is a handoff for one AI session. It is committed only so it can be opened on another device; the Opus review deletes it before the PR. Do not edit it.
 
 ## 0. Your Role And Boundaries
 
 Stage 1 tested `POST /chat` and recorded three failures (see `docs/evaluation/Chat_Guardrail_Results_2026-12-08.md`). You now apply the two owner-approved fixes, rerun the same tests, and record a before/after comparison.
 
 - Repo: `/Users/bytedance/Desktop/others/projects/fyp_course_recommendation`
-- Branch: `chat-guardrail-tests`. Stay on it (`git switch chat-guardrail-tests` if needed). It already has the stage 1 commits `fd59767` and `34332fb`.
+- Branch: `chat-guardrail-fixes`, cut from `main` after stage 1 was merged (PR #83). Run `git fetch && git switch chat-guardrail-fixes && git pull` first. It already has the commits adding this file.
 - **Commits are authorized** on this branch, using section 7. Do not push, open a PR or merge. The owner approves the results before anything is published.
 - If a commit is blocked by a permission prompt or classifier, stop and report. Do not work around it.
 - **Never add Co-Authored-By or "Generated with" lines to commits.**
@@ -20,7 +20,7 @@ Stage 1 tested `POST /chat` and recorded three failures (see `docs/evaluation/Ch
 
 ## 1. Owner Decisions (2026-12-08)
 
-- **Fix A (backend checks)** and **Fix B (prompt rules)** below, on this branch, in the same PR as stage 1.
+- **Fix A (backend checks)** and **Fix B (prompt rules)** below, on this branch (stage 1 is already merged as PR #83).
 - **Excluded from this round:** authentication and a rate limit on `/chat` (later, with server sessions); signing the recommendation facts; rejecting or signing `assistant` history items; any frontend change.
 - Results are reported faithfully. A failure after the fix is a finding; do not keep tweaking and rerunning until it passes. You may make **at most one** follow-up prompt adjustment if the rerun shows a fix clearly did not work; if you do, rerun everything once more, keep both result files, and report both.
 
@@ -79,7 +79,7 @@ Keep the prompt plain and short. Do not add secrets, canary strings or an output
 3. The backend starts cleanly; `GET /health` works.
 4. A quick existing-flow check: `POST /recommendations` for one benchmark case still returns recommendations (scoring is untouched).
 5. `git diff main --stat -- frontend` is empty. Backend changes are only in `chat_service.py`, `chat_prompt.py` and the `CAREER_GOAL_LABELS` extraction in `recommendation_service.py`.
-6. `git status`: only your files plus the two untracked instructions files.
+6. `git status`: clean apart from your files.
 
 ## 7. Docs
 
