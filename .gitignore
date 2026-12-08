@@ -19,3 +19,6 @@ data/raw/
 
 # Local Agent Flow telemetry
 project-records/agent-observability/runtime/
+
+# Real transcripts contain personal data; never commit them.
+data/*transcript*.pdf
