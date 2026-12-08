@@ -15,14 +15,20 @@ export interface ChatCourseContext {
   marketDetail: RecommendationMarketDetail | null
 }
 
+export interface ChatHistoryMessage {
+  role: 'student' | 'assistant'
+  text: string
+}
+
 export interface ChatRequest {
   message: string
   courseContext: ChatCourseContext | null
+  history: ChatHistoryMessage[]
 }
 
 export interface ChatResponse {
   reply: string
-  replySource: 'template'
+  replySource: 'template' | 'model'
 }
 
 export interface ChatMessage {
@@ -30,4 +36,5 @@ export interface ChatMessage {
   role: 'student' | 'assistant'
   text: string
   isError?: boolean
+  replySource?: 'template' | 'model'
 }

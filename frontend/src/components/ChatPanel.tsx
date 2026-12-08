@@ -125,6 +125,11 @@ export default function ChatPanel() {
             ].filter(Boolean).join(' ')}
           >
             <ChatMessageText text={message.text} />
+            {message.replySource === 'model' && (
+              <p className="chat-message-note">
+                AI-generated and may contain errors. Not official academic advice.
+              </p>
+            )}
           </div>
         ))}
         {isSending && (
@@ -156,6 +161,9 @@ export default function ChatPanel() {
           Send
         </button>
       </form>
+      <p className="chat-panel-privacy">
+        Don't include personal details.
+      </p>
     </aside>
   )
 }

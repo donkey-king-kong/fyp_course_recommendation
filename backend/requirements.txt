@@ -9,3 +9,5 @@ SQLAlchemy==2.0.52
 uvicorn[standard]==0.39.0
 google-auth==2.50.0
 requests==2.32.5
+# OpenAI SDK, used only to call DeepSeek's OpenAI-compatible chat API.
+openai==3.66.0

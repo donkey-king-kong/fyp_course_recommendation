@@ -510,7 +510,8 @@ def recommend_courses(
                         career_skill=(
                             (
                                 career_match.top_skill_contribution.mapping.skill,
-                                career_match.top_skill_contribution.mapping.rationale,
+                                career_match.top_skill_contribution.relationship.tag,
+                                career_match.top_skill_contribution.relationship.relationship_weight,
                             )
                             if career_match.top_skill_contribution
                             else None
