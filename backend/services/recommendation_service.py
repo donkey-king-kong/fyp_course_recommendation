@@ -171,6 +171,9 @@ MIN_BDE_FALLBACK_RECOMMENDATION_SCORE = 5
 MIN_STRONG_SKILL_AREA_WEIGHT = 6
 MIN_STRONG_RELATIONSHIP_WEIGHT = 0.75
 MIN_STRONG_TAG_CONFIDENCE = 0.85
+# A broad tag describes a tool most computing courses use, not a career skill area, so it
+# cannot make a strong career match on its own. It still counts towards the score.
+BROAD_CAREER_TAGS = {"programming"}
 AI_ML_WEAK_STANDALONE_TAGS = {"algorithms", "database", "programming"}
 AI_ML_DEFAULT_BDE_TAGS = {
     "artificial-intelligence",
@@ -440,6 +443,7 @@ def recommend_courses(
             market_result = market_factor.get_course_result(module.code)
             market_bonus = market_result.bonus
             ranked_score = adjusted_score + market_bonus
+            fact_contribution = get_fact_skill_contribution(career_match)
 
             score_breakdown = RecommendationScoreBreakdown(
                 careerTagScore=career_match.career_tag_score,
@@ -509,11 +513,11 @@ def recommend_courses(
                         career_label=format_career_goal_label(career_goal),
                         career_skill=(
                             (
-                                career_match.top_skill_contribution.mapping.skill,
-                                career_match.top_skill_contribution.relationship.tag,
-                                career_match.top_skill_contribution.relationship.relationship_weight,
+                                fact_contribution.mapping.skill,
+                                fact_contribution.relationship.tag,
+                                fact_contribution.relationship.relationship_weight,
                             )
-                            if career_match.top_skill_contribution
+                            if fact_contribution
                             else None
                         ),
                         fallback_signals=[
@@ -623,11 +627,35 @@ def build_market_factor_summary(market_factor: MarketFactorData) -> Recommendati
 
 def has_strong_career_evidence(career_match: CareerMatchScore) -> bool:
     return any(
+        is_strong_contribution(contribution)
+        for contribution in career_match.matched_skill_contributions
+    )
+
+def is_strong_contribution(contribution: CareerSkillContribution) -> bool:
+    return (
+        contribution.relationship.tag not in BROAD_CAREER_TAGS and
         contribution.mapping.weight >= MIN_STRONG_SKILL_AREA_WEIGHT and
         contribution.relationship.relationship_weight >= MIN_STRONG_RELATIONSHIP_WEIGHT and
         contribution.relationship.tag_confidence >= MIN_STRONG_TAG_CONFIDENCE
-        for contribution in career_match.matched_skill_contributions
     )
+
+# The fact should name the evidence that passed the gate. When the highest-scoring contribution
+# is a broad tag, describe the strongest specific one instead. Scoring and reason are unchanged.
+def get_fact_skill_contribution(
+    career_match: CareerMatchScore,
+) -> Optional[CareerSkillContribution]:
+    top_contribution = career_match.top_skill_contribution
+
+    if not top_contribution or top_contribution.relationship.tag not in BROAD_CAREER_TAGS:
+        return top_contribution
+
+    strong_contributions = [
+        contribution
+        for contribution in career_match.matched_skill_contributions
+        if is_strong_contribution(contribution)
+    ]
+
+    return get_top_skill_contribution(strong_contributions) or top_contribution
 
 def build_open_slot(
     slot: RecommendationChoiceSlot,

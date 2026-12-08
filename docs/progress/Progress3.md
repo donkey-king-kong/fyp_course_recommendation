@@ -538,3 +538,18 @@ Status: Docs only.
   - the RAGAS deferral condition referred to template-only explanations;
   - STATUS still listed the owner browser check as pending.
 - `SYSTEM_OVERVIEW.md` is a presentation brief and was only corrected in its deferred-items table; a full refresh is left for when slides are prepared.
+
+## Broad Tag Strong Gate
+
+Date: 2026-12-08
+
+Status: Implemented on `broad-tag-strong-gate`. Owner review done 2026-12-08 (agreed with all five removed courses, both replacements and the rule); independent supervisor/TA review not done.
+
+- Changed: `backend/services/recommendation_service.py` (`BROAD_CAREER_TAGS`, `is_strong_contribution`, `get_fact_skill_contribution`); docs listed below. No weight, threshold, tag, mapping or benchmark change.
+- How it works: a contribution whose tag is `programming` no longer counts in `has_strong_career_evidence`; it still counts in scores. The career fact uses the strongest specific gate-passing contribution when the top one is broad. `top_skill_contribution`, `reason` and `scoreBreakdown.careerSkillEvidence` are unchanged. The interest pass has no career gate, so these courses can return as labelled interest alternatives.
+- Verification (clean `main` worktree vs branch, same database, market factor on):
+  - Benchmark, grid, positioned scenarios and counterfactuals: identical picks and scores; no pick changed, so frozen cases 001-005 are unchanged. nDCG@returned 0.7328, precision@returned 0.7778, fill 1.0, 0 violations on both. Positioned 8/0/1 and counterfactuals 7/0/1 pass/fail/inconclusive on both.
+  - Fact text changed for two picks: SC4012 (programming -> cybersecurity) and SC4050 (programming -> networks).
+  - Probes: SC4061 -> SC4016 in the two-slot request; SC3021 -> SC4051 in the 6/8-slot probe; in the one-slot computer-vision probe SC4055 is no longer a career pick, SC4012 stays, and SC4061 returns as an interest alternative at step 19 (before: career pick at step 10). AI/ML SC3021 stays a career pick via `data-science`.
+- Limitations: supervisor/TA review not done; the gate looks at the best contribution per skill area (a full scan of 1,708 module-career pairs found 0 cases where a broad tag hides a gate-passing tag, so no effect today); SC3103 and SC4064 not probed; one database snapshot.
+- Next: supervisor/TA review of the rule, then the remaining weak-fit threshold decisions.
