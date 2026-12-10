@@ -7,7 +7,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-from sqlalchemy import select
+from sqlalchemy import delete, select
 
 from backend.database.connection import SessionLocal, engine
 from backend.models import Base, JobMarketRunModel, JobMarketSkillDemandModel
@@ -17,6 +17,7 @@ from backend.services.job_market_skill_matching import (
     count_postings_by_seniority,
     count_skills_by_seniority,
 )
+from backend.services.job_market_title_filter import TITLE_FILTER_VERSION, filter_on_topic, has_title_rules
 
 SKILL_DICTIONARIES = {
     "software-engineer": Path(__file__).resolve().parents[2] / "data" / "skills" / "swe_skill_taxonomy.json",
@@ -42,24 +43,31 @@ def build_run(meta: dict[str, Any], dictionary_version: str) -> JobMarketRunMode
         skill_dictionary_version=dictionary_version,
     )
 
-def run_exists(session: Any, run: JobMarketRunModel) -> bool:
+def find_existing_run_id(session: Any, run: JobMarketRunModel) -> int | None:
     query = select(JobMarketRunModel.id).where(
         JobMarketRunModel.career_goal == run.career_goal,
         JobMarketRunModel.source == run.source,
         JobMarketRunModel.started_at == run.started_at,
     )
-    return session.execute(query).first() is not None
+    row = session.execute(query).first()
+    return row[0] if row else None
 
-def fill_counts(run: JobMarketRunModel, postings: list[dict[str, Any]]) -> None:
+def delete_run(session: Any, run_id: int) -> None:
+    session.execute(delete(JobMarketSkillDemandModel).where(JobMarketSkillDemandModel.run_id == run_id))
+    session.execute(delete(JobMarketRunModel).where(JobMarketRunModel.id == run_id))
+
+# postings_collected counts every de-duplicated posting; the level totals count on-topic postings only.
+def fill_counts(run: JobMarketRunModel, all_postings: list[dict[str, Any]], postings: list[dict[str, Any]]) -> None:
     totals = count_postings_by_seniority(postings)
-    run.postings_collected = len(postings)
+    run.postings_collected = len(all_postings)
     run.entry_postings = totals["entry"]
     run.mid_postings = totals["mid"]
     run.senior_postings = totals["senior"]
     run.unknown_postings = totals["unknown"]
 
 # Everything is added in one transaction, so a failed load leaves no half-written run.
-def load_run(meta_path: Path) -> int:
+# With reload, an already-loaded run is deleted and loaded again in that same transaction.
+def load_run(meta_path: Path, reload: bool = False) -> int:
     meta = read_json(meta_path)
     dictionary_path = SKILL_DICTIONARIES.get(meta["career_goal"])
     if dictionary_path is None:
@@ -69,25 +77,36 @@ def load_run(meta_path: Path) -> int:
     if dictionary["career"] != meta["career_goal"]:
         print(f"Dictionary career '{dictionary['career']}' does not match run career '{meta['career_goal']}'.")
         return 1
+    if not has_title_rules(meta["career_goal"]):
+        print(f"No title filter rules are defined for career '{meta['career_goal']}'.")
+        return 1
 
     Base.metadata.create_all(
         bind=engine, tables=[JobMarketRunModel.__table__, JobMarketSkillDemandModel.__table__]
     )
-    run = build_run(meta, dictionary["version"])
+    # The filter version is part of the stored version, so filtered and unfiltered runs never pool.
+    run = build_run(meta, f"{dictionary['version']}+{TITLE_FILTER_VERSION}")
     with SessionLocal() as session:
-        if run_exists(session, run):
+        existing_id = find_existing_run_id(session, run)
+        if existing_id is not None and not reload:
             print(f"Run {run.career_goal}/{run.source} started at {meta['started_at']} was already loaded. Nothing changed.")
             return 0
         if meta["status"] != "success":
+            if existing_id is not None:
+                delete_run(session, existing_id)
             session.add(run)
             session.commit()
             print(f"Recorded run {run.id} with status '{meta['status']}' and no skill rows.")
             return 0
 
-        postings = read_postings(meta_path.parent / meta["postings_file"])
-        fill_counts(run, postings)
+        all_postings = read_postings(meta_path.parent / meta["postings_file"])
+        postings, dropped = filter_on_topic(meta["career_goal"], all_postings)
+        fill_counts(run, all_postings, postings)
         counts = count_skills_by_seniority(postings, build_skill_patterns(dictionary))
         try:
+            if existing_id is not None:
+                delete_run(session, existing_id)
+                print(f"Deleted previously loaded run {existing_id} for reload.")
             session.add(run)
             session.flush()
             session.add_all(
@@ -98,6 +117,7 @@ def load_run(meta_path: Path) -> int:
         except Exception:
             session.rollback()
             raise
+        print(f"Title filter {TITLE_FILTER_VERSION}: {len(all_postings)} raw, {len(postings)} kept, {len(dropped)} dropped.")
         print_summary(run, counts, dictionary)
     return 0
 
@@ -112,14 +132,18 @@ def top_skills(counts: dict[Any, int], levels: tuple, total: int, limit: int = 1
 def print_summary(run: JobMarketRunModel, counts: dict[Any, int], dictionary: dict[str, Any]) -> None:
     labels = {skill["id"]: skill["label"] for skill in dictionary["skills"]}
     print(f"Loaded run {run.id} ({run.career_goal}, dictionary {run.skill_dictionary_version}).")
+    non_senior = run.entry_postings + run.mid_postings + run.unknown_postings
+    on_topic = non_senior + run.senior_postings
     print(
-        f"Postings: {run.postings_collected} total, entry {run.entry_postings}, mid {run.mid_postings}, "
-        f"senior {run.senior_postings}, unknown {run.unknown_postings}"
+        f"Postings: {run.postings_collected} collected, {on_topic} on-topic: entry {run.entry_postings}, "
+        f"mid {run.mid_postings}, senior {run.senior_postings}, unknown {run.unknown_postings} "
+        f"(non-senior {non_senior})"
     )
     print(f"Skill rows: {len(counts)}")
     for name, levels, total in (
         ("entry only", ("entry",), run.entry_postings),
-        ("all levels", SENIORITY_LEVELS, run.postings_collected),
+        ("non-senior", ("entry", "mid", "unknown"), non_senior),
+        ("all on-topic levels", SENIORITY_LEVELS, on_topic),
     ):
         print(f"Top 10 skills, {name}:")
         for skill_id, share in top_skills(counts, levels, total):
@@ -128,8 +152,13 @@ def print_summary(run: JobMarketRunModel, counts: dict[Any, int], dictionary: di
 def main() -> None:
     parser = argparse.ArgumentParser(description="Load one job market collector run into the database.")
     parser.add_argument("--meta", type=Path, required=True, help="Path to the run's .meta.json file.")
+    parser.add_argument(
+        "--reload",
+        action="store_true",
+        help="If the run is already loaded, delete it and its skill rows and load it again.",
+    )
     args = parser.parse_args()
-    sys.exit(load_run(args.meta))
+    sys.exit(load_run(args.meta, reload=args.reload))
 
 if __name__ == "__main__":
     main()
