@@ -1,8 +1,8 @@
 {
-  "version": "v1",
+  "version": "v2",
   "career": "data-engineer",
   "createdAt": "2026-12-10",
-  "basis": "Indeed Singapore, data engineer / junior data engineer / graduate data engineer, 217 postings collected 2026-12-10",
+  "basis": "Indeed Singapore, data engineer / junior data engineer / graduate data engineer searches collected 2026-12-10: 103 on-topic postings of 217 after title filter t1",
   "reusedFromDictionary": "software-engineer v1",
   "skills": [
     {
@@ -25,38 +25,6 @@
       "ledgerSkillId": "programming-foundations"
     },
     {
-      "id": "typescript",
-      "label": "TypeScript",
-      "category": "language",
-      "synonyms": [
-        "typescript"
-      ],
-      "ledgerSkillId": "programming-foundations"
-    },
-    {
-      "id": "c-cpp",
-      "label": "C/C++",
-      "category": "language",
-      "synonyms": [
-        "c++",
-        "c/c++",
-        "c programming",
-        "c language",
-        "cpp"
-      ],
-      "ledgerSkillId": "programming-foundations"
-    },
-    {
-      "id": "c-sharp",
-      "label": "C#",
-      "category": "language",
-      "synonyms": [
-        "c#",
-        "c sharp"
-      ],
-      "ledgerSkillId": "programming-foundations"
-    },
-    {
       "id": "sql",
       "label": "SQL",
       "category": "language",
@@ -74,18 +42,6 @@
         "shell script",
         "shell scripting",
         "shell scripts"
-      ],
-      "ledgerSkillId": "programming-foundations"
-    },
-    {
-      "id": "html-css",
-      "label": "HTML/CSS",
-      "category": "language",
-      "synonyms": [
-        "html",
-        "css",
-        "html5",
-        "css3"
       ],
       "ledgerSkillId": "programming-foundations"
     },
@@ -338,17 +294,6 @@
       "ledgerSkillId": "software-engineering-practice"
     },
     {
-      "id": "microservices",
-      "label": "Microservices",
-      "category": "architecture",
-      "synonyms": [
-        "microservices",
-        "microservice",
-        "micro-services"
-      ],
-      "ledgerSkillId": "distributed-systems"
-    },
-    {
       "id": "rest-api",
       "label": "REST APIs",
       "category": "architecture",
@@ -472,17 +417,6 @@
       "ledgerSkillId": "software-engineering-practice"
     },
     {
-      "id": "sdlc",
-      "label": "Software development life cycle",
-      "category": "practice",
-      "synonyms": [
-        "sdlc",
-        "software development life cycle",
-        "software development lifecycle"
-      ],
-      "ledgerSkillId": "software-delivery-management"
-    },
-    {
       "id": "documentation",
       "label": "Technical documentation",
       "category": "practice",
@@ -501,19 +435,6 @@
         "application security",
         "owasp",
         "security best practices"
-      ],
-      "ledgerSkillId": null
-    },
-    {
-      "id": "authentication",
-      "label": "Authentication and authorization",
-      "category": "security",
-      "synonyms": [
-        "oauth",
-        "jwt",
-        "authentication",
-        "authorization",
-        "sso"
       ],
       "ledgerSkillId": null
     },
@@ -594,20 +515,6 @@
       "ledgerSkillId": null
     },
     {
-      "id": "rpa-lowcode",
-      "label": "Low-code and RPA",
-      "category": "framework",
-      "synonyms": [
-        "low-code",
-        "low code",
-        "rpa",
-        "power automate",
-        "outsystems",
-        "mendix"
-      ],
-      "ledgerSkillId": null
-    },
-    {
       "id": "devops",
       "label": "DevOps",
       "category": "devops",
@@ -661,7 +568,6 @@
       "label": "Apache Spark",
       "category": "data",
       "synonyms": [
-        "spark",
         "apache spark",
         "pyspark",
         "spark sql"
