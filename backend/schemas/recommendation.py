@@ -350,7 +350,7 @@ class CourseRecommendation(BaseModel):
             "It quotes the skill, the posting share and the posting count."
         ),
         examples=[
-            "Catalog text teaches Python, which appears in 35% of 80 entry-level "
+            "Catalog text teaches Python, which appears in 35% of 124 non-senior "
             "Software Engineer postings (Indeed Singapore)."
         ],
     )
