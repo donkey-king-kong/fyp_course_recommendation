@@ -648,3 +648,19 @@ Status: DE1 done on `data-engineer-market-run`. DE2 (course tags) next; the fact
 - Limitations: most junior and graduate results are not data-engineering roles (15 of 65 entry titles mention data), so entry-level shares are diluted; owner decision needed before DE3. Plain `spark` and `airflow` keep 3 known non-software matches. Dictionary not yet owner-reviewed.
 - Next: DE2 course tags for the new skill IDs.
 
+## Job Market Title Filter And Non-Senior Levels
+
+Date: 2026-12-10
+
+Status: Implemented on `job-market-title-filter`. The title-filter judgement calls and one changed Software Engineer pick are pending owner review.
+
+- Changed:
+  - `backend/services/job_market_title_filter.py` (new, `t1`): include and exclude title rules for Software Engineer and Data Engineer;
+  - `backend/database/load_job_market.py`: filters before counting, stores `<dictionary>+t1`, prints raw / kept / dropped, and adds `--reload`;
+  - `backend/services/job_market_settings.py`: `JOB_MARKET_SENIORITY_LEVELS = ("entry", "mid", "unknown")` and `describe_seniority_levels`, used by the market evidence line, the explanation fact and the chat fact sheet ("non-senior");
+  - `data/skills/data_engineer_skill_taxonomy.json` rebuilt as `v2` (71 skills) from on-topic postings;
+  - [title filter review](../evaluation/Job_Market_Title_Filter_Review_2026-12-10.md).
+- Results: Software Engineer run 3 (`v1+t1`): 174 of 227 on-topic, 124 non-senior. Data Engineer run 4 (`v2+t1`): 103 of 217 on-topic, 48 non-senior. Across 24 benchmark cases and the 180-cell grid, one slot changes: `software-engineer-csc-003` BDE `SC4063` to `SC4012` (secure coding 20% vs networking 8% of non-senior postings). `software-engineer-csc-014` keeps `SC4052`. Other careers unchanged and `disabled`; with the factor off all picks equal the earlier results.
+- Limitations: the filter is the author's, from titles only; Data Engineer is below the 50 minimum; the diagram render check could not run (`playwright` missing in `/tmp/diagram-check`).
+- Next: owner review of the changed pick and the filter judgement calls; DE2 course tags.
+

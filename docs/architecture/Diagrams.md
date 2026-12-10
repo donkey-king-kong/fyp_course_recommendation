@@ -289,7 +289,7 @@ flowchart TB
     subgraph Offline["Offline, monthly, started by hand"]
         Indeed["Indeed Singapore"] --> Collector["Job collector<br/>scraper/jobs (Python 3.13, JobSpy)"]
         Collector --> Raw["Raw postings<br/>data/raw (local, git-ignored)"]
-        Raw --> Loader["Loader<br/>skill extraction + aggregation"]
+        Raw --> Loader["Loader<br/>title filter (on-topic postings only)<br/>+ skill extraction + aggregation"]
         Dictionary["Skill dictionary"] --> Loader
         Loader --> Runs[("job_market_runs<br/>career, source, started_at, finished_at")]
         Loader --> Demand[("job_market_skill_demand<br/>skill, seniority, posting_count")]

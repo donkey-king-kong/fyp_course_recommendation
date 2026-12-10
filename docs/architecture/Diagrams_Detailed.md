@@ -301,12 +301,14 @@ How `load_market_factor` decides the bonus for one request. Constants are in `ba
 flowchart TB
     Start(["load_market_factor(career)"]) --> En{"JOB_MARKET_FACTOR_ENABLED<br/>is not 'false'?"}
     En -->|"no"| Disabled["status: disabled, every bonus 0"]
-    En -->|"yes"| Runs{"Any successful run<br/>for this career?"}
-    Runs -->|"no"| NoRun["status: no-run, every bonus 0<br/>(today: every career except Software Engineer)"]
+    En -->|"yes"| Career{"Career in<br/>JOB_MARKET_FACTOR_CAREERS?<br/>(today: Software Engineer only)"}
+    Career -->|"no"| Disabled
+    Career -->|"yes"| Runs{"Any successful run<br/>for this career?"}
+    Runs -->|"no"| NoRun["status: no-run, every bonus 0"]
     Runs -->|"yes"| Recent{"Any run in the last 120 days?"}
     Recent -->|"no"| Stale["status: stale, every bonus 0"]
-    Recent -->|"yes"| Pool["Pool up to 3 newest runs that share<br/>the newest skill-dictionary version"]
-    Pool --> Count["Read posting counts for the chosen<br/>seniority levels (today: entry only)"]
+    Recent -->|"yes"| Pool["Pool up to 3 newest runs that share the newest<br/>stored version (dictionary + title filter, e.g. v1+t1)"]
+    Pool --> Count["Read on-topic posting counts for the chosen<br/>seniority levels (today: non-senior)"]
     Count --> Enough{"At least 50 pooled postings?"}
     Enough -->|"no"| Insufficient["status: insufficient-postings, every bonus 0"]
     Enough -->|"yes"| Demand["Skill demand = posting share / 30%, capped at 1;<br/>skills in fewer than 5 postings count as no evidence"]
