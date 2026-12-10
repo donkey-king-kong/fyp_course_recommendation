@@ -3,6 +3,7 @@ from typing import Optional
 
 from backend.schemas.recommendation import RecommendationExplanationFact, RecommendationMarketDetail
 from backend.services.job_market_factor import SOURCE_LABELS, CourseMarketResult, MarketFactorData
+from backend.services.job_market_settings import describe_seniority_levels
 
 # Small pure helpers that turn the ranking inputs into plain-English facts for the student.
 # Each fact reuses the same condition as build_recommendation_reason, so a fact never claims
@@ -82,13 +83,13 @@ def build_market_fact(
         return None
 
     source = SOURCE_LABELS.get(market.source or "", market.source or "job ads")
-    levels = "/".join(market.seniority_levels)
+    levels = describe_seniority_levels(market.seniority_levels)
     month = format_collected_month(market.collected_at)
     collected = f" (collected {month})" if month else ""
 
     return make_fact(
         "job-market",
-        f"{result.skill_count} of {market.postings} {levels}-level {career_label} job ads "
+        f"{result.skill_count} of {market.postings} {levels} {career_label} job ads "
         f"on {source} mention {result.skill_label}{collected}.",
     )
 

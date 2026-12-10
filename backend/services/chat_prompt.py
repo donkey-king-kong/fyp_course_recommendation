@@ -3,6 +3,7 @@ from typing import Optional
 
 from backend.schemas.chat import ChatCourseContext, ChatHistoryMessage
 from backend.services.chat_model_settings import CHAT_MODEL_MAX_HISTORY
+from backend.services.job_market_settings import describe_seniority_levels
 
 SYSTEM_PROMPT = (
     "You explain NTU course recommendations to a student. "
@@ -128,9 +129,9 @@ def build_fact_sheet(context: ChatCourseContext) -> str:
     market = context.marketDetail
 
     if market is not None:
-        levels = ", ".join(market.seniorityLevels)
+        levels = describe_seniority_levels(market.seniorityLevels)
         lines.append(
-            f"Job market: {market.skillPostings} of {market.postings} {levels}-level postings "
+            f"Job market: {market.skillPostings} of {market.postings} {levels} postings "
             f"from {market.source} mention {market.skillLabel}"
             + (f" (collected {market.collectedAt})." if market.collectedAt else ".")
         )

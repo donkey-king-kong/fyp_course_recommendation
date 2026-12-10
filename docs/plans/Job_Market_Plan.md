@@ -1,6 +1,6 @@
 # Job Market Plan: Software Engineer Pilot
 
-Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07. Next: Data Engineer and repeat monthly runs.
+Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07; title filter and non-senior levels 2026-12-10, owner-reviewed the same day. Next: Data Engineer course tags (DE2) and repeat monthly runs.
 
 This plan replaces the November job-intelligence planning package (`project-records/swe-team/job-intelligence-llm-planner-20261110/`) as the working plan for job-market evidence. That package stays in the repo as a historical record. Its approval gates were sized for a production product, and it excluded job data from ranking. This plan is sized for the FYP and does use job data in ranking.
 
@@ -48,12 +48,16 @@ Storage is the PostgreSQL database only (owner decision, 2026-12-04). There is n
 Every posting keeps its seniority label (`entry`, `mid`, `senior`, `unknown`), and skill counts are stored per level. Nothing is filtered out when saving. The recommender chooses which levels to use through a backend setting that students never see (owner decision, 2026-12-04):
 
 ```python
-JOB_MARKET_SENIORITY_LEVELS = ("entry",)  # fresh-graduate phase
+JOB_MARKET_SENIORITY_LEVELS = ("entry", "mid", "unknown")  # non-senior postings (owner decision 2026-12-10)
 ```
 
-A skill's demand share is then the sum of its counts for the chosen levels divided by the sum of postings for those levels. Changing the setting needs no new scrape, and old runs can be re-read with the new levels. Storing every level also allows comparing entry and senior shares on the same month, which is the evidence for deciding whether to include more levels later.
+From 2026-12-04 to 2026-12-10 the setting was `("entry",)`. It changed to non-senior postings once the title filter (below) removed unrelated jobs and left too few on-topic entry postings; students see the words "non-senior". A skill's demand share is then the sum of its counts for the chosen levels divided by the sum of postings for those levels. Changing the setting needs no new scrape, and old runs can be re-read with the new levels. Storing every level also allows comparing entry and senior shares on the same month, which is the evidence for deciding whether to include more levels later.
 
 To collect enough entry-level postings, each run also searches junior and graduate terms. This deliberately over-samples junior roles, so the combined all-levels mix is not a representative picture of the whole market. Comparing levels with each other is fine.
+
+### Title filter: count only on-topic postings
+
+Indeed's searches return many unrelated jobs (mechanical, quality, BIM, data-centre facility roles). Since 2026-12-10 the loader keeps only postings whose title matches the career's role (`backend/services/job_market_title_filter.py`, version `t1`; rules and every title are in the [title filter review](../evaluation/Job_Market_Title_Filter_Review_2026-12-10.md)). Raw postings stay unchanged; the filter is applied when loading, so changing it needs no new scrape.
 
 ### Table: `job_market_runs`
 
@@ -69,12 +73,12 @@ One row per scraper run for one career.
 | `started_at` | timestamp with time zone | When the scraper started for this career. Unique together with `career_goal` and `source`, so the same run cannot be loaded twice. |
 | `finished_at` | timestamp with time zone | When the scraper finished. |
 | `status` | varchar(20) | `success`, `blocked` or `failed`. Only `success` runs are used for ranking. |
-| `postings_collected` | integer | Postings after de-duplication by job ID across all search terms. |
-| `entry_postings` | integer | Postings labelled `entry`. |
-| `mid_postings` | integer | Postings labelled `mid`. |
-| `senior_postings` | integer | Postings labelled `senior`. |
-| `unknown_postings` | integer | Postings labelled `unknown`. |
-| `skill_dictionary_version` | varchar(30) | Version of the skill dictionary used, so runs can be compared fairly. |
+| `postings_collected` | integer | Postings after de-duplication by job ID across all search terms, before the title filter. |
+| `entry_postings` | integer | On-topic postings labelled `entry`. |
+| `mid_postings` | integer | On-topic postings labelled `mid`. |
+| `senior_postings` | integer | On-topic postings labelled `senior`. |
+| `unknown_postings` | integer | On-topic postings labelled `unknown`. |
+| `skill_dictionary_version` | varchar(30) | Skill dictionary version plus title filter version, for example `v1+t1`, so runs can be compared fairly. Runs only pool with runs of the same string, so filtered and unfiltered runs never mix. |
 
 ### Table: `job_market_skill_demand`
 
@@ -214,7 +218,7 @@ First run (2026-12-04): 150 + 50 + 50 postings returned, 227 after de-duplicatio
 
 ### Step 4: Course-skill tags
 
-Drafted, pending owner review.
+Drafted 2026-12-04, then owner-reviewed the same day (below).
 
 - Tags use the dictionary's fine-grained skill IDs (for example `sql`, `networking`), not the six broad ledger IDs, because broad IDs are too coarse for market demand to tell courses apart. They live in `data/course_skill_tags.json`. `data/student_skill_evidence.json` is unchanged, and the broad link stays available through each skill's `ledgerSkillId`.
 - Each tag has a depth, an exact excerpt from the course's catalog title or description that shows the course teaches the skill, and a note for borderline or disputed cases. At most 6 tags per course.
@@ -233,10 +237,10 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 - **Cap of 5 (judgement):** this is half the existing 10-point near-tie window (`DIVERSITY_RELEVANCE_TIE_THRESHOLD`). It is below the faculty boost (8), the MPE boost (12) and one preference match (21). It can only decide close contests.
 - **Course score:** `course_market` is the highest demand among the course's approved tags. Tags are not added up, so a course with more tags gains no advantage. Overlapping skills form one family and count once (the max); the first family is `sql` + `sql-databases`.
 - **Demand:** `demand = min(1, share / 0.30)`. Here `share` is the number of postings mentioning the skill, divided by all postings at the levels in `JOB_MARKET_SENIORITY_LEVELS`. A share of 30% or more counts as fully in demand (judgement), so very common skills cannot dominate.
-- **Depth:** depth is not weighted. Entry-level postings ask for working knowledge, which introductory courses provide. Depth stays stored for explanations, and is revisited if mid or senior levels are added.
-- **Runs:** the bonus uses up to the latest 3 successful runs for the career. Each run must have started within 120 days and use the same dictionary version. Counts and totals are summed across runs before the share is computed.
+- **Depth:** depth is not weighted. Entry-level postings ask for working knowledge, which introductory courses provide. Depth stays stored for explanations. Mid and unknown postings are counted since 2026-12-10; depth is revisited if senior postings are ever added.
+- **Runs:** the bonus uses up to the latest 3 successful runs for the career. Each run must have started within 120 days and use the same stored version (dictionary plus title filter, for example `v1+t1`). Counts and totals are summed across runs before the share is computed.
 - **Minimum evidence (judgement):**
-  - at least 50 postings at the selected levels;
+  - at least 50 on-topic postings at the selected levels (non-senior since 2026-12-10);
   - at least 5 postings for a skill to count.
 - **When the bonus is 0:** if a rule fails, the bonus is 0 and the response records the reason: `disabled`, `no-run`, `stale` or `insufficient-postings`.
 - **Placement:** the bonus is added after the `MIN_ASSIGNED_RECOMMENDATION_SCORE` gate and the strong-career-evidence check, so it can never create strong evidence or rescue a weak course. `recommendationConfidence` keeps using the pre-bonus score. The bonus is stored separately in the score breakdown, which is not shown in the UI.
@@ -244,7 +248,7 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 - **Unchanged:** hard filters, prerequisites, slot rules and exclusions.
 - **Run IDs:** responses record which run IDs were used.
 - **Switch:** the environment variable `JOB_MARKET_FACTOR_ENABLED`, read at call time. The owner decided on 2026-12-07 to ship the factor **on by default**, before Step 6; only the value `false` turns it off. It stays permanently, so the factor can be compared off and on and turned off if data goes bad.
-- **Explanation:** when the bonus is at least 1, the backend may return a one-line, evidence-backed note, for example "teaches Python, asked for in 35% of 80 entry-level Software Engineer postings". It is not a score breakdown.
+- **Explanation:** when the bonus is at least 1, the backend may return a one-line, evidence-backed note, for example "appears in 20% of 124 non-senior Software Engineer postings (Indeed Singapore)" (it said "entry-level" until 2026-12-10). It is not a score breakdown.
 
 ### Step 6: Evaluation
 
@@ -258,6 +262,11 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
   - `software-engineer-csc-003` BDE slot, `SC4012` Software Security to `SC4063` Network Security (tied at 43 before the bonus; networking is in 19% of entry postings). Accepted **on condition** that students see the reason, which is the `marketEvidence` line; showing it in the UI is planned below.
   - `software-engineer-csc-014` MPE slot, `SC4050` Parallel Computing to `SC4052` Cloud Computing (cloud computing is in 26% of entry postings). Accepted.
   The factor stays on. Repeat this review of changed picks after each new run is loaded.
+  These numbers are history: run 1 was unfiltered and entry-only. It was reloaded on 2026-12-10 as run 3 (`v1+t1`).
+- **Changed picks after the title filter and non-senior levels (2026-12-10), owner-reviewed 2026-12-10:** run 3, 124 non-senior on-topic postings. Compared with the run 1 results across the 24 benchmark cases and the 180-cell grid, one slot changes:
+  - `software-engineer-csc-003` BDE slot, `SC4063` Network Security back to `SC4012` Software Security. Both are 43 before the bonus. `SC4063` falls from 3 to 1 (networking 15 of 80 entry postings, 19%, became 10 of 124, 8%; its encryption tag is 6 of 124). `SC4012` rises from 2 to 3 (secure coding 9 of 80, 11%, became 25 of 124, 20%). The 2026-12-07 acceptance of `SC4063` therefore no longer holds. The owner accepted `SC4012` on 2026-12-10: the earlier `SC4063` win came from off-topic postings, and `SC4012` was also the pre-factor pick.
+  - `software-engineer-csc-014` MPE slot keeps `SC4052` (cloud computing 24 of 124, 19%, bonus 3, was 4).
+  - No other career changes; with the switch off, all picks equal the pre-change results.
 - **Optional, not scheduled:** the counterfactual runs, the bootstrap stability check, the `("entry", "mid")` comparison and the hand-labelling below. They would strengthen the evidence for the report but do not block other work.
 - Hand-label about 50 postings to measure extraction precision and recall.
 
@@ -272,7 +281,7 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 
 Status: approved by the owner 2026-12-10. DE1 done; DE2 next.
 
-Same pipeline, boundaries and Step 5 design as Software Engineer. Constants (cap 5, 30% reference share, 50 / 5 minimums, 3 runs, 120 days, entry level only) are not changed for Data Engineer.
+Same pipeline, boundaries and Step 5 design as Software Engineer. Constants (cap 5, 30% reference share, 50 / 5 minimums, 3 runs, 120 days, and the counted levels: entry only until 2026-12-10, non-senior since) are the same for Data Engineer.
 
 What already works for any career: the collector's search loop, the seniority rules, the loader, the two database tables, the run selection and the bonus formula. What is Software Engineer only today: the collector's `CAREER_SEARCHES`, the loader's `SKILL_DICTIONARIES`, and the single dictionary path that `job_market_factor.py` reads skill labels from.
 
@@ -298,6 +307,7 @@ What already works for any career: the collector's search loop, the seniority ru
 - Synonym traps: plain `glue` and `lake` are not used (`aws glue`, `data lake`, `lakehouse` instead); R (only "R&D" matches), Excel ("to excel") and plain `dashboards`, `orchestration`, `real-time` and `statistics` were left out as too ambiguous. Plain `spark` (2 non-software matches of 71) and `airflow` (1 data-centre cooling match of 29) were kept because the precise phrases alone miss about a third of real mentions.
 - Coverage with the shared matching code: 198 of 217 postings (91%) match at least one skill, median 9; 123 of 135 non-senior postings (91%), median 6. As in Step 2, the dictionary was built from these postings, so this is not a recall test.
 - **Flag for the owner before DE3:** the entry count (65) passes the 50 minimum, but the junior and graduate searches returned many roles that are not data engineering (for example mechanical, quality, BIM and lab engineers). Only 15 of the 65 entry postings have "data" in the title, and entry postings match a median of 2 skills. Entry-level shares are therefore diluted (data pipelines and ETL is not in the entry top 10). Options: filter postings by title before counting, pool with the next run, or change the search terms. No minimum was lowered and no extra search was run.
+- **Resolved (2026-12-10)** by the title filter `t1` and non-senior levels: 103 of the 217 postings are on-topic (11 entry, 15 mid, 22 unknown, 55 senior; 48 non-senior). The dictionary was rebuilt from them as `v2` (71 skills: 48 reused, 23 new; 8 reused skills dropped below 3 postings; plain `spark` removed after a wrong match in an on-topic posting). The run was reloaded as run 4 (`v2+t1`, 248 skill rows). 48 non-senior postings is below the 50 minimum, so the factor would return `insufficient-postings` for Data Engineer until the next run is pooled; it stays off until DE3 anyway.
 
 ### DE2: Course tags for new skills
 
@@ -331,6 +341,12 @@ An LLM helps with language. It never sets scores, thresholds, eligibility or ran
 | Pathway chat (development plan Step 4) | Online, when a student asks | Explains backend results with stored evidence, and turns requests such as "I prefer data topics" into a proposed preference change. | The student confirms changes and the backend recalculates. Deterministic explanations remain if the model fails. |
 
 Recommended order: tag drafting first, because course-skill tags are the main bottleneck. Chat comes after the market factor works: first show the reasons and `marketEvidence` in the UI, then a chat stub, then the DeepSeek model (see Step 4 of the development plan). LangGraph is not used unless chat becomes multi-step. LLM extraction is tried only if rule-based extraction proves weak.
+
+## Decisions And Considerations (2026-12-10)
+
+- **Title filter.** Indeed's searches, especially the junior and graduate ones, return many unrelated jobs, so skill shares were partly computed from mechanical, quality, BIM and data-centre facility postings. The loader now counts only postings whose title matches the career (version `t1`). Raw postings are unchanged. The stored version gains `+t1` (for example `v1+t1`), so filtered and unfiltered runs never pool. The rules are the author's; the owner accepted every judgement call on 2026-12-10 (see the [title filter review](../evaluation/Job_Market_Title_Filter_Review_2026-12-10.md)).
+- **Non-senior levels.** `JOB_MARKET_SENIORITY_LEVELS` is now `("entry", "mid", "unknown")`. After filtering, only about 36 on-topic Software Engineer and 11 Data Engineer entry postings remain, below the 50 minimum. Postings asking for 2 to 4 years still show the skills a junior hire is expected to build. Senior postings stay excluded. Students see "non-senior" wording. No other constant changed.
+- **`--reload` flag.** The loader can delete an already-loaded run and its skill rows and load it again in one transaction. The local runs are rebuilt from the raw files this way; Software Engineer run 1 became run 3 and Data Engineer run 2 became run 4.
 
 ## Decisions And Considerations (2026-12-04)
 
