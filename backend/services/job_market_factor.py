@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 
 from backend.models.job_market import JobMarketRunModel, JobMarketSkillDemandModel
 from backend.services.job_market_settings import (
+    JOB_MARKET_FACTOR_CAREERS,
     JOB_MARKET_SENIORITY_LEVELS,
     MARKET_BONUS_CAP,
     MARKET_DEMAND_REFERENCE_SHARE,
@@ -217,6 +218,9 @@ def load_market_factor(
     now: Optional[datetime] = None,
 ) -> MarketFactorData:
     if not is_market_factor_enabled():
+        return MarketFactorData(status=STATUS_DISABLED)
+
+    if career_goal not in JOB_MARKET_FACTOR_CAREERS:
         return MarketFactorData(status=STATUS_DISABLED)
 
     now = now or datetime.now(timezone.utc)

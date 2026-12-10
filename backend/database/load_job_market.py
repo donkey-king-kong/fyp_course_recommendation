@@ -20,6 +20,7 @@ from backend.services.job_market_skill_matching import (
 
 SKILL_DICTIONARIES = {
     "software-engineer": Path(__file__).resolve().parents[2] / "data" / "skills" / "swe_skill_taxonomy.json",
+    "data-engineer": Path(__file__).resolve().parents[2] / "data" / "skills" / "data_engineer_skill_taxonomy.json",
 }
 
 def read_json(path: Path) -> Any:

@@ -24,6 +24,11 @@ CAREER_SEARCHES = {
         ("junior software engineer", 50),
         ("graduate software engineer", 50),
     ],
+    "data-engineer": [
+        ("data engineer", 150),
+        ("junior data engineer", 50),
+        ("graduate data engineer", 50),
+    ],
 }
 PAUSE_SECONDS = 30
 BLOCK_MARKERS = ("429", "403", "blocked")
