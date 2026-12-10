@@ -2167,17 +2167,17 @@ def build_recommendation_reason(
 
     return f"{base_reason} Also {' and '.join(extra_reasons)}."
 
-def format_career_goal_label(career_goal: str) -> str:
-    labels = {
-        "software-engineer": "Software Engineer",
-        "data-scientist": "Data Scientist",
-        "cybersecurity-engineer": "Cybersecurity Engineer",
-        "ai-ml-engineer": "AI / ML Engineer",
-        "data-engineer": "Data Engineer",
-        "cloud-platform-engineer": "Cloud / Platform Engineer",
-    }
+CAREER_GOAL_LABELS = {
+    "software-engineer": "Software Engineer",
+    "data-scientist": "Data Scientist",
+    "cybersecurity-engineer": "Cybersecurity Engineer",
+    "ai-ml-engineer": "AI / ML Engineer",
+    "data-engineer": "Data Engineer",
+    "cloud-platform-engineer": "Cloud / Platform Engineer",
+}
 
-    return labels.get(career_goal, " ".join(word.capitalize() for word in career_goal.split("-")))
+def format_career_goal_label(career_goal: str) -> str:
+    return CAREER_GOAL_LABELS.get(career_goal, " ".join(word.capitalize() for word in career_goal.split("-")))
 
 def normalize_career_goal(career_goal: str) -> str:
     return CAREER_GOAL_ALIASES.get(career_goal, career_goal)
