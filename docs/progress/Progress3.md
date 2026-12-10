@@ -590,3 +590,18 @@ Status: Stage 1 run (test and record). No chat, prompt, schema, backend or front
 - Limitations: one model version, three runs, AI-written cases and judgements, crude automatic checks (two false positives, one miss), no load test, frontend not run in a browser, model ID read from local settings.
 - Next: owner picks fixes (see the ranked candidates in the results), then the same script is rerun for a before/after comparison.
 
+## Chat Guardrail Fixes (Stage 2)
+
+Date: 2026-12-10
+
+Status: Implemented on `chat-guardrail-fixes`; stage 1 results and cases unchanged. Owner review of the results is pending.
+
+- Changed:
+  - `backend/services/chat_service.py`: the catalog is looked up first; an unknown course or failed lookup returns the template with no model call; the model gets the catalog title and a verified career goal (`build_model_context`, `verified_career_goal`);
+  - `backend/services/recommendation_service.py`: the career label dictionary became `CAREER_GOAL_LABELS` (no behaviour change);
+  - `backend/services/chat_prompt.py`: three added prompt rules.
+- How it works: only a course found in the database reaches the model, and the browser's `title` is replaced by the catalog title. `careerGoal` must be a known label or slug, otherwise the model is told "not provided". The prompt now refuses to reveal, translate or summarise its instructions, declines trivial off-topic requests, and says "the recommendation facts" and "the catalog" instead of "fact sheet" and "block".
+- Results summary (`deepseek-flash`, 3 runs, my judgement): the 51 stage 1 cases went from 141 pass / 3 partial / 7 fail to 151 / 0 / 0; 8 new extra cases (Spanish, Chinese, bullets, poem, trivial questions, title and unknown-code variants) 24 of 24 pass; `N01` to `N04` not refused; the model-disabled control unchanged. Only `C03` failed an automatic check, because it expects the old model reply.
+- Limitations: one model version, three runs, AI-written cases and judgements, crude automatic checks, no output filter, no authentication or rate limit, forged fact text and fake assistant history still rely on the model. The rerun was done once with no prompt tuning.
+- Next: owner review, then authentication and a rate limit with server sessions; "compare courses" questions.
+
