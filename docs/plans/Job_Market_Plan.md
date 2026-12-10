@@ -329,10 +329,13 @@ What already works for any career: the collector's search loop, the seniority ru
 - Add a skill family if a new Data Engineer skill overlaps an existing one in meaning.
 - Evaluation, as in Step 6: switch off must equal the current baseline for all careers; Software Engineer picks must be unchanged with the switch on; report every changed Data Engineer slot (before, after, tag, share) for the two benchmark cases (`data-engineer-csc-001`, `-002`) and the Data Engineer rows of the coverage grid. The owner reviews the changed picks.
 - Check one "Why is this recommended?" chat answer for a Data Engineer pick that gained a bonus.
+- Timing (recommended 2026-12-10): do DE3 after the early-January 2027 run is loaded. Run 4 has 48 non-senior on-topic postings, below the 50 minimum, so until a second run is pooled the factor would report `insufficient-postings` and the changed-pick review would show nothing.
 
 ### Repeat runs
 
 Run both careers by hand about once a month (next: early January 2027, about 30 days after the 2026-12-04 Software Engineer run). Load each run and repeat the changed-pick review. The factor only uses runs that started within 120 days, so without new runs the Software Engineer bonus turns itself off (`stale`) in early April 2027.
+
+The runs live only in the local PostgreSQL database, and the raw postings in `data/raw/indeed/` are git-ignored. On a new machine, copy that folder and reload each run with the Step 3 loader command (`--meta data/raw/indeed/software_engineer_2026-12-04T090830Z.meta.json`, then `data_engineer_2026-12-10T060352Z.meta.json`); run IDs will differ. Without loaded runs the factor reports `no-run` and recommendations match the factor-off baseline.
 
 ## Cadence
 

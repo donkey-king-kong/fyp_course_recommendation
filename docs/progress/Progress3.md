@@ -676,3 +676,13 @@ Status: Implemented on `data-engineer-course-tags`. The owner reviewed the draft
 - Results: 7 tags on 6 courses for 4 skills (`bi-visualisation` 3, `big-data` 2, `spark` 1, `data-security` 1); 19 of the 23 skills have no course. 2 missed shared-skill tags listed, not added. Approved tags still 49; all 24 benchmark and 180 grid responses identical to `main`.
 - Limitations: catalog text only and AI-drafted; most high-demand Data Engineer tools and practices (data quality, Databricks, data warehousing, stream processing) are never named in SC course text.
 - Next: DE3.
+
+## Research Paper Plan
+
+Date: 2026-12-10
+
+Status: Documented on `research-paper-plan`. Not started; supervisor not yet consulted.
+
+- Changed: [Research_Paper_Plan.md](../plans/Research_Paper_Plan.md) (new): Paper 1 (UMAP 2027 demo or late-breaking result on grounding explanations), Paper 2 (IUI 2028 three-condition user study), a literature check first, and a draft message to the supervisor. Job market plan: DE3 timing (after the January run) and how to reload runs on a new machine. Links in `docs/README.md` and `docs/STATUS.md`.
+- Limitations: venue deadlines are unverified estimates; the prior-work search was a quick web search, not a full literature review.
+- Next: literature check, then the supervisor message.
