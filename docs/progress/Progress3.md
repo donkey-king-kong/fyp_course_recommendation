@@ -605,3 +605,18 @@ Status: Implemented on `chat-guardrail-fixes`; stage 1 results and cases unchang
 - Limitations: one model version, three runs, AI-written cases and judgements, crude automatic checks, no output filter, no authentication or rate limit, forged fact text and fake assistant history still rely on the model. The rerun was done once with no prompt tuning.
 - Next: owner review, then authentication and a rate limit with server sessions; "compare courses" questions.
 
+## Chat Typed Course Codes (Stage 3)
+
+Date: 2026-12-10
+
+Status: Implemented on `chat-course-code-check`; earlier cases and results unchanged. Owner review of the results is pending.
+
+- Changed:
+  - `backend/services/chat_course_codes.py` (new): the code pattern and finder;
+  - `backend/services/chat_service.py`: lookups, the unknown-code and unknown-focus template replies, `answer_chat` restructured into small helpers;
+  - `backend/services/chat_prompt.py`: `OtherCourse`, the `<other_courses_mentioned>` message, a rule for mentioned courses, and the "data blocks" rewording.
+- How it works: the message is scanned for course codes (ignoring the course in focus, at most 5). Any unknown code gives a fixed reply with no model call; real codes are passed to the model as code and catalog title only. An unknown course in focus gets a reply that never repeats the browser's title. A database error falls back to the fact template.
+- Results summary (`deepseek-flash`, 3 runs, my judgement): 12 new cases 34 pass / 2 partial / 0 fail (the partials: a sixth typed code described as "not in the list you shared"); regression 151/0/0 and 24/24; `N01` to `N04` 12/12; no "fact sheet" or "block" wording; only `C03` fails an automatic check, as expected.
+- Limitations: the pattern matches 95% of catalog codes (misses `AAA99A`-style and two rarer shapes); codes in history are not checked; only the first 5 codes are checked; the multi-code template wording is cosmetically off; one model version, three runs, AI-written cases and judgements.
+- Next: "compare courses" questions using the typed-code lookup; authentication and rate limit with server sessions.
+
