@@ -664,3 +664,15 @@ Status: Implemented on `job-market-title-filter`. The owner accepted the title-f
 - Limitations: the filter is the author's, from titles only; Data Engineer is below the 50 minimum; both diagram files were later rendered by the reviewing session with no parse errors.
 - Next: DE2 course tags.
 
+## Data Engineer Course Tags
+
+Date: 2026-12-10
+
+Status: Implemented on `data-engineer-course-tags`. The owner reviewed the drafts on 2026-12-10: 6 approved, 1 rejected (SC4025). DE3 next.
+
+- Changed:
+  - `data/course_skill_tags.json`: header `v2` (`careers`, `skillDictionaryVersions`, `dataEngineerDraft`) and 7 appended `draft` tags; existing 64 tags unchanged;
+  - [Data Engineer course tag review](../evaluation/Data_Engineer_Course_Skill_Tags_Review_2026-12-10.md) (new).
+- Results: 7 tags on 6 courses for 4 skills (`bi-visualisation` 3, `big-data` 2, `spark` 1, `data-security` 1); 19 of the 23 skills have no course. 2 missed shared-skill tags listed, not added. Approved tags still 49; all 24 benchmark and 180 grid responses identical to `main`.
+- Limitations: catalog text only and AI-drafted; most high-demand Data Engineer tools and practices (data quality, Databricks, data warehousing, stream processing) are never named in SC course text.
+- Next: DE3.

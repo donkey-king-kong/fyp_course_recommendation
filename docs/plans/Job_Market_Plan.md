@@ -1,6 +1,6 @@
 # Job Market Plan: Software Engineer Pilot
 
-Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07; title filter and non-senior levels 2026-12-10, owner-reviewed the same day. Next: Data Engineer course tags (DE2) and repeat monthly runs.
+Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07; title filter and non-senior levels 2026-12-10, owner-reviewed the same day; Data Engineer course tags (DE2) drafted and owner-reviewed 2026-12-10. Next: DE3 and repeat monthly runs.
 
 This plan replaces the November job-intelligence planning package (`project-records/swe-team/job-intelligence-llm-planner-20261110/`) as the working plan for job-market evidence. That package stays in the repo as a historical record. Its approval gates were sized for a production product, and it excluded job data from ranking. This plan is sized for the FYP and does use job data in ranking.
 
@@ -279,7 +279,7 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 
 ## Data Engineer Extension
 
-Status: approved by the owner 2026-12-10. DE1 done; DE2 next.
+Status: approved by the owner 2026-12-10. DE1 and DE2 done; DE3 next.
 
 Same pipeline, boundaries and Step 5 design as Software Engineer. Constants (cap 5, 30% reference share, 50 / 5 minimums, 3 runs, 120 days, and the counted levels: entry only until 2026-12-10, non-senior since) are the same for Data Engineer.
 
@@ -314,6 +314,14 @@ What already works for any career: the collector's search loop, the seniority ru
 - Draft tags for the new Data Engineer-only skill IDs on the 80 `SC` courses with catalog descriptions, with the Step 4 rules: depth, exact excerpt, note, at most 6 tags per course in total.
 - Every new tag starts as `draft`. The owner approves or rejects each one; an independent second AI review is optional, as before.
 - List, without adding, any missing tag for a shared skill ID.
+
+#### DE2 result (2026-12-10)
+
+- 7 draft tags on 6 courses for 4 of the 23 Data Engineer-only skills: `bi-visualisation` 3 (SC1015, SC4024, SC4025), `big-data` 2 (SC2320, SC4023), `spark` 1 (SC2320), `data-security` 1 (SC4017). 4 introductory, 3 advanced, 3 borderline. No course reached the 6-tag cap. All excerpts are exact catalog text; sheet: [Data Engineer course tag review](../evaluation/Data_Engineer_Course_Skill_Tags_Review_2026-12-10.md).
+- 19 skills have no course, including the high-demand `data-quality` (69% of 48 non-senior postings), `databricks` (46%), `data-warehousing` (40%), `stream-processing` and `data-governance` (33% each). No vendor or product skill is named in any SC course text.
+- 2 missed shared-skill tags listed, not added (SC4172 `performance`, SC4022 `distributed-systems`).
+- The tag file header is now `v2` with `careers` and `skillDictionaryVersions`; the 64 existing tags are unchanged, 49 approved. With only approved tags used, all benchmark and grid responses are identical to `main`.
+- Owner review (2026-12-10): 6 approved, 1 rejected (SC4025 `bi-visualisation`: visualisation is one item in a survey list). General data visualisation teaching counts for `bi-visualisation`; SC2320 `spark` is approved because the course says it studies Spark. Both listed shared-skill tags stay out; SC4172 `performance` is kept for a later Software Engineer tag review because it could change Software Engineer picks. 55 tags are now approved; the 6 new ones use Data Engineer-only skills, so Software Engineer picks cannot change.
 
 ### DE3: Use the factor for Data Engineer and review changed picks
 

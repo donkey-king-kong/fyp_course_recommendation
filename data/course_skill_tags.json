@@ -1,10 +1,17 @@
 {
-  "version": "v1",
-  "career": "software-engineer",
-  "skillDictionaryVersion": "v1",
+  "version": "v2",
+  "careers": [
+    "software-engineer",
+    "data-engineer"
+  ],
+  "skillDictionaryVersions": {
+    "software-engineer": "v1",
+    "data-engineer": "v2"
+  },
   "source": "data/course_catalog.json",
   "createdAt": "2026-12-04",
   "draftedBy": "AI draft (Claude Sonnet session), pending owner review",
+  "dataEngineerDraft": "2026-12-10, AI draft (Claude Opus session) for the 23 Data Engineer-only skill IDs; owner decisions 2026-12-10 (6 approved, 1 rejected)",
   "tags": [
     {
       "courseCode": "SC1003",
@@ -534,6 +541,63 @@
       "excerpt": "implement machine learning on resource constrained devices",
       "status": "approved",
       "note": null
+    },
+    {
+      "courseCode": "SC1015",
+      "skillId": "bi-visualisation",
+      "depth": "introductory",
+      "excerpt": "the basic tool and techniques of data handling, exploratory data analysis, data visualization",
+      "status": "approved",
+      "note": null
+    },
+    {
+      "courseCode": "SC2320",
+      "skillId": "big-data",
+      "depth": "introductory",
+      "excerpt": "We will study methods that work effectively on large datasets",
+      "status": "approved",
+      "note": null
+    },
+    {
+      "courseCode": "SC2320",
+      "skillId": "spark",
+      "depth": "introductory",
+      "excerpt": "along with practical tools such as Apache Spark and MapReduce",
+      "status": "approved",
+      "note": "borderline: Spark is named as one of the practical tools studied alongside the methods, not the focus of the course"
+    },
+    {
+      "courseCode": "SC4017",
+      "skillId": "data-security",
+      "depth": "advanced",
+      "excerpt": "reason about privacy risks in modern data science pipelines and to design privacy-preserving systems",
+      "status": "approved",
+      "note": null
+    },
+    {
+      "courseCode": "SC4023",
+      "skillId": "big-data",
+      "depth": "advanced",
+      "excerpt": "provide a broad understanding of big data and current technologies in managing and processing them",
+      "status": "approved",
+      "note": null
+    },
+    {
+      "courseCode": "SC4024",
+      "skillId": "bi-visualisation",
+      "depth": "advanced",
+      "excerpt": "the principles and practice to design and present effective data visualisation solutions",
+      "status": "approved",
+      "note": "borderline: teaches data visualisation design; no BI product (Power BI, Tableau) is named"
+    },
+    {
+      "courseCode": "SC4025",
+      "skillId": "bi-visualisation",
+      "depth": "introductory",
+      "excerpt": "issues of visualization and presentation",
+      "status": "rejected",
+      "note": "borderline: one component in a survey of the data product life-cycle",
+      "decisionReason": "visualisation is one item in a survey list; the excerpt does not show it being taught"
     }
   ],
   "reviewedBy": "Owner decisions, 2026-12-04, informed by the drafter's notes and an independent second AI review"
