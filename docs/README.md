@@ -14,6 +14,8 @@ Start with [current status](STATUS.md). Project rules live in the root [AGENTS.m
 | [PRODUCT.md](architecture/PRODUCT.md) | Student workflow and product principles |
 | [Frontend_design.md](architecture/Frontend_design.md) | Frontend design guidance |
 | [Development_Plan.md](plans/Development_Plan.md) | Milestone order, SSO planning, and future evaluation options |
+| [Job_Market_Plan.md](plans/Job_Market_Plan.md) | Job-market evidence pipeline and Data Engineer extension |
+| [Research_Paper_Plan.md](plans/Research_Paper_Plan.md) | Recommended paper direction (UMAP 2027, IUI 2028), not started |
 | [Evaluation.md](evaluation/Evaluation.md) | Evaluation methods and recorded results |
 | [Technical audit](evaluation/Recommendation_Technical_Audit.md) | Recommendation implementation and evidence boundaries |
 | [Benchmark review packet](evaluation/Recommendation_Benchmark_Label_Review_Packet.md) | Candidate and explanation-label review material |
