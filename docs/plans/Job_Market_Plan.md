@@ -270,7 +270,7 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 
 ## Data Engineer Extension
 
-Status: approved by the owner 2026-12-10. DE1 in progress.
+Status: approved by the owner 2026-12-10. DE1 done; DE2 next.
 
 Same pipeline, boundaries and Step 5 design as Software Engineer. Constants (cap 5, 30% reference share, 50 / 5 minimums, 3 runs, 120 days, entry level only) are not changed for Data Engineer.
 
@@ -290,6 +290,14 @@ What already works for any career: the collector's search loop, the seniority ru
 - Check the entry-level count. If it is below 50, the factor would return `insufficient-postings` for Data Engineer. Still build the dictionary and load the run (it can pool with later runs, and the factor is off for Data Engineer until DE3), but flag it for an owner decision before DE3: wait and pool the next monthly run, or add one more search term such as `associate data engineer`. Do not lower the minimum.
 - Draft the dictionary from these postings with the Step 2 rules: same matching rule, same fields, inclusion at 3 or more postings scaled to the sample (at least 3 per 150), soft skills and degrees left out. Report coverage on all postings and on non-senior postings, noting as before that this is not a recall test.
 - Register the dictionary in the loader and load the run. Report the seniority split and the top skills by entry-level share.
+
+#### DE1 result (2026-12-10)
+
+- Collection (one run, no block): `data engineer` 150, `junior data engineer` 50, `graduate data engineer` 50; 217 postings after de-duplication, posted 2026-11-10 to 2026-12-09, all with 500+ character descriptions. Seniority: 65 entry, 29 mid, 82 senior, 41 unknown. Loaded locally as run 2 (291 skill rows).
+- Dictionary `data/skills/data_engineer_skill_taxonomy.json` `v1`: 79 skills, 56 reused Software Engineer IDs (same label, category and `ledgerSkillId`) and 23 new IDs (for example `spark`, `airflow`, `data-warehousing`, `data-lake`, `databricks`, `snowflake`, `dbt`, `data-quality`, `data-governance`, `stream-processing`). Inclusion at 5 or more of 217 postings. In this dictionary `airflow` is its own skill, so it is no longer an `etl-pipelines` synonym; `data-modelling` gains dimensional-modelling synonyms. 32 Software Engineer skills fell below the threshold (mostly web and mobile frameworks).
+- Synonym traps: plain `glue` and `lake` are not used (`aws glue`, `data lake`, `lakehouse` instead); R (only "R&D" matches), Excel ("to excel") and plain `dashboards`, `orchestration`, `real-time` and `statistics` were left out as too ambiguous. Plain `spark` (2 non-software matches of 71) and `airflow` (1 data-centre cooling match of 29) were kept because the precise phrases alone miss about a third of real mentions.
+- Coverage with the shared matching code: 198 of 217 postings (91%) match at least one skill, median 9; 123 of 135 non-senior postings (91%), median 6. As in Step 2, the dictionary was built from these postings, so this is not a recall test.
+- **Flag for the owner before DE3:** the entry count (65) passes the 50 minimum, but the junior and graduate searches returned many roles that are not data engineering (for example mechanical, quality, BIM and lab engineers). Only 15 of the 65 entry postings have "data" in the title, and entry postings match a median of 2 skills. Entry-level shares are therefore diluted (data pipelines and ETL is not in the entry top 10). Options: filter postings by title before counting, pool with the next run, or change the search terms. No minimum was lowered and no extra search was run.
 
 ### DE2: Course tags for new skills
 

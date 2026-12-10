@@ -634,3 +634,17 @@ Status: Implemented on `chat-course-comparison`; earlier cases and results uncha
 - Limitations: codes in history are not checked, so a follow-up loses the other course; the first two typed codes get detail; `T10` replies sometimes call introductory courses "more foundational", slightly past the catalog text; one model version, three runs, AI-written cases and judgements.
 - Next: answer-quality evaluation (Step 5); authentication and rate limit with server sessions.
 
+## Data Engineer Market Run
+
+Date: 2026-12-10
+
+Status: DE1 done on `data-engineer-market-run`. DE2 (course tags) next; the factor stays off for Data Engineer.
+
+- Changed:
+  - `backend/services/job_market_settings.py`, `backend/services/job_market_factor.py`: `JOB_MARKET_FACTOR_CAREERS = ("software-engineer",)`; other careers return `disabled` before any database query;
+  - `scraper/jobs/collect_jobs.py`: three Data Engineer searches;
+  - `data/skills/data_engineer_skill_taxonomy.json` (new, `v1`, 79 skills: 56 reused, 23 new) and its loader registration.
+- Results: one run, 217 postings (65 entry, 29 mid, 82 senior, 41 unknown), loaded as run 2 with 291 skill rows. Coverage 91% of all and of non-senior postings. Data Engineer benchmark responses show `disabled` with every `marketBonus` 0; Software Engineer responses still use run 1 and all 13 Software Engineer cases have identical picks before and after.
+- Limitations: most junior and graduate results are not data-engineering roles (15 of 65 entry titles mention data), so entry-level shares are diluted; owner decision needed before DE3. Plain `spark` and `airflow` keep 3 known non-software matches. Dictionary not yet owner-reviewed.
+- Next: DE2 course tags for the new skill IDs.
+
