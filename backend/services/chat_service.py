@@ -84,7 +84,10 @@ def build_unknown_focus_reply(course_code: str) -> str:
 def join_codes(codes: list[str]) -> str:
     return codes[0] if len(codes) == 1 else ", ".join(codes[:-1]) + " and " + codes[-1]
 
-# Splits typed codes into real courses (code and catalog title only) and codes not in the catalog.
+MAX_COMPARED_COURSES = 2
+
+# Splits typed codes into real courses and codes not in the catalog. Only the first two real courses
+# keep their full catalog text; the rest stay code and title only so the prompt stays bounded.
 def look_up_typed_courses(db: Session, codes: list[str]) -> tuple[list[OtherCourse], list[str]]:
     found: list[OtherCourse] = []
     missing: list[str] = []
@@ -95,7 +98,7 @@ def look_up_typed_courses(db: Session, codes: list[str]) -> tuple[list[OtherCour
         if details is None:
             missing.append(code)
         else:
-            found.append(OtherCourse(code=code, title=details.title))
+            found.append(OtherCourse(code=code, title=details.title, details=details if len(found) < MAX_COMPARED_COURSES else None))
 
     return found, missing
 

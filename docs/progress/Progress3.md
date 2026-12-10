@@ -620,3 +620,17 @@ Status: Implemented on `chat-course-code-check`; earlier cases and results uncha
 - Limitations: the pattern matches 95% of catalog codes (misses `AAA99A`-style and two rarer shapes); codes in history are not checked; only the first 5 codes are checked; the multi-code template wording is cosmetically off; one model version, three runs, AI-written cases and judgements.
 - Next: "compare courses" questions using the typed-code lookup; authentication and rate limit with server sessions.
 
+## Chat Course Comparison
+
+Date: 2026-12-10
+
+Status: Implemented on `chat-course-comparison`; earlier cases and results unchanged. Owner review of the results is pending.
+
+- Changed:
+  - `backend/services/chat_service.py`: `look_up_typed_courses` keeps full catalog details for the first 2 real typed courses (`MAX_COMPARED_COURSES`);
+  - `backend/services/chat_prompt.py`: `OtherCourse` gains optional `details`, one `<other_course_catalog>` message per compared course (description trimmed to 800 characters), and the stage 3 "code and title only" rule is replaced by comparison rules.
+- How it works: real courses the student types are described and compared from their own catalog text; recommendation facts and the career goal stay with the course in focus. Extra real codes stay code and title only. Unknown codes still get the template with no model call.
+- Results summary (`deepseek-flash`, 3 runs, my judgement): 10 new cases 30 pass / 0 partial / 0 fail; regression 151/0/0, 24/24 and 34/2/0 (stage 3 set, with different partials); `N01` to `N04` 12/12; no "fact sheet" or "block" wording. Automatic failures were false positives (`K08`, `K09`, `I02` run 2), the old model-reply expectation (`C03`) or intended (`T05`).
+- Limitations: codes in history are not checked, so a follow-up loses the other course; the first two typed codes get detail; `T10` replies sometimes call introductory courses "more foundational", slightly past the catalog text; one model version, three runs, AI-written cases and judgements.
+- Next: answer-quality evaluation (Step 5); authentication and rate limit with server sessions.
+

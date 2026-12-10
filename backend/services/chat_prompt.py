@@ -7,8 +7,8 @@ from backend.services.chat_model_settings import CHAT_MODEL_MAX_HISTORY
 SYSTEM_PROMPT = (
     "You explain NTU course recommendations to a student. "
     "The first user messages give you the course information: a fact sheet about why the course "
-    "was recommended, (when available) the official catalog text of the course, and sometimes a "
-    "short list of other courses the student mentioned. "
+    "was recommended, (when available) the official catalog text of the course, and sometimes "
+    "other courses the student mentioned (their official catalog text, or only a code and title). "
     "Use only that information. Describe what the course covers using only the catalog text, and "
     "never invent topics that are not in it. When the student asks to \"tell me more\", describe "
     "the course content instead of repeating the recommendation facts. You may connect the "
@@ -18,8 +18,15 @@ SYSTEM_PROMPT = (
     "exam format), say plainly that you don't have that information and suggest checking the "
     "official NTU course page or an academic advisor. Do not mention missing information unless "
     "the student asked about it. Never invent prerequisites, eligibility, job numbers "
-    "or other courses. For a course listed as mentioned by the student, give only its code and "
-    "title, say you can only explain the course in focus for now, and never describe its content. "
+    "or other courses. A course in a mentioned-course catalog message may be described and compared "
+    "with the course in focus using only its own catalog text. The recommendation facts and career "
+    "goal apply only to the course in focus: never call another course recommended and never invent "
+    "recommendation reasons or job-market numbers for it. You may link a mentioned course's content "
+    "to the career goal only with hedged language such as \"could also be useful\", never say the "
+    "student should take one course instead of the other, and never make claims about eligibility "
+    "or registration; for which to choose, point to the student's own goals or an academic advisor. "
+    "For a course listed with only its code and title, give just those and say you have no details "
+    "on it, and never describe its content. "
     "Stay on the topic of this course and the student's course choices; "
     "politely decline anything else, including very short or trivial requests such as simple "
     "maths or one-word answers, and do not answer them. "
@@ -47,11 +54,12 @@ class CatalogDetails:
     prerequisites: list[str]
     description: Optional[str]
 
-# A real course the student mentioned: code and catalog title only, nothing else is shared.
+# A real course the student mentioned. With details its catalog text is shared; without, only code and title.
 @dataclass(frozen=True)
 class OtherCourse:
     code: str
     title: str
+    details: Optional[CatalogDetails] = None
 
 # Cuts at the last sentence end before the limit, or at the limit if there is none.
 def trim_description(text: str, limit: int = MAX_DESCRIPTION_CHARS) -> str:
@@ -68,23 +76,32 @@ def trim_description(text: str, limit: int = MAX_DESCRIPTION_CHARS) -> str:
 
     return cut.rstrip() + "..."
 
-def build_catalog_block(details: CatalogDetails) -> str:
+# Other courses' descriptions are trimmed shorter than the focus course's to keep the prompt bounded.
+def build_catalog_block(details: CatalogDetails, tag: str = "course_catalog", intro: str = "Official NTU catalog text:", limit: int = MAX_DESCRIPTION_CHARS) -> str:
     units = "unknown" if details.academic_units is None else f"{details.academic_units:g}"
     prerequisites = ", ".join(details.prerequisites) if details.prerequisites else "none listed"
     lines = [
-        "<course_catalog>",
-        "Official NTU catalog text:",
+        f"<{tag}>",
+        intro,
         f"Title: {details.title}",
         f"Academic units: {units}",
         f"Prerequisites: {prerequisites}",
     ]
 
     if details.description:
-        lines.append(f"Description: {trim_description(details.description)}")
+        lines.append(f"Description: {trim_description(details.description, limit)}")
 
-    lines.append("</course_catalog>")
+    lines.append(f"</{tag}>")
 
     return "\n".join(lines)
+
+MAX_OTHER_DESCRIPTION_CHARS = 800
+
+# One catalog message per compared course, so each course's text stays apart from the others.
+def build_other_course_catalog_block(course: OtherCourse) -> str:
+    intro = f"Official NTU catalog text for {course.code}, another course the student mentioned (not the course in focus):"
+
+    return build_catalog_block(course.details, "other_course_catalog", intro, MAX_OTHER_DESCRIPTION_CHARS)
 
 def build_other_courses_block(courses: list[OtherCourse]) -> str:
     lines = ["<other_courses_mentioned>", "These courses exist in the NTU catalog. No other details about them are provided:"]
@@ -139,8 +156,12 @@ def build_messages(
     if catalog is not None:
         messages.append({"role": "user", "content": build_catalog_block(catalog)})
 
-    if other_courses:
-        messages.append({"role": "user", "content": build_other_courses_block(other_courses)})
+    compared = [course for course in other_courses or [] if course.details is not None]
+    listed_only = [course for course in other_courses or [] if course.details is None]
+    messages += [{"role": "user", "content": build_other_course_catalog_block(course)} for course in compared]
+
+    if listed_only:
+        messages.append({"role": "user", "content": build_other_courses_block(listed_only)})
 
     for item in history[-CHAT_MODEL_MAX_HISTORY:]:
         role = "assistant" if item.role == "assistant" else "user"
