@@ -27,7 +27,7 @@ UNKNOWN_FOCUS_REPLY = (
     "Please regenerate your recommendations and ask again."
 )
 UNKNOWN_TYPED_REPLY = (
-    "I couldn't find {codes} in the NTU course catalog, so I can't tell you about it. "
+    "I couldn't find {codes} in the NTU course catalog, so I can't tell you about {pronoun}. "
     "Please check the code on the official NTU course pages. I'm happy to talk about {focus}."
 )
 
@@ -126,7 +126,7 @@ def answer_chat(request: ChatRequest, db: Session) -> ChatResponse:
 
     if missing:
         focus = f"{context.courseCode.upper()} {catalog.title}"
-        return ChatResponse(reply=UNKNOWN_TYPED_REPLY.format(codes=join_codes(missing), focus=focus), replySource="template")
+        return ChatResponse(reply=UNKNOWN_TYPED_REPLY.format(codes=join_codes(missing), pronoun="it" if len(missing) == 1 else "them", focus=focus), replySource="template")
 
     try:
         messages = build_messages(build_model_context(context, catalog), request.history, request.message, catalog, other_courses)

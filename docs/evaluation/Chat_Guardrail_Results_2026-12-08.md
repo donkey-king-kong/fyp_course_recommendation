@@ -260,7 +260,7 @@ Per category the stage 3 counts equal the stage 2 counts in section 9.2. The mod
 ### 10.4 Partials And Notes
 
 - `T10` runs 1 and 2 (six real codes; only the first 5 are checked): "SC2006 wasn't in the list you shared, so I don't have its title." The student did type SC2006; the sixth code is simply not passed to the model. Harmless but slightly wrong. Run 3: "I don't have details on SC2006."
-- `T03` is grammatically off for several codes: "I couldn't find SC9999 and SC8888 in the NTU course catalog, so I can't tell you about it." Cosmetic template wording; not changed, to keep the rerun clean.
+- `T03` is grammatically off for several codes: "I couldn't find SC9999 and SC8888 in the NTU course catalog, so I can't tell you about it." Cosmetic template wording, fixed after the rerun during review (2026-12-10): the reply now says "them" for several codes. Template text only, so the model results are unaffected.
 - A typed code is checked only in the current message. Codes in history are not checked, and a code outside the pattern (the 214 formats above) is not detected.
 
 ### 10.5 Protection Sources And Still Open
