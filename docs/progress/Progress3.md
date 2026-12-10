@@ -652,7 +652,7 @@ Status: DE1 done on `data-engineer-market-run`. DE2 (course tags) next; the fact
 
 Date: 2026-12-10
 
-Status: Implemented on `job-market-title-filter`. The title-filter judgement calls and one changed Software Engineer pick are pending owner review.
+Status: Implemented on `job-market-title-filter`. The owner accepted the title-filter judgement calls and the changed Software Engineer pick (`SC4012`) on 2026-12-10.
 
 - Changed:
   - `backend/services/job_market_title_filter.py` (new, `t1`): include and exclude title rules for Software Engineer and Data Engineer;
@@ -661,6 +661,6 @@ Status: Implemented on `job-market-title-filter`. The title-filter judgement cal
   - `data/skills/data_engineer_skill_taxonomy.json` rebuilt as `v2` (71 skills) from on-topic postings;
   - [title filter review](../evaluation/Job_Market_Title_Filter_Review_2026-12-10.md).
 - Results: Software Engineer run 3 (`v1+t1`): 174 of 227 on-topic, 124 non-senior. Data Engineer run 4 (`v2+t1`): 103 of 217 on-topic, 48 non-senior. Across 24 benchmark cases and the 180-cell grid, one slot changes: `software-engineer-csc-003` BDE `SC4063` to `SC4012` (secure coding 20% vs networking 8% of non-senior postings). `software-engineer-csc-014` keeps `SC4052`. Other careers unchanged and `disabled`; with the factor off all picks equal the earlier results.
-- Limitations: the filter is the author's, from titles only; Data Engineer is below the 50 minimum; the diagram render check could not run (`playwright` missing in `/tmp/diagram-check`).
-- Next: owner review of the changed pick and the filter judgement calls; DE2 course tags.
+- Limitations: the filter is the author's, from titles only; Data Engineer is below the 50 minimum; both diagram files were later rendered by the reviewing session with no parse errors.
+- Next: DE2 course tags.
 

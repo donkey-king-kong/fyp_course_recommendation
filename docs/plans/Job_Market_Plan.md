@@ -1,6 +1,6 @@
 # Job Market Plan: Software Engineer Pilot
 
-Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07; title filter and non-senior levels 2026-12-10 (one changed pick pending owner review). Next: Data Engineer course tags (DE2) and repeat monthly runs.
+Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07; title filter and non-senior levels 2026-12-10, owner-reviewed the same day. Next: Data Engineer course tags (DE2) and repeat monthly runs.
 
 This plan replaces the November job-intelligence planning package (`project-records/swe-team/job-intelligence-llm-planner-20261110/`) as the working plan for job-market evidence. That package stays in the repo as a historical record. Its approval gates were sized for a production product, and it excluded job data from ranking. This plan is sized for the FYP and does use job data in ranking.
 
@@ -218,7 +218,7 @@ First run (2026-12-04): 150 + 50 + 50 postings returned, 227 after de-duplicatio
 
 ### Step 4: Course-skill tags
 
-Drafted, pending owner review.
+Drafted 2026-12-04, then owner-reviewed the same day (below).
 
 - Tags use the dictionary's fine-grained skill IDs (for example `sql`, `networking`), not the six broad ledger IDs, because broad IDs are too coarse for market demand to tell courses apart. They live in `data/course_skill_tags.json`. `data/student_skill_evidence.json` is unchanged, and the broad link stays available through each skill's `ledgerSkillId`.
 - Each tag has a depth, an exact excerpt from the course's catalog title or description that shows the course teaches the skill, and a note for borderline or disputed cases. At most 6 tags per course.
@@ -263,8 +263,8 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
   - `software-engineer-csc-014` MPE slot, `SC4050` Parallel Computing to `SC4052` Cloud Computing (cloud computing is in 26% of entry postings). Accepted.
   The factor stays on. Repeat this review of changed picks after each new run is loaded.
   These numbers are history: run 1 was unfiltered and entry-only. It was reloaded on 2026-12-10 as run 3 (`v1+t1`).
-- **Changed picks after the title filter and non-senior levels (2026-12-10), pending owner review:** run 3, 124 non-senior on-topic postings. Compared with the run 1 results across the 24 benchmark cases and the 180-cell grid, one slot changes:
-  - `software-engineer-csc-003` BDE slot, `SC4063` Network Security back to `SC4012` Software Security. Both are 43 before the bonus. `SC4063` falls from 3 to 1 (networking 15 of 80 entry postings, 19%, became 10 of 124, 8%; its encryption tag is 6 of 124). `SC4012` rises from 2 to 3 (secure coding 9 of 80, 11%, became 25 of 124, 20%). The 2026-12-07 acceptance of `SC4063` therefore no longer holds.
+- **Changed picks after the title filter and non-senior levels (2026-12-10), owner-reviewed 2026-12-10:** run 3, 124 non-senior on-topic postings. Compared with the run 1 results across the 24 benchmark cases and the 180-cell grid, one slot changes:
+  - `software-engineer-csc-003` BDE slot, `SC4063` Network Security back to `SC4012` Software Security. Both are 43 before the bonus. `SC4063` falls from 3 to 1 (networking 15 of 80 entry postings, 19%, became 10 of 124, 8%; its encryption tag is 6 of 124). `SC4012` rises from 2 to 3 (secure coding 9 of 80, 11%, became 25 of 124, 20%). The 2026-12-07 acceptance of `SC4063` therefore no longer holds. The owner accepted `SC4012` on 2026-12-10: the earlier `SC4063` win came from off-topic postings, and `SC4012` was also the pre-factor pick.
   - `software-engineer-csc-014` MPE slot keeps `SC4052` (cloud computing 24 of 124, 19%, bonus 3, was 4).
   - No other career changes; with the switch off, all picks equal the pre-change results.
 - **Optional, not scheduled:** the counterfactual runs, the bootstrap stability check, the `("entry", "mid")` comparison and the hand-labelling below. They would strengthen the evidence for the report but do not block other work.
@@ -344,7 +344,7 @@ Recommended order: tag drafting first, because course-skill tags are the main bo
 
 ## Decisions And Considerations (2026-12-10)
 
-- **Title filter.** Indeed's searches, especially the junior and graduate ones, return many unrelated jobs, so skill shares were partly computed from mechanical, quality, BIM and data-centre facility postings. The loader now counts only postings whose title matches the career (version `t1`). Raw postings are unchanged. The stored version gains `+t1` (for example `v1+t1`), so filtered and unfiltered runs never pool. The rules are the author's; the owner reviews the judgement calls in the [title filter review](../evaluation/Job_Market_Title_Filter_Review_2026-12-10.md).
+- **Title filter.** Indeed's searches, especially the junior and graduate ones, return many unrelated jobs, so skill shares were partly computed from mechanical, quality, BIM and data-centre facility postings. The loader now counts only postings whose title matches the career (version `t1`). Raw postings are unchanged. The stored version gains `+t1` (for example `v1+t1`), so filtered and unfiltered runs never pool. The rules are the author's; the owner accepted every judgement call on 2026-12-10 (see the [title filter review](../evaluation/Job_Market_Title_Filter_Review_2026-12-10.md)).
 - **Non-senior levels.** `JOB_MARKET_SENIORITY_LEVELS` is now `("entry", "mid", "unknown")`. After filtering, only about 36 on-topic Software Engineer and 11 Data Engineer entry postings remain, below the 50 minimum. Postings asking for 2 to 4 years still show the skills a junior hire is expected to build. Senior postings stay excluded. Students see "non-senior" wording. No other constant changed.
 - **`--reload` flag.** The loader can delete an already-loaded run and its skill rows and load it again in one transaction. The local runs are rebuilt from the raw files this way; Software Engineer run 1 became run 3 and Data Engineer run 2 became run 4.
 

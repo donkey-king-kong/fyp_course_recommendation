@@ -1,6 +1,6 @@
 # Job Market Title Filter Review (2026-12-10)
 
-Status: drafted by the author (an AI session) from posting titles only. This is the author's filter, not an independent review. The owner reviews the judgement calls.
+Status: drafted by the author (an AI session) from posting titles only. This is the author's filter, not an independent review. The owner accepted every judgement call as listed on 2026-12-10.
 
 Indeed's searches, especially the "junior" and "graduate" ones, return many unrelated jobs (mechanical, HVAC, quality, BIM, AutoCAD and data-centre facility roles). Title filter `t1` (`backend/services/job_market_title_filter.py`) decides which postings count towards seniority totals and skill demand. Raw postings stay unchanged in `data/raw/indeed/`; the loader applies the filter and stores the dictionary version as `<version>+t1`.
 
