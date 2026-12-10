@@ -9,6 +9,8 @@ MARKET_MIN_SKILL_POSTINGS = 5
 MARKET_MAX_RUNS = 3
 MARKET_MAX_RUN_AGE_DAYS = 120
 JOB_MARKET_SENIORITY_LEVELS = ("entry",)
+# Careers whose runs and course tags have been reviewed; DE3 adds "data-engineer".
+JOB_MARKET_FACTOR_CAREERS = ("software-engineer",)
 
 # Dictionary skills that overlap in meaning. A course counts once per family, using the highest demand.
 MARKET_SKILL_FAMILIES = [{"sql", "sql-databases"}]
