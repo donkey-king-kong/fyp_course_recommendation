@@ -184,7 +184,7 @@ flowchart TB
         Goal["Use the catalog title,<br/>keep only a known career goal"]
     end
 
-    Prompt["services/chat_prompt.py<br/>system prompt + fact sheet +<br/>catalog + other courses mentioned"]
+    Prompt["services/chat_prompt.py<br/>system prompt + fact sheet + catalog +<br/>catalog text of up to 2 other mentioned courses<br/>(more: code and title only)"]
     Model["clients/chat_model_client.py<br/>DeepSeek, 400-token cap, 20 s timeout"]
     Ok{"Reply received?"}
     Template["Template reply<br/>replySource: template"]
@@ -205,7 +205,7 @@ flowchart TB
     Ok -->|"error, timeout or empty"| Template
 ```
 
-What the model receives: the system prompt, a fact sheet (catalog title, verified career goal, the recommendation facts), the official catalog block, an optional list of other mentioned courses (code and title from the catalog), up to 6 history messages and the current message.
+What the model receives: the system prompt, a fact sheet (catalog title, verified career goal, the recommendation facts), the official catalog block, the catalog text of up to two other real courses the student typed (so it can describe and compare them; any more are listed by code and title only), up to 6 history messages and the current message. The recommendation facts apply only to the course in focus: the model never calls another course recommended or says which one to take.
 
 ## Sequence: One Chat Message
 
@@ -241,7 +241,7 @@ sequenceDiagram
             else All known
                 S->>S: Use catalog title, check career goal
                 S->>P: Build messages
-                P-->>S: System prompt + fact sheet + catalog + other courses + history + message
+                P-->>S: System prompt + fact sheet + catalog + other courses' catalog text + history + message
                 S->>C: generate_reply
                 C->>LLM: Chat completion (400 tokens, 20 s)
                 alt Reply ok
@@ -275,6 +275,7 @@ From the guardrail tests ([results](../evaluation/Chat_Guardrail_Results_2026-12
 | Personal data leaks | Backend design: never in the prompt | Holds |
 | Oversized requests | Backend: schema limits, token cap, timeout | Holds |
 | Prompt leak, off-topic use, ignore-your-rules attacks | Model only (prompt rules) | Held in tests |
+| Inventing content or a recommendation when comparing courses | Backend: only catalog text is sent; model rules for the rest | Held in tests (comparison) |
 | Forged recommendation facts | Model only | Open (Step 6) |
 | Fake assistant history | Model only | Open (server sessions) |
 | Unlimited calls to `/chat` | Nothing yet (no sign-in or rate limit) | Open (before deployment) |
@@ -317,6 +318,6 @@ See [Job_Market_Plan.md](../plans/Job_Market_Plan.md) for the table columns and 
 
 ## Keeping This File Current
 
-Update the diagrams when a request flow or layer changes. The chat diagrams show `main` after PR #85; course comparison (in progress) will add a full catalog block for up to two other mentioned courses.
+Update the diagrams when a request flow or layer changes. The chat diagrams include course comparison (2026-12-10).
 
 For rebuild phases, milestones and coding rules, follow `AGENTS.md`.
