@@ -266,7 +266,47 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 - Done (2026-12-07): students can see the market justification. It first appeared as a line in the roadmap popup; since the chat stub (2026-12-07) it is a job-market fact in the "Why is this recommended?" chat answer, without scores. The owner required this as the justification for market-driven picks (2026-12-07 review). It is an evidence sentence, not a score breakdown.
 - A job-market panel in the UI.
 - A scheduled monthly run.
-- More careers, starting with Data Engineer.
+- More careers, starting with Data Engineer (see the next section).
+
+## Data Engineer Extension
+
+Status: approved by the owner 2026-12-10. DE1 in progress.
+
+Same pipeline, boundaries and Step 5 design as Software Engineer. Constants (cap 5, 30% reference share, 50 / 5 minimums, 3 runs, 120 days, entry level only) are not changed for Data Engineer.
+
+What already works for any career: the collector's search loop, the seniority rules, the loader, the two database tables, the run selection and the bonus formula. What is Software Engineer only today: the collector's `CAREER_SEARCHES`, the loader's `SKILL_DICTIONARIES`, and the single dictionary path that `job_market_factor.py` reads skill labels from.
+
+### Design decisions (recommended)
+
+- **A separate dictionary per career.** `data/skills/data_engineer_skill_taxonomy.json`, version `v1`, career `data-engineer`. The Software Engineer dictionary stays `v1` and unchanged, so Software Engineer run 1 keeps pooling with future Software Engineer runs.
+- **Shared skill IDs.** When a Data Engineer skill means the same as a Software Engineer one (for example `python`, `sql`, `kafka`, `etl-pipelines`, `data-modelling`), the Data Engineer dictionary reuses that ID and label. New IDs only for skills the Software Engineer dictionary lacks (for example Spark, Airflow, data warehousing, dbt, Snowflake, Databricks). Synonyms may differ per dictionary.
+- **One shared course-tag file.** A tag says what a course's catalog text teaches, which does not depend on the career. `data/course_skill_tags.json` keeps its 49 approved tags and gains tags only for the new Data Engineer-only IDs. Each career's demand only reaches tags whose skill is in that career's runs, so new tags cannot change Software Engineer picks. A missed tag for a shared ID is listed for the owner and not added in this work.
+
+### DE1: Collect and build the dictionary
+
+- Add a backend setting `JOB_MARKET_FACTOR_CAREERS = ("software-engineer",)`. The factor returns `disabled` for any other career. Without it, loading the Data Engineer run would start boosting Data Engineer picks through the shared tags before the DE3 review. DE3 adds `data-engineer`.
+- Add `data-engineer` to `CAREER_SEARCHES`: `data engineer` 150, `junior data engineer` 50, `graduate data engineer` 50, with the same 30-second pauses.
+- Run the collector once. Stop on any block, as before.
+- Check the entry-level count. If it is below 50, the factor would return `insufficient-postings` for Data Engineer. Still build the dictionary and load the run (it can pool with later runs, and the factor is off for Data Engineer until DE3), but flag it for an owner decision before DE3: wait and pool the next monthly run, or add one more search term such as `associate data engineer`. Do not lower the minimum.
+- Draft the dictionary from these postings with the Step 2 rules: same matching rule, same fields, inclusion at 3 or more postings scaled to the sample (at least 3 per 150), soft skills and degrees left out. Report coverage on all postings and on non-senior postings, noting as before that this is not a recall test.
+- Register the dictionary in the loader and load the run. Report the seniority split and the top skills by entry-level share.
+
+### DE2: Course tags for new skills
+
+- Draft tags for the new Data Engineer-only skill IDs on the 80 `SC` courses with catalog descriptions, with the Step 4 rules: depth, exact excerpt, note, at most 6 tags per course in total.
+- Every new tag starts as `draft`. The owner approves or rejects each one; an independent second AI review is optional, as before.
+- List, without adding, any missing tag for a shared skill ID.
+
+### DE3: Use the factor for Data Engineer and review changed picks
+
+- Read skill labels from every registered dictionary instead of the single Software Engineer path, with one shared career-to-dictionary map used by both the loader and the factor.
+- Add a skill family if a new Data Engineer skill overlaps an existing one in meaning.
+- Evaluation, as in Step 6: switch off must equal the current baseline for all careers; Software Engineer picks must be unchanged with the switch on; report every changed Data Engineer slot (before, after, tag, share) for the two benchmark cases (`data-engineer-csc-001`, `-002`) and the Data Engineer rows of the coverage grid. The owner reviews the changed picks.
+- Check one "Why is this recommended?" chat answer for a Data Engineer pick that gained a bonus.
+
+### Repeat runs
+
+Run both careers by hand about once a month (next: early January 2027, about 30 days after the 2026-12-04 Software Engineer run). Load each run and repeat the changed-pick review. The factor only uses runs that started within 120 days, so without new runs the Software Engineer bonus turns itself off (`stale`) in early April 2027.
 
 ## Cadence
 
