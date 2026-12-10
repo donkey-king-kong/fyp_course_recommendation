@@ -18,6 +18,7 @@ from backend.services.job_market_settings import (
     MARKET_MIN_POSTINGS,
     MARKET_MIN_SKILL_POSTINGS,
     MARKET_SKILL_FAMILIES,
+    describe_seniority_levels,
     is_market_factor_enabled,
 )
 
@@ -274,10 +275,10 @@ def build_market_evidence(
         return None
 
     share_percent = int(result.skill_count * 100 / market.postings + 0.5)
-    levels = "/".join(market.seniority_levels)
+    levels = describe_seniority_levels(market.seniority_levels)
     source = SOURCE_LABELS.get(market.source or "", market.source or "job postings")
 
     return (
         f"Catalog text teaches {result.skill_label}, which appears in {share_percent}% of "
-        f"{market.postings} {levels}-level {career_label} postings ({source})."
+        f"{market.postings} {levels} {career_label} postings ({source})."
     )
