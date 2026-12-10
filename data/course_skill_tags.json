@@ -11,7 +11,7 @@
   "source": "data/course_catalog.json",
   "createdAt": "2026-12-04",
   "draftedBy": "AI draft (Claude Sonnet session), pending owner review",
-  "dataEngineerDraft": "2026-12-10, AI draft (Claude Sonnet session) for the 23 Data Engineer-only skill IDs, pending owner review",
+  "dataEngineerDraft": "2026-12-10, AI draft (Claude Opus session) for the 23 Data Engineer-only skill IDs, pending owner review",
   "tags": [
     {
       "courseCode": "SC1003",
