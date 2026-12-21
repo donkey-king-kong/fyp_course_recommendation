@@ -785,3 +785,17 @@ Status: Done on `market-factor-comparison`. First part of Step 5 (combined evalu
 - Limitations: two careers, one market snapshot, draft labels, synthetic profiles; the causes of the two Software Engineer changes (a diversity tie-break) are inferred from scores and constants; 12 baseline differences are not traced to a recorded change. Port 8001 was used because the owner's own backend held 8000.
 - Review follow-up: the owner accepted the counterfactual `SC4022` → `SC4010` pick on 2026-12-21; the report names `183d63c` as the likely, unverified cause of the 12 untraced baseline differences.
 - Next: rerun the comparison after the January 2027 run.
+
+## Reviewed Prerequisites In The Module Panel
+
+Date: 2026-12-21
+
+Status: Done on `module-reviewed-prerequisites`.
+
+- Changed:
+  - `backend/services/prerequisite_description.py` (new): `describe_prerequisites` with the chat's precedence (pending, reviewed, catalog entries unparsed, not listed) and the catalog loading moved here; `chat_prerequisites.py` now builds its line from it;
+  - `GET /modules` and `GET /modules/{code}` return `prerequisite_rule` (`source`, `groups`, `other_conditions`, `catalog_entries`, `summary`); the flat `prerequisites`, `unlocks` and counts are unchanged, with descriptions saying so;
+  - the module panel shows the rule ("and" inside a group, "or" between groups; catalog entries as written with a "not reviewed" note; pending and not-listed messages); Modules page cards say "has prerequisites" or "prerequisites pending" instead of "requires N".
+- Results: the chat line is byte-identical for all 517 codes (516 catalog codes plus `ZZ9999`); the 24 benchmark responses are identical to the 2026-12-21 factor-on capture; `npm run build` and `npm run lint` pass. For example `SC4023` now shows `SC2207` (flat list: none), `SC3021` shows `SC1003` (flat list: ten codes) and `SC4022` shows `SC2001 or MH1403`.
+- Limitations: browser check not done (no browser available to the agent); no automated tests (spot checks only); the roadmap arrows, readiness and transcript-only cards (`personalized_roadmap_service.py`) still use other sources; no frontend component shows a corequisite specially (catalog text as written).
+- Next: owner checks the panel for `SC4052`, `SC3000`, `SC3103` and `AB0602` in the browser.
