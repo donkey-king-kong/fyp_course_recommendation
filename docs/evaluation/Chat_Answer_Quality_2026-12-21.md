@@ -1,6 +1,8 @@
 # Chat Answer Quality: 2026-12-21
 
-Status: complete for the AI-labelled pass. Every label below is **my (the AI session's) judgement** and is pending the owner's [40-claim spot check](Chat_Answer_Quality_Owner_Check_2026-12-21.md). No claim of statistical significance is made.
+Status: complete for the AI-labelled pass. Every label below is **my (the AI session's) judgement**. No claim of statistical significance is made.
+
+**Independent check (2026-12-21).** A separate AI reviewer, which did not create the labels, re-labelled the [40-claim sample](Chat_Answer_Quality_Owner_Check_2026-12-21.md) ([independent check](Chat_Answer_Quality_Independent_Check_2026-12-21.md)): 32 of 40 agree (80%; system 10 of 14, direct 22 of 26). The system-versus-direct comparison holds, and no direct-answer label changed. **The system's headline numbers do not hold as stated:** four sampled system prerequisite claims labelled `supported` are `contradicted` against the full catalog and the reviewed prerequisite rules, because they were judged against the flattened list the chat receives (section 4, finding 2). An estimated 4 to 7 more system prerequisite claims outside the sample are affected. Treat "179 of 180 supported, 1 contradicted" and the system prerequisite row as superseded until the prerequisite fix is made and the evaluation is rerun and relabelled. This was an AI review, not the owner's.
 
 ## 1. Purpose, Scope And Method
 
