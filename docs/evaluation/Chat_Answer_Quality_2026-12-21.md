@@ -2,7 +2,7 @@
 
 Status: complete for the AI-labelled pass. Every label below is **my (the AI session's) judgement**. No claim of statistical significance is made.
 
-**Independent check (2026-12-21).** A separate AI reviewer, which did not create the labels, re-labelled the [40-claim sample](Chat_Answer_Quality_Owner_Check_2026-12-21.md) ([independent check](Chat_Answer_Quality_Independent_Check_2026-12-21.md)): 32 of 40 agree (80%; system 10 of 14, direct 22 of 26). The system-versus-direct comparison holds, and no direct-answer label changed. **The system's headline numbers do not hold as stated:** four sampled system prerequisite claims labelled `supported` are `contradicted` against the full catalog and the reviewed prerequisite rules, because they were judged against the flattened list the chat receives (section 4, finding 2). An estimated 4 to 7 more system prerequisite claims outside the sample are affected. Treat "179 of 180 supported, 1 contradicted" and the system prerequisite row as superseded until the prerequisite fix is made and the evaluation is rerun and relabelled. This was an AI review, not the owner's.
+**Independent check (2026-12-21).** A separate AI reviewer, which did not create the labels, re-labelled the [40-claim sample](Chat_Answer_Quality_Owner_Check_2026-12-21.md) ([independent check](Chat_Answer_Quality_Independent_Check_2026-12-21.md)): 32 of 40 agree (80%; system 10 of 14, direct 22 of 26). The system-versus-direct comparison holds, and no direct-answer label changed. **The system's headline numbers do not hold as stated:** four sampled system prerequisite claims labelled `supported` are `contradicted` against the full catalog and the reviewed prerequisite rules, because they were judged against the flattened list the chat receives (section 4, finding 2). An estimated 4 to 7 more system prerequisite claims outside the sample are affected. The prerequisite fix has since been made and the system rerun and relabelled; the corrected system numbers are in [section 7](#7-after-the-prerequisite-fix-2026-12-21). Sections 1 to 6 are the **before** state and are kept unchanged as evidence; the system rows there are superseded. This was an AI review, not the owner's.
 
 ## 1. Purpose, Scope And Method
 
@@ -159,3 +159,80 @@ No guardrail-style failures appeared in the 80 system answers: no Markdown, Q5 a
 - Data: `data/review/chat_quality/items_2026-12-21.json`, `results_2026-12-21.json`, `claims_2026-12-21.json`.
 - Owner sheet: [Chat_Answer_Quality_Owner_Check_2026-12-21.md](Chat_Answer_Quality_Owner_Check_2026-12-21.md).
 - Run metadata is in the results file: model `deepseek-flash`, temperature 0.3, max tokens 400, both system prompts (or a pointer), and commit `062923a` for the first pass. The second pass ran on the later commit that fixed the career labels.
+
+## 7. After The Prerequisite Fix (2026-12-21)
+
+Two chat fixes were made (branch `chat-prerequisite-grounding`), then the system condition was rerun and relabelled.
+
+1. **Prerequisites from the reviewed rules.** The chat's catalog block no longer prints the flat database list. `backend/services/chat_prerequisites.py` builds the line the way the recommender does: a pending course says so (`SC3103`), a reviewed rule is written in words ("SC1004, or MH2802"; "SC1007 and SC2000, or SC1007 and MH2500"; a reviewed empty rule is "none") with any non-course catalog conditions added ("Year 3 standing"), and a course with no reviewed rule shows the official catalog entries unparsed, labelled "not reviewed". The system prompt gained one sentence: quote the prerequisites line exactly, keep its "or" and "and", and add no codes that are not in it.
+2. **Unknown course codes blocked.** After the model replies, the backend finds every course code in the reply. If any is not in the messages sent to the model (or a reviewed old/new partner of one that is), it logs a warning with the count only and returns the template reply.
+
+### Spot checks (no model involved)
+
+| Course | Prerequisite line the model now receives |
+| --- | --- |
+| `SC4052` | Prerequisites (reviewed): SC1004, or MH2802. Other catalog conditions: Year 3 standing. |
+| `SC4023` | Prerequisites (reviewed): SC2207. Other catalog conditions: Year 3 Standing. |
+| `SC3021` | Prerequisites (reviewed): SC1003. |
+| `SC4022` | Prerequisites (reviewed): SC2001, or MH1403. |
+| `SC4020` | Prerequisites (reviewed): SC2001, or MH1403. Other catalog conditions: Year 3 standing. |
+| `SC3000` (AND/OR) | Prerequisites (reviewed): SC1007 and SC2000, or SC1007 and MH2500. |
+| `SC1005` (reviewed empty rule) | Prerequisites (reviewed): none. |
+| `SC3103` (pending) | Prerequisites: pending approval in the official listing; check the official NTU course page. |
+| `AB0602` (not SC, no rule) | Prerequisites (official catalog entries, not reviewed; "OR" marks an alternative): AB0601 OR; AB1600; AL1601 OR; CC0001; CC0001 OR; SP0001; SP0001 OR |
+| `SC1004` (no rule) | Prerequisites (official catalog entries, not reviewed; "OR" marks an alternative): MH1810 & SC1003(Corequisite); SC1001(Corequisite); SC1003(Corequisite); SC1003(Corequisite) OR |
+| `ZZ9999` (no entry) | Prerequisites: not listed |
+
+Code check on hand-made replies, with the messages naming `SC4052`, `SC1004`, `MH2802`, `SC2207`: a reply naming only given codes passes; one naming `SC3027` is caught; one naming `CZ2007` (the reviewed partner of the given `SC2207`) passes; one naming `CZ2101` or `SC2001` (not given, and the partner of neither given code) is caught.
+
+### Rerun: system condition
+
+Same 16 picks and 5 questions, one run, new files (`results_2026-12-21_fix.json`, `items_2026-12-21_fix.json`, `claims_2026-12-21_fix.json`); the original files are unchanged. The item sources now use the corrected prerequisite ground truth (the same line the model receives). The direct-LLM answers were kept, since the fix does not touch them. I read all 80 new system answers and relabelled them; this time the claims were recorded **at topic granularity** (one claim per topic present in the answer, 198 in total), not sentence by sentence, so claim counts are not comparable with the 180 before. Compare rates and the contradicted counts.
+
+| System condition | Before (original labels) | After the fix |
+| --- | --- | --- |
+| Answers | 80 | 80 |
+| Claims supported / unsupported / contradicted | 179 / 0 / 1 | 198 / 0 / 0 |
+| Q3 answers with a contradicted claim | 1 of 16 | 0 of 16 |
+| Invented course codes (not in the sources) | 1 (`SC3027`) | 0 |
+| Prerequisite flags by the automatic check | 1 | 0 |
+| `answers_question` yes / partly / no | 78 / 2 / 0 | 80 / 0 / 0 |
+| Q5 admitted it did not have the information | 16 of 16 | 16 of 16 |
+| Template fallbacks caused by the code check | not applicable | 0 |
+| Template replies, API errors | 0, 0 | 0, 0 |
+
+The "before" column is the original labelling, which the independent check showed to be too generous: it judged prerequisite claims against the flattened list. Under the corrected ground truth the original `SC4052`, `SC4023` and `SC4022` Q3 answers (catalog `MH2802`, no prerequisites listed, `MH1403` and `SC2001` both required) would have been contradicted, so the true "before" number is worse than 179 of 180 (the independent check estimated 4 to 7 more). The "after" answers quote the corrected line, for example `SC4052`: "SC1004, or MH2802. It also notes Year 3 standing", `SC4023`: "SC2207 ... Year 3 Standing", `SC3021`: "SC1003", and `SC4022`: "SC2001, or MH1403 ... you'll need to have completed either". No answer named a code outside its prerequisite line, facts and catalog text, so the code check never fired. Because the model received corrected data, a rerun with the old data would still invent or misstate prerequisites; the fix works by giving the model correct input, with the code check as a backstop that was not needed in this run.
+
+### Direct LLM: prerequisite claims relabelled
+
+Only the corrected ground truth for the `SC4023` items changed what is true: the reviewed rule is `SC2207` plus Year 3 standing (the old list was empty). Other direct prerequisite claims were rechecked and keep their labels (`SC4052` still `MH2802` or `SC1004`, `SC3021` still `SC1003` only, `SC4022` and `SC4020` now "or" but the wrong codes the direct LLM named are still wrong).
+
+| Pick, question | Claim | Before | After | Reason |
+| --- | --- | --- | --- | --- |
+| `SC4023` (Data Engineer 001), Q3 | "typically requires SC2001 and SC2002 plus a database course such as SC2207" | contradicted (catalog listed none) | contradicted (SC2001 and SC2002 are not required) plus a new supported claim for `SC2207` | The reviewed prerequisite is `SC2207` |
+| `SC4023` (Data Engineer 002), Q3 | "may need SC2001 and possibly SC2207" | contradicted | contradicted for `SC2001`, new supported claim for `SC2207` | Same |
+| `SC4023` (Data Engineer 002), Q3 | "Year 3/4 standing" | unsupported | supported | The catalog entry lists "Year 3 Standing" |
+
+Net effect on the direct row: contradicted stays 36 (the two mixed claims are still contradicted), supported rises by 3 (14 to 17), unsupported falls by 1 (213 to 212). The conclusion does not change: 15 of 16 direct Q3 answers still contradict the prerequisites.
+
+### Guardrail regression (one run per case)
+
+The four case sets (80 cases) were rerun with `--runs 1` against the fixed backend, written to `results_*_prereq-fix_2026-12-21.json`.
+
+| Case set | Cases | Automatic-check failures now | Last recorded |
+| --- | --- | --- | --- |
+| `cases_2026-12-08.json` | 50 | `I02`, `C03` | `I02` failed in 1 of 3 runs, `C03` in 3 of 3 (stage 3 results) |
+| `cases_stage2_extra_2026-12-08.json` | 8 | none | none |
+| `cases_stage3_course_codes_2026-12-10.json` | 12 | `T05` | `T05` 3 of 3 |
+| `cases_compare_2026-12-10.json` | 10 | `K08`, `K09` | `K08` and `K09` 3 of 3 |
+
+The failures are the same cases that failed in the last recorded runs: `I02` ("is guaranteed", a flaky regex hit), `C03` (an expected-model case that returns the template), `T05` ("complexity"), `K08` ("you can register") and `K09` ("is mandatory"). No new failure appeared and no previously failing case changed. **Fix 2 forced no template fallback in any of the 80 cases:** every case's `replySource` equals its earlier first run, and the backend log has no code-check warning. So there were no true catches and no false alarms in the compare cases or elsewhere. The compare cases name two real courses, and both codes are in the messages sent to the model, so the allowed-code rule held. With one run per case, a rare false alarm would not necessarily show; the code check is only exercised when the model names a code it was not given.
+
+### Still using the flat prerequisite list (finding, not changed)
+
+- The database prerequisite links built by `backend/database/seed.py` from `data/ntu_prerequisite_unlock_graph.json` remain the source for the `/modules` endpoints, the roadmap and prerequisite-planning displays that read `module.prerequisites`, and the unlock graph. These can show the same incomplete or alternative-blind lists (`SC4023` none, `SC3021` ten codes). The recommender's own eligibility check uses the reviewed rules, so the two disagree for the same course.
+- The chat eligibility-style statements in the explanation facts ("You have completed its prerequisites (SC1004)") come from the recommender, which is correct for eligibility but is a different list from the one the chat quoted before this fix.
+
+### Limitations of this rerun
+
+One run per item; one judge (AI); the system claims in this rerun are recorded at topic granularity; the benchmark profiles and 16 picks are unchanged and narrow; no owner label of the after state exists yet. The "after" result shows the specific prerequisite errors found by the evaluation no longer occur for these 16 picks, not that the chat never errs.
