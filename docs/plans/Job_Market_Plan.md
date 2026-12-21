@@ -367,6 +367,8 @@ Both careers were collected once with the existing searches (no block or error) 
 
 Evaluation against the state before loading (24 benchmark cases, 180 grid cells, factor on): no pick changed. Software Engineer is `applied` with runs [9, 5] and 213 postings; every other career, Data Engineer included, is `disabled`. With the factor off, picks equal the earlier factor-off picks. The only visible change is the `SC4052` bonus, from 3 (Cloud computing, 24 of 124, 19%) to 4 (49 of 213, 23%), on the same pick in 9 benchmark slots and 18 grid slots. Changed picks pending owner review: none. The owner can start DE3.
 
+The repeat review of changed picks after each run can use `scripts/compare_market_factor_runs.py`, which lists every changed slot and checks the invariants ([2026-12-21 comparison](../evaluation/Market_Factor_Comparison_2026-12-21.md)).
+
 ## Cadence
 
 Run collection by hand once a month. Add a scheduler only after the pipeline is stable.

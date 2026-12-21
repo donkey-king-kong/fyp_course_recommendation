@@ -1,0 +1,136 @@
+{
+  "backend": "Started by this work unit on port 8001 (port 8000 held by the owner's own dev server, left running), no --reload, one condition at a time, each stopped by its process id afterwards.",
+  "branch": "market-factor-comparison",
+  "exitCodes": {
+    "off": {
+      "benchmark_evaluation": 0,
+      "benchmark_responses": 0,
+      "counterfactual": 0,
+      "coverage_grid": 0,
+      "positioned_scenarios": 0
+    },
+    "on": {
+      "benchmark_evaluation": 0,
+      "benchmark_responses": 0,
+      "counterfactual": 0,
+      "coverage_grid": 0,
+      "positioned_scenarios": 0
+    }
+  },
+  "factorConstants": {
+    "JOB_MARKET_FACTOR_CAREERS": [
+      "software-engineer",
+      "data-engineer"
+    ],
+    "JOB_MARKET_SENIORITY_LEVELS": [
+      "entry",
+      "mid",
+      "unknown"
+    ],
+    "MARKET_BONUS_CAP": 5,
+    "MARKET_DEMAND_REFERENCE_SHARE": 0.3,
+    "MARKET_MAX_RUNS": 3,
+    "MARKET_MAX_RUN_AGE_DAYS": 120,
+    "MARKET_MIN_POSTINGS": 50,
+    "MARKET_MIN_SKILL_POSTINGS": 5,
+    "MARKET_SKILL_FAMILIES": [
+      [
+        "sql",
+        "sql-databases"
+      ]
+    ]
+  },
+  "gitCommit": "9b8848817420da744495bbe2696d0ea4549f0e7f",
+  "jobMarketRunsInDatabase": [
+    {
+      "career": "data-engineer",
+      "dictionaryVersion": "v2+t1",
+      "entry": 11,
+      "id": 6,
+      "mid": 15,
+      "nonSeniorPostings": 48,
+      "senior": 55,
+      "source": "indeed",
+      "startedAt": "2026-12-10T14:03:52+08:00",
+      "status": "success",
+      "unknown": 22
+    },
+    {
+      "career": "data-engineer",
+      "dictionaryVersion": "v2+t1",
+      "entry": 3,
+      "id": 10,
+      "mid": 3,
+      "nonSeniorPostings": 15,
+      "senior": 30,
+      "source": "indeed",
+      "startedAt": "2026-12-21T14:53:13+08:00",
+      "status": "success",
+      "unknown": 9
+    },
+    {
+      "career": "software-engineer",
+      "dictionaryVersion": "v1+t1",
+      "entry": 36,
+      "id": 5,
+      "mid": 30,
+      "nonSeniorPostings": 124,
+      "senior": 50,
+      "source": "indeed",
+      "startedAt": "2026-12-04T17:08:30+08:00",
+      "status": "success",
+      "unknown": 58
+    },
+    {
+      "career": "software-engineer",
+      "dictionaryVersion": "v1+t1",
+      "entry": 25,
+      "id": 9,
+      "mid": 19,
+      "nonSeniorPostings": 89,
+      "senior": 35,
+      "source": "indeed",
+      "startedAt": "2026-12-21T14:52:06+08:00",
+      "status": "success",
+      "unknown": 45
+    }
+  ],
+  "offCommand": "JOB_MARKET_FACTOR_ENABLED=false .venv/bin/python -m uvicorn backend.main:app --port 8001",
+  "onCommand": ".venv/bin/python -m uvicorn backend.main:app --port 8001",
+  "runsUsedByFactorOnResponses": {
+    "data-engineer": {
+      "postings": 63,
+      "runIds": [
+        10,
+        6
+      ],
+      "seniorityLevels": [
+        "entry",
+        "mid",
+        "unknown"
+      ],
+      "status": "applied"
+    },
+    "software-engineer": {
+      "postings": 213,
+      "runIds": [
+        9,
+        5
+      ],
+      "seniorityLevels": [
+        "entry",
+        "mid",
+        "unknown"
+      ],
+      "status": "applied"
+    }
+  },
+  "sizes": {
+    "benchmarkCases": 24,
+    "counterfactualCaptures": 15,
+    "counterfactualChecks": 8,
+    "gridCells": 180,
+    "positionedScenarios": 9
+  },
+  "workingTreeAtCapture": "clean apart from the untracked MARKET_FACTOR_COMPARISON_INSTRUCTIONS.md (checked with git status before the off capture)"
+}

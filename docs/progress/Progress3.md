@@ -770,3 +770,18 @@ Status: Checked on `chat-quality-remaining-label-check`. Third independent AI re
 - Limitations: same session as check 2, so not fully independent; sentence splitting is finer than the AI's topic claims; direct Q1, Q2 and Q4 (48 answers) remain unchecked beyond check 1's sample; one run per item.
 - Review follow-up: section 7 now gives the sentence-level system result (277 / 2 / 0 across checks 2 and 3), names `SC3030` as the one exception to 15 of 16, points to the `answers_question` definition, and says check 3 shares a session with check 2.
 - Next: combined evaluation.
+
+## Static Versus Market-Informed Comparison
+
+Date: 2026-12-21
+
+Status: Done on `market-factor-comparison`. First part of Step 5 (combined evaluation). Measurement only; nothing in ranking, constants, tags, labels or frozen cases changed.
+
+- Changed:
+  - [`scripts/compare_market_factor_runs.py`](../../scripts/compare_market_factor_runs.py) (new, standard library only): reads a factor-off and a factor-on capture folder and writes `comparison.json` (changed slots, counts per career, six invariants, benchmark metrics side by side, off versus the 2026-11-03 baseline); two runs give an identical file;
+  - `data/review/market_comparison_2026-12-21/` (new): `off/`, `on/`, `provenance.json` and `comparison.json` from one commit (`9b88488`), runs 9, 5 (Software Engineer, 213 non-senior postings) and 10, 6 (Data Engineer, 63); all ten script runs exited 0;
+  - [Market_Factor_Comparison_2026-12-21.md](../evaluation/Market_Factor_Comparison_2026-12-21.md) (new report), plus short pointers in `Evaluation.md`, `Development_Plan.md` (Step 5), `Job_Market_Plan.md` and `STATUS.md`.
+- Results: 6 of 413 slots change (Software Engineer 2: `csc-014` `SC4050` → `SC4052` and a counterfactual `SC4022` → `SC4010`; Data Engineer 4 grid slots `SC4050` → `SC4052`; other four careers 0). All six invariants pass. Draft-label nDCG@returned 0.7413 off, 0.7328 on (all from `csc-014`); precision@returned unchanged. The changes agree with the recorded reviews (Data Engineer 4 grid slots, both benchmark cases unchanged; Software Engineer `csc-014` `SC4052`, `csc-003` unchanged). Off differs from the 2026-11-03 baseline in 34 slots, mostly the weak-fit policy.
+- Limitations: two careers, one market snapshot, draft labels, synthetic profiles; the causes of the two Software Engineer changes (a diversity tie-break) are inferred from scores and constants; 12 baseline differences are not traced to a recorded change. Port 8001 was used because the owner's own backend held 8000.
+- Review follow-up: the owner accepted the counterfactual `SC4022` → `SC4010` pick on 2026-12-21; the report names `183d63c` as the likely, unverified cause of the 12 untraced baseline differences.
+- Next: rerun the comparison after the January 2027 run.
