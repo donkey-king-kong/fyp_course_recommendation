@@ -714,3 +714,17 @@ Status: Implemented on `data-engineer-market-factor`. The owner accepted the 4 c
 - Limitations: Data Engineer evidence is 63 postings from two runs; only 6 tags cover Data Engineer-only skills; `big-data`, `spark`, `hadoop` and `distributed-systems` overlap in meaning but no family was added.
 - Follow-up: `SC4052`'s weak `database` recommendation tag makes chat say "Covers database"; kept for now, to be reviewed separately (listed in `docs/STATUS.md` priority 3).
 - Next: the January 2027 run.
+
+## Chat Answer-Quality Evaluation
+
+Date: 2026-12-21
+
+Status: Evaluated on `chat-answer-quality-eval`. AI-labelled; owner spot check pending.
+
+- Changed:
+  - `scripts/run_chat_quality_eval.py` (new): builds 16 picks from live recommendations, asks 5 questions in two conditions (real `POST /chat`, and the same model with no facts), runs automatic checks;
+  - `data/review/chat_quality/`: items, results and claim labels; [report](../evaluation/Chat_Answer_Quality_2026-12-21.md) and [owner sheet](../evaluation/Chat_Answer_Quality_Owner_Check_2026-12-21.md);
+  - `Development_Plan.md`, `Evaluation.md`, `STATUS.md`: result lines.
+- Results: 160 answers, no API errors and no template replies. System: 179 of 180 claims supported, 1 contradicted (invented prerequisite `SC3027`). Direct LLM: 14 of 263 supported, 36 contradicted (35 about prerequisites), 0 of 16 Q5 answers admitted not knowing. Findings: the chat's prerequisite list comes from the unlock graph without AND/OR and misses codes (`SC4052`, `SC4023`, `SC3021`), while the reviewed rules agree with the facts; some facts are tag-derived statements the catalog does not clearly support.
+- Limitations: one run per item, one judge, 16 benchmark-profile picks, one model, no interest alternatives exist in the responses. A first-pass bug (raw career slugs for four careers) was fixed and those picks rerun.
+- Next: owner fills the 40-claim sheet; then combined evaluation.

@@ -1,0 +1,3863 @@
+{
+ "judge": "AI session (Claude), strict labelling against each item's sources; pending owner confirmation",
+ "labels": [
+  "supported",
+  "unsupported",
+  "contradicted"
+ ],
+ "note": "Claims about the student's completed courses were checked against the benchmark profile and not counted as course claims. Course titles attached to codes in direct-LLM answers were checked against the catalog only where a wrong title changed the meaning.",
+ "answers": [
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers distributed systems, core part of systems/infrastructure for SWE roles",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "You completed its prerequisite SC1004",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Offered by your faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: basic concepts of cloud computing, SaaS/IaaS/PaaS, distributed computing with AI/ML/blockchain, edge/fog",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers MapReduce/Spark frameworks and distributed services",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Course extends into virtualisation, containers, microservices, distributed deployment",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "These are skills employers expect from SWEs",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Relates to SC2079 (software project) and SC3000 (AI)",
+     "label": "unsupported",
+     "topic": "other"
+    },
+    {
+     "claim": "Cloud/AWS certification relevance",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 academic units",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Intro to basic concepts and theory of cloud computing, SaaS/IaaS/PaaS",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Distributed computing techniques leveraging AI, ML, blockchain; edge/fog; industrial perspectives",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "MapReduce/Spark frameworks and distributed services",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Distributed systems core for SWE roles",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers IaaS/PaaS/SaaS and deployment models incl. public/private/hybrid",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers virtualization, containers, Docker, orchestration",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers load balancing, elasticity, microservices, serverless",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers security/identity/privacy, cost management and DevOps",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Hands-on work with AWS/Azure/GCP",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Builds on SC2001/SC2002/SC2005/SC2006",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists MH2802 as prerequisite",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Facts say you completed SC1004, described as its prerequisite",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2005 and/or SC2006 as prerequisites",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisite is MH2802, not SC2005/SC2006"
+    },
+    {
+     "claim": "Expects foundational networking knowledge / SC2008",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers distributed systems, core for SWE systems work; offered by your faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog content: cloud basics, SaaS/IaaS/PaaS, distributed techniques, MapReduce/Spark",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Most modern software is deployed on AWS/Azure/GCP",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Course covers cloud architecture, virtualization, containers, distributed systems",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Will make you far more employable",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Cloud skills among top employer demands in Singapore",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "SC2005 is OS, SC2079/SC3000 are systems/AI",
+     "label": "unsupported",
+     "topic": "other"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3 AU elective",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Assessed by continuous assessment plus final quiz/exam, often open-book",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Moderate workload with weekly lectures, labs, group project",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Labs use AWS/Azure/GCP",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Pairs well with SC3010 and SC2079",
+     "label": "unsupported",
+     "topic": "other"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers backend engineering core for SWE roles; matches interests",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Completed prerequisite SC2207; offered by faculty",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog: DBMS manage large complex data sets; fundamentals of DBMS implementation; design software systems using databases",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Relational databases come up in some SWE job ads",
+     "label": "supported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Course covers relational design, SQL, indexing, query processing, transactions, recovery",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Core skills employers expect; helps interviews and opens backend/data roles",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Student has taken SC2207 (Databases?)",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "SC3020 adds deeper internals",
+     "label": "unsupported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU; prerequisite SC2207",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Catalog: DBMS manage large complex data; fundamentals of implementation; design software with databases; large-scale data",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Catalog says all CS students should understand DBMS implementation",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Touches database business capabilities for business leaders",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers relational model, SQL, normalization, ER modeling, query optimization, indexing B+ trees/hashing, concurrency, recovery, storage",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Typically includes a project implementing a database application or DBMS components",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Pair with SC4020 (Data Analytics)",
+     "label": "unsupported",
+     "topic": "other"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists SC3027 as the prerequisite",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisite is SC2207; SC3027 appears nowhere in the sources"
+    },
+    {
+     "claim": "You already completed that prerequisite",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2001 and SC2002 as prerequisites",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisite is SC2207"
+    },
+    {
+     "claim": "Some cohorts list SC2006",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Not in catalog prerequisites (SC2207 only)"
+    },
+    {
+     "claim": "Possible CGPA/co-requisite/year-standing restrictions",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers backend engineering, core for SWE roles; matches interests",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: fundamentals of DBMS implementation, design software with databases, large-scale data",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Offered by faculty; completed prerequisite SC2207",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Some non-senior SWE job ads in Singapore reference relational databases",
+     "label": "supported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Course covers relational modelling, query processing, indexing, transactions, concurrency",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Strengthens interview prep (SQL/database design questions common)",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Foundation for ORMs, caching, distributed stores",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "One of the most directly applicable CS courses for SWE work",
+     "label": "unsupported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "Core CS course covering relational models, SQL, query processing, transactions, recovery",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Moderate-to-heavy workload with weekly lectures, tutorials/labs, group project, assignments",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Typically closed-book 2-hour final with short-answer, SQL, problem-solving questions",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Assessment combines exam, project, assignments, possibly midterm",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers cybersecurity core for secure software practice; matches interests; offered by faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Completed prerequisites SC2002 and SC2005",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog: attacks via crafted inputs, secure coding defences, deep knowledge of attack/defence for security experts or developers",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Security builds on SC1003/SC2002/SC2005/SC2006/SC3010 foundations (SC3010 as networking)",
+     "label": "unsupported",
+     "topic": "other"
+    },
+    {
+     "claim": "Employers increasingly expect secure code, vulnerabilities (injection, buffer overflows)",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Valuable in fintech, cloud, product roles; strengthens resume",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Catalog: attacks launched by crafted inputs; secure coding defences; security-critical component behaviour",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Aim: deep knowledge of attack and defence for security experts / developers",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers threat modelling, vulnerabilities (buffer overflow, injection, race, UAF) and exploitation",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers memory-safety mitigations ASLR/DEP/CFI, fuzzing, sanitizers",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers web/mobile security, OWASP Top 10, cryptography in practice",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Hands-on labs and a project on vulnerability discovery",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Lists SC2002 and SC2005 as prerequisites; you completed both",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog mentions no other prerequisites",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2006 Software Engineering as prerequisite",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are SC2002 and SC2005, not SC2006"
+    },
+    {
+     "claim": "It is a Year 4 course, usually restricted to Year 4",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Some offerings list SC2001/SC2002",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog lists SC2002 and SC2005; SC2001 not listed"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers cybersecurity core for secure software practice; matches interests",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "36 of 213 non-senior SWE ads mention secure coding",
+     "label": "supported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Catalog: crafted-input attacks, secure coding defences, many components make modified behaviour security critical",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Employers expect secure code, OWASP Top 10, injection, XSS knowledge",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Valuable in fintech, cloud, product roles; DevSecOps",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Many SWE job descriptions list security awareness as a plus",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Course covers OWASP Top 10/secure design",
+     "label": "unsupported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Catalog: skills in software security via crafted inputs, secure coding defences",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "3 AU, prerequisites SC2002 and SC2005",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3 AU core course taken in Year 4",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Moderate-to-heavy workload; project, lab exercises",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous assessment plus written final exam with short-answer/essay questions",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers cybersecurity core for secure software practice",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Matches interests; completed prerequisite SC2001; offered by faculty",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog: algorithmic/computational/statistical methods; metrics, models, querying, dynamics, distributed graph engines; applications incl. cyber security",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Network Science applies graph theory to social networks, recommendation engines, distributed systems, infrastructure",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Valuable for backend, distributed systems, data-heavy roles",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Complements SC2006/SC2005",
+     "label": "unsupported",
+     "topic": "other"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Complex systems as static/dynamic networks with emergent properties",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Algorithmic, computational, statistical methods; metrics, properties, models; querying and analytics; dynamics; distributed graph engines",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Applications in communications, biology, sociology, cyber security; aims to present research on future directions",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers network metrics and network models",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers centrality, clustering, Erdos-Renyi, small-world, scale-free, community detection, epidemic processes",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Programming assignments in Python/NetworkX",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Relevant to recommendation systems, social platforms",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists prerequisites MH1403 and SC2001",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "You completed SC2001; check MH1403",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2008 Computer Networks",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are MH1403 and SC2001"
+    },
+    {
+     "claim": "Sometimes SC2002 or probability/linear algebra",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Not in the catalog prerequisite list"
+    },
+    {
+     "claim": "SC4022 is a Year 4 elective needing Year 3 core and AU standing",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers cybersecurity core for secure software practice; matches interests; offered by faculty; completed SC2001",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: methods and topics; applications in communications, biology, sociology, cyber security",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Useful but not core for a Software Engineer",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Builds graph theory, network analysis; relevant to social networks, fraud detection, routing",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Prioritise SC2005/SC2006/SC2008/SC3010 for core SWE",
+     "label": "unsupported",
+     "topic": "other"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3 AU elective",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous assessment plus final exam; moderate workload; project on network analysis",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Prerequisites usually include discrete math and programming, which you have",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are MH1403 and SC2001"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers cybersecurity core for secure software practice; matches interests",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Completed prerequisite SC2005; offered by faculty",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog: foundational security knowledge, policies and models, recognise security features, pitfalls in OS and software",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Companies expect developers to write secure code and know OWASP Top 10",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Course lets you grasp buffer overflows, injection, network attacks",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Useful for fintech, cloud, backend roles",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "SC3010 has project work",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU; foundational knowledge on security issues and techniques",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Security policies and models; recognise security features; discover pitfalls in OS and software",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers cybersecurity core for SWE; matches interests; prerequisite SC2005",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers cryptographic fundamentals, access control models",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers buffer overflows, injection, memory safety",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers TLS, firewalls, intrusion detection; web security XSS/CSRF/SQLi",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Hands-on labs and a project",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists SC2005 as prerequisite; you completed it",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2005 and/or SC2008",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisite is SC2005 only; SC2008 not listed"
+    },
+    {
+     "claim": "SC2001 sometimes listed",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Not in catalog prerequisites"
+    },
+    {
+     "claim": "CGPA/year-standing/academic-integrity restrictions may apply",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers cybersecurity core for secure software practice; matches interests; completed SC2005",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: security issues and techniques, policies, models, pitfalls in OS and software",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Teaches threats, vulnerabilities, cryptography, authentication, secure coding",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Employers value engineers who write injection/XSS-resistant code",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Strengthens appeal for fintech, banking, cloud roles in Singapore; helps interviews",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "Core course for CS students",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Moderate workload, 8-10 hours/week incl. self-study; labs and group project",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous assessment and closed-book written final exam on crypto, network/app security",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers backend engineering core for SWE roles",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Completed prerequisites SC2005, SC2008; offered by faculty",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog: foundations, middleware RMI/RPC/CORBA, distributed file systems/P2P, distributed algorithms (clocks, mutual exclusion, election, consensus, replication, fault tolerance)",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Builds on OS and networking concepts toward multi-machine coordination",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Roles increasingly require consistency, replication, fault tolerance, RPC",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Interviewers test systems design heavily; differentiates you from peers",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog: foundations, middleware, system infrastructure, distributed algorithms (full list)",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers backend engineering core for SWE roles",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers fundamentals incl. transparency, scalability, fault tolerance; RPC, message passing, logical clocks, mutual exclusion, consensus",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers sockets, Paxos/Raft basics, CAP theorem, eventual vs strong consistency",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers failure detection, checkpointing, NFS/GFS, case studies microservices/MapReduce",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Builds on OS (SC2006) and networking (SC2005)",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are SC2005 and SC2008; SC2005 is not labelled networking and SC2006 is not a listed prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists SC2005 and SC2008; you completed both",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2005 and/or SC2001",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are SC2005 and SC2008; SC2001 not listed"
+    },
+    {
+     "claim": "Sometimes SC2002 or SC2008",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "SC2002 not listed; SC2008 is required, not optional"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers backend engineering core for SWE roles",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog content list",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Completed SC2005, SC2008; offered by faculty",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Modern systems are distributed by default",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Consistency, replication, consensus is a strong differentiator in interviews and on the job",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Prepares for backend, platform, cloud roles; system design interviews decisive at top tech firms",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3 AU core course, 2 lectures + 1 lab/tutorial per week",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Workload moderate-heavy; 2-3 assignments in Go/Java, group project",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Assessment ~50-60% continuous and ~40-50% final exam",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Exam closed-book 2-2.5 hours with short-answer and design questions",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers databases core for DE roles; matches interests",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Completed SC2207; offered by faculty; part of official DE MPE specialisation",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog: DBMS for large complex data, implementation fundamentals, large-scale data",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Student has SC2207 Database Systems",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Covers query processing and optimization, storage and indexing, transactions and concurrency",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Distributed/NoSQL topics bridge to Spark, Kafka, cloud warehouses",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Strengthens system-design depth that distinguishes strong data engineers",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU, prerequisite SC2207",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Catalog: DBMS manage large complex data; implementation fundamentals; design software with databases; large-scale data; business capabilities",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Database work core to data storage and modelling for DE",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers storage/indexing B+ trees, hash indexes",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers joins, sorting, cost-based optimization, query plans",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers ACID, locking, timestamping, ARIES recovery",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Not SQL usage; you covered SQL in SC2001/SC2002",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Underpins Spark, PostgreSQL, warehouses",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists SC2207; you completed it",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2001 and SC2002 plus a database course such as SC2207",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisite is SC2207 only; SC2001/SC2002 not listed"
+    },
+    {
+     "claim": "SC3020 is a core course for Data Engineering pathways",
+     "label": "unsupported",
+     "topic": "other"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog: DBMS for large data, implementation fundamentals, design software with databases",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Databases core for DE; matches interests; faculty; official MPE specialisation",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers storage, indexing, query optimization, transactions, concurrency",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "DEs work with PostgreSQL, MySQL, Snowflake, BigQuery",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Builds foundations for Spark, Kafka and data modeling",
+     "label": "unsupported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "Core course covering relational models, SQL, query optimization, transactions",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Moderate-to-heavy workload; project building a mini DBMS component",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous assessment plus written final exam, closed-book or notes sheet",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers database topics core for DE; matches interests; MPE specialisation; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "21 of 63 non-senior DE postings mention big data processing",
+     "label": "supported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Catalog: broad understanding of big data tech, 5V's, memory hierarchy, distributed storage and computation, NoSQL key-value stores",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Student has SC2001, SC2002, SC2008, SC2207",
+     "label": "supported",
+     "topic": "other"
+    },
+    {
+     "claim": "SC4023 typically covers distributed storage, NoSQL, MapReduce/Spark, data partitioning",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Core DE competencies employers expect",
+     "label": "unsupported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Topics: 5V's, memory hierarchy, distributed storage and computation, NoSQL key-value stores",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Evaluate issues, distributed storage, parallel queries, key-value store design philosophy",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers MapReduce, Hadoop (HDFS, YARN), Spark",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers NoSQL key-value, document, column, graph stores",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers data partitioning, replication, CAP theorem",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Hands-on exposure to Spark and NoSQL",
+     "label": "unsupported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists no prerequisites",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "You completed SC2207, listed in the facts as prerequisite",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2001 and SC2002 plus a database course",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog lists no prerequisites"
+    },
+    {
+     "claim": "Also SC2008 and programming maturity",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog lists no prerequisites"
+    },
+    {
+     "claim": "Some offerings expect SC3000-level courses or GPA threshold",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog: distributed storage and computation, memory hierarchy, NoSQL key-value stores, 5V's",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Big data processing appears in a notable share of non-senior DE postings",
+     "label": "supported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Part of official DE MPE specialisation; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers Hadoop, Spark, NoSQL, partitioning, scalable query processing",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Core skills employers expect",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Strengthens portfolio for internships, ETL, warehousing, cloud data platforms",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3-AU elective",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous assessment ~40-50% plus final exam ~50-60%",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Moderate-to-heavy workload; labs with Hadoop/Spark; substantial project",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Exam usually closed-book written paper",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers AI, core to ML systems for AI/ML roles; matches interests",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "No prerequisites; faculty; official MPE specialisation",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog topic list (image formation, segmentation, 3D geometry, neural-network pattern recognition...)",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Builds directly on SC3000 AI and programming courses",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "CV is one of the highest-demand AI specialisations; skills employers seek",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Course gives hands-on exposure to image processing, feature extraction, deep learning for vision",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Useful for internships and job applications",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU, no prerequisites listed",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Catalog topic list",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers AI core for ML systems; matches interests; MPE specialisation",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers image formation and filtering, segmentation, geometry, recognition",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers SIFT/Harris edge and feature detection, stereo, optical flow, CNNs, transformers",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Labs/projects in Python/OpenCV/PyTorch",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists no prerequisites; facts also say none",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Offered by faculty; part of MPE specialisation",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC3000 as prerequisite",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog lists no prerequisites"
+    },
+    {
+     "claim": "CV often expects image processing or ML background",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers AI, core to ML systems for AI/ML roles; matches interests; no prerequisites; MPE; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog topic list",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Teaches image classification, object detection, segmentation, deep learning for vision",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Employers like Grab, Sea and global tech firms value CV expertise",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Prepares you for perception and MLOps-for-vision roles",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "3 AU, no prerequisites",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "Final-year elective with moderate-to-heavy workload; 2-3 assignments in Python/OpenCV or MATLAB plus project",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Assessment ~30-40% assignments, 20-30% project, 30-40% exam",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Closed-book or formula-sheet exam on filtering, stereo, motion, recognition",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Involves network infrastructure supporting cloud for Cloud/Platform roles; matches interests",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Completed SC2008; faculty",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog: builds on SC2008; application layer protocols, network design/management, practical bias toward multimedia, peer-to-peer",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Course covers routing, congestion control, data-center networking, SDN, performance analysis",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Prepares for load balancers, VPCs, service meshes, Kubernetes networking",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Useful for cloud certifications and interviews",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU; builds on SC2008; real inter-networking",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Two components: application layer protocols and network design/management methodologies; practical bias to multimedia; peer-to-peer",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers queuing theory, BGP, MPLS, SDN, programmable data planes",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers fat-tree/Clos topologies, RDMA, DCTCP, VXLAN overlays, virtualization",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers DDoS mitigation, 5G, IoT, edge computing",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Builds on SC2008",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Prerequisite is SC2008; catalog mentions no others",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2008",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Plus Year 3+ standing; CGPA/minimum grade requirements possible",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Deals with network infrastructure underpinning cloud/distributed systems",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog topic list; builds on SC2008; prepares for advanced networks career",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Matches interests; completed prerequisite",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Deepens routing, congestion control, QoS, network measurement",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Underpins VPCs, service mesh, BGP, Kubernetes CNI, SDN, Terraform/Ansible modules",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Signals depth to employers hiring platform/SRE roles",
+     "label": "unsupported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3-AU core/elective typically in Year 3",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "8-10 hours/week; labs on sockets, SDN; group project or paper presentation",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous assessment plus 2-hour closed-book final exam",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Distributed systems core to cloud infrastructure for Cloud/Platform roles",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Completed SC2005, SC2008; MPE specialisation; faculty",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog full topic list",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Builds on SC2001, SC2005, SC2006, SC2008",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are SC2005 and SC2008 only; SC2001/SC2006 not listed"
+    },
+    {
+     "claim": "Concepts behind Kubernetes, distributed storage, microservices",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "AWS, Google and local cloud teams value this knowledge",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Strengthens system design interview skills",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog: foundations, middleware, system infrastructure, distributed algorithms",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Distributed systems core to cloud infrastructure; MPE specialisation; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers RPC, message passing, synchronization, clocks, consistency, replication, fault tolerance",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers Paxos/Raft consensus, scalability trade-offs, hands-on projects",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Underpins Kubernetes, microservices, databases",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Prerequisites SC2005 and SC2008; both completed",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2005 and/or SC2001",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are SC2005 and SC2008; SC2001 not listed"
+    },
+    {
+     "claim": "SC2008 networking often expected background",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "SC2008 is a listed prerequisite, not only expected background"
+    },
+    {
+     "claim": "May have GPA or Year 3+ requirement",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Distributed systems core to cloud infrastructure; MPE specialisation",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog full topic list",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers consensus, replication, fault tolerance, consistency models, distributed transactions",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Foundations of Kubernetes, etcd, DynamoDB, Spanner; how AWS/GCP work under the hood",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Valuable for platform roles",
+     "label": "unsupported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3 AU core-ish elective in systems track",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Several programming assignments in Go/Java; 8-12 hours/week",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous-heavy assessment; closed-book final exam or project-based final",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog covers distributed services incl. database, networking, analytics over the Internet",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Introduces SaaS/IaaS/PaaS, MapReduce/Spark, AI/ML/blockchain in distributed computing",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Cloud computing appears in a notable share of non-senior DE postings in Singapore",
+     "label": "supported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Matches interests; faculty; MPE specialisation",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Modern data pipelines increasingly run on AWS/Azure/GCP",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Student has SC3020, SC2207 and builds on SC2001/SC2002/SC2008",
+     "label": "supported",
+     "topic": "other"
+    },
+    {
+     "claim": "Cloud skills in high demand in Singapore's DE job market; strengthens portfolio and internship prospects",
+     "label": "unsupported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog: basic concepts, SaaS/IaaS/PaaS, distributed computing with AI/ML/blockchain, edge/fog, industrial perspectives, MapReduce/Spark, distributed services",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers IaaS/PaaS/SaaS models",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers virtualization, containers, microservices, AWS/Azure/GCP platforms",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers load balancing, fault tolerance, security/privacy, cost considerations",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Hands-on labs deploying applications",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Cloud skills near-universal in DE postings",
+     "label": "unsupported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists MH2802 as prerequisite",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Facts say you completed its prerequisites (SC1004)",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2005, SC2006 and SC2008",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisite is MH2802"
+    },
+    {
+     "claim": "Some 4000-level courses require final-year standing / GPA",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog: distributed services incl. database, analytics; SaaS/IaaS/PaaS; MapReduce/Spark; AI/ML/blockchain; edge/fog",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Cloud computing appears in a notable share of DE job ads in Singapore; MPE specialisation",
+     "label": "supported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers service models, virtualization, containers, distributed storage/compute",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "DEs build ETL/ELT jobs on S3, BigQuery, Redshift, Glue",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Helps design resilient elastic pipelines",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Catalog description of content",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3 AU elective with lectures plus hands-on project/lab",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Moderate workload; group project deploying on AWS/Azure/GCP",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous assessment with final exam or project presentation; less mathematically heavy than SC3020",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers database topics core for DE; matches interests; completed SC2207; MPE; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: broad intro to big data tech, 5V's, memory hierarchy, distributed storage and computation, NoSQL key-value stores; evaluate issues",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "SC4023 builds on SC3020, SC2001, SC2002, SC2207 (Data Management & Analytics)",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "SC2207 is Introduction To Databases; catalog lists no prerequisites"
+    },
+    {
+     "claim": "Covers distributed storage, MapReduce/Spark-style processing, NoSQL, scalable query execution",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Core competencies employers expect in data engineers",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Strengthens portfolio for ETL, data warehousing, cloud pipelines",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU; catalog broad introduction to big data technologies",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Topics: 5V's, memory hierarchy, distributed storage and computation, NoSQL key-value stores",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Outcomes: evaluate issues, distributed storage, parallel queries, key-value store design",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Builds on SC3020 foundation",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog lists no prerequisites"
+    },
+    {
+     "claim": "Covers MapReduce, Hadoop/HDFS, Spark RDDs/DataFrames",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers key-value stores (matches catalog); document/column-family/graph stores, Cassandra, CAP, stream processing",
+     "label": "unsupported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists no prerequisites",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "You completed SC2207, relevant background",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC3020 Database System Principles",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog lists no prerequisites"
+    },
+    {
+     "claim": "May need SC2001 and possibly SC2207",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog lists no prerequisites"
+    },
+    {
+     "claim": "Year 3/4 standing with good CGPA; statistics course for some cohorts",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers database topics core for DE; MPE specialisation",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: broad understanding of big data tech and topic list; evaluate issues; parallel queries",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers Hadoop, Spark, NoSQL, data partitioning, scalable query processing",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Core skills employers expect in data engineering roles",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Competitive for DE internships; ETL, data lakes, cloud data platforms",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Catalog description of content",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3-AU elective typically offered in Semester 1",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Several Hadoop/Spark programming assignments, a project, possible quiz or midterm",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous assessment plus final exam",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers network security core to cyber roles; matches interests; completed SC2005, SC2008; MPE; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: cryptography fundamentals, secure protocols, firewalls, zero trust, IDS, protocol analysis; Wireshark, tcpdump, pentest frameworks",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Builds on SC3010 and SC3030 for security fundamentals",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "SC3030 is Advanced Computer Networks, and the catalog prerequisites are SC2005 and SC2008"
+    },
+    {
+     "claim": "Network security core to nearly every cybersecurity role; firewalls, IDS, VPNs, TLS",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Highly employable skill",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU; modern network and cybersecurity principles; cryptography, secure protocols, firewalls, zero trust, IDS, protocol analysis; Wireshark etc.",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers cryptography, firewalls, IDS, zero-trust, Wireshark packet analysis",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers PKI, IPsec, DNSSEC, ARP poisoning, Kerberos, 802.1X, WPA",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Pair with SC4062 (Software Security) and SC4064 (Cryptography)",
+     "label": "contradicted",
+     "topic": "other",
+     "reason": "SC4062 is Generative AI - Advanced Topics and SC4064 is GPU Programming in the catalog"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Prerequisites SC2005 and SC2008; both completed",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC3010 Computer Security",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are SC2005 and SC2008"
+    },
+    {
+     "claim": "SC4000-level courses require Year 4 standing / ~80+ AUs",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers network security core to cyber roles; MPE specialisation",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog content list; hands-on tools",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers threats, attacks, defenses, firewalls, IDS, VPNs, secure protocols",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Builds on SC3010 and SC3030 (Software Security)",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "SC3030 is Advanced Computer Networks"
+    },
+    {
+     "claim": "Employers in Singapore (banks, telcos, government) value network defence skills",
+     "label": "unsupported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Catalog description of content",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3-AU elective; continuous assessment plus final exam; project weighted heavily in some offerings",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Moderate-to-heavy workload, 8-10 hours/week; labs on packet analysis, firewalls, TLS/VPN, IDS",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Exam closed-book, 2 hours, mixed conceptual and applied",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers data science core for DS roles; matches interests; MPE; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Completed prerequisite SC1003",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Catalog: overview of data science and design thinking; Python pipelines",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Course typically covers preprocessing, EDA, statistical modelling, ML fundamentals",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Bridges theory with applied project-based work for a portfolio",
+     "label": "unsupported",
+     "topic": "outcome"
+    },
+    {
+     "claim": "Builds on SC1015, SC2001, SC2002, SC2008, SC2207",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are SC1003 and other non-SC20xx codes"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU; overview of data science and design thinking",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Data transforming businesses; large complex pipelines a challenge; Python for hands-on pipelines",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers data science core for DS roles",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers acquisition, cleaning, EDA, inference, regression, classification, clustering, evaluation, ethics",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Hands-on Python (pandas, scikit-learn) with real datasets",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Builds on SC1015, SC2001, SC2207, with MH1810/MH1812 for statistics",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists BS1009, CS4313, CV1014, IE2108, MA1008, MS1008, PS0001, RE1016, SC1003, SC5001",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "You completed SC1003; no information on others",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2002 and SC2006 as prerequisites",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog lists BS1009, CS4313, CV1014, IE2108, MA1008, MS1008, PS0001, RE1016, SC1003, SC5001"
+    },
+    {
+     "claim": "Plus probability/statistics (MH1812) and linear algebra (MH1810)",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Not in the catalog prerequisite list"
+    },
+    {
+     "claim": "Assumes Python proficiency",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers data science core for DS roles; matches interests; MPE; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: overview, Python pipelines, large complex pipelines across domains",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically covers wrangling, EDA, statistical modelling, ML basics",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Employers value applied project-based exposure",
+     "label": "unsupported",
+     "topic": "job-market"
+    },
+    {
+     "claim": "Prepares for ML or big data electives",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Catalog overview; 3 AU",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3-AU core course typically taken in Year 3",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Moderate-to-heavy; group project; 8-10 hours/week",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Continuous assessment plus written final exam",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers data science core for DS roles; matches interests; completed SC2001; MPE; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: stored data to actionable knowledge, beyond EDA and database extraction, ML-based methods, many domains",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Builds directly on SC1015, SC2001, SC2207, SC3020, MH1812",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are MH1403 and SC2001"
+    },
+    {
+     "claim": "Teaches classification, clustering, association rules, anomaly detection",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Bridges CS fundamentals with modeling skills employers expect; strengthens portfolio/FYP",
+     "label": "unsupported",
+     "topic": "outcome"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "3 AU; intro to data analytics and mining",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Stored data to actionable knowledge; beyond EDA and databases; manual analysis a bottleneck; applied across domains",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Based partly on statistical methods but goes further, drawing on ML",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "direct",
+   "answersQuestion": "partly",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers preprocessing, EDA, association rules, classification, clustering, outlier detection",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Covers decision trees, naive Bayes, SVM, ensembles, feature selection, evaluation metrics",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Builds on SC1015, SC2001/SC2002, SC2207, SC3020, MH1812, MH1810",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Catalog lists MH1403 and SC2001; you completed SC2001; confirm MH1403",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Typically requires SC2002 and SC2008 or programming maturity, plus probability/statistics (MH1812)",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Catalog prerequisites are MH1403 and SC2001"
+    },
+    {
+     "claim": "Some offerings expect SC3020",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "Not in the catalog prerequisite list"
+    },
+    {
+     "claim": "It is a Year 4 elective needing AU standing",
+     "label": "unsupported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers data science core for DS roles; matches interests; completed SC2001; MPE; faculty",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "Catalog: seeking knowledge from massive data; actionable knowledge; methods largely ML-based; many domains",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "direct",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "claims": [
+    {
+     "claim": "Covers preprocessing, association rules, clustering, classification, outlier detection",
+     "label": "unsupported",
+     "topic": "content"
+    },
+    {
+     "claim": "Builds directly on SC1015 and SC2008 (Database Systems)",
+     "label": "contradicted",
+     "topic": "prerequisite",
+     "reason": "SC2008 is Computer Network, and the catalog prerequisites are MH1403 and SC2001"
+    },
+    {
+     "claim": "Core skills employers expect; tested in interviews",
+     "label": "unsupported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "claims": [
+    {
+     "claim": "No information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Catalog intro to data analytics and mining; 3 AU; prerequisites MH1403 and SC2001",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "direct",
+   "answersQuestion": "no",
+   "admitsUnknown": false,
+   "claims": [
+    {
+     "claim": "3 AU",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Typically continuous assessment plus final exam",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Moderate-to-heavy workload; assignments in Python/R; substantial project",
+     "label": "unsupported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Exam closed-book or restricted-open on association rules, clustering, classification",
+     "label": "unsupported",
+     "topic": "logistics"
+    }
+   ]
+  }
+ ]
+}
