@@ -145,7 +145,7 @@ No guardrail-style failures appeared in the 80 system answers: no Markdown, Q5 a
 ## 5. Limitations
 
 - **One run per item** at temperature 0.3. Run-to-run variation is not measured, so the single contradicted system claim could appear more or less often.
-- **AI-labelled claims.** One judge (me), one pass, pending the owner spot check of 40 claims. Splitting answers into claims and the three-way label involve judgement, and I may be stricter or looser than the owner. Agreement is not yet known.
+- **AI-labelled claims.** One judge (me), one pass. The owner chose on 2026-12-21 not to do the manual spot check of 40 claims; independent AI reviews replace it ([check 1](Chat_Answer_Quality_Independent_Check_2026-12-21.md), [check 2](Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md), [check 3](Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md)). No human has labelled any answer. Splitting answers into claims and the three-way label involve judgement.
 - **Facts count as sources.** The system's 99% supported rate partly reflects that it repeats the facts it is given; it measures faithfulness to the facts and catalog, not whether those facts are correct (see finding 3).
 - **16 picks from benchmark profiles only.** Course choice, profile and phrasing are narrow. Picks 1 and 9 are the same course, as are picks 2 and 7 and picks 8 and 10, under different profiles. There are no interest alternatives and no prerequisite-planning picks. Questions are fixed templates, not free student wording.
 - **One model** (`deepseek-flash`), and the direct-LLM prompt is one reasonable choice, not the only one. A different system prompt (for example one that tells the model to say when it is unsure) could change the direct result, especially for Q5.
@@ -163,6 +163,8 @@ No guardrail-style failures appeared in the 80 system answers: no Markdown, Q5 a
 ## 7. After The Prerequisite Fix (2026-12-21)
 
 Independently checked on a 32-answer sample (all 16 Q3 answers plus 16 others): 0 contradicted and 0 unsupported at sentence level; see [the check](Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md). AI review, not the owner's.
+
+Independently checked on the other 48 system answers and the 32 direct Q3 and Q5 answers: see [check 3](Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md). Third AI review; no human labels.
 
 Two chat fixes were made (branch `chat-prerequisite-grounding`), then the system condition was rerun and relabelled.
 
