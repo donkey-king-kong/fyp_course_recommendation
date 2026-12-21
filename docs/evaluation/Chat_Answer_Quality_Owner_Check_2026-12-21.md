@@ -1,6 +1,6 @@
 # Chat Answer Quality: Owner Spot-Check Sheet (2026-12-21)
 
-Status: AI labels only; the owner column stays blank. The owner chose on 2026-12-21 not to fill in this sheet, and independent AI reviews replace it: [check 1](Chat_Answer_Quality_Independent_Check_2026-12-21.md) (this 40-claim sample, 32 of 40 agree), [check 2](Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md) (32 of the 80 rerun system answers) and [check 3](Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md) (the other 48 rerun system answers and the direct Q3 and Q5 answers). No human has labelled any chat answer.
+Status: AI labels only; the owner column stays blank. The owner chose on 2026-12-21 not to fill in this sheet, and independent AI reviews replace it: [check 1](Chat_Answer_Quality_Independent_Check_2026-12-21.md) (this 40-claim sample, 32 of 40 agree), [check 2](Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md) (32 of the 80 rerun system answers) and [check 3](Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md) (the other 48 rerun system answers and the direct Q3 and Q5 answers; run in the same session as check 2). No human has labelled any chat answer.
 
 Part of the [chat answer-quality report](Chat_Answer_Quality_2026-12-21.md). The full set of 443 claims is in `data/review/chat_quality/claims_2026-12-21.json`; the answers are in `results_2026-12-21.json`.
 

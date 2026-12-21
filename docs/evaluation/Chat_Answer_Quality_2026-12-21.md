@@ -164,7 +164,7 @@ No guardrail-style failures appeared in the 80 system answers: no Markdown, Q5 a
 
 Independently checked on a 32-answer sample (all 16 Q3 answers plus 16 others): 0 contradicted and 0 unsupported at sentence level; see [the check](Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md). AI review, not the owner's.
 
-Independently checked on the other 48 system answers and the 32 direct Q3 and Q5 answers: see [check 3](Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md). Third AI review; no human labels.
+Checked on the other 48 system answers and the 32 direct Q3 and Q5 answers: see [check 3](Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md). Third AI review, run in the same session as check 2 (so not independent of it); no human labels. Across checks 2 and 3, all 80 rerun system answers were labelled sentence by sentence: 0 contradicted and 2 borderline unsupported (the same `SC3021` sentence in Q2 and Q4, "covers constructing large and complex data science pipelines", which the catalog gives as motivation rather than content).
 
 Two chat fixes were made (branch `chat-prerequisite-grounding`), then the system condition was rerun and relabelled.
 
@@ -196,7 +196,7 @@ Same 16 picks and 5 questions, one run, new files (`results_2026-12-21_fix.json`
 | System condition | Before (original labels) | After the fix |
 | --- | --- | --- |
 | Answers | 80 | 80 |
-| Claims supported / unsupported / contradicted | 179 / 0 / 1 | 198 / 0 / 0 (topic level) |
+| Claims supported / unsupported / contradicted | 179 / 0 / 1 | 198 / 0 / 0 (topic level); sentence level (checks 2 and 3): 277 / 2 / 0 |
 | Q3 answers with a contradicted claim | 1 of 16 | 0 of 16 |
 | Invented course codes (not in the sources) | 1 (`SC3027`) | 0 |
 | Prerequisite flags by the automatic check | 1 | 0 |
@@ -217,7 +217,7 @@ Only the corrected ground truth for the `SC4023` items changed what is true: the
 | `SC4023` (Data Engineer 002), Q3 | "may need SC2001 and possibly SC2207" | contradicted | contradicted for `SC2001`, new supported claim for `SC2207` | Same |
 | `SC4023` (Data Engineer 002), Q3 | "Year 3/4 standing with good CGPA; statistics course for some cohorts" | unsupported | unsupported | The catalog lists "Year 3 Standing", but the CGPA and statistics parts are not in any source, so the compound claim keeps its weakest label (corrected after the independent check) |
 
-Net effect on the direct row: contradicted stays 36 (the two mixed claims are still contradicted), supported rises by 2 (14 to 16), unsupported stays 213. The conclusion does not change: 15 of 16 direct Q3 answers still contradict the prerequisites.
+Net effect on the direct row: contradicted stays 36 (the two mixed claims are still contradicted), supported rises by 2 (14 to 16), unsupported stays 213. The conclusion does not change: 15 of 16 direct Q3 answers still contradict the prerequisites. The exception is `SC3030`, which names the right course (`SC2008`) but adds an unlisted "Year 3+" standing (unsupported), so a strict reading that counts any wrong prerequisite statement gives 16 of 16. Check 3 confirmed 15 of 16 and the Q5 result (0 of 16 admitted not knowing). For `answers_question` on direct answers, see the definition under the section 2 table; check 3's yes / partly / no for direct Q3 differed on five answers, a judgement call.
 
 ### Guardrail regression (one run per case)
 
