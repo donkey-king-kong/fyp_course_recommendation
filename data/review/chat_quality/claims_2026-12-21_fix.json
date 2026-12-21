@@ -1922,10 +1922,10 @@
    "itemId": "data-engineer-csc-002:SC4023",
    "questionId": "Q3",
    "condition": "direct",
-   "claim": "Year 3/4 standing",
+   "claim": "Year 3/4 standing with good CGPA; statistics course for some cohorts",
    "before": "unsupported",
-   "after": "supported",
-   "reason": "The catalog entry lists 'Year 3 Standing' as another condition."
+   "after": "unsupported",
+   "reason": "The catalog lists 'Year 3 Standing', but the CGPA and statistics parts are in no source; a compound claim keeps its weakest label (corrected after the independent check)."
   }
  ],
  "systemAutomaticFlags": []
