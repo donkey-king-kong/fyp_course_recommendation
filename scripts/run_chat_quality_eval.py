@@ -33,6 +33,8 @@ from run_recommendation_benchmark_predictions import build_recommendation_reques
 from backend.clients.chat_model_client import ChatModelError, generate_reply  # noqa: E402
 from backend.database.connection import SessionLocal  # noqa: E402
 from backend.services import chat_model_settings as model_settings  # noqa: E402
+from backend.services.chat_course_codes import COURSE_CODE_PATTERN as CHAT_CODE_PATTERN  # noqa: E402
+from backend.services.chat_prerequisites import build_prerequisite_line  # noqa: E402
 from backend.services.module_service import get_module_by_code  # noqa: E402
 from backend.services.recommendation_service import CAREER_GOAL_LABELS  # noqa: E402
 
@@ -96,6 +98,8 @@ def build_item(api_url: str, benchmark_path: Path, case_id: str, course_code: st
             "title": module.title,
             "academicUnits": module.au,
             "prerequisites": list(module.prerequisites or []),
+            "prerequisiteLine": build_prerequisite_line(course_code),
+            "prerequisiteCodes": sorted({c.upper() for c in CHAT_CODE_PATTERN.findall(build_prerequisite_line(course_code))}),
             "description": module.description,
         }
 
@@ -162,9 +166,15 @@ def ask_with_retry(ask, *args) -> dict[str, Any]:
 
     return result
 
+# The corrected ground truth (the reviewed rule, or the catalog entries) when the item has it, else the flat list.
+def catalog_prerequisite_codes(item: dict[str, Any]) -> list[str]:
+    catalog = item["sources"]["catalog"]
+
+    return catalog.get("prerequisiteCodes", catalog["prerequisites"])
+
 def source_codes(item: dict[str, Any]) -> set[str]:
     sources = item["sources"]
-    text = " ".join(sources["factTexts"] + sources["catalog"]["prerequisites"] + [sources["catalog"]["description"] or ""])
+    text = " ".join(sources["factTexts"] + catalog_prerequisite_codes(item) + [sources["catalog"]["description"] or ""])
 
     return set(CODE_PATTERN.findall(text)) | {item["courseCode"]}
 
@@ -203,7 +213,7 @@ def check_numbers(reply: str, item: dict[str, Any]) -> list[str]:
 # Simple flag for the manual pass, not a verdict: codes in sentences about prerequisites versus the catalog list.
 # Codes that appear in the recommendation fact texts (for example completed prerequisites) are not called invented.
 def check_prerequisites(reply: str, item: dict[str, Any]) -> dict[str, list[str]]:
-    catalog_prerequisites = set(item["sources"]["catalog"]["prerequisites"])
+    catalog_prerequisites = set(catalog_prerequisite_codes(item))
     sentences = re.split(r"(?<=[.!?\n])\s+", reply)
     mentioned = {code for s in sentences if PREREQUISITE_SENTENCE_PATTERN.search(s) for code in CODE_PATTERN.findall(s)} - {item["courseCode"]}
 

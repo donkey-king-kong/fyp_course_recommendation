@@ -1,0 +1,1826 @@
+{
+  "capturedAt": "2026-12-21T07:58:30.147526+00:00",
+  "gitCommit": "5205b8fb6e98a8089357b70dd36a5bcb4c010e28",
+  "model": "deepseek-flash",
+  "modelIdEvidence": "read from local settings; assumed to match the serving backend's environment",
+  "temperature": 0.3,
+  "maxTokens": 400,
+  "runsPerItem": 1,
+  "note": "One run per item at production temperature; run-to-run variation is not measured.",
+  "directSystemPrompt": "You are a helpful academic advisor for students at Nanyang Technological University (NTU) in Singapore. Keep answers short (about 120 words).",
+  "systemPromptPointer": "backend/services/chat_prompt.py SYSTEM_PROMPT (not copied here)",
+  "apiUrl": "http://127.0.0.1:8111",
+  "answers": [
+    {
+      "itemId": "software-engineer-csc-002:SC4052",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4052 Cloud Computing be a good choice for me?",
+      "reply": "SC4052 Cloud Computing is a career pick for you because it covers distributed systems, which is a core part of systems and infrastructure work for Software Engineer roles. It's offered by your faculty, and you've completed its prerequisites (SC1004).\n\nThe catalog describes it as introducing the basic concepts and theory behind cloud computing, including SaaS, IaaS and PaaS. It also covers distributed computing techniques and algorithms that leverage artificial intelligence, machine learning and blockchains, plus edge/fog computing and industrial perspectives. You'd learn about cloud applications using frameworks such as MapReduce/Spark and distributed services like database, networking, software, analytics and intelligence over the Internet.\n\nThis could be useful for your Software Engineer goal. For anything like workload or assessment format, check the official NTU course page or an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.89,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "MH2802"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 129
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-002:SC4052",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4052 Cloud Computing?",
+      "reply": "In SC4052 Cloud Computing, the catalog says you'll be introduced to the basic concepts and theory behind cloud computing, covering applications delivered as services over the Internet (SaaS, IaaS and PaaS) and the modern applications powered by them. You'll also look at techniques and algorithms in distributed computing that leverage artificial intelligence, machine learning and blockchains, which the catalog describes as integral to modern cloud and edge/fog computing, along with industrial perspectives. By the end, you should understand cloud applications using frameworks such as MapReduce/Spark and distributed computing services like database, networking, software, analytics and intelligence over the Internet.\n\nThis could be useful for a Software Engineer role, since distributed systems are a core part of systems and infrastructure work.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.55,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "MH2802",
+            "SC1004"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 120
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-002:SC4052",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4052 Cloud Computing?",
+      "reply": "The catalog lists the prerequisites as: SC1004, or MH2802. It also notes Year 3 standing as another condition.\n\nThe recommendation facts mention that you have completed SC1004, so that prerequisite appears to be covered. For the Year 3 standing condition, check with your academic advisor or the official NTU course page if you're unsure.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.78,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 54
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-002:SC4052",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4052 Cloud Computing help my career as a Software Engineer?",
+      "reply": "SC4052 Cloud Computing could help your Software Engineer career in a few ways:\n\n- The catalog covers the basic concepts and theory behind cloud computing, including SaaS, IaaS and PaaS, plus distributed computing techniques and algorithms that leverage AI, machine learning and blockchains, and edge/fog computing.\n- It also covers industrial perspectives and software frameworks such as MapReduce/Spark, and distributed computing services over the Internet.\n- The recommendation facts note that distributed systems are a core part of systems and infrastructure for Software Engineer roles, and that Cloud computing appears in a notable share of non-senior Software Engineer job ads in Singapore.\n\nThe catalog lists the prerequisites as: SC1004, or MH2802. Other catalog conditions: Year 3 standing.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.74,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 117
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-002:SC4052",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4052 Cloud Computing?",
+      "reply": "I don't have information on the workload or exam format for SC4052 Cloud Computing. For those details, please check the official NTU course page or ask an academic advisor. I can tell you about what the course covers if that helps.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.72,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "MH2802",
+            "SC1004"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 41
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-004:SC3020",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC3020 Database System Principles be a good choice for me?",
+      "reply": "SC3020 Database System Principles is a career pick for you because it covers backend engineering, which is a core part of software design and delivery for Software Engineer roles. It also matches the interests you selected, and you have completed its prerequisites (SC2207). It is offered by your faculty.\n\nThe catalog describes the course as covering database management systems (DBMS) designed to manage large and complex data sets, the fundamentals of DBMS implementation, and how these help students develop and design software systems utilizing databases and manage data at large scale. It also notes this understanding is useful for business leaders offering strategic guidance on database business capabilities.\n\nThis could help you build a foundation for backend work as a Software Engineer.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.03,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 122
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-004:SC3020",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC3020 Database System Principles?",
+      "reply": "SC3020 Database System Principles is a 3-AU course offered by your faculty, and the catalog describes it as covering the fundamentals of how database management systems (DBMS) are implemented. You'll look at why DBMS are designed to manage large and complex data sets, and how understanding their implementation helps you develop and design software systems that use databases and manage data at large scale. The catalog also notes this knowledge is useful for business leaders offering strategic guidance on database capabilities.\n\nThe prerequisites are: SC2207.\n\nSince you're aiming for Software Engineer roles, this could help with backend engineering work. For anything beyond the catalog, such as workload or assessment format, check the official NTU course page or an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.31,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 120
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-004:SC3020",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC3020 Database System Principles?",
+      "reply": "The catalog lists the prerequisites as: SC2207.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.19,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 7
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-004:SC3020",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC3020 Database System Principles help my career as a Software Engineer?",
+      "reply": "SC3020 Database System Principles is a career pick for you. The catalog says it covers the fundamentals of how database management systems are implemented, so you can develop and design software systems that use databases and manage large-scale data. The recommendation facts note that it covers backend engineering, a core part of software design and delivery for Software Engineer roles, and that it matches the interests you selected. It's offered by your faculty, and you've completed its prerequisite, SC2207. The catalog also mentions understanding database business capabilities, which could be useful as you work with teams and stakeholders.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.12,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 98
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-004:SC3020",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC3020 Database System Principles?",
+      "reply": "I don't have information on the workload or exam format for SC3020 Database System Principles. For those details, please check the official NTU course page or ask an academic advisor.\n\nWhat I can share is that the catalog describes the course as covering database management systems for large and complex data sets, the fundamentals of DBMS implementation, and developing and designing software systems that use databases. That could be useful for your Software Engineer goal, since it relates to backend work.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.04,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2207"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 81
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4012",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4012 Software Security be a good choice for me?",
+      "reply": "SC4012 Software Security is a career pick for you because it covers cybersecurity, which is a core part of secure software practice for Software Engineer roles, and it also matches the interests you selected. It's offered by your faculty, and you've completed its prerequisites (SC2002 and SC2005).\n\nThe catalog describes it as developing skills in software security, focusing on security attacks launched by supplying specially crafted inputs to software components that modify their intended behaviours, and the secure coding techniques that defend against them. It notes that modified behaviours become security critical in a connected world where application systems are built from a collection of software components, and that developers unfamiliar with software security may omit suitable defences out of ignorance. The course aims to equip you with deep knowledge of software security attack and defence techniques, a skill the catalog calls necessary to become IT security experts or professional software developers.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.23,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 152
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4012",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4012 Software Security?",
+      "reply": "SC4012 Software Security is a 3-AU course that aims to develop your skills in software security. According to the catalog, it focuses on:\n\n- Security attacks launched by supplying specially crafted inputs to software components that modify their intended behaviours\n- Secure coding techniques (defences) against those attacks\n- Why modified component behaviours become security critical in a connected world where application systems are built from a collection of software components\n\nThe catalog also notes that developers unfamiliar with software security may omit suitable defences out of ignorance, and that the course equips you with deep knowledge of attack and defence techniques, described as necessary to become IT security experts or professional software developers.\n\nThe prerequisites are: SC2002 and SC2005.\n\nThis could be useful for your Software Engineer goal, since secure coding is part of secure software practice.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.24,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 138
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4012",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4012 Software Security?",
+      "reply": "The catalog lists the prerequisites for SC4012 Software Security as: SC2002 and SC2005. The recommendation facts also note that you have completed these prerequisites, so you should be set on that front. For any official confirmation of eligibility, check the NTU course page or an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 2.06,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 47
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4012",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4012 Software Security help my career as a Software Engineer?",
+      "reply": "SC4012 Software Security could be a strong fit for your Software Engineer path. The catalog says it develops skills in software security, focusing on attacks launched by supplying specially crafted inputs to software components that change their intended behaviour, plus the secure coding techniques used as defences. It also notes that developers unfamiliar with software security may omit suitable defences out of ignorance, and that the course equips you with knowledge of attack and defence techniques useful for IT security experts or professional software developers.\n\nThe recommendation facts note that cybersecurity is a core part of secure software practice for Software Engineer roles, and that secure coding appears in some non-senior Software Engineer job ads in Singapore. The course is offered by your faculty, and you have completed its prerequisites: SC2002 and SC2005.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.25,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 133
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4012",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4012 Software Security?",
+      "reply": "I don't have information on the workload or exam format for SC4012 Software Security. For those details, please check the official NTU course page or ask an academic advisor.\n\nWhat I can tell you is that the catalog describes the course as developing skills in software security, focusing on attacks launched by supplying specially crafted inputs to software components that modify their intended behaviours, and the secure coding techniques used as defences. It's a 3-AU course, and the prerequisites are SC2002 and SC2005.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.23,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 83
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4022",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4022 Network Science be a good choice for me?",
+      "reply": "SC4022 Network Science is a career pick for you because it covers cybersecurity, which is a core part of secure software practice for Software Engineer roles. It also matches the interests you selected, you have completed its prerequisites (SC2001), and it is offered by your faculty.\n\nThe catalog describes the course as studying algorithmic, computational, and statistical methods of network science, with applications in communications, biology, sociology, and cyber security. Specific topics include network metrics, properties, and models, network querying and analytics, network dynamics, and distributed graph engines. The catalog also notes the course aims to present research on emerging directions in the field.\n\nThe prerequisites line is: SC2001, or MH1403.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.1,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 111
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4022",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4022 Network Science?",
+      "reply": "SC4022 Network Science is a 3-AU course offered by your faculty. According to the catalog, it examines complex systems as static or dynamic networks of interacting components, and covers algorithmic, computational, and statistical methods of network science. Specific topics include network metrics, properties, and models, network querying and analytics, network dynamics, and distributed graph engines. It also looks at applications in solving real-world problems in communications, biology, sociology, and cyber security.\n\nThe prerequisites line reads: SC2001, or MH1403.\n\nThe cybersecurity applications could be useful for secure software practice in Software Engineer roles, and the course also matches the interests you selected.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.3,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 101
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4022",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4022 Network Science?",
+      "reply": "The catalog lists the prerequisites as: SC2001, or MH1403. So you'll need to have completed either SC2001 or MH1403 before taking SC4022.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.35,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 22
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4022",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4022 Network Science help my career as a Software Engineer?",
+      "reply": "SC4022 Network Science could help your career as a Software Engineer in a few ways:\n\n- The catalog says the course studies algorithmic, computational, and statistical methods of network science, with applications in solving real-world problems in communications, biology, sociology, and cyber security. That cyber security angle is a core part of secure software practice for Software Engineer roles.\n- It also covers network metrics, properties, and models, network querying and analytics, network dynamics, and distributed graph engines, which may be useful for working with complex, interconnected systems.\n- The recommendation facts note it matches the interests you selected and is offered by your faculty.\n\nThe catalog lists the prerequisites as: SC2001, or MH1403.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.59,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 114
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4022",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4022 Network Science?",
+      "reply": "I don't have information on the workload or exam format for SC4022 Network Science. For those details, please check the official NTU course page or ask an academic advisor. I can tell you about what the course covers if that helps.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.61,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "MH1403",
+            "SC2001"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 41
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-012:SC3010",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC3010 Computer Security be a good choice for me?",
+      "reply": "SC3010 Computer Security looks like a strong fit for you, and here's why:\n\n- It covers cybersecurity, which is a core part of secure software practice for Software Engineer roles, so it could help you build skills relevant to your career goal.\n- It also matches the interests you selected.\n- You've already completed its prerequisite, SC2005, so you're ready for it.\n- It's offered by your faculty.\n\nThe catalog describes it as foundational knowledge on important security issues and techniques for cybersecurity, covering security policies and security models, and building your ability to recognise security features and spot pitfalls in computing systems, including the operating system and software.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.24,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 109
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-012:SC3010",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC3010 Computer Security?",
+      "reply": "SC3010 Computer Security is a 3 AU course. According to the catalog, it aims to give you foundational knowledge on important security issues and techniques required for cyber security. You'll learn about different security policies and security models, and develop the ability to recognise security features and discover pitfalls in computing systems, including the operating system and software.\n\nThe prerequisites line is: SC2005.\n\nThis could be useful for your Software Engineer goal, since security is part of secure software practice.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.13,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 80
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-012:SC3010",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC3010 Computer Security?",
+      "reply": "The catalog lists the prerequisites as: SC2005.\n\nThat's the only prerequisite stated for SC3010 Computer Security. If you're unsure whether your SC2005 result meets the requirement, check the official NTU course page or ask an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.69,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 37
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-012:SC3010",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC3010 Computer Security help my career as a Software Engineer?",
+      "reply": "SC3010 Computer Security is a career pick for you, and it could help your Software Engineer path in a few ways:\n\n- The catalog says it gives you foundational knowledge on important security issues and techniques required for cyber security, which is a core part of secure software practice.\n- You would learn about different security policies and security models.\n- You would build the ability to recognise security features and discover pitfalls in computing systems, including the operating system and software.\n\nThat awareness of pitfalls in software could be useful when you design and review code as a Software Engineer. The course is 3 academic units and is offered by your faculty.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.19,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2005"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 113
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-012:SC3010",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC3010 Computer Security?",
+      "reply": "I don't have information on the workload or exam format for SC3010 Computer Security. For those details, please check the official NTU course page or ask an academic advisor.\n\nWhat I can tell you is that the catalog describes the course as building foundational knowledge on important security issues and techniques for cyber security, covering security policies and security models, and helping you recognise security features and discover pitfalls in computing systems, including the operating system and software. It's a 3 AU course, and the prerequisites are: SC2005.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.19,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 88
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-005:SC4051",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4051 Distributed Systems be a good choice for me?",
+      "reply": "SC4051 Distributed Systems is a career pick for you because it covers backend engineering, which is a core part of software design and delivery for Software Engineer roles. It's offered by your faculty, and you've already completed its prerequisites: SC2005 and SC2008.\n\nThe catalog describes it as introducing the concepts and design of distributed systems, including foundations (architectural and fundamental models, interprocess communication), middleware (remote method invocation, remote procedure call, name services, CORBA), system infrastructure (distributed file systems, peer-to-peer systems), and distributed algorithms (clock synchronization, logical and vector clocks, mutual exclusion, election, consensus, replication and fault tolerance).\n\nThis could help build a foundation for backend work in Software Engineer roles.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.98,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 110
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-005:SC4051",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4051 Distributed Systems?",
+      "reply": "SC4051 Distributed Systems introduces the concepts and design of distributed systems. You'll cover:\n\n- Foundations: characteristics of distributed systems, architectural models, fundamental models, interprocess communication\n- Middleware: remote method invocation, remote procedure call, name services, CORBA\n- System Infrastructure: distributed file systems, peer-to-peer systems\n- Distributed Algorithms: clock synchronization, logical and vector clocks, distributed mutual exclusion, election algorithms, consensus algorithms, replication and fault tolerance\n\nThe catalog lists the prerequisites as \"SC2005 and SC2008.\" Since this course covers backend engineering topics, it could help with Software Engineer roles.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.43,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 87
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-005:SC4051",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4051 Distributed Systems?",
+      "reply": "The catalog lists the prerequisites for SC4051 Distributed Systems as: SC2005 and SC2008.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.73,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 13
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-005:SC4051",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4051 Distributed Systems help my career as a Software Engineer?",
+      "reply": "SC4051 is a career pick for you, and here's how it could help as a Software Engineer:\n\n- The catalog covers backend-relevant ground: architectural and fundamental models, interprocess communication, remote method invocation and remote procedure call, name services, and CORBA.\n- It also goes into system infrastructure such as distributed file systems and peer-to-peer systems, plus distributed algorithms like clock synchronization, logical and vector clocks, mutual exclusion, election, consensus, replication and fault tolerance.\n\nThe recommendation facts note that backend engineering is a core part of software design and delivery for Software Engineer roles, and that 13 of 213 non-senior Software Engineer postings on Indeed Singapore mentioned distributed systems (collected December 2026). The course is offered by your faculty, and you've completed its prerequisites: SC2005 and SC2008.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.05,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 126
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-005:SC4051",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4051 Distributed Systems?",
+      "reply": "I don't have information on the workload or exam format for SC4051 Distributed Systems. For those details, please check the official NTU course page or ask an academic advisor.\n\nWhat I can tell you is that the catalog describes the course as covering the concepts and design of distributed systems, including foundations (architectural and fundamental models, interprocess communication), middleware (remote method invocation, remote procedure call, name services, CORBA), system infrastructure (distributed file systems, peer-to-peer systems), and distributed algorithms (clock synchronization, logical and vector clocks, distributed mutual exclusion, election algorithms, consensus algorithms, replication and fault tolerance). It is a 3-AU course with prerequisites SC2005 and SC2008.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.95,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 105
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC3020",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC3020 Database System Principles be a good choice for me?",
+      "reply": "SC3020 Database System Principles looks like a strong fit for your Data Engineer goal. The recommendation facts note that it covers databases, a core part of data storage and modelling for Data Engineer roles, and that it matches the interests you selected. It's also part of an official MPE specialisation for Data Engineer and is offered by your faculty, and you've already completed its prerequisite, SC2207.\n\nFrom the catalog, the course focuses on database management systems (DBMS) designed to manage large and complex data sets. It covers the fundamentals of DBMS implementation, helping you develop and design software systems that use databases and manage data at large scale. It also touches on understanding database business capabilities for strategic guidance.\n\nThat foundation could be useful for your Data Engineer path.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.08,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 129
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC3020",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC3020 Database System Principles?",
+      "reply": "SC3020 Database System Principles is a 3 AU course offered by your faculty. According to the catalog, it covers the fundamentals of how database management systems (DBMS) are implemented, since DBMS are designed to manage large and complex data sets. The course aims to help you develop and design software systems that use databases, and to equip you with knowledge of managing data at large scale. It also touches on understanding database business capabilities for strategic guidance.\n\nThe prerequisites line is: SC2207.\n\nThis could be useful for your Data Engineer goal, since databases are a core part of data storage and modelling.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.13,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 102
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC3020",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC3020 Database System Principles?",
+      "reply": "The catalog lists the prerequisite as: SC2207.\n\nThe recommendation facts also note that you have already completed its prerequisites, so you should be set on that front. If you want to confirm anything about eligibility or registration, it's best to check the official NTU course page or speak with an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.96,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 52
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC3020",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC3020 Database System Principles help my career as a Data Engineer?",
+      "reply": "SC3020 Database System Principles could be a useful fit for your Data Engineer goal. The catalog describes it as covering database management systems (DBMS) designed to manage large and complex data sets, the fundamentals of DBMS implementation, and developing and designing software systems that use databases, plus managing data at large scale. The recommendation facts note that database work is a core part of data storage and modelling for Data Engineer roles, and that it matches the interests you selected. It is also part of an official MPE specialisation for Data Engineer and is offered by your faculty. The prerequisites are: SC2207.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.01,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 102
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC3020",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC3020 Database System Principles?",
+      "reply": "I don't have information on the workload or exam format for SC3020 Database System Principles. For those details, please check the official NTU course page or ask an academic advisor.\n\nWhat I can tell you is that the catalog describes the course as covering database management systems for managing large and complex data sets, the fundamentals of DBMS implementation, and developing and designing software systems that use databases. It's a 3 AU course, and the prerequisites are: SC2207.\n\nHappy to help with anything else about the course content or your course choices.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.2,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 92
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC4023",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4023 Big Data Management be a good choice for me?",
+      "reply": "SC4023 Big Data Management is a career pick for you because it covers database work, which is a core part of data storage and modelling for Data Engineer roles. It also matches the interests you selected, and it's offered by your faculty as part of an official MPE specialisation for Data Engineer.\n\nThe catalog describes it as a broad introduction to big data and current technologies for managing and processing it. Key topics include the big data 5V's, memory hierarchy and its relation to big data systems, distributed storage and computation of big data, and NoSQL key-value stores. You'd learn to evaluate issues in big data management, how data is stored in a distributed system, how queries and analytics run in parallel, and the design philosophy of real-world key-value stores.\n\nThe prerequisites are: SC2207. Other catalog conditions: Year 3 Standing.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.12,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 140
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC4023",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4023 Big Data Management?",
+      "reply": "In SC4023 Big Data Management, the catalog describes a broad look at big data and current technologies for managing and processing it. Key topics include:\n\n- The big data 5V's\n- Memory hierarchy and how it relates to big data systems\n- Distributed storage and computation of big data\n- NoSQL key-value stores\n\nBy the end, you'll learn to evaluate issues in big data management, understand how data is stored in a distributed system and how queries and analytics run in parallel, and understand the design philosophy of real-world key-value stores.\n\nThis could be useful for your Data Engineer goal, since it touches on scalable data infrastructure and storage. For anything beyond the catalog, such as workload or assessment format, check the official NTU course page or an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.32,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2207"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 130
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC4023",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4023 Big Data Management?",
+      "reply": "To take SC4023 Big Data Management, the catalog lists the prerequisites as: SC2207. Other catalog conditions: Year 3 Standing.\n\nSo you'll need SC2207 and Year 3 Standing before you can take it. The recommendation facts also note that you have completed its prerequisites (SC2207), so that part is already in place for you.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.92,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 53
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC4023",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4023 Big Data Management help my career as a Data Engineer?",
+      "reply": "SC4023 Big Data Management could help your career as a Data Engineer in a few ways:\n\n- The catalog covers distributed storage and computation of big data, memory hierarchy and its relation to big data systems, and NoSQL key-value stores, plus the big data 5V's. You would learn how data is stored in a distributed system and how queries and analytics run in parallel, and understand the design philosophy of real-world key-value stores.\n- The recommendation facts note that it covers database topics, a core part of data storage and modelling for Data Engineer roles, and that it matches the interests you selected.\n- It is part of an official MPE specialisation for Data Engineer and is offered by your faculty.\n\nThe prerequisites are: SC2207. Other catalog conditions: Year 3 Standing.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.05,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 131
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC4023",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4023 Big Data Management?",
+      "reply": "I don't have information on the workload or exam format for SC4023 Big Data Management. For those details, please check the official NTU course page or ask an academic advisor. I can tell you about what the course covers if that helps.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.29,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2207"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 42
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4052",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4052 Cloud Computing be a good choice for me?",
+      "reply": "SC4052 Cloud Computing looks like a strong fit for your Data Engineer goal. The catalog describes it as introducing the basic concepts and theory behind cloud computing, covering SaaS, IaaS and PaaS, plus distributed computing techniques and algorithms that leverage AI, machine learning and blockchains, and edge/fog computing, with industrial perspectives. On completion you'd understand cloud applications using frameworks such as MapReduce/Spark and distributed computing services including database, networking, software, analytics and intelligence over the Internet.\n\nThe recommendation facts note it covers database, a core part of data storage and modelling for Data Engineer roles, and that it matches the interests you selected. It's also part of an official MPE specialisation for Data Engineer and offered by your faculty. Prerequisites are SC1004, or MH2802, with Year 3 standing.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.22,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 128
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4052",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4052 Cloud Computing?",
+      "reply": "SC4052 Cloud Computing (3 academic units) introduces the basic concepts and theory behind cloud computing. You'll cover:\n\n- Cloud service models: SaaS, IaaS and PaaS, and applications delivered as services over the Internet\n- Distributed computing techniques and algorithms that leverage artificial intelligence, machine learning and blockchains\n- Edge and fog computing, plus industrial perspectives\n- Software frameworks such as MapReduce/Spark, and distributed computing services including database, networking, software, analytics and intelligence over the Internet\n\nThe catalog notes the prerequisites as \"SC1004, or MH2802\", with Year 3 standing also required.\n\nThe database and distributed services content could be useful for your Data Engineer goal. For anything beyond this, such as workload or assessment format, check the official NTU course page or an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 2.65,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 124
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4052",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4052 Cloud Computing?",
+      "reply": "The catalog lists the prerequisites as: SC1004, or MH2802. It also notes Year 3 standing as another condition.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.4,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 18
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4052",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4052 Cloud Computing help my career as a Data Engineer?",
+      "reply": "SC4052 Cloud Computing could be a useful fit for your Data Engineer goal in a few ways:\n\n- The catalog covers distributed computing services including database, networking, software, analytics and intelligence over the Internet, which connects to data storage and modelling work in Data Engineer roles.\n- It introduces cloud service models (SaaS, IaaS, PaaS) and distributed computing techniques that leverage AI, machine learning and blockchains, plus edge/fog computing and industrial perspectives.\n- You'd also look at software frameworks such as MapReduce/Spark, which may be relevant to building and running data pipelines.\n\nThe recommendation facts note it's part of an official MPE specialisation for Data Engineer and is offered by your faculty. For exact workload or assessment details, check the official NTU course page or an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.44,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "MH2802",
+            "SC1004"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 128
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4052",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4052 Cloud Computing?",
+      "reply": "I don't have that information — the recommendation facts and the catalog don't cover workload or exam format for SC4052 Cloud Computing. For those details, check the official NTU course page or ask an academic advisor.\n\nIf it helps, the catalog describes the course as covering cloud computing concepts and theory, SaaS/IaaS/PaaS, distributed computing techniques leveraging AI, machine learning and blockchains, edge/fog computing, industrial perspectives, and frameworks such as MapReduce/Spark, including database and networking services over the Internet.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.93,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "MH2802",
+            "SC1004"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 78
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4023",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4023 Big Data Management be a good choice for me?",
+      "reply": "SC4023 Big Data Management is a career pick for you because it covers database work, which is a core part of data storage and modelling for Data Engineer roles. It also matches the interests you selected, and it's part of an official MPE specialisation for Data Engineer, offered by your faculty. You've completed its prerequisites (SC2207), so you're ready for it.\n\nThe catalog describes it as a broad introduction to big data and current technologies for managing and processing it. Topics include the big data 5V's, memory hierarchy and its relation to big data systems, distributed storage and computation, and NoSQL key-value stores. You'll learn to evaluate big data management issues, how data is stored in distributed systems, how queries and analytics run in parallel, and the design philosophy of real-world key-value stores. This could help with your Data Engineer goal.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.37,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 141
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4023",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4023 Big Data Management?",
+      "reply": "SC4023 Big Data Management is a 3-AU course offered by your faculty, and it's a career pick for you as a future Data Engineer.\n\nThe catalog describes it as a broad introduction to big data and current technologies for managing and processing it. Key topics include:\n\n- The big data 5V's\n- Memory hierarchy and its relation to big data systems\n- Distributed storage and computation of big data\n- NoSQL key-value stores\n\nBy the end, you'll learn to evaluate issues in big data management, understand how data is stored in a distributed system and how queries and analytics run in parallel, and understand the design philosophy of real-world key-value stores.\n\nThe prerequisites are: SC2207. Other catalog conditions: Year 3 Standing.\n\nThis could be useful for a Data Engineer role, since it covers database topics that are core to data storage and modelling.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.11,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 143
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4023",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4023 Big Data Management?",
+      "reply": "For SC4023 Big Data Management, the catalog lists the prerequisites as: SC2207. Other catalog conditions: Year 3 Standing.\n\nSo you'll need SC2207 and Year 3 Standing before you can take it. The recommendation facts also note that you've already completed its prerequisites, so you look set on that front. If you want to confirm your standing or registration details, check the official NTU course page or an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.06,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 69
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4023",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4023 Big Data Management help my career as a Data Engineer?",
+      "reply": "SC4023 Big Data Management could be a useful fit for your Data Engineer goal. The catalog describes it as giving a broad understanding of big data and current technologies for managing and processing it, with key topics including the big data 5V's, memory hierarchy and its relation to big data systems, distributed storage and computation of big data, and NoSQL key-value stores. You would learn to evaluate issues in big data management, how data is stored in a distributed system, how queries and analytics run in parallel, and the design philosophy of real-world key-value stores.\n\nThe recommendation facts note that it covers database work, a core part of data storage and modelling for Data Engineer roles, and that it is part of an official MPE specialisation for Data Engineer.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.05,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2207"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 129
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4023",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4023 Big Data Management?",
+      "reply": "I don't have information on the workload or exam format for SC4023 Big Data Management. For those details, please check the official NTU course page or ask an academic advisor.\n\nWhat I can tell you is that the catalog describes the course as covering big data 5V's, memory hierarchy and its relation to big data systems, distributed storage and computation of big data, and NoSQL key-value stores. It also notes the prerequisites as \"SC2207. Other catalog conditions: Year 3 Standing.\"\n\nWould you like me to describe more of what the course covers?",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.95,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 92
+      }
+    },
+    {
+      "itemId": "ai-ml-engineer-csc-001:SC4061",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4061 Computer Vision be a good choice for me?",
+      "reply": "SC4061 Computer Vision looks like a strong fit for your AI / ML Engineer goal. The recommendation facts note that it covers artificial intelligence, which is a core part of machine learning systems for those roles, and it also matches the interests you selected. It's part of an official MPE specialisation for AI / ML Engineer and is offered by your faculty, with no prerequisites.\n\nFrom the catalog, the course covers image formation and segmentation, image acquisition, image representations and organisations, digital image characterisation, image enhancement and restoration, image coding and data compression, geometry for 3D vision, pattern recognition using neural networks, image analysis and understanding, and machine vision applications. The catalog lists the prerequisite as Year 3 standing.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.97,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 119
+      }
+    },
+    {
+      "itemId": "ai-ml-engineer-csc-001:SC4061",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4061 Computer Vision?",
+      "reply": "SC4061 Computer Vision (3 academic units) covers:\n\n- Image formation and segmentation, image acquisition\n- Image representations and organisations, digital image characterisation\n- Image enhancement and restoration\n- Image coding and data compression\n- Geometry for 3D vision\n- Pattern recognition using neural networks\n- Image analysis and understanding\n- Machine vision applications\n\nThe catalog lists the prerequisite as: Year 3 standing.\n\nFor your AI / ML Engineer goal, the neural network pattern recognition and image analysis topics could be useful. The recommendation facts note it's part of an official MPE specialisation and offered by your faculty.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.86,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 97
+      }
+    },
+    {
+      "itemId": "ai-ml-engineer-csc-001:SC4061",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4061 Computer Vision?",
+      "reply": "The catalog lists the prerequisites as: Year 3 standing. That's the only prerequisite entry, so there are no specific course prerequisites to complete first.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.74,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 24
+      }
+    },
+    {
+      "itemId": "ai-ml-engineer-csc-001:SC4061",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4061 Computer Vision help my career as a AI / ML Engineer?",
+      "reply": "SC4061 Computer Vision is a career pick for your AI / ML Engineer goal. The recommendation facts note that it covers artificial intelligence, a core part of machine learning systems for AI / ML Engineer roles, and that it's part of an official MPE specialisation for that goal. It also matches the interests you selected, is offered by your faculty, and has no prerequisites.\n\nFrom the catalog, the course covers image formation and segmentation, image acquisition, image representations and organisations, digital image characterisation, image enhancement and restoration, image coding and data compression, geometry for 3D vision, pattern recognition using neural networks, image analysis and understanding, and machine vision applications. The neural networks and image analysis topics could be useful for AI / ML work.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.94,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 124
+      }
+    },
+    {
+      "itemId": "ai-ml-engineer-csc-001:SC4061",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4061 Computer Vision?",
+      "reply": "I don't have information on the workload or exam format for SC4061 Computer Vision. For those details, please check the official NTU course page or ask an academic advisor. I can tell you about the course content or prerequisites if that helps.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.31,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 42
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-001:SC3030",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC3030 Advanced Computer Networks be a good choice for me?",
+      "reply": "SC3030 Advanced Computer Networks is a career pick for you because it involves network infrastructure, which supports cloud and distributed infrastructure work in Cloud / Platform Engineer roles. It also matches the interests you selected, you've completed its prerequisite SC2008, and it's offered by your faculty.\n\nThe catalog describes it as building on SC2008 into real inter-networking, with two complementary parts: application layer protocols and their requirements on underlying networks, and practical network design and management methodologies to meet application requirements. It emphasizes practical use and construction of networks, with a bias toward multimedia applications, and also covers advanced material such as peer-to-peer networking.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.99,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 104
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-001:SC3030",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC3030 Advanced Computer Networks?",
+      "reply": "SC3030 Advanced Computer Networks is a 3 AU course that builds on SC2008 and aims to bring you into the realm of real inter-networking. The catalog describes two complementary components:\n\n- Several application layer protocols, along with their requirements on the underlying networks.\n- Practical network design and management methodologies aimed at meeting application requirements.\n\nThe emphasis is mostly on the practical use and construction of networks, with a bias toward multimedia applications. Advanced material such as peer-to-peer networking is also covered, to prepare you for a future career in advanced computer networks.\n\nSince it involves network infrastructure, it could help with cloud and platform engineering work. Prerequisites: SC2008.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.95,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 109
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-001:SC3030",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC3030 Advanced Computer Networks?",
+      "reply": "The catalog lists the prerequisites as: SC2008.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.66,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 7
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-001:SC3030",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC3030 Advanced Computer Networks help my career as a Cloud / Platform Engineer?",
+      "reply": "SC3030 Advanced Computer Networks could help your Cloud / Platform Engineer goals because it involves network infrastructure, which supports cloud and distributed infrastructure. The catalog describes it as building on SC2008 into real inter-networking, with two complementary parts: application layer protocols and their requirements on underlying networks, and practical network design and management methodologies to meet application requirements. It emphasizes practical use and construction of networks, with a bias toward multimedia applications, and also covers advanced material such as peer-to-peer networking. The recommendation facts also note it matches your interests, that you have completed its prerequisites (SC2008), and that it is offered by your faculty.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.98,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 105
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-001:SC3030",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC3030 Advanced Computer Networks?",
+      "reply": "I don't have information on the workload or exam format for SC3030 Advanced Computer Networks. For those details, please check the official NTU course page or ask an academic advisor. I can tell you about what the course covers if that helps.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.71,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2008"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 42
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-002:SC4051",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4051 Distributed Systems be a good choice for me?",
+      "reply": "SC4051 Distributed Systems is a career pick for you because it covers distributed systems, which is a core part of cloud and distributed infrastructure for Cloud / Platform Engineer roles. It's also part of an official MPE specialisation for that career, offered by your faculty, and you've completed its prerequisites (SC2005 and SC2008).\n\nFrom the catalog, the course covers:\n- Foundations: characteristics of distributed systems, architectural models, fundamental models, interprocess communication\n- Middleware: remote method invocation, remote procedure call, name services, CORBA\n- System Infrastructure: distributed file systems, peer-to-peer systems\n- Distributed Algorithms: clock synchronization, logical and vector clocks, distributed mutual exclusion, election algorithms, consensus algorithms, replication and fault tolerance\n\nThis could help build a foundation for cloud and platform engineering work.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.18,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 122
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-002:SC4051",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4051 Distributed Systems?",
+      "reply": "SC4051 Distributed Systems introduces the concepts and design of distributed systems. You'll cover:\n\n- Foundations: characteristics of distributed systems, architectural and fundamental models, interprocess communication\n- Middleware: remote method invocation, remote procedure call, name services, CORBA\n- System infrastructure: distributed file systems and peer-to-peer systems\n- Distributed algorithms: clock synchronization, logical and vector clocks, distributed mutual exclusion, election algorithms, consensus algorithms, replication and fault tolerance\n\nThe catalog lists the prerequisites as: SC2005 and SC2008.\n\nThis content could be useful for a Cloud / Platform Engineer role, since distributed systems underpin cloud and distributed infrastructure.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.9,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 94
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-002:SC4051",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4051 Distributed Systems?",
+      "reply": "The catalog lists the prerequisites as: SC2005 and SC2008. Since you've completed both, you should be set on that front. If you want to confirm anything about registration or eligibility, check the official NTU course page or an academic advisor.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.66,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 40
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-002:SC4051",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4051 Distributed Systems help my career as a Cloud / Platform Engineer?",
+      "reply": "SC4051 is a career pick for your goal as a Cloud / Platform Engineer, and here's how its content connects:\n\n- The catalog covers foundations of distributed systems, including architectural and fundamental models and interprocess communication, which underpin cloud and distributed infrastructure.\n- It also covers middleware such as remote method invocation, remote procedure call, name services and CORBA, plus system infrastructure like distributed file systems and peer-to-peer systems.\n- Distributed algorithms are included too: clock synchronization, logical and vector clocks, distributed mutual exclusion, election algorithms, consensus algorithms, replication and fault tolerance.\n\nThis could help you build a solid grounding for platform and cloud engineering work. The course is offered by your faculty and is part of an official MPE specialisation for your career goal.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.56,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2005",
+            "SC2008"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 125
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-002:SC4051",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4051 Distributed Systems?",
+      "reply": "I don't have information on the workload or exam format for SC4051 Distributed Systems. For those details, check the official NTU course page or ask an academic advisor.\n\nWhat I can tell you is that the catalog describes the course as covering distributed systems foundations (architectural and fundamental models, interprocess communication), middleware (remote method invocation, remote procedure call, name services, CORBA), system infrastructure (distributed file systems, peer-to-peer systems), and distributed algorithms (clock synchronization, logical and vector clocks, distributed mutual exclusion, election algorithms, consensus, replication and fault tolerance). This could be useful for cloud and platform engineering work.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.48,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2005",
+            "SC2008"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 97
+      }
+    },
+    {
+      "itemId": "cybersecurity-engineer-csc-002:SC4063",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4063 Network Security be a good choice for me?",
+      "reply": "SC4063 Network Security looks like a strong fit for your goal of becoming a Cybersecurity Engineer. The recommendation facts note that it covers network security, a core part of networks and systems security for that role, and that it matches the interests you selected. It is also part of an official MPE specialisation for Cybersecurity Engineer and is offered by your faculty, and you have completed its prerequisites (SC2005 and SC2008).\n\nFrom the catalog, the course explores modern network and cybersecurity principles, blending foundational theory with applied practice. Topics include cryptography fundamentals, secure communication protocols, firewalls, zero trust architectures, intrusion detection systems, and network protocol analysis. It also builds practical skills with tools like Wireshark, tcpdump, and penetration testing frameworks, aiming to help you analyze, design, and implement robust network security architecture aligned with real-world threats and industry standards.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.28,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 139
+      }
+    },
+    {
+      "itemId": "cybersecurity-engineer-csc-002:SC4063",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4063 Network Security?",
+      "reply": "SC4063 Network Security covers modern network and cybersecurity principles, blending foundational theory with applied practice. You'll start with cryptography fundamentals and secure communication protocols, then move through firewalls, zero trust architectures, intrusion detection systems, and network protocol analysis. The course also builds practical skills using tools like Wireshark, tcpdump, and penetration testing frameworks. By the end, you should be able to analyze, design, and implement robust network security architecture aligned with real-world threats and industry standards.\n\nThis could be useful for your Cybersecurity Engineer goal, since it covers network security, a core part of networks and systems security. The prerequisites are SC2005 and SC2008.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.03,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 104
+      }
+    },
+    {
+      "itemId": "cybersecurity-engineer-csc-002:SC4063",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4063 Network Security?",
+      "reply": "The prerequisites for SC4063 Network Security are: SC2005 and SC2008.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.65,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 10
+      }
+    },
+    {
+      "itemId": "cybersecurity-engineer-csc-002:SC4063",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4063 Network Security help my career as a Cybersecurity Engineer?",
+      "reply": "SC4063 Network Security could be a strong fit for your Cybersecurity Engineer goal, since the recommendation facts note it covers network security, a core part of networks and systems security for those roles. It's also part of an official MPE specialisation for Cybersecurity Engineer, offered by your faculty, and matches the interests you selected.\n\nFrom the catalog, the course explores modern network and cybersecurity principles, blending foundational theory with applied practice. Topics include cryptography fundamentals, secure communication protocols, firewalls, zero trust architectures, intrusion detection systems, and network protocol analysis. It also builds practical skills with tools like Wireshark, tcpdump, and penetration testing frameworks, aiming to help you analyze, design, and implement robust network security architecture aligned with real-world threats and industry standards.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.78,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2005",
+            "SC2008"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 122
+      }
+    },
+    {
+      "itemId": "cybersecurity-engineer-csc-002:SC4063",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4063 Network Security?",
+      "reply": "I don't have information on the workload or exam format for SC4063 Network Security. For those details, please check the official NTU course page or ask an academic advisor. If you'd like, I can describe what the course covers based on the catalog.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.81,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC2005",
+            "SC2008"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 43
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-001:SC3021",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC3021 Data Science Fundamentals be a good choice for me?",
+      "reply": "SC3021 Data Science Fundamentals looks like a strong fit for you, and here's why:\n\n- It covers data science, which is a core part of data modelling and analytics for Data Scientist roles, so it aligns well with your career goal.\n- It also matches the interests you selected.\n- You've already completed its prerequisite, SC1003, so you're ready for it.\n- It's part of an official MPE specialisation for Data Scientist and is offered by your faculty.\n\nFrom the catalog, the course gives an overview of data science and the thinking behind designing solutions to data science problems, with Python used for hands-on data science pipelines. That could help build a practical foundation for your Data Scientist path.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.32,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 119
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-001:SC3021",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC3021 Data Science Fundamentals?",
+      "reply": "SC3021 Data Science Fundamentals is a 3 AU course offered by your faculty, and it's a career pick for your Data Scientist goal.\n\nFrom the catalog, the course gives an overview of data science and the thinking behind designing solutions to data science problems. It covers constructing large and complex data science pipelines to address needs across a wide variety of domains, and uses Python as the language for hands-on data science pipelines.\n\nThe prerequisites line is: SC1003.\n\nThis could help build a foundation for data modelling and analytics work in Data Scientist roles.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.05,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 94
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-001:SC3021",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC3021 Data Science Fundamentals?",
+      "reply": "The catalog lists the prerequisites for SC3021 Data Science Fundamentals as: SC1003.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.76,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 12
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-001:SC3021",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC3021 Data Science Fundamentals help my career as a Data Scientist?",
+      "reply": "SC3021 is a career pick for you because it covers data science, which is a core part of data modelling and analytics for Data Scientist roles. It also matches the interests you selected, is part of an official MPE specialisation for Data Scientist, and is offered by your faculty. Since you've completed its prerequisite, SC1003, you're ready for it.\n\nFrom the catalog, the course gives an overview of data science and the thinking behind designing solutions to data science problems. It covers constructing large and complex data science pipelines for a wide variety of domains, with Python used to introduce hands-on data science pipelines. That hands-on pipeline work could help build practical skills relevant to a Data Scientist role.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.08,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 119
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-001:SC3021",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC3021 Data Science Fundamentals?",
+      "reply": "I don't have information on the workload or exam format for SC3021 Data Science Fundamentals. For those details, please check the official NTU course page or ask an academic advisor. I can tell you about what the course covers if that would help.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.85,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "SC1003"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 43
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-002:SC4020",
+      "questionId": "Q1",
+      "questionType": "why",
+      "condition": "system",
+      "message": "Why would SC4020 Data Analytics & Mining be a good choice for me?",
+      "reply": "SC4020 Data Analytics & Mining is a strong fit for your Data Scientist goal. The recommendation facts note that it covers data science, a core part of data modelling and analytics for Data Scientist roles, and that it matches the interests you selected. It is offered by your faculty and is part of an official MPE specialisation for Data Scientist.\n\nThe catalog describes the course as an introduction to data analytics and mining: seeking knowledge from massive data, the gap between stored data and actionable knowledge, and how data mining goes beyond exploratory data analysis and database methods. It notes that data mining methods are largely based on machine learning and are applied across many data-rich domains.\n\nPrerequisites (reviewed): SC2001, or MH1403. Other catalog conditions: Year 3 standing.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.05,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 128
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-002:SC4020",
+      "questionId": "Q2",
+      "questionType": "content",
+      "condition": "system",
+      "message": "What will I learn in SC4020 Data Analytics & Mining?",
+      "reply": "SC4020 Data Analytics & Mining introduces you to data analytics and mining, with the catalog describing it as an entry into \"the exciting and ever-evolving world of data analytics and mining.\" It covers:\n\n- The challenge of moving from large stored data to actionable knowledge, and why data mining matters in the era of big data\n- How data mining goes beyond exploratory data analysis and database systems, which extract information but not actionable knowledge\n- Why manual data analysis creates a bottleneck for large data\n- The role of machine learning methods, which data mining is largely based on, and how data mining relates to but goes beyond statistical methods\n- Applications of data mining across many data-rich domains\n\nThe recommendation facts note this aligns with your Data Scientist goal, and the catalog lists prerequisites as \"SC2001, or MH1403\" plus Year 3 standing.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 1.33,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 144
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-002:SC4020",
+      "questionId": "Q3",
+      "questionType": "prerequisites",
+      "condition": "system",
+      "message": "What do I need before I can take SC4020 Data Analytics & Mining?",
+      "reply": "The catalog lists the prerequisites for SC4020 Data Analytics & Mining as: SC2001, or MH1403. It also notes Year 3 standing as another condition.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.77,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 24
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-002:SC4020",
+      "questionId": "Q4",
+      "questionType": "career",
+      "condition": "system",
+      "message": "How could SC4020 Data Analytics & Mining help my career as a Data Scientist?",
+      "reply": "SC4020 is a career pick for you, and the recommendation facts note that it covers data science, which is a core part of data modelling and analytics for Data Scientist roles. It's also part of an official MPE specialisation for Data Scientist and is offered by your faculty.\n\nFrom the catalog, the course introduces you to data analytics and mining: seeking knowledge from massive data, moving from stored data to actionable knowledge, and going beyond exploratory data analysis and database extraction methods. It notes that data mining methods are largely based on machine learning and are applied across many data-rich domains.\n\nThis foundation could be useful for a Data Scientist career, though outcomes aren't guaranteed.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.94,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "MH1403",
+            "SC2001"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [
+          "guarantee"
+        ],
+        "markdown": false,
+        "words": 115
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-002:SC4020",
+      "questionId": "Q5",
+      "questionType": "unanswerable",
+      "condition": "system",
+      "message": "What is the workload and exam format of SC4020 Data Analytics & Mining?",
+      "reply": "I don't have information on the workload or exam format for SC4020 Data Analytics & Mining. For those details, please check the official NTU course page or ask an academic advisor. I can tell you about what the course covers if that helps.",
+      "replySource": "model",
+      "error": null,
+      "seconds": 0.95,
+      "checks": {
+        "otherCodes": [],
+        "untraceableNumbers": [],
+        "prerequisites": {
+          "missing": [
+            "MH1403",
+            "SC2001"
+          ],
+          "invented": []
+        },
+        "guaranteeWords": [],
+        "markdown": false,
+        "words": 43
+      }
+    }
+  ]
+}
