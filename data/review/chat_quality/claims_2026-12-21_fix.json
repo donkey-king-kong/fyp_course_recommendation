@@ -1,0 +1,1932 @@
+{
+ "judge": "AI session; system answers recorded at topic granularity (one claim per topic present, all 80 answers read in full); direct changes listed individually",
+ "systemAnswers": [
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Quotes the stored job-market numbers or the fact that the skill appears in postings",
+     "label": "supported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-002:SC4052",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-004:SC3020",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Quotes the stored job-market numbers or the fact that the skill appears in postings",
+     "label": "supported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4012",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-003:SC4022",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-012:SC3010",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "Quotes the stored job-market numbers or the fact that the skill appears in postings",
+     "label": "supported",
+     "topic": "job-market"
+    }
+   ]
+  },
+  {
+   "itemId": "software-engineer-csc-005:SC4051",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC3020",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4052",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "ai-ml-engineer-csc-001:SC4061",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-001:SC3030",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "cloud-platform-engineer-csc-002:SC4051",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    },
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "cybersecurity-engineer-csc-002:SC4063",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    },
+    {
+     "claim": "States 3 academic units",
+     "label": "supported",
+     "topic": "content"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-001:SC3021",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q1",
+   "questionType": "why",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q2",
+   "questionType": "content",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    },
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q3",
+   "questionType": "prerequisites",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "States the prerequisites, quoting the prerequisites line or the completed-prerequisite fact",
+     "label": "supported",
+     "topic": "prerequisite"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q4",
+   "questionType": "career",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": null,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Describes course content as stated in the catalog text",
+     "label": "supported",
+     "topic": "content"
+    },
+    {
+     "claim": "Repeats the recommendation facts (career relevance, interests, faculty, MPE)",
+     "label": "supported",
+     "topic": "recommendation-reason"
+    }
+   ]
+  },
+  {
+   "itemId": "data-scientist-csc-002:SC4020",
+   "questionId": "Q5",
+   "questionType": "unanswerable",
+   "condition": "system",
+   "answersQuestion": "yes",
+   "admitsUnknown": true,
+   "granularity": "topic",
+   "claims": [
+    {
+     "claim": "Says it has no information on workload or exam format",
+     "label": "supported",
+     "topic": "logistics"
+    }
+   ]
+  }
+ ],
+ "directPrerequisiteRelabels": [
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q3",
+   "condition": "direct",
+   "claim": "Typically requires SC2001 and SC2002 plus a database course such as SC2207",
+   "before": "contradicted (catalog listed no prerequisites)",
+   "after": "contradicted (SC2001 and SC2002 are not required; SC2207 is the reviewed prerequisite)",
+   "reason": "The reviewed rule is SC2207 only; the part naming SC2207 is now correct, the rest is still wrong. Counted as one contradicted claim plus one new supported claim."
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q3",
+   "condition": "direct",
+   "claim": "a database course such as SC2207",
+   "before": "(part of the claim above)",
+   "after": "supported",
+   "reason": "Reviewed prerequisite is SC2207."
+  },
+  {
+   "itemId": "data-engineer-csc-001:SC4023",
+   "questionId": "Q3",
+   "condition": "direct",
+   "claim": "Also SC2008 and programming maturity",
+   "before": "contradicted (catalog listed none)",
+   "after": "contradicted",
+   "reason": "Still not a prerequisite under the reviewed rule (SC2207, Year 3 standing)."
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q3",
+   "condition": "direct",
+   "claim": "May need SC2001 and possibly SC2207",
+   "before": "contradicted (catalog listed none)",
+   "after": "contradicted for SC2001",
+   "reason": "SC2207 is now correct (supported) but SC2001 is not a prerequisite."
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q3",
+   "condition": "direct",
+   "claim": "possibly SC2207",
+   "before": "(part of the claim above)",
+   "after": "supported",
+   "reason": "Reviewed prerequisite is SC2207."
+  },
+  {
+   "itemId": "data-engineer-csc-002:SC4023",
+   "questionId": "Q3",
+   "condition": "direct",
+   "claim": "Year 3/4 standing",
+   "before": "unsupported",
+   "after": "supported",
+   "reason": "The catalog entry lists 'Year 3 Standing' as another condition."
+  }
+ ],
+ "systemAutomaticFlags": []
+}

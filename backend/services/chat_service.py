@@ -6,8 +6,9 @@ from sqlalchemy.orm import Session
 
 from backend.clients.chat_model_client import ChatModelError, generate_reply
 from backend.schemas.chat import ChatCourseContext, ChatRequest, ChatResponse
-from backend.services.chat_course_codes import find_typed_course_codes, looks_like_course_code
+from backend.services.chat_course_codes import find_typed_course_codes, find_unknown_course_codes, looks_like_course_code
 from backend.services.chat_model_settings import can_use_chat_model
+from backend.services.chat_prerequisites import build_prerequisite_line
 from backend.services.chat_prompt import CatalogDetails, OtherCourse, build_messages
 from backend.services.module_service import get_module_by_code
 from backend.services.recommendation_service import CAREER_GOAL_LABELS
@@ -59,7 +60,7 @@ def find_catalog_details(db: Session, course_code: str) -> Optional[CatalogDetai
     return CatalogDetails(
         title=module.title,
         academic_units=module.au,
-        prerequisites=module.prerequisites,
+        prerequisite_line=build_prerequisite_line(module.code),
         description=module.description,
     )
 
@@ -133,8 +134,16 @@ def answer_chat(request: ChatRequest, db: Session) -> ChatResponse:
 
     try:
         messages = build_messages(build_model_context(context, catalog), request.history, request.message, catalog, other_courses)
-        return ChatResponse(reply=generate_reply(messages), replySource="model")
+        reply = generate_reply(messages)
     except ChatModelError as error:
         logger.warning("Chat model call failed (%s); using template reply.", error)
+        return ChatResponse(reply=build_course_reply(context), replySource="template")
 
-    return ChatResponse(reply=build_course_reply(context), replySource="template")
+    # The model may only name course codes it was given. The count is logged, never the codes or the text.
+    unknown_codes = find_unknown_course_codes(reply, messages)
+
+    if unknown_codes:
+        logger.warning("Chat reply named %d course code(s) the model was not given; using template reply.", len(unknown_codes))
+        return ChatResponse(reply=build_course_reply(context), replySource="template")
+
+    return ChatResponse(reply=reply, replySource="model")

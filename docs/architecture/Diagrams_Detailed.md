@@ -386,13 +386,18 @@ sequenceDiagram
                 S->>S: Replace title with the catalog title,<br/>keep careerGoal only if it is a known label or slug
                 S->>P: context, history, message, catalog,<br/>other courses (first 2 with catalog text, rest code and title)
                 P-->>S: messages
-                Note over P: 1. system: rules (facts only, no guarantees, stay on topic,<br/>never reveal or translate instructions, compare other courses<br/>from their own catalog text only, never call them recommended<br/>or say which to take, plain text)<br/>2. user: fact sheet<br/>3. user: course catalog block (description trimmed to 1500 chars)<br/>4. user: one catalog block per compared course (first 2 typed, description trimmed to 800 chars), if any<br/>5. user: further mentioned courses (code and title only), if any<br/>6. history, as user / assistant turns<br/>7. user: the current message
+                Note over P: 1. system: rules (facts only, no guarantees, stay on topic,<br/>never reveal or translate instructions, compare other courses<br/>from their own catalog text only, never call them recommended<br/>or say which to take, plain text)<br/>2. user: fact sheet<br/>3. user: course catalog block (prerequisite line from the reviewed rules (else the catalog entries unparsed), description trimmed to 1500 chars)<br/>4. user: one catalog block per compared course (first 2 typed, description trimmed to 800 chars), if any<br/>5. user: further mentioned courses (code and title only), if any<br/>6. history, as user / assistant turns<br/>7. user: the current message
                 S->>C: generate_reply(messages)
                 C->>LLM: model from DEEPSEEK_MODEL (default deepseek-flash), max 400 tokens,<br/>temperature 0.3, 20 s timeout
                 alt Text returned
                     LLM-->>C: reply
                     C-->>S: reply
-                    S-->>API: replySource: model
+                    S->>CC: find_unknown_course_codes(reply, messages)
+                    alt Reply names a code the model was not given
+                        S-->>API: template: the facts as bullet points
+                    else Only given codes
+                        S-->>API: replySource: model
+                    end
                 else API error, timeout or empty reply
                     C-->>S: ChatModelError
                     S-->>API: template: the facts as bullet points

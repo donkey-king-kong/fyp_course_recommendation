@@ -184,9 +184,10 @@ flowchart TB
         Goal["Use the catalog title,<br/>keep only a known career goal"]
     end
 
-    Prompt["services/chat_prompt.py<br/>system prompt + fact sheet + catalog +<br/>catalog text of up to 2 other mentioned courses<br/>(more: code and title only)"]
+    Prompt["services/chat_prompt.py<br/>system prompt + fact sheet + catalog +<br/>catalog text of up to 2 other mentioned courses<br/>(more: code and title only)<br/>prerequisite line from the reviewed rules<br/>(services/chat_prerequisites.py)"]
     Model["clients/chat_model_client.py<br/>DeepSeek, 400-token cap, 20 s timeout"]
     Ok{"Reply received?"}
+    Codes{"Reply names only course codes<br/>the model was given?"}
     Template["Template reply<br/>replySource: template"]
     AI["Model reply<br/>replySource: model"]
 
@@ -201,11 +202,13 @@ flowchart TB
     Goal --> Prompt
     Prompt --> Model
     Model --> Ok
-    Ok -->|"yes"| AI
+    Ok -->|"yes"| Codes
+    Codes -->|"yes"| AI
+    Codes -->|"no"| Template
     Ok -->|"error, timeout or empty"| Template
 ```
 
-What the model receives: the system prompt, a fact sheet (catalog title, verified career goal, the recommendation facts), the official catalog block, the catalog text of up to two other real courses the student typed (so it can describe and compare them; any more are listed by code and title only), up to 6 history messages and the current message. The recommendation facts apply only to the course in focus: the model never calls another course recommended or says which one to take.
+What the model receives: the system prompt, a fact sheet (catalog title, verified career goal, the recommendation facts), the official catalog block (its prerequisite line follows the recommender's reviewed rules; with no reviewed rule it shows the catalog entries unparsed), the catalog text of up to two other real courses the student typed (so it can describe and compare them; any more are listed by code and title only), up to 6 history messages and the current message. The recommendation facts apply only to the course in focus: the model never calls another course recommended or says which one to take. After the reply, the backend checks every course code in it against the codes the model was given; a reply naming any other code is replaced by the template.
 
 ## Sequence: One Chat Message
 

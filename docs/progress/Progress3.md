@@ -728,3 +728,17 @@ Status: Evaluated on `chat-answer-quality-eval`. AI-labelled; owner spot check p
 - Results: 160 answers, no API errors and no template replies. System: 179 of 180 claims supported, 1 contradicted (invented prerequisite `SC3027`). Direct LLM: 14 of 263 supported, 36 contradicted (35 about prerequisites), 0 of 16 Q5 answers admitted not knowing. Findings: the chat's prerequisite list comes from the unlock graph without AND/OR and misses codes (`SC4052`, `SC4023`, `SC3021`), while the reviewed rules agree with the facts; some facts are tag-derived statements the catalog does not clearly support.
 - Limitations: one run per item, one judge, 16 benchmark-profile picks, one model, no interest alternatives exist in the responses. A first-pass bug (raw career slugs for four careers) was fixed and those picks rerun.
 - Next: owner fills the 40-claim sheet; then combined evaluation.
+
+## Chat Prerequisite Grounding
+
+Date: 2026-12-21
+
+Status: Implemented on `chat-prerequisite-grounding`. AI-labelled; owner spot check still pending.
+
+- Changed:
+  - `backend/services/chat_prerequisites.py` (new): builds the prerequisite line from the reviewed rules (or the official catalog entries, unparsed, when there is no rule); `chat_prompt.py` and `chat_service.py` use it, and the prompt says to quote it exactly;
+  - `chat_course_codes.py` / `chat_service.py`: a reply naming a course code the model was not given returns the template;
+  - evaluation scripts, rerun data (`results/items/claims_2026-12-21_fix.json`, four `_prereq-fix` guardrail results), report section 7, `STATUS.md`, `Development_Plan.md` and both diagram files (17 Mermaid blocks render).
+- Results: the 80 system answers had no contradicted claim and no invented code (before: `SC3027`); the code check never fired in the quality rerun or the 80 guardrail cases; guardrail failures equal the last recorded ones (`I02`, `C03`, `T05`, `K08`, `K09`).
+- Limitations: one run per item; system claims recorded at topic granularity; the code check was not exercised by a real model reply; the roadmap and `/modules` still show the flat prerequisite list.
+- Next: owner spot check, then combined evaluation.

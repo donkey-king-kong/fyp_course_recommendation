@@ -1,6 +1,6 @@
 # Chat Answer Quality: Owner Spot-Check Sheet (2026-12-21)
 
-Status: AI labels only; the owner column is blank. Agreement between the AI label and the owner label is reported after you fill it in, not before.
+Status: AI labels only; the owner column is blank. An independent AI reviewer labelled this sample on 2026-12-21 instead ([independent check](Chat_Answer_Quality_Independent_Check_2026-12-21.md), 32 of 40 agree); the owner column stays open. Agreement between the AI label and the owner label is reported after you fill it in, not before.
 
 Part of the [chat answer-quality report](Chat_Answer_Quality_2026-12-21.md). The full set of 443 claims is in `data/review/chat_quality/claims_2026-12-21.json`; the answers are in `results_2026-12-21.json`.
 

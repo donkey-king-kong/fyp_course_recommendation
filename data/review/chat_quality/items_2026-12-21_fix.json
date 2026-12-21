@@ -1,0 +1,1508 @@
+{
+  "createdAt": "2026-12-21T07:22:59.552676+00:00",
+  "items": [
+    {
+      "itemId": "software-engineer-csc-002:SC4052",
+      "benchmarkCase": "software-engineer-csc-002",
+      "courseCode": "SC4052",
+      "careerGoalSlug": "software-engineer",
+      "chosenBecause": "Software Engineer; job-market evidence; Cloud Computing, the pick behind several known follow-ups",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "EG1001",
+        "CC0001",
+        "CC0002",
+        "AB1501",
+        "SC1004",
+        "SC1006",
+        "SC2001",
+        "SC2002",
+        "CC0007",
+        "AD1102",
+        "SC2000",
+        "SC2005",
+        "SC2006",
+        "SC2207",
+        "CC0006",
+        "ML0004",
+        "AB1601",
+        "SC2008",
+        "SC2079",
+        "SC3000",
+        "SC3010",
+        "HW0288",
+        "AD2102",
+        "AB1301"
+      ],
+      "courseContext": {
+        "courseCode": "SC4052",
+        "title": "Cloud Computing",
+        "careerGoal": "Software Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers distributed systems, a core part of systems and infrastructure for Software Engineer roles."
+          },
+          {
+            "kind": "job-market",
+            "text": "49 of 213 non-senior Software Engineer job ads on Indeed Singapore mention Cloud computing (collected Dec 2026)."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC1004)."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": {
+          "skillLabel": "Cloud computing",
+          "skillPostings": 49,
+          "postings": 213,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        }
+      },
+      "sources": {
+        "factTexts": [
+          "Covers distributed systems, a core part of systems and infrastructure for Software Engineer roles.",
+          "49 of 213 non-senior Software Engineer job ads on Indeed Singapore mention Cloud computing (collected Dec 2026).",
+          "You have completed its prerequisites (SC1004).",
+          "Offered by your faculty."
+        ],
+        "marketDetail": {
+          "skillLabel": "Cloud computing",
+          "skillPostings": 49,
+          "postings": 213,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        },
+        "catalog": {
+          "title": "Cloud Computing",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "MH2802"
+          ],
+          "description": "Cloud computing refers to both the applications delivered as services over the Internet and the modern applications powered by these services, collectively known as Software as a Service (SaaS), IaaS (Infrastructure as a Service) and PaaS (Platform as a Service). This course introduces the students to the basic concepts and theory behind cloud computing. Techniques and algorithms in distributed computing that leverages artificial intelligence, machine learning and blockchains, topics that forms an integral part of modern cloud computing and edge/fog computing, will also be covered, along with industrial perspectives. Upon completion, students will be able to understand cloud computing applications that use software frameworks, e.g., MapReduce/Spark, distributed computing services-including database, networking, software, analytics, and intelligence over the Internet to offer faster innovation, flexible resources, and economies of scale.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC1004, or MH2802. Other catalog conditions: Year 3 standing.",
+          "prerequisiteCodes": [
+            "MH2802",
+            "SC1004"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-004:SC3020",
+      "benchmarkCase": "software-engineer-csc-004",
+      "courseCode": "SC3020",
+      "careerGoalSlug": "software-engineer",
+      "chosenBecause": "Software Engineer; job-market evidence; no-risk database course with one prerequisite",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "EG1001",
+        "CC0001",
+        "CC0002",
+        "AB1501",
+        "SC1004",
+        "SC1006",
+        "SC2001",
+        "SC2002",
+        "CC0007",
+        "AD1102",
+        "SC2000",
+        "SC2005",
+        "SC2006",
+        "SC2207",
+        "CC0006",
+        "ML0004",
+        "AB1601",
+        "SC2008",
+        "SC2079",
+        "SC3000",
+        "SC3010",
+        "HW0288",
+        "AD2102",
+        "AB1301"
+      ],
+      "courseContext": {
+        "courseCode": "SC3020",
+        "title": "Database System Principles",
+        "careerGoal": "Software Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers backend engineering, a core part of software design and delivery for Software Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "job-market",
+            "text": "25 of 213 non-senior Software Engineer job ads on Indeed Singapore mention Relational databases (collected Dec 2026)."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2207)."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": {
+          "skillLabel": "Relational databases",
+          "skillPostings": 25,
+          "postings": 213,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        }
+      },
+      "sources": {
+        "factTexts": [
+          "Covers backend engineering, a core part of software design and delivery for Software Engineer roles.",
+          "Also matches the interests you selected.",
+          "25 of 213 non-senior Software Engineer job ads on Indeed Singapore mention Relational databases (collected Dec 2026).",
+          "You have completed its prerequisites (SC2207).",
+          "Offered by your faculty."
+        ],
+        "marketDetail": {
+          "skillLabel": "Relational databases",
+          "skillPostings": 25,
+          "postings": 213,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        },
+        "catalog": {
+          "title": "Database System Principles",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "SC2207"
+          ],
+          "description": "Database management systems (DBMS) are designed to manage large and complex data sets. The fundamentals of the implementation of database management systems must be understood by all Computer Science students. This will help students to develop and design software systems utilizing databases, and equip students with the knowledge of managing data of large scale. Moreover, this should be understood by current and future business leaders so that they can offer strategic guidance based on an informed understanding of database business capabilities. This course provides the basis for achieving this goal.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2207.",
+          "prerequisiteCodes": [
+            "SC2207"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4012",
+      "benchmarkCase": "software-engineer-csc-003",
+      "courseCode": "SC4012",
+      "careerGoalSlug": "software-engineer",
+      "chosenBecause": "Software Engineer; job-market evidence; two prerequisites",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "AB1501",
+        "AD1102",
+        "CC0001",
+        "CC0002",
+        "EG1001",
+        "SC1004",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "CC0007",
+        "SC1006",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2006",
+        "AB1601",
+        "CC0006",
+        "ML0004",
+        "SC2005",
+        "SC2008",
+        "SC2207",
+        "SC3000",
+        "SC3920",
+        "AD2102",
+        "BE1402",
+        "SC3010"
+      ],
+      "courseContext": {
+        "courseCode": "SC4012",
+        "title": "Software Security",
+        "careerGoal": "Software Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers cybersecurity, a core part of secure software practice for Software Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "job-market",
+            "text": "36 of 213 non-senior Software Engineer job ads on Indeed Singapore mention Secure coding (collected Dec 2026)."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2002, SC2005)."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": {
+          "skillLabel": "Secure coding",
+          "skillPostings": 36,
+          "postings": 213,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        }
+      },
+      "sources": {
+        "factTexts": [
+          "Covers cybersecurity, a core part of secure software practice for Software Engineer roles.",
+          "Also matches the interests you selected.",
+          "36 of 213 non-senior Software Engineer job ads on Indeed Singapore mention Secure coding (collected Dec 2026).",
+          "You have completed its prerequisites (SC2002, SC2005).",
+          "Offered by your faculty."
+        ],
+        "marketDetail": {
+          "skillLabel": "Secure coding",
+          "skillPostings": 36,
+          "postings": 213,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        },
+        "catalog": {
+          "title": "Software Security",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "SC2002",
+            "SC2005"
+          ],
+          "description": "This course aims to develop skills in software security. It focuses on security attacks launched by supplying specially crafted inputs to software components that modify the intended behaviours of those components, and the secure coding techniques (defences). The modified behaviours of the software components become security critical in a connected world where application systems are constructed from a collection of software components. Software developers who are not familiar with software security are likely to omit suitable defences out of ignorance. As such, this course will equip you with the deep knowledge about software security attack and defence techniques, a skill necessary to become IT security experts or professional software developers.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2002 and SC2005.",
+          "prerequisiteCodes": [
+            "SC2002",
+            "SC2005"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-003:SC4022",
+      "benchmarkCase": "software-engineer-csc-003",
+      "courseCode": "SC4022",
+      "careerGoalSlug": "software-engineer",
+      "chosenBecause": "Software Engineer; no job-market evidence; contested course content (see STATUS priority 3)",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "AB1501",
+        "AD1102",
+        "CC0001",
+        "CC0002",
+        "EG1001",
+        "SC1004",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "CC0007",
+        "SC1006",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2006",
+        "AB1601",
+        "CC0006",
+        "ML0004",
+        "SC2005",
+        "SC2008",
+        "SC2207",
+        "SC3000",
+        "SC3920",
+        "AD2102",
+        "BE1402",
+        "SC3010"
+      ],
+      "courseContext": {
+        "courseCode": "SC4022",
+        "title": "Network Science",
+        "careerGoal": "Software Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers cybersecurity, a core part of secure software practice for Software Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2001)."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": null
+      },
+      "sources": {
+        "factTexts": [
+          "Covers cybersecurity, a core part of secure software practice for Software Engineer roles.",
+          "Also matches the interests you selected.",
+          "You have completed its prerequisites (SC2001).",
+          "Offered by your faculty."
+        ],
+        "marketDetail": null,
+        "catalog": {
+          "title": "Network Science",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "MH1403",
+            "SC2001"
+          ],
+          "description": "We live in a world where we are surrounded by systems that are incredibly complex, from the society, a collection of billions individuals, to communications systems, integrating billions of devices, from computers to cell phones. In fact, the existence of living beings in this planet depends on the ability of thousands of proteins to work together in a seamless fashion. Furthermore, our ability to comprehend our surroundings is heavily influenced by the activity of billions of neurons in our brain. Such complex systems can be represented as static or dynamic networks of many interacting components. These components are typically much simpler in terms of behavior or function than the overall system, implying that the additional complexity of the latter is an emergent network property. Network science is a new discipline that investigates the topology and dynamics of such complex networks, aiming to better understand the behavior, function and properties of the underlying systems. In this course, we will study algorithmic, computational, and statistical methods of network science, as well as its applications in solving real-world problems in communications, biology, sociology, and cyber security. The specific topics include network metrics, properties, and models, network querying and analytics, network dynamics, and distributed graph engines. Another pervasive goal of this course is to guide students into the future by presenting research that reveals the ?next big thing? in network science.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2001, or MH1403.",
+          "prerequisiteCodes": [
+            "MH1403",
+            "SC2001"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-012:SC3010",
+      "benchmarkCase": "software-engineer-csc-012",
+      "courseCode": "SC3010",
+      "careerGoalSlug": "software-engineer",
+      "chosenBecause": "Software Engineer; no job-market evidence; security course",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "AB1501",
+        "AD1102",
+        "CC0001",
+        "CC0002",
+        "EG1001",
+        "SC1004",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "CC0007",
+        "SC1006",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2006",
+        "AB1601",
+        "CC0006",
+        "ML0004",
+        "SC2005",
+        "SC2008",
+        "SC2207",
+        "SC3000",
+        "HW0288",
+        "AD2102",
+        "AB1301"
+      ],
+      "courseContext": {
+        "courseCode": "SC3010",
+        "title": "Computer Security",
+        "careerGoal": "Software Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers cybersecurity, a core part of secure software practice for Software Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2005)."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": null
+      },
+      "sources": {
+        "factTexts": [
+          "Covers cybersecurity, a core part of secure software practice for Software Engineer roles.",
+          "Also matches the interests you selected.",
+          "You have completed its prerequisites (SC2005).",
+          "Offered by your faculty."
+        ],
+        "marketDetail": null,
+        "catalog": {
+          "title": "Computer Security",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "SC2005"
+          ],
+          "description": "This course aims to equip you with foundational knowledge on many important security issues and techniques required for cyber security. You will have the knowledge of different security policies and security models, and have the ability to recognise security features and discover pitfalls in computing systems, including the operating system and software.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2005.",
+          "prerequisiteCodes": [
+            "SC2005"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "software-engineer-csc-005:SC4051",
+      "benchmarkCase": "software-engineer-csc-005",
+      "courseCode": "SC4051",
+      "careerGoalSlug": "software-engineer",
+      "chosenBecause": "Software Engineer; job-market evidence; two prerequisites",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "AB1501",
+        "AD1102",
+        "CC0001",
+        "CC0002",
+        "EG1001",
+        "SC1004",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "CC0007",
+        "SC1006",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2006",
+        "AB1601",
+        "CC0006",
+        "ML0004",
+        "SC2005",
+        "SC2008",
+        "SC2207",
+        "SC3000",
+        "SC3920",
+        "AD2102",
+        "BE1402",
+        "SC3010",
+        "SC4000",
+        "SC4002"
+      ],
+      "courseContext": {
+        "courseCode": "SC4051",
+        "title": "Distributed Systems",
+        "careerGoal": "Software Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers backend engineering, a core part of software design and delivery for Software Engineer roles."
+          },
+          {
+            "kind": "job-market",
+            "text": "13 of 213 non-senior Software Engineer job ads on Indeed Singapore mention Distributed systems (collected Dec 2026)."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2005, SC2008)."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": {
+          "skillLabel": "Distributed systems",
+          "skillPostings": 13,
+          "postings": 213,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        }
+      },
+      "sources": {
+        "factTexts": [
+          "Covers backend engineering, a core part of software design and delivery for Software Engineer roles.",
+          "13 of 213 non-senior Software Engineer job ads on Indeed Singapore mention Distributed systems (collected Dec 2026).",
+          "You have completed its prerequisites (SC2005, SC2008).",
+          "Offered by your faculty."
+        ],
+        "marketDetail": {
+          "skillLabel": "Distributed systems",
+          "skillPostings": 13,
+          "postings": 213,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        },
+        "catalog": {
+          "title": "Distributed Systems",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "SC2005",
+            "SC2008"
+          ],
+          "description": "This course introduces the concepts and design of distributed systems. 1. Foundations: characteristics of distributed systems, architectural models, fundamental models, interprocess communication. 2. Middleware: remote method invocation, remote procedure call, name services, CORBA. 3. System Infrastructure: distributed file systems, peer-to-peer systems. 4. Distributed Algorithms: clock synchronization, logical and vector clocks, distributed mutual exclusion, election algorithms, consensus algorithms, replication and fault tolerance.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2005 and SC2008.",
+          "prerequisiteCodes": [
+            "SC2005",
+            "SC2008"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC3020",
+      "benchmarkCase": "data-engineer-csc-001",
+      "courseCode": "SC3020",
+      "careerGoalSlug": "data-engineer",
+      "chosenBecause": "Data Engineer; job-market evidence (relational databases)",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC3020",
+        "title": "Database System Principles",
+        "careerGoal": "Data Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers database, a core part of data storage and modelling for Data Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "job-market",
+            "text": "12 of 63 non-senior Data Engineer job ads on Indeed Singapore mention Relational databases (collected Dec 2026)."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2207)."
+          },
+          {
+            "kind": "mpe",
+            "text": "Part of an official MPE specialisation for Data Engineer."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": {
+          "skillLabel": "Relational databases",
+          "skillPostings": 12,
+          "postings": 63,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        }
+      },
+      "sources": {
+        "factTexts": [
+          "Covers database, a core part of data storage and modelling for Data Engineer roles.",
+          "Also matches the interests you selected.",
+          "12 of 63 non-senior Data Engineer job ads on Indeed Singapore mention Relational databases (collected Dec 2026).",
+          "You have completed its prerequisites (SC2207).",
+          "Part of an official MPE specialisation for Data Engineer.",
+          "Offered by your faculty."
+        ],
+        "marketDetail": {
+          "skillLabel": "Relational databases",
+          "skillPostings": 12,
+          "postings": 63,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        },
+        "catalog": {
+          "title": "Database System Principles",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "SC2207"
+          ],
+          "description": "Database management systems (DBMS) are designed to manage large and complex data sets. The fundamentals of the implementation of database management systems must be understood by all Computer Science students. This will help students to develop and design software systems utilizing databases, and equip students with the knowledge of managing data of large scale. Moreover, this should be understood by current and future business leaders so that they can offer strategic guidance based on an informed understanding of database business capabilities. This course provides the basis for achieving this goal.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2207.",
+          "prerequisiteCodes": [
+            "SC2207"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-001:SC4023",
+      "benchmarkCase": "data-engineer-csc-001",
+      "courseCode": "SC4023",
+      "careerGoalSlug": "data-engineer",
+      "chosenBecause": "Data Engineer; job-market evidence (big data); MPE fact",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC4023",
+        "title": "Big Data Management",
+        "careerGoal": "Data Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers database, a core part of data storage and modelling for Data Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "job-market",
+            "text": "21 of 63 non-senior Data Engineer job ads on Indeed Singapore mention Big data processing (collected Dec 2026)."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2207)."
+          },
+          {
+            "kind": "mpe",
+            "text": "Part of an official MPE specialisation for Data Engineer."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": {
+          "skillLabel": "Big data processing",
+          "skillPostings": 21,
+          "postings": 63,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        }
+      },
+      "sources": {
+        "factTexts": [
+          "Covers database, a core part of data storage and modelling for Data Engineer roles.",
+          "Also matches the interests you selected.",
+          "21 of 63 non-senior Data Engineer job ads on Indeed Singapore mention Big data processing (collected Dec 2026).",
+          "You have completed its prerequisites (SC2207).",
+          "Part of an official MPE specialisation for Data Engineer.",
+          "Offered by your faculty."
+        ],
+        "marketDetail": {
+          "skillLabel": "Big data processing",
+          "skillPostings": 21,
+          "postings": 63,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        },
+        "catalog": {
+          "title": "Big Data Management",
+          "academicUnits": 3.0,
+          "prerequisites": [],
+          "description": "We are in the 'Big Data' era - an extremely large amount of data is created every day. The world of data management has dramatically changed in the 'Big Data' era. This is primarily driven by multiple factors including cheaper storage costs, increasing availability of sensors, smart devices, social software, and availability of cloud computing infrastructure, and cheaper processing cost of large volumes of data due to dramatic advances in modern hardware (e.g., solid state disk, multicore CPUs, large memory). This seismic impact of big data has led to increasing demand in building scalable data infrastructures toward supporting real-world applications. This course aims to provide a broad understanding of big data and current technologies in managing and processing them. Key topics covered in this course include big data 5V's, memory hierarchy and its relation to big data systems, distributed storage and computation of big data, as well as NoSQL key-value stores. Upon completion of this course, you will learn to evaluate issues associated with big data management, learn how the data is stored in a distributed system and how queries and analytics run in parallel, and understand the design philosophy of real-world key-value stores.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2207. Other catalog conditions: Year 3 Standing.",
+          "prerequisiteCodes": [
+            "SC2207"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4052",
+      "benchmarkCase": "data-engineer-csc-002",
+      "courseCode": "SC4052",
+      "careerGoalSlug": "data-engineer",
+      "chosenBecause": "Data Engineer; job-market evidence; the pick that changed with the DE3 factor",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3020",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC4052",
+        "title": "Cloud Computing",
+        "careerGoal": "Data Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers database, a core part of data storage and modelling for Data Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "job-market",
+            "text": "25 of 63 non-senior Data Engineer job ads on Indeed Singapore mention Cloud computing (collected Dec 2026)."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC1004)."
+          },
+          {
+            "kind": "mpe",
+            "text": "Part of an official MPE specialisation for Data Engineer."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": {
+          "skillLabel": "Cloud computing",
+          "skillPostings": 25,
+          "postings": 63,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        }
+      },
+      "sources": {
+        "factTexts": [
+          "Covers database, a core part of data storage and modelling for Data Engineer roles.",
+          "Also matches the interests you selected.",
+          "25 of 63 non-senior Data Engineer job ads on Indeed Singapore mention Cloud computing (collected Dec 2026).",
+          "You have completed its prerequisites (SC1004).",
+          "Part of an official MPE specialisation for Data Engineer.",
+          "Offered by your faculty."
+        ],
+        "marketDetail": {
+          "skillLabel": "Cloud computing",
+          "skillPostings": 25,
+          "postings": 63,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        },
+        "catalog": {
+          "title": "Cloud Computing",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "MH2802"
+          ],
+          "description": "Cloud computing refers to both the applications delivered as services over the Internet and the modern applications powered by these services, collectively known as Software as a Service (SaaS), IaaS (Infrastructure as a Service) and PaaS (Platform as a Service). This course introduces the students to the basic concepts and theory behind cloud computing. Techniques and algorithms in distributed computing that leverages artificial intelligence, machine learning and blockchains, topics that forms an integral part of modern cloud computing and edge/fog computing, will also be covered, along with industrial perspectives. Upon completion, students will be able to understand cloud computing applications that use software frameworks, e.g., MapReduce/Spark, distributed computing services-including database, networking, software, analytics, and intelligence over the Internet to offer faster innovation, flexible resources, and economies of scale.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC1004, or MH2802. Other catalog conditions: Year 3 standing.",
+          "prerequisiteCodes": [
+            "MH2802",
+            "SC1004"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "data-engineer-csc-002:SC4023",
+      "benchmarkCase": "data-engineer-csc-002",
+      "courseCode": "SC4023",
+      "careerGoalSlug": "data-engineer",
+      "chosenBecause": "Data Engineer; job-market evidence; same course as above under a second benchmark profile",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3020",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC4023",
+        "title": "Big Data Management",
+        "careerGoal": "Data Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers database, a core part of data storage and modelling for Data Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "job-market",
+            "text": "21 of 63 non-senior Data Engineer job ads on Indeed Singapore mention Big data processing (collected Dec 2026)."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2207)."
+          },
+          {
+            "kind": "mpe",
+            "text": "Part of an official MPE specialisation for Data Engineer."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": {
+          "skillLabel": "Big data processing",
+          "skillPostings": 21,
+          "postings": 63,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        }
+      },
+      "sources": {
+        "factTexts": [
+          "Covers database, a core part of data storage and modelling for Data Engineer roles.",
+          "Also matches the interests you selected.",
+          "21 of 63 non-senior Data Engineer job ads on Indeed Singapore mention Big data processing (collected Dec 2026).",
+          "You have completed its prerequisites (SC2207).",
+          "Part of an official MPE specialisation for Data Engineer.",
+          "Offered by your faculty."
+        ],
+        "marketDetail": {
+          "skillLabel": "Big data processing",
+          "skillPostings": 21,
+          "postings": 63,
+          "seniorityLevels": [
+            "entry",
+            "mid",
+            "unknown"
+          ],
+          "source": "Indeed Singapore",
+          "collectedAt": "2026-12-21"
+        },
+        "catalog": {
+          "title": "Big Data Management",
+          "academicUnits": 3.0,
+          "prerequisites": [],
+          "description": "We are in the 'Big Data' era - an extremely large amount of data is created every day. The world of data management has dramatically changed in the 'Big Data' era. This is primarily driven by multiple factors including cheaper storage costs, increasing availability of sensors, smart devices, social software, and availability of cloud computing infrastructure, and cheaper processing cost of large volumes of data due to dramatic advances in modern hardware (e.g., solid state disk, multicore CPUs, large memory). This seismic impact of big data has led to increasing demand in building scalable data infrastructures toward supporting real-world applications. This course aims to provide a broad understanding of big data and current technologies in managing and processing them. Key topics covered in this course include big data 5V's, memory hierarchy and its relation to big data systems, distributed storage and computation of big data, as well as NoSQL key-value stores. Upon completion of this course, you will learn to evaluate issues associated with big data management, learn how the data is stored in a distributed system and how queries and analytics run in parallel, and understand the design philosophy of real-world key-value stores.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2207. Other catalog conditions: Year 3 Standing.",
+          "prerequisiteCodes": [
+            "SC2207"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "ai-ml-engineer-csc-001:SC4061",
+      "benchmarkCase": "ai-ml-engineer-csc-001",
+      "courseCode": "SC4061",
+      "careerGoalSlug": "ai-ml-engineer",
+      "chosenBecause": "AI/ML Engineer; no job-market evidence; the only 'Has no prerequisites' readiness fact",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3000",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC4061",
+        "title": "Computer Vision",
+        "careerGoal": "AI / ML Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers artificial intelligence, a core part of machine learning systems for AI / ML Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "readiness",
+            "text": "Has no prerequisites."
+          },
+          {
+            "kind": "mpe",
+            "text": "Part of an official MPE specialisation for AI / ML Engineer."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": null
+      },
+      "sources": {
+        "factTexts": [
+          "Covers artificial intelligence, a core part of machine learning systems for AI / ML Engineer roles.",
+          "Also matches the interests you selected.",
+          "Has no prerequisites.",
+          "Part of an official MPE specialisation for AI / ML Engineer.",
+          "Offered by your faculty."
+        ],
+        "marketDetail": null,
+        "catalog": {
+          "title": "Computer Vision",
+          "academicUnits": 3.0,
+          "prerequisites": [],
+          "description": "Image formation and segmentation. Image acquisition. Image representations and organisations. Digital image characterisation. Image enhancement and restoration. Image coding and data compression. Geometry for 3D vision. Pattern recognition using neural networks. Image analysis and understanding. Machine vision applications.",
+          "prerequisiteLine": "Prerequisites (official catalog entries, not reviewed; \"OR\" marks an alternative): Year 3 standing",
+          "prerequisiteCodes": []
+        }
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-001:SC3030",
+      "benchmarkCase": "cloud-platform-engineer-csc-001",
+      "courseCode": "SC3030",
+      "careerGoalSlug": "cloud-platform-engineer",
+      "chosenBecause": "Cloud/Platform Engineer; no job-market evidence",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC3030",
+        "title": "Advanced Computer Networks",
+        "careerGoal": "Cloud / Platform Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Involves network infrastructure, which supports cloud and distributed infrastructure for Cloud / Platform Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2008)."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": null
+      },
+      "sources": {
+        "factTexts": [
+          "Involves network infrastructure, which supports cloud and distributed infrastructure for Cloud / Platform Engineer roles.",
+          "Also matches the interests you selected.",
+          "You have completed its prerequisites (SC2008).",
+          "Offered by your faculty."
+        ],
+        "marketDetail": null,
+        "catalog": {
+          "title": "Advanced Computer Networks",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "SC2008"
+          ],
+          "description": "Building upon earlier courses (SC2008), this subject aims to bring students into the realm of real inter-networking. The subject consists of two complementary components. On one hand, several application layer protocols are to be explained, along with their requirements on the underlying networks. One the other hand, practical network design and management methodologies will be introduced; they aim at meeting the application requirements. Emphasis is mostly placed on the practical use and construction of networks, with a bias toward multimedia applications. Advanced materials, such as, peer-to-peer networking will also be covered to prepare the students well for the future career in advanced computer networks.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2008.",
+          "prerequisiteCodes": [
+            "SC2008"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "cloud-platform-engineer-csc-002:SC4051",
+      "benchmarkCase": "cloud-platform-engineer-csc-002",
+      "courseCode": "SC4051",
+      "careerGoalSlug": "cloud-platform-engineer",
+      "chosenBecause": "Cloud/Platform Engineer; no job-market evidence; MPE fact",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3010",
+        "SC3030",
+        "SC3050",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC4051",
+        "title": "Distributed Systems",
+        "careerGoal": "Cloud / Platform Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers distributed systems, a core part of cloud and distributed infrastructure for Cloud / Platform Engineer roles."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2005, SC2008)."
+          },
+          {
+            "kind": "mpe",
+            "text": "Part of an official MPE specialisation for Cloud / Platform Engineer."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": null
+      },
+      "sources": {
+        "factTexts": [
+          "Covers distributed systems, a core part of cloud and distributed infrastructure for Cloud / Platform Engineer roles.",
+          "You have completed its prerequisites (SC2005, SC2008).",
+          "Part of an official MPE specialisation for Cloud / Platform Engineer.",
+          "Offered by your faculty."
+        ],
+        "marketDetail": null,
+        "catalog": {
+          "title": "Distributed Systems",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "SC2005",
+            "SC2008"
+          ],
+          "description": "This course introduces the concepts and design of distributed systems. 1. Foundations: characteristics of distributed systems, architectural models, fundamental models, interprocess communication. 2. Middleware: remote method invocation, remote procedure call, name services, CORBA. 3. System Infrastructure: distributed file systems, peer-to-peer systems. 4. Distributed Algorithms: clock synchronization, logical and vector clocks, distributed mutual exclusion, election algorithms, consensus algorithms, replication and fault tolerance.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2005 and SC2008.",
+          "prerequisiteCodes": [
+            "SC2005",
+            "SC2008"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "cybersecurity-engineer-csc-002:SC4063",
+      "benchmarkCase": "cybersecurity-engineer-csc-002",
+      "courseCode": "SC4063",
+      "careerGoalSlug": "cybersecurity-engineer",
+      "chosenBecause": "Cybersecurity Engineer; no job-market evidence",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3010",
+        "SC3030",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC4063",
+        "title": "Network Security",
+        "careerGoal": "Cybersecurity Engineer",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers network security, a core part of networks and systems security for Cybersecurity Engineer roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2005, SC2008)."
+          },
+          {
+            "kind": "mpe",
+            "text": "Part of an official MPE specialisation for Cybersecurity Engineer."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": null
+      },
+      "sources": {
+        "factTexts": [
+          "Covers network security, a core part of networks and systems security for Cybersecurity Engineer roles.",
+          "Also matches the interests you selected.",
+          "You have completed its prerequisites (SC2005, SC2008).",
+          "Part of an official MPE specialisation for Cybersecurity Engineer.",
+          "Offered by your faculty."
+        ],
+        "marketDetail": null,
+        "catalog": {
+          "title": "Network Security",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "SC2005",
+            "SC2008"
+          ],
+          "description": "This course provides an exploration of modern network and cybersecurity principles, with a focus on both foundational theory and applied practice. Beginning with cryptography fundamentals and secure communication protocols, students progress through critical topics including firewalls, zero trust architectures, intrusion detection systems, and network protocol analysis. In addition to technical concepts, the course emphasizes practical skills through tools like Wireshark, tcpdump, and penetration testing frameworks. By the end, students will have the fundamental knowledge and competency necessary to analyze, design, and implement robust network security architecture aligned with real-world threats and industry standards.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2005 and SC2008.",
+          "prerequisiteCodes": [
+            "SC2005",
+            "SC2008"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-001:SC3021",
+      "benchmarkCase": "data-scientist-csc-001",
+      "courseCode": "SC3021",
+      "careerGoalSlug": "data-scientist",
+      "chosenBecause": "Data Scientist; no job-market evidence",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC3021",
+        "title": "Data Science Fundamentals",
+        "careerGoal": "Data Scientist",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers data science, a core part of data modelling and analytics for Data Scientist roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC1003)."
+          },
+          {
+            "kind": "mpe",
+            "text": "Part of an official MPE specialisation for Data Scientist."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": null
+      },
+      "sources": {
+        "factTexts": [
+          "Covers data science, a core part of data modelling and analytics for Data Scientist roles.",
+          "Also matches the interests you selected.",
+          "You have completed its prerequisites (SC1003).",
+          "Part of an official MPE specialisation for Data Scientist.",
+          "Offered by your faculty."
+        ],
+        "marketDetail": null,
+        "catalog": {
+          "title": "Data Science Fundamentals",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "BS1009",
+            "CS4313",
+            "CV1014",
+            "IE2108",
+            "MA1008",
+            "MS1008",
+            "PS0001",
+            "RE1016",
+            "SC1003",
+            "SC5001"
+          ],
+          "description": "Data is radically transforming businesses, sciences, as well as everyday life. Constructing large and complex data science pipelines to address needs in a wide variety of domains is a critical challenge in today's world. This course aims to provide an overview of data science and thinking that go behind the design of solutions to data science problems. Python will be the language of choice to introduce hands-on data science pipelines.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC1003.",
+          "prerequisiteCodes": [
+            "SC1003"
+          ]
+        }
+      }
+    },
+    {
+      "itemId": "data-scientist-csc-002:SC4020",
+      "benchmarkCase": "data-scientist-csc-002",
+      "courseCode": "SC4020",
+      "careerGoalSlug": "data-scientist",
+      "chosenBecause": "Data Scientist; no job-market evidence",
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3020",
+        "SC4000",
+        "MH1810",
+        "MH1812"
+      ],
+      "courseContext": {
+        "courseCode": "SC4020",
+        "title": "Data Analytics & Mining",
+        "careerGoal": "Data Scientist",
+        "recommendationSource": "career",
+        "explanationFacts": [
+          {
+            "kind": "career",
+            "text": "Covers data science, a core part of data modelling and analytics for Data Scientist roles."
+          },
+          {
+            "kind": "interest",
+            "text": "Also matches the interests you selected."
+          },
+          {
+            "kind": "readiness",
+            "text": "You have completed its prerequisites (SC2001)."
+          },
+          {
+            "kind": "mpe",
+            "text": "Part of an official MPE specialisation for Data Scientist."
+          },
+          {
+            "kind": "faculty",
+            "text": "Offered by your faculty."
+          }
+        ],
+        "marketDetail": null
+      },
+      "sources": {
+        "factTexts": [
+          "Covers data science, a core part of data modelling and analytics for Data Scientist roles.",
+          "Also matches the interests you selected.",
+          "You have completed its prerequisites (SC2001).",
+          "Part of an official MPE specialisation for Data Scientist.",
+          "Offered by your faculty."
+        ],
+        "marketDetail": null,
+        "catalog": {
+          "title": "Data Analytics & Mining",
+          "academicUnits": 3.0,
+          "prerequisites": [
+            "MH1403",
+            "SC2001"
+          ],
+          "description": "In the era of big data, large quantities of data are being accumulated. The amount of data collected is said to double every nine months. Seeking knowledge from massive data is one of the most desired attributes of Data Mining. In general, there is a huge gap from the stored data to the knowledge that could be construed from the data. This transition will not occur automatically, that is where Data Mining comes into picture. In Exploratory Data Analysis, some initial knowledge is known about the data, but Data Mining could help in a more in-depth knowledge about the data. Courses on Database systems give methods to extract information, but they fail to extract knowledge that is actionable. Manual data analysis has been around for some time now, but it creates a bottleneck for large data analysis. Fast developing computer science and engineering techniques and methodology generates new demands. Data mining techniques are now being applied to all kinds of domains, which are rich in data. Although data mining is partly based on statistical methods, data mining methods give a lot more than the statistical methods. Data mining methods are to a large extent based on machine learning methods. This course aims to introduce you to the exciting and ever-evolving world of data analytics and mining.",
+          "prerequisiteLine": "Prerequisites (reviewed): SC2001, or MH1403. Other catalog conditions: Year 3 standing.",
+          "prerequisiteCodes": [
+            "MH1403",
+            "SC2001"
+          ]
+        }
+      }
+    }
+  ],
+  "note": "Same 16 picks as items_2026-12-21.json; catalog.prerequisiteLine/prerequisiteCodes added as the corrected prerequisite ground truth (reviewed rule or full catalog entries). The flat 'prerequisites' list is kept for the before state."
+}
