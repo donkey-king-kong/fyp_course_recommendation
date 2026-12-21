@@ -104,10 +104,11 @@ def read_modules(
     summary="Get one module by code",
     description=(
         "No request body required. Returns the exact module matching the path code, "
-        "including direct prerequisites and modules unlocked by this module. Modules "
-        "from inactive faculties are not returned."
+        "including its prerequisite rule (`prerequisite_rule`, shared with the chat and the "
+        "recommender), the flat unlock-graph lists (`prerequisites`, `unlocks`) and modules unlocked "
+        "by this module. Modules from inactive faculties are not returned."
     ),
-    response_description="One exact module with prerequisite and unlock data.",
+    response_description="One exact module with its prerequisite rule and unlock data.",
     responses={404: MODULE_NOT_FOUND_RESPONSE, 503: MODULE_DATABASE_ERROR_RESPONSE},
 )
 def read_module(

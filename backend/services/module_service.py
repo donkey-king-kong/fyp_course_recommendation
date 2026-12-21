@@ -4,7 +4,8 @@ from sqlalchemy import String, cast, or_
 from sqlalchemy.orm import Session
 
 from backend.models import ModuleModel, ModulePrerequisiteModel
-from backend.schemas.module import ModuleFilterOptionsResponse, ModuleListResponse, ModuleSummary
+from backend.schemas.module import ModuleFilterOptionsResponse, ModuleListResponse, ModulePrerequisiteRule, ModuleSummary
+from backend.services.prerequisite_description import describe_prerequisites, summarise_prerequisites
 from backend.services.faculty_service import list_active_faculty_names
 
 # Fetches one page of modules from PostgreSQL using optional search and filters.
@@ -110,6 +111,8 @@ def get_unlocks_by_module(db: Session, module_codes: list[str]) -> dict[str, lis
 
 # Converts one SQLAlchemy module row plus relationship lists into an API response.
 def build_module_summary(module: ModuleModel, prerequisites: list[str], unlocks: list[str]) -> ModuleSummary:
+    description = describe_prerequisites(module.code)
+
     return ModuleSummary(
         code=module.code,
         title=module.title,
@@ -124,6 +127,13 @@ def build_module_summary(module: ModuleModel, prerequisites: list[str], unlocks:
         latest_semester=module.latest_semester,
         is_current_semester=module.is_current_semester,
         not_available_to_programme=module.not_available_to_programme,
+        prerequisite_rule=ModulePrerequisiteRule(
+            source=description.source,
+            groups=[list(group) for group in description.groups],
+            other_conditions=description.other_conditions,
+            catalog_entries=description.catalog_entries,
+            summary=summarise_prerequisites(description),
+        ),
         prerequisites=prerequisites,
         unlocks=unlocks,
         prerequisite_count=len(prerequisites),

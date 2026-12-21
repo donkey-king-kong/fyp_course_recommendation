@@ -184,7 +184,7 @@ flowchart TB
         Goal["Use the catalog title,<br/>keep only a known career goal"]
     end
 
-    Prompt["services/chat_prompt.py<br/>system prompt + fact sheet + catalog +<br/>catalog text of up to 2 other mentioned courses<br/>(more: code and title only)<br/>prerequisite line from the reviewed rules<br/>(services/chat_prerequisites.py)"]
+    Prompt["services/chat_prompt.py<br/>system prompt + fact sheet + catalog +<br/>catalog text of up to 2 other mentioned courses<br/>(more: code and title only)<br/>prerequisite line from the reviewed rules<br/>(services/chat_prerequisites.py,<br/>shared with the module panel through<br/>services/prerequisite_description.py)"]
     Model["clients/chat_model_client.py<br/>DeepSeek, 400-token cap, 20 s timeout"]
     Ok{"Reply received?"}
     Codes{"Reply names only course codes<br/>the model was given?"}

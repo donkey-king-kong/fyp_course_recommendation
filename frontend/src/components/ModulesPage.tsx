@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { fetchModuleByCode, fetchModuleFilters, fetchModules } from '../api/modulesApi'
-import type { ModuleFilterOptions, ModuleSummary } from '../types/module'
+import type { ModuleFilterOptions, ModulePrerequisiteRule, ModuleSummary } from '../types/module'
 import ModuleDetailPanel from './ModuleDetailPanel'
 import './ModulesPage.css'
 
@@ -56,6 +56,17 @@ function formatSemester(module: ModuleSummary) {
   }
 
   return `AY${module.latest_year}/${Number(module.latest_year) + 1} S${module.latest_semester}`
+}
+
+// Same shape as the backend's COURSE_CODE_PATTERN: 2-3 letters, 3-4 digits, optional letter.
+const COURSE_CODE_PATTERN = /\b[A-Za-z]{2,3}\d{3,4}[A-Za-z]?\b/
+
+// Card hint from the reviewed rule: only says something when there is a course prerequisite or the rule is pending.
+function prerequisiteSignal(rule: ModulePrerequisiteRule): string | null {
+  if (rule.source === 'pending') return 'prerequisites pending'
+  if (rule.source === 'reviewed' && rule.groups.some((group) => group.length > 0)) return 'has prerequisites'
+  if (rule.source === 'catalog' && rule.catalog_entries.some((entry) => COURSE_CODE_PATTERN.test(entry))) return 'has prerequisites'
+  return null
 }
 
 function formatAu(au: number | null) {
@@ -328,9 +339,9 @@ function ModulesPage() {
                 <span key={category}>{category}</span>
               ))}
             </span>
-            {(module.prerequisite_count > 0 || module.unlock_count > 0) && (
+            {(prerequisiteSignal(module.prerequisite_rule) || module.unlock_count > 0) && (
               <span className="module-card-signals">
-                {module.prerequisite_count > 0 && <span>requires {module.prerequisite_count}</span>}
+                {prerequisiteSignal(module.prerequisite_rule) && <span>{prerequisiteSignal(module.prerequisite_rule)}</span>}
                 {module.unlock_count > 0 && <span>unlocks {module.unlock_count}</span>}
               </span>
             )}
