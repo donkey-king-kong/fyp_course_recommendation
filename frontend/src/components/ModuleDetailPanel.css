@@ -233,7 +233,13 @@
   gap: 0.375rem;
 }
 
-.module-detail-rule-word {
+/* "and"/"or" words sit between code chips; inside a chip list they drop the chip border and padding. */
+.module-detail-rule-word,
+.module-detail-chips li.module-detail-rule-word {
+  align-self: center;
+  padding: 0;
+  border: none;
+  background: none;
   color: var(--page-text);
   font-family: inherit;
   font-size: 0.8125rem;

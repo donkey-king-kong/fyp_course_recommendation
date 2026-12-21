@@ -68,12 +68,10 @@ function PrerequisiteRule({ rule }: { rule: ModulePrerequisiteRule }) {
             <span key={group.join('+')} className="module-detail-rule-group">
               {groupIndex > 0 && <span className="module-detail-rule-word">or</span>}
               <ul className="module-detail-chips">
-                {group.map((code, codeIndex) => (
-                  <li key={code}>
-                    {codeIndex > 0 && <span className="module-detail-rule-word">and </span>}
-                    {code}
-                  </li>
-                ))}
+                {group.flatMap((code, codeIndex) => [
+                  ...(codeIndex > 0 ? [<li key={`and-${code}`} className="module-detail-rule-word">and</li>] : []),
+                  <li key={code}>{code}</li>,
+                ])}
               </ul>
             </span>
           ))}
