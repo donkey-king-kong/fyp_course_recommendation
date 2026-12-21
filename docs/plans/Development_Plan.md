@@ -142,6 +142,8 @@ See [Evaluation.md](../evaluation/Evaluation.md) for existing tools and evidence
 
 - Result so far (2026-12-21): chat answer quality measured with 160 answers (AI judgement; independent AI reviews, no human labels, owner decision 2026-12-21). The direct LLM contradicted the catalog prerequisites in 15 of 16 Q3 answers. The system's first result was too generous because the chat was given a flattened prerequisite list; after the prerequisite fix (Step 4) its 16 prerequisite answers and 80 answers overall had no contradicted claim. See the [report](../evaluation/Chat_Answer_Quality_2026-12-21.md).
 
+- Result so far (2026-12-21): static versus market-informed recommendations compared on the same frozen inputs (24 benchmark cases, 180 grid cells, 9 positioned scenarios, 8 counterfactual checks). 6 of 413 slots change (Software Engineer 2, Data Engineer 4, other careers 0); all six invariants pass (non-factor careers identical, off bonus 0, interest picks 0, open slots unchanged, exclusions and contract, score difference equals bonus); draft-label nDCG@returned 0.7413 off, 0.7328 on. See the [report](../evaluation/Market_Factor_Comparison_2026-12-21.md).
+
 - Compare the current baseline with skills-gap recommendations, static with market-informed requirements, and existing explanations with chat-assisted understanding.
 - Use a static/market by prior-learning-on/off comparison to separate contributions. Disabling inferred skills must not disable completion exclusions or prerequisite checks.
 - Remove other scoring components individually after the main comparisons are stable. Record coupled effects such as career-fit-dependent preference scaling.

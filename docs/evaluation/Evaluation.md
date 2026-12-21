@@ -347,6 +347,10 @@ Script: `scripts/run_chat_guardrail_tests.py` with the case set `data/review/cha
 
 Script `scripts/run_chat_quality_eval.py`, data in `data/review/chat_quality/`. It compares the real `POST /chat` with a direct LLM (same model, no facts or catalog) on 16 picks × 5 questions and labels 443 claims as supported, unsupported or contradicted against the facts and catalog. One run per item, AI labels pending an owner spot check of 40 claims. See the [report](Chat_Answer_Quality_2026-12-21.md) and the [owner sheet](Chat_Answer_Quality_Owner_Check_2026-12-21.md).
 
+### 6.8 Static versus market-informed comparison
+
+Script `scripts/compare_market_factor_runs.py` compares two capture folders (factor off and on, same commit, produced by the four scripts above) and writes `comparison.json`: every changed slot, counts per career, six invariants and the benchmark metrics side by side. Data in `data/review/market_comparison_2026-12-21/`. See the [report](Market_Factor_Comparison_2026-12-21.md). Rerun it after each monthly job-market run.
+
 ---
 
 ## 7. Files
@@ -359,6 +363,7 @@ Script `scripts/run_chat_quality_eval.py`, data in `data/review/chat_quality/`. 
 | `scripts/evaluate_recommendation_benchmark.py` | Offline evaluator — reads both files, outputs JSON metrics |
 | `scripts/run_recommendation_benchmark_predictions.py` | Calls live backend and saves predictions |
 | `scripts/run_counterfactual_sensitivity.py` | Counterfactual checks against live backend |
+| `scripts/compare_market_factor_runs.py` | Compares factor-off and factor-on capture folders (changed slots, invariants, metrics) |
 | `scripts/run_chat_guardrail_tests.py` | Chat guardrail checks against live `/chat` (OWASP LLM categories) |
 | `scripts/validate_recommendation_mappings.py` | Validates career-skill tag names against modules.json |
 | `backend/services/career_skill_mappings.py` | Career-to-skill-to-tag mappings used by the recommender |
