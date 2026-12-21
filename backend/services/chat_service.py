@@ -8,6 +8,7 @@ from backend.clients.chat_model_client import ChatModelError, generate_reply
 from backend.schemas.chat import ChatCourseContext, ChatRequest, ChatResponse
 from backend.services.chat_course_codes import find_typed_course_codes, looks_like_course_code
 from backend.services.chat_model_settings import can_use_chat_model
+from backend.services.chat_prerequisites import build_prerequisite_line
 from backend.services.chat_prompt import CatalogDetails, OtherCourse, build_messages
 from backend.services.module_service import get_module_by_code
 from backend.services.recommendation_service import CAREER_GOAL_LABELS
@@ -59,7 +60,7 @@ def find_catalog_details(db: Session, course_code: str) -> Optional[CatalogDetai
     return CatalogDetails(
         title=module.title,
         academic_units=module.au,
-        prerequisites=module.prerequisites,
+        prerequisite_line=build_prerequisite_line(module.code),
         description=module.description,
     )
 

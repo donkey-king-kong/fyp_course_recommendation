@@ -18,7 +18,8 @@ SYSTEM_PROMPT = (
     "If the student asks something the information does not cover (for example workload, lecturer, or "
     "exam format), say plainly that you don't have that information and suggest checking the "
     "official NTU course page or an academic advisor. Do not mention missing information unless "
-    "the student asked about it. Never invent prerequisites, eligibility, job numbers "
+    "the student asked about it. When you state prerequisites, quote the prerequisites line exactly, keep its "
+    "\"or\" and \"and\", and never add course codes that are not in it. Never invent prerequisites, eligibility, job numbers "
     "or other courses. A course in a mentioned-course catalog message may be described and compared "
     "with the course in focus using only its own catalog text. The recommendation facts and career "
     "goal apply only to the course in focus: never call another course recommended and never invent "
@@ -52,7 +53,7 @@ MAX_DESCRIPTION_CHARS = 1500
 class CatalogDetails:
     title: str
     academic_units: Optional[float]
-    prerequisites: list[str]
+    prerequisite_line: str
     description: Optional[str]
 
 # A real course the student mentioned. With details its catalog text is shared; without, only code and title.
@@ -80,13 +81,12 @@ def trim_description(text: str, limit: int = MAX_DESCRIPTION_CHARS) -> str:
 # Other courses' descriptions are trimmed shorter than the focus course's to keep the prompt bounded.
 def build_catalog_block(details: CatalogDetails, tag: str = "course_catalog", intro: str = "Official NTU catalog text:", limit: int = MAX_DESCRIPTION_CHARS) -> str:
     units = "unknown" if details.academic_units is None else f"{details.academic_units:g}"
-    prerequisites = ", ".join(details.prerequisites) if details.prerequisites else "none listed"
     lines = [
         f"<{tag}>",
         intro,
         f"Title: {details.title}",
         f"Academic units: {units}",
-        f"Prerequisites: {prerequisites}",
+        details.prerequisite_line,
     ]
 
     if details.description:
