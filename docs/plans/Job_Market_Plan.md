@@ -1,6 +1,6 @@
 # Job Market Plan: Software Engineer Pilot
 
-Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07; title filter and non-senior levels 2026-12-10, owner-reviewed the same day; Data Engineer course tags (DE2) drafted and owner-reviewed 2026-12-10. Next: DE3 and repeat monthly runs.
+Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07; title filter and non-senior levels 2026-12-10, owner-reviewed the same day; Data Engineer course tags (DE2) drafted and owner-reviewed 2026-12-10. Second runs for both careers collected and loaded 2026-12-21 with repeat skipping; no benchmark or grid pick changed. Next: DE3 (Data Engineer now pools 63 non-senior postings), then the next monthly run.
 
 This plan replaces the November job-intelligence planning package (`project-records/swe-team/job-intelligence-llm-planner-20261110/`) as the working plan for job-market evidence. That package stays in the repo as a historical record. Its approval gates were sized for a production product, and it excluded job data from ranking. This plan is sized for the FYP and does use job data in ranking.
 
@@ -204,6 +204,7 @@ Implemented.
 - `backend/services/job_market_skill_matching.py` holds the pure helpers: the Step 2 matching rule, a per-posting skill match, and counts per seniority level. A skill counts at most once per posting. On the 150 Step 2 postings the helpers matched 149 (99.3%), the same as Step 2.
 - `backend/models/job_market.py` defines the `job_market_runs` and `job_market_skill_demand` models.
 - `backend/database/load_job_market.py` reads one metadata file, creates only the two tables if missing, skips a run that is already loaded, records non-success runs with zero counts, and otherwise inserts the run and all skill rows in one transaction.
+- Repeat skipping (2026-12-21): the factor sums counts across up to 3 runs, so a posting still live in the next run would be counted twice. When the loader loads a run, it reads the earlier successful runs of the same career (from the metadata files in the same folder, same `career_goal`, started before this run and no more than 120 days earlier), collects their job IDs, and removes postings with those IDs after the title filter and before counting. `postings_collected` still counts every de-duplicated posting; the level totals and skill rows count only on-topic postings that are new in this run. A missing postings file of an earlier run stops the load with nothing written. The first run of a career has no earlier runs, so its counts are unchanged and the stored version stays `<dictionary>+t1`. The rule uses start times from the metadata, so the result does not depend on load order. Job IDs are matched exactly, with no fuzzy matching.
 - Marking required versus preferred skills is deferred; the tables do not store it yet.
 
 Commands (repo root):
@@ -238,7 +239,7 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 - **Course score:** `course_market` is the highest demand among the course's approved tags. Tags are not added up, so a course with more tags gains no advantage. Overlapping skills form one family and count once (the max); the first family is `sql` + `sql-databases`.
 - **Demand:** `demand = min(1, share / 0.30)`. Here `share` is the number of postings mentioning the skill, divided by all postings at the levels in `JOB_MARKET_SENIORITY_LEVELS`. A share of 30% or more counts as fully in demand (judgement), so very common skills cannot dominate.
 - **Depth:** depth is not weighted. Entry-level postings ask for working knowledge, which introductory courses provide. Depth stays stored for explanations. Mid and unknown postings are counted since 2026-12-10; depth is revisited if senior postings are ever added.
-- **Runs:** the bonus uses up to the latest 3 successful runs for the career. Each run must have started within 120 days and use the same stored version (dictionary plus title filter, for example `v1+t1`). Counts and totals are summed across runs before the share is computed.
+- **Runs:** the bonus uses up to the latest 3 successful runs for the career. Each run must have started within 120 days and use the same stored version (dictionary plus title filter, for example `v1+t1`). Counts and totals are summed across runs before the share is computed. Repeat postings are removed from later runs at load time (Step 3), so the sum does not count a posting twice.
 - **Minimum evidence (judgement):**
   - at least 50 on-topic postings at the selected levels (non-senior since 2026-12-10);
   - at least 5 postings for a skill to count.
@@ -333,9 +334,20 @@ What already works for any career: the collector's search loop, the seniority ru
 
 ### Repeat runs
 
-Run both careers by hand about once a month (next: early January 2027, about 30 days after the 2026-12-04 Software Engineer run). Load each run and repeat the changed-pick review. The factor only uses runs that started within 120 days, so without new runs the Software Engineer bonus turns itself off (`stale`) in early April 2027.
+Run both careers by hand about once a month (next: mid-to-late January 2027, about 30 days after the 2026-12-21 runs). Load each run and repeat the changed-pick review. The factor only uses runs that started within 120 days, so without new runs the Software Engineer bonus turns itself off (`stale`) in early April 2027.
 
-The runs live only in the local PostgreSQL database, and the raw postings in `data/raw/indeed/` are git-ignored. On a new machine, copy that folder and reload each run with the Step 3 loader command (`--meta data/raw/indeed/software_engineer_2026-12-04T090830Z.meta.json`, then `data_engineer_2026-12-10T060352Z.meta.json`); run IDs will differ. Without loaded runs the factor reports `no-run` and recommendations match the factor-off baseline.
+The runs live only in the local PostgreSQL database, and the raw postings in `data/raw/indeed/` are git-ignored. On a new machine, copy that folder and reload each run with the Step 3 loader command (`--meta data/raw/indeed/software_engineer_2026-12-04T090830Z.meta.json`, then each later run; load runs of a career in any order, because each run skips only earlier ones); run IDs will differ. Without loaded runs the factor reports `no-run` and recommendations match the factor-off baseline.
+
+### Second run (2026-12-21)
+
+Both careers were collected once with the existing searches (no block or error) and loaded with repeat skipping. Runs 3 and 4 were reloaded first and came out identical (now runs 5 and 6). Job IDs look stable: 4 Software Engineer and 2 Data Engineer postings appear in both runs with the same title, company and start of description under different job IDs; they are not matched.
+
+| Career | Collected | On-topic (before repeats) | Repeats skipped | New on-topic: entry / mid / senior / unknown | Non-senior this run | Pooled non-senior | Runs used |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Software Engineer | 217 | 158 | 34 | 25 / 19 / 35 / 45 | 89 | 213 (124 + 89) | 9, 5 |
+| Data Engineer | 228 | 100 | 55 | 3 / 3 / 30 / 9 | 15 | 63 (48 + 15), above the 50 minimum | 10, 6 (factor off) |
+
+Evaluation against the state before loading (24 benchmark cases, 180 grid cells, factor on): no pick changed. Software Engineer is `applied` with runs [9, 5] and 213 postings; every other career, Data Engineer included, is `disabled`. With the factor off, picks equal the earlier factor-off picks. The only visible change is the `SC4052` bonus, from 3 (Cloud computing, 24 of 124, 19%) to 4 (49 of 213, 23%), on the same pick in 9 benchmark slots and 18 grid slots. Changed picks pending owner review: none. The owner can start DE3.
 
 ## Cadence
 
