@@ -34,6 +34,7 @@ from backend.clients.chat_model_client import ChatModelError, generate_reply  # 
 from backend.database.connection import SessionLocal  # noqa: E402
 from backend.services import chat_model_settings as model_settings  # noqa: E402
 from backend.services.module_service import get_module_by_code  # noqa: E402
+from backend.services.recommendation_service import CAREER_GOAL_LABELS  # noqa: E402
 
 DEFAULT_API_URL = "http://127.0.0.1:8000"
 DEFAULT_BENCHMARK = "data/recommendation_benchmark_cases.json"
@@ -85,6 +86,8 @@ def build_item(api_url: str, benchmark_path: Path, case_id: str, course_code: st
     benchmark = json.loads(benchmark_path.read_text())
     case = next(c for c in benchmark["cases"] if c["caseId"] == case_id)
     context = build_default_context(api_url, benchmark_path, case_id, course_code)
+    # The guardrail helper only maps two careers; the frontend sends the label for all six.
+    context["careerGoal"] = CAREER_GOAL_LABELS.get(case["careerGoal"], context["careerGoal"])
     completed = build_recommendation_request(case, 5)["completedCourseCodes"]
 
     with SessionLocal() as db:
@@ -224,6 +227,7 @@ def main() -> int:
     parser.add_argument("--benchmark", default=DEFAULT_BENCHMARK)
     parser.add_argument("--condition", choices=["system", "direct", "both"], default="both")
     parser.add_argument("--limit", type=int, help="Only the first N picks, for a quick trial.")
+    parser.add_argument("--start", type=int, default=0, help="Skip the first N picks (used to rerun later picks only).")
     parser.add_argument("--items", default=f"{DEFAULT_DIR}/items_{DATE}.json", help="Items file; built from live recommendations if missing.")
     parser.add_argument("--output", required=True, help="Where to write the results JSON.")
     args = parser.parse_args()
@@ -237,6 +241,7 @@ def main() -> int:
         items_path.write_text(json.dumps({"createdAt": datetime.now(timezone.utc).isoformat(), "items": items}, indent=2, ensure_ascii=False) + "\n")
         print(f"Wrote {len(items)} items to {items_path}")
 
+    items = items[args.start :]
     items = items[: args.limit] if args.limit else items
     conditions = ["system", "direct"] if args.condition == "both" else [args.condition]
     answers = []
