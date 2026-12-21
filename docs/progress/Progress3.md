@@ -686,3 +686,16 @@ Status: Documented on `research-paper-plan`. Not started; supervisor not yet con
 - Changed: [Research_Paper_Plan.md](../plans/Research_Paper_Plan.md) (new): Paper 1 (UMAP 2027 demo or late-breaking result on grounding explanations), Paper 2 (IUI 2028 three-condition user study), a literature check first, and a draft message to the supervisor. Job market plan: DE3 timing (after the January run) and how to reload runs on a new machine. Links in `docs/README.md` and `docs/STATUS.md`.
 - Limitations: venue deadlines are unverified estimates; the prior-work search was a quick web search, not a full literature review.
 - Next: literature check, then the supervisor message.
+
+## Second Job Market Run
+
+Date: 2026-12-21
+
+Status: Implemented on `job-market-repeat-run`. Picks pending owner review: none. DE3 can start.
+
+- Changed:
+  - `backend/database/load_job_market.py`: skips postings whose job IDs an earlier successful run of the same career (within 120 days, from the metadata files) already counted, stops if an earlier postings file is missing, and prints the repeat count;
+  - `docs/plans/Job_Market_Plan.md`, `docs/STATUS.md`, `docs/architecture/Diagrams.md`: repeat-skipping rule, second-run result and next run date.
+- Results: reloading runs 3 and 4 gave identical counts and skill rows. Software Engineer: 217 collected, 158 on-topic, 34 repeats, 89 new non-senior, pooled 213 (runs 9, 5). Data Engineer: 228 collected, 100 on-topic, 55 repeats, 15 new non-senior, pooled 63 (runs 10, 6; factor still off). No pick changed across 24 benchmark cases and 180 grid cells; factor-off picks unchanged; only the `SC4052` bonus moved from 3 to 4.
+- Limitations: repeats match on exact job ID (4 and 2 same-content postings had different IDs and are not matched); Data Engineer course tags still cover few skills.
+- Next: DE3, then the mid-to-late January 2027 run.
