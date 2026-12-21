@@ -3,7 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -11,6 +11,7 @@ from sqlalchemy import delete, select
 
 from backend.database.connection import SessionLocal, engine
 from backend.models import Base, JobMarketRunModel, JobMarketSkillDemandModel
+from backend.services.job_market_settings import MARKET_MAX_RUN_AGE_DAYS
 from backend.services.job_market_skill_matching import (
     SENIORITY_LEVELS,
     build_skill_patterns,
@@ -56,7 +57,33 @@ def delete_run(session: Any, run_id: int) -> None:
     session.execute(delete(JobMarketSkillDemandModel).where(JobMarketSkillDemandModel.run_id == run_id))
     session.execute(delete(JobMarketRunModel).where(JobMarketRunModel.id == run_id))
 
-# postings_collected counts every de-duplicated posting; the level totals count on-topic postings only.
+# Earlier successful runs of the same career that the factor could pool with this one, found from the
+# metadata files so the result does not depend on database order or load order.
+def find_earlier_meta_paths(meta_path: Path, meta: dict[str, Any]) -> list[Path]:
+    started_at = datetime.fromisoformat(meta["started_at"])
+    oldest = started_at - timedelta(days=MARKET_MAX_RUN_AGE_DAYS)
+    prefix = meta["career_goal"].replace("-", "_")
+    earlier = []
+    for path in sorted(meta_path.parent.glob(f"{prefix}_*.meta.json")):
+        other = read_json(path)
+        if other["status"] != "success" or other["career_goal"] != meta["career_goal"]:
+            continue
+        if oldest <= datetime.fromisoformat(other["started_at"]) < started_at:
+            earlier.append(path)
+    return earlier
+
+# Job IDs already seen in earlier runs. A missing postings file stops the load instead of double-counting.
+def collect_job_ids(earlier_meta_paths: list[Path]) -> set[str]:
+    job_ids: set[str] = set()
+    for path in earlier_meta_paths:
+        postings_path = path.parent / read_json(path)["postings_file"]
+        if not postings_path.exists():
+            raise FileNotFoundError(f"Postings file of earlier run {path.name} is missing: {postings_path}")
+        job_ids.update(posting["job_id"] for posting in read_postings(postings_path))
+    return job_ids
+
+# postings_collected counts every de-duplicated posting; the level totals count on-topic postings that
+# are new in this run. Repeats were already counted by an earlier run, and the factor sums runs.
 def fill_counts(run: JobMarketRunModel, all_postings: list[dict[str, Any]], postings: list[dict[str, Any]]) -> None:
     totals = count_postings_by_seniority(postings)
     run.postings_collected = len(all_postings)
@@ -101,6 +128,14 @@ def load_run(meta_path: Path, reload: bool = False) -> int:
 
         all_postings = read_postings(meta_path.parent / meta["postings_file"])
         postings, dropped = filter_on_topic(meta["career_goal"], all_postings)
+        earlier_paths = find_earlier_meta_paths(meta_path, meta)
+        try:
+            seen_job_ids = collect_job_ids(earlier_paths)
+        except FileNotFoundError as error:
+            print(f"{error}\nNothing was written.")
+            return 1
+        repeats = [posting for posting in postings if posting["job_id"] in seen_job_ids]
+        postings = [posting for posting in postings if posting["job_id"] not in seen_job_ids]
         fill_counts(run, all_postings, postings)
         counts = count_skills_by_seniority(postings, build_skill_patterns(dictionary))
         try:
@@ -117,7 +152,10 @@ def load_run(meta_path: Path, reload: bool = False) -> int:
         except Exception:
             session.rollback()
             raise
-        print(f"Title filter {TITLE_FILTER_VERSION}: {len(all_postings)} raw, {len(postings)} kept, {len(dropped)} dropped.")
+        print(f"Title filter {TITLE_FILTER_VERSION}: {len(all_postings)} raw, {len(postings) + len(repeats)} kept, {len(dropped)} dropped.")
+        if earlier_paths:
+            starts = ", ".join(read_json(path)["started_at"] for path in earlier_paths)
+            print(f"Repeats: {len(repeats)} postings already counted in earlier runs (run start times {starts}), skipped.")
         print_summary(run, counts, dictionary)
     return 0
 
