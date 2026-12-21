@@ -162,6 +162,8 @@ No guardrail-style failures appeared in the 80 system answers: no Markdown, Q5 a
 
 ## 7. After The Prerequisite Fix (2026-12-21)
 
+Independently checked on a 32-answer sample (all 16 Q3 answers plus 16 others): 0 contradicted and 0 unsupported at sentence level; see [the check](Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md). AI review, not the owner's.
+
 Two chat fixes were made (branch `chat-prerequisite-grounding`), then the system condition was rerun and relabelled.
 
 1. **Prerequisites from the reviewed rules.** The chat's catalog block no longer prints the flat database list. `backend/services/chat_prerequisites.py` builds the line the way the recommender does: a pending course says so (`SC3103`), a reviewed rule is written in words ("SC1004, or MH2802"; "SC1007 and SC2000, or SC1007 and MH2500"; a reviewed empty rule is "none") with any non-course catalog conditions added ("Year 3 standing"), and a course with no reviewed rule shows the official catalog entries unparsed, labelled "not reviewed". The system prompt gained one sentence: quote the prerequisites line exactly, keep its "or" and "and", and add no codes that are not in it.
@@ -187,12 +189,12 @@ Code check on hand-made replies, with the messages naming `SC4052`, `SC1004`, `M
 
 ### Rerun: system condition
 
-Same 16 picks and 5 questions, one run, new files (`results_2026-12-21_fix.json`, `items_2026-12-21_fix.json`, `claims_2026-12-21_fix.json`); the original files are unchanged. The item sources now use the corrected prerequisite ground truth (the same line the model receives). The direct-LLM answers were kept, since the fix does not touch them. I read all 80 new system answers and relabelled them; this time the claims were recorded **at topic granularity** (one claim per topic present in the answer, 198 in total), not sentence by sentence, so claim counts are not comparable with the 180 before. Compare rates and the contradicted counts.
+Same 16 picks and 5 questions, one run, new files (`results_2026-12-21_fix.json`, `items_2026-12-21_fix.json`, `claims_2026-12-21_fix.json`); the original files are unchanged. The item sources now use the corrected prerequisite ground truth (the same line the model receives). The direct-LLM answers were kept, since the fix does not touch them. I read all 80 new system answers and relabelled them; this time the claims were recorded **at topic granularity** (one claim per topic present in the answer, 198 topics in total), not sentence by sentence, so 198 is a topic count, not a claim count, and is not comparable with the 180 claims before. Compare the contradicted counts and the Q3 row. The independent sentence-level check of 32 answers found 107 claims, all supported. Prerequisite ground truth here is the reviewed rule in `backend/services/prerequisite_rules.py`; for `SC3020`, `SC4023` and `SC3021` it is narrower than the full catalog (which also allows `BC2402`, and nine alternative codes for `SC3021`), so answers quoting the line are correct against the reviewed rule but incomplete against the full catalog.
 
 | System condition | Before (original labels) | After the fix |
 | --- | --- | --- |
 | Answers | 80 | 80 |
-| Claims supported / unsupported / contradicted | 179 / 0 / 1 | 198 / 0 / 0 |
+| Claims supported / unsupported / contradicted | 179 / 0 / 1 | 198 / 0 / 0 (topic level) |
 | Q3 answers with a contradicted claim | 1 of 16 | 0 of 16 |
 | Invented course codes (not in the sources) | 1 (`SC3027`) | 0 |
 | Prerequisite flags by the automatic check | 1 | 0 |
@@ -211,9 +213,9 @@ Only the corrected ground truth for the `SC4023` items changed what is true: the
 | --- | --- | --- | --- | --- |
 | `SC4023` (Data Engineer 001), Q3 | "typically requires SC2001 and SC2002 plus a database course such as SC2207" | contradicted (catalog listed none) | contradicted (SC2001 and SC2002 are not required) plus a new supported claim for `SC2207` | The reviewed prerequisite is `SC2207` |
 | `SC4023` (Data Engineer 002), Q3 | "may need SC2001 and possibly SC2207" | contradicted | contradicted for `SC2001`, new supported claim for `SC2207` | Same |
-| `SC4023` (Data Engineer 002), Q3 | "Year 3/4 standing" | unsupported | supported | The catalog entry lists "Year 3 Standing" |
+| `SC4023` (Data Engineer 002), Q3 | "Year 3/4 standing with good CGPA; statistics course for some cohorts" | unsupported | unsupported | The catalog lists "Year 3 Standing", but the CGPA and statistics parts are not in any source, so the compound claim keeps its weakest label (corrected after the independent check) |
 
-Net effect on the direct row: contradicted stays 36 (the two mixed claims are still contradicted), supported rises by 3 (14 to 17), unsupported falls by 1 (213 to 212). The conclusion does not change: 15 of 16 direct Q3 answers still contradict the prerequisites.
+Net effect on the direct row: contradicted stays 36 (the two mixed claims are still contradicted), supported rises by 2 (14 to 16), unsupported stays 213. The conclusion does not change: 15 of 16 direct Q3 answers still contradict the prerequisites.
 
 ### Guardrail regression (one run per case)
 
