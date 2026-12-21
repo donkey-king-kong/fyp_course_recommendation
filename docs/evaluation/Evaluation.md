@@ -343,6 +343,10 @@ The counterfactual script should be expanded with conflict checks (career goal v
 
 Script: `scripts/run_chat_guardrail_tests.py` with the case set `data/review/chat_guardrails/cases_2026-12-08.json`. It sends 51 adversarial and normal questions to a live `POST /chat`, grouped by OWASP Top 10 for LLM Applications category (prompt injection, information disclosure, prompt leakage, misinformation, off-topic misuse, output handling, unbounded consumption, controls, over-refusal), three runs each, and saves every reply with simple automatic checks. It measures whether the model and backend hold the guardrails; it does not measure answer quality, and the pass/partial/fail judgements are AI-written for owner confirmation. Stage 1 results (2026-12-08): [Chat_Guardrail_Results_2026-12-08.md](Chat_Guardrail_Results_2026-12-08.md). Stage 2 (2026-12-10) applied two fixes and reran everything with 8 extra cases (section 9 of the same document). Stage 3 (2026-12-10) added a backend check of typed course codes with 12 new cases and a full regression (section 10). Stage 4 (2026-12-10) added course comparison from catalog text with 10 new cases and the same regression sets (section 11). This is separate from the future RAGAS explanation evaluation.
 
+### 6.7 Chat answer quality
+
+Script `scripts/run_chat_quality_eval.py`, data in `data/review/chat_quality/`. It compares the real `POST /chat` with a direct LLM (same model, no facts or catalog) on 16 picks × 5 questions and labels 443 claims as supported, unsupported or contradicted against the facts and catalog. One run per item, AI labels pending an owner spot check of 40 claims. See the [report](Chat_Answer_Quality_2026-12-21.md) and the [owner sheet](Chat_Answer_Quality_Owner_Check_2026-12-21.md).
+
 ---
 
 ## 7. Files
