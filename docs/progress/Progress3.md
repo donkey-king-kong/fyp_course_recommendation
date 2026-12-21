@@ -742,3 +742,16 @@ Status: Implemented on `chat-prerequisite-grounding`. AI-labelled; owner spot ch
 - Results: the 80 system answers had no contradicted claim and no invented code (before: `SC3027`); the code check never fired in the quality rerun or the 80 guardrail cases; guardrail failures equal the last recorded ones (`I02`, `C03`, `T05`, `K08`, `K09`).
 - Limitations: one run per item; system claims recorded at topic granularity; the code check was not exercised by a real model reply; the roadmap and `/modules` still show the flat prerequisite list.
 - Next: owner spot check, then combined evaluation.
+
+## Independent Check Of The Chat Labels After The Prerequisite Fix
+
+Date: 2026-12-21
+
+Status: Checked on `chat-prerequisite-fix-label-check`. Independent AI review, not the owner's.
+
+- Changed:
+  - [Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md](../evaluation/Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md) (new): sentence-level labels for 32 of the 80 rerun system answers (all 16 Q3 plus one other question per pick, seed 20261221);
+  - one pointer line at the top of section 7 of the [answer-quality report](../evaluation/Chat_Answer_Quality_2026-12-21.md); no label, number or conclusion changed.
+- Results: 107 sentence-level claims, 0 unsupported, 0 contradicted, so "0 contradicted after the fix" holds on this sample. All 16 Q3 answers keep the line's "or"/"and", add no codes and name no code outside their sources; the 11-line spot-check table reproduces. Two of the three direct relabels are agreed; the "Year 3/4 standing" relabel is not (the original claim was compound), which would make supported 16, not 17.
+- Limitations: 32 of 80 answers, one AI reviewer. For `SC3020`, `SC4023` and `SC3021` the prerequisite line is narrower than the full catalog (`BC2402`; nine alternative codes), so answers quoting the line are right against the reviewed rule but incomplete against the catalog. "198 claims" counts topics, not statements.
+- Next: owner spot check of the 80 answers at sentence level; restate section 7 wording per the report's recommendations; combined evaluation.

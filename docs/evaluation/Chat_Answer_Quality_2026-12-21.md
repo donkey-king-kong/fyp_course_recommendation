@@ -162,6 +162,8 @@ No guardrail-style failures appeared in the 80 system answers: no Markdown, Q5 a
 
 ## 7. After The Prerequisite Fix (2026-12-21)
 
+Independently checked on a 32-answer sample (all 16 Q3 answers plus 16 others): 0 contradicted and 0 unsupported at sentence level; see [the check](Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md). AI review, not the owner's.
+
 Two chat fixes were made (branch `chat-prerequisite-grounding`), then the system condition was rerun and relabelled.
 
 1. **Prerequisites from the reviewed rules.** The chat's catalog block no longer prints the flat database list. `backend/services/chat_prerequisites.py` builds the line the way the recommender does: a pending course says so (`SC3103`), a reviewed rule is written in words ("SC1004, or MH2802"; "SC1007 and SC2000, or SC1007 and MH2500"; a reviewed empty rule is "none") with any non-course catalog conditions added ("Year 3 standing"), and a course with no reviewed rule shows the official catalog entries unparsed, labelled "not reviewed". The system prompt gained one sentence: quote the prerequisites line exactly, keep its "or" and "and", and add no codes that are not in it.
