@@ -1,6 +1,6 @@
 # Job Market Plan: Software Engineer Pilot
 
-Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07; title filter and non-senior levels 2026-12-10, owner-reviewed the same day; Data Engineer course tags (DE2) drafted and owner-reviewed 2026-12-10. Second runs for both careers collected and loaded 2026-12-21 with repeat skipping; no benchmark or grid pick changed. Next: DE3 (Data Engineer now pools 63 non-senior postings), then the next monthly run.
+Status: Software Engineer pilot implemented. Steps 1 to 3 (collector, dictionary, loader) 2026-12-04; course-skill tags owner-reviewed 2026-12-04; Step 5 market factor implemented and on by default 2026-12-07; Step 6 replaced by the owner review of changed picks 2026-12-07; title filter and non-senior levels 2026-12-10, owner-reviewed the same day; Data Engineer course tags (DE2) drafted and owner-reviewed 2026-12-10. Second runs for both careers collected and loaded 2026-12-21 with repeat skipping; no benchmark or grid pick changed. DE3 (factor on for Data Engineer) implemented 2026-12-21; 4 Data Engineer grid slots changed, pending owner review. Next: owner review, then the next monthly run.
 
 This plan replaces the November job-intelligence planning package (`project-records/swe-team/job-intelligence-llm-planner-20261110/`) as the working plan for job-market evidence. That package stays in the repo as a historical record. Its approval gates were sized for a production product, and it excluded job data from ranking. This plan is sized for the FYP and does use job data in ranking.
 
@@ -280,11 +280,11 @@ Implemented 2026-12-07 on `market-factor-ranking`. Constants and the switch are 
 
 ## Data Engineer Extension
 
-Status: approved by the owner 2026-12-10. DE1 and DE2 done; DE3 next.
+Status: approved by the owner 2026-12-10. DE1, DE2 and DE3 done; the changed picks await owner review.
 
 Same pipeline, boundaries and Step 5 design as Software Engineer. Constants (cap 5, 30% reference share, 50 / 5 minimums, 3 runs, 120 days, and the counted levels: entry only until 2026-12-10, non-senior since) are the same for Data Engineer.
 
-What already works for any career: the collector's search loop, the seniority rules, the loader, the two database tables, the run selection and the bonus formula. What is Software Engineer only today: the collector's `CAREER_SEARCHES`, the loader's `SKILL_DICTIONARIES`, and the single dictionary path that `job_market_factor.py` reads skill labels from.
+What already works for any career: the collector's search loop, the seniority rules, the loader, the two database tables, the run selection and the bonus formula. The loader and the factor now share one career-to-dictionary map (`backend/services/job_market_dictionaries.py`), and the factor builds skill labels from every registered dictionary (it fails at import if one ID has two labels). Only the collector's `CAREER_SEARCHES` and `JOB_MARKET_FACTOR_CAREERS` are per career.
 
 ### Design decisions (recommended)
 
@@ -331,6 +331,24 @@ What already works for any career: the collector's search loop, the seniority ru
 - Evaluation, as in Step 6: switch off must equal the current baseline for all careers; Software Engineer picks must be unchanged with the switch on; report every changed Data Engineer slot (before, after, tag, share) for the two benchmark cases (`data-engineer-csc-001`, `-002`) and the Data Engineer rows of the coverage grid. The owner reviews the changed picks.
 - Check one "Why is this recommended?" chat answer for a Data Engineer pick that gained a bonus.
 - Timing (recommended 2026-12-10): do DE3 after the early-January 2027 run is loaded. Run 4 has 48 non-senior on-topic postings, below the 50 minimum, so until a second run is pooled the factor would report `insufficient-postings` and the changed-pick review would show nothing.
+
+#### DE3 result (2026-12-21)
+
+- **Code:** `SKILL_DICTIONARIES` moved to `backend/services/job_market_dictionaries.py`, used by the loader and the factor; skill labels come from all dictionaries; `JOB_MARKET_FACTOR_CAREERS = ("software-engineer", "data-engineer")`. Formula, constants, minimums, tags, dictionaries, title filter and frontend are unchanged. No new skill family: `compute_course_market` takes the highest demand over a course's tags, so overlap cannot inflate a value. Overlapping in meaning: `big-data`, `spark`, `hadoop` and `distributed-systems`; for example `SC2320` carries `big-data` and `spark`, and `SC4023` carries `big-data` and `distributed-systems`. The owner can decide whether a family is wanted if tags are ever summed.
+- **Status after loading:** Software Engineer `applied`, runs [9, 5], 213 postings; Data Engineer `applied`, runs [10, 6], 63 postings; the other four careers `disabled`. Evidence line example: "Catalog text teaches Big data processing, which appears in 33% of 63 non-senior Data Engineer postings (Indeed Singapore)."
+- **Checks:** factor off equals the earlier factor-off picks (377 slots); Software Engineer picks, bonuses and scores equal before (85 slots); other careers equal before (234 slots). Interest picks get no bonus (the bonus is added only in the career ranking path); the Data Engineer grid has no interest picks.
+- **Changed Data Engineer picks, pending owner review:** 4 of 58 Data Engineer slots (7%). Both benchmark cases (`data-engineer-csc-001`, `-002`) are unchanged. All four are grid slots where `SC4050` (36, bonus 0) becomes `SC4052` Cloud Computing (40: 35 before the bonus plus 5; Cloud computing in 25 of 63 postings, 40%):
+
+| Grid cell | Slot config / stage | Slot | Before | After |
+| --- | --- | --- | --- | --- |
+| 78 | `SC4-BDE-BDE` / Y2-end | audit-slot-3 | `SC4050` | `SC4052` |
+| 81 | `SC4-BDE-BDE` / Y4-end | audit-slot-3 | `SC4050` | `SC4052` |
+| 84 | `BDE-only` / Y2-end | audit-slot-2 | `SC4050` | `SC4052` |
+| 87 | `BDE-only` / Y4-end | audit-slot-2 | `SC4050` | `SC4052` |
+
+- **Bonus but unchanged:** `SC4023` (Big data processing 21 of 63, bonus 5) in 20 slots, `SC3020` (Relational databases 12 of 63, bonus 3) in 25, `SC4052` (bonus 5) in 9.
+- **Chat check:** a "Why is this recommended?" request for `SC4052` (anonymised facts only) was answered by the model; its sentence "25 of 63 non-senior Data Engineer job ads on Indeed Singapore mention cloud computing" matches the stored numbers. The same answer repeats the existing career fact "Covers database", which comes from the course's career tags, not the market factor.
+- **Render check:** all 7 Mermaid blocks in `Diagrams.md` and all 10 in `Diagrams_Detailed.md` parse and render with Mermaid 11.
 
 ### Repeat runs
 
