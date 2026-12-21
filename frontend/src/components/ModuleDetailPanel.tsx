@@ -1,4 +1,4 @@
-import type { ModuleSummary } from '../types/module'
+import type { ModulePrerequisiteRule, ModuleSummary } from '../types/module'
 import { useState } from 'react'
 import './ModuleDetailPanel.css'
 
@@ -40,6 +40,50 @@ function ChipList({ items, limit = 8 }: { items: string[]; limit?: number }) {
 // Empty lists get an explicit, visible "none" pill so the absence reads as information.
 function NoneBadge({ label }: { label: string }) {
   return <span className="module-detail-none">{label}</span>
+}
+
+// Shows the reviewed prerequisite rule: "and" inside a group, "or" between groups. Other
+// sources show their entries as written, with a note that they are not reviewed.
+function PrerequisiteRule({ rule }: { rule: ModulePrerequisiteRule }) {
+  if (rule.source === 'pending') {
+    return <p className="module-detail-note">Pending approval in the official listing. Check the official NTU course page.</p>
+  }
+  if (rule.source === 'not-listed') {
+    return <p className="module-detail-note">Not listed</p>
+  }
+  if (rule.source === 'catalog') {
+    return (
+      <>
+        {rule.catalog_entries.length > 0 ? <ChipList items={rule.catalog_entries} /> : <NoneBadge label="No prerequisites listed" />}
+        <p className="module-detail-note module-detail-muted">Official catalog entries, not reviewed. &quot;OR&quot; marks an alternative.</p>
+      </>
+    )
+  }
+  const groups = rule.groups.filter((group) => group.length > 0)
+  return (
+    <>
+      {groups.length > 0 ? (
+        <div className="module-detail-rule">
+          {groups.map((group, groupIndex) => (
+            <span key={group.join('+')} className="module-detail-rule-group">
+              {groupIndex > 0 && <span className="module-detail-rule-word">or</span>}
+              <ul className="module-detail-chips">
+                {group.map((code, codeIndex) => (
+                  <li key={code}>
+                    {codeIndex > 0 && <span className="module-detail-rule-word">and </span>}
+                    {code}
+                  </li>
+                ))}
+              </ul>
+            </span>
+          ))}
+        </div>
+      ) : (
+        <NoneBadge label="No prerequisites" />
+      )}
+      {rule.other_conditions.length > 0 && <p className="module-detail-note">{rule.other_conditions.join('; ')}</p>}
+    </>
+  )
 }
 
 // Long descriptions are clamped to a few lines with a read more control.
@@ -119,11 +163,7 @@ export default function ModuleDetailPanel({ module, isLoading, error, onClose, a
               <div>
                 <dt>Prerequisites</dt>
                 <dd>
-                  {module.prerequisites.length > 0 ? (
-                    <ChipList key={module.code} items={module.prerequisites} />
-                  ) : (
-                    <NoneBadge label="No prerequisites" />
-                  )}
+                  <PrerequisiteRule key={module.code} rule={module.prerequisite_rule} />
                 </dd>
               </div>
               <div>

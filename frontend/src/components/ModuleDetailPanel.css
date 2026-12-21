@@ -219,3 +219,33 @@
   outline: 2px solid var(--accent-text);
   outline-offset: 2px;
 }
+
+.module-detail-rule {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.module-detail-rule-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.module-detail-rule-word {
+  color: var(--page-text);
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.module-detail-note {
+  margin: 0.375rem 0 0;
+  font-size: 0.875rem;
+}
+
+.module-detail-muted {
+  color: var(--muted-text);
+  font-size: 0.8125rem;
+}
