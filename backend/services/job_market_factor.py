@@ -8,6 +8,7 @@ from sqlalchemy import func
 from sqlalchemy.orm import Session
 
 from backend.models.job_market import JobMarketRunModel, JobMarketSkillDemandModel
+from backend.services.job_market_dictionaries import SKILL_DICTIONARIES
 from backend.services.job_market_settings import (
     JOB_MARKET_FACTOR_CAREERS,
     JOB_MARKET_SENIORITY_LEVELS,
@@ -24,7 +25,6 @@ from backend.services.job_market_settings import (
 
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 COURSE_SKILL_TAGS_PATH = DATA_DIR / "course_skill_tags.json"
-SKILL_TAXONOMY_PATH = DATA_DIR / "skills" / "swe_skill_taxonomy.json"
 
 # Maps a seniority level to the posting-total column stored on each run.
 LEVEL_TOTAL_COLUMNS = {
@@ -161,12 +161,20 @@ def load_approved_course_tags() -> dict[str, list[dict]]:
 
     return tags_by_course
 
+# Labels come from every registered dictionary. A skill ID with two different labels is a data bug.
 def load_skill_labels() -> dict[str, str]:
-    payload = json.loads(SKILL_TAXONOMY_PATH.read_text(encoding="utf-8"))
+    labels: dict[str, str] = {}
 
-    return {skill["id"]: skill["label"] for skill in payload.get("skills", [])}
+    for path in SKILL_DICTIONARIES.values():
+        payload = json.loads(path.read_text(encoding="utf-8"))
 
-# Both files are static, so they are read once per backend process.
+        for skill in payload.get("skills", []):
+            if labels.setdefault(skill["id"], skill["label"]) != skill["label"]:
+                raise ValueError(f"Skill '{skill['id']}' has two different labels across dictionaries.")
+
+    return labels
+
+# These files are static, so they are read once per backend process.
 APPROVED_COURSE_TAGS = load_approved_course_tags()
 SKILL_LABELS = load_skill_labels()
 

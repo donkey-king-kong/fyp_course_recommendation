@@ -699,3 +699,18 @@ Status: Implemented on `job-market-repeat-run`. Picks pending owner review: none
 - Results: reloading runs 3 and 4 gave identical counts and skill rows. Software Engineer: 217 collected, 158 on-topic, 34 repeats, 89 new non-senior, pooled 213 (runs 9, 5). Data Engineer: 228 collected, 100 on-topic, 55 repeats, 15 new non-senior, pooled 63 (runs 10, 6; factor still off). No pick changed across 24 benchmark cases and 180 grid cells; factor-off picks unchanged; only the `SC4052` bonus moved from 3 to 4.
 - Limitations: repeats match on exact job ID (4 and 2 same-content postings had different IDs and are not matched); Data Engineer course tags still cover few skills.
 - Next: DE3, then the mid-to-late January 2027 run.
+
+## Data Engineer Market Factor
+
+Date: 2026-12-21
+
+Status: Implemented on `data-engineer-market-factor`. The owner accepted the 4 changed picks on 2026-12-21.
+
+- Changed:
+  - `backend/services/job_market_dictionaries.py` (new): one career-to-dictionary map shared by the loader and the factor; the factor builds skill labels from every dictionary;
+  - `backend/services/job_market_settings.py`: `JOB_MARKET_FACTOR_CAREERS` now includes `data-engineer`;
+  - `Job_Market_Plan.md`, `STATUS.md`, `Diagrams_Detailed.md`: DE3 result, status and diagram wording.
+- Results: Data Engineer is `applied` (runs 10 and 6, 63 postings). Of 58 Data Engineer slots, 4 grid slots change (`SC4050` to `SC4052`); benchmark cases `data-engineer-csc-001` and `-002` do not. Software Engineer and the other careers are identical; factor-off picks equal the earlier ones. A chat answer for `SC4052` quoted the stored 25 of 63. All 17 Mermaid blocks render.
+- Limitations: Data Engineer evidence is 63 postings from two runs; only 6 tags cover Data Engineer-only skills; `big-data`, `spark`, `hadoop` and `distributed-systems` overlap in meaning but no family was added.
+- Follow-up: `SC4052`'s weak `database` recommendation tag makes chat say "Covers database"; kept for now, to be reviewed separately (listed in `docs/STATUS.md` priority 3).
+- Next: the January 2027 run.

@@ -301,7 +301,7 @@ How `load_market_factor` decides the bonus for one request. Constants are in `ba
 flowchart TB
     Start(["load_market_factor(career)"]) --> En{"JOB_MARKET_FACTOR_ENABLED<br/>is not 'false'?"}
     En -->|"no"| Disabled["status: disabled, every bonus 0"]
-    En -->|"yes"| Career{"Career in<br/>JOB_MARKET_FACTOR_CAREERS?<br/>(today: Software Engineer only)"}
+    En -->|"yes"| Career{"Career in<br/>JOB_MARKET_FACTOR_CAREERS?<br/>(today: Software Engineer and Data Engineer)"}
     Career -->|"no"| Disabled
     Career -->|"yes"| Runs{"Any successful run<br/>for this career?"}
     Runs -->|"no"| NoRun["status: no-run, every bonus 0"]

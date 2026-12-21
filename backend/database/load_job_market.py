@@ -11,6 +11,7 @@ from sqlalchemy import delete, select
 
 from backend.database.connection import SessionLocal, engine
 from backend.models import Base, JobMarketRunModel, JobMarketSkillDemandModel
+from backend.services.job_market_dictionaries import SKILL_DICTIONARIES
 from backend.services.job_market_settings import MARKET_MAX_RUN_AGE_DAYS
 from backend.services.job_market_skill_matching import (
     SENIORITY_LEVELS,
@@ -19,11 +20,6 @@ from backend.services.job_market_skill_matching import (
     count_skills_by_seniority,
 )
 from backend.services.job_market_title_filter import TITLE_FILTER_VERSION, filter_on_topic, has_title_rules
-
-SKILL_DICTIONARIES = {
-    "software-engineer": Path(__file__).resolve().parents[2] / "data" / "skills" / "swe_skill_taxonomy.json",
-    "data-engineer": Path(__file__).resolve().parents[2] / "data" / "skills" / "data_engineer_skill_taxonomy.json",
-}
 
 def read_json(path: Path) -> Any:
     return json.loads(path.read_text(encoding="utf-8"))
