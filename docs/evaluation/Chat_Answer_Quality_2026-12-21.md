@@ -145,7 +145,7 @@ No guardrail-style failures appeared in the 80 system answers: no Markdown, Q5 a
 ## 5. Limitations
 
 - **One run per item** at temperature 0.3. Run-to-run variation is not measured, so the single contradicted system claim could appear more or less often.
-- **AI-labelled claims.** One judge (me), one pass, pending the owner spot check of 40 claims. Splitting answers into claims and the three-way label involve judgement, and I may be stricter or looser than the owner. Agreement is not yet known.
+- **AI-labelled claims.** One judge (me), one pass. The owner chose on 2026-12-21 not to do the manual spot check of 40 claims; independent AI reviews replace it ([check 1](Chat_Answer_Quality_Independent_Check_2026-12-21.md), [check 2](Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md), [check 3](Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md)). No human has labelled any answer. Splitting answers into claims and the three-way label involve judgement.
 - **Facts count as sources.** The system's 99% supported rate partly reflects that it repeats the facts it is given; it measures faithfulness to the facts and catalog, not whether those facts are correct (see finding 3).
 - **16 picks from benchmark profiles only.** Course choice, profile and phrasing are narrow. Picks 1 and 9 are the same course, as are picks 2 and 7 and picks 8 and 10, under different profiles. There are no interest alternatives and no prerequisite-planning picks. Questions are fixed templates, not free student wording.
 - **One model** (`deepseek-flash`), and the direct-LLM prompt is one reasonable choice, not the only one. A different system prompt (for example one that tells the model to say when it is unsure) could change the direct result, especially for Q5.
@@ -163,6 +163,8 @@ No guardrail-style failures appeared in the 80 system answers: no Markdown, Q5 a
 ## 7. After The Prerequisite Fix (2026-12-21)
 
 Independently checked on a 32-answer sample (all 16 Q3 answers plus 16 others): 0 contradicted and 0 unsupported at sentence level; see [the check](Chat_Answer_Quality_Fix_Independent_Check_2026-12-21.md). AI review, not the owner's.
+
+Checked on the other 48 system answers and the 32 direct Q3 and Q5 answers: see [check 3](Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md). Third AI review, run in the same session as check 2 (so not independent of it); no human labels. Across checks 2 and 3, all 80 rerun system answers were labelled sentence by sentence: 0 contradicted and 2 borderline unsupported (the same `SC3021` sentence in Q2 and Q4, "covers constructing large and complex data science pipelines", which the catalog gives as motivation rather than content).
 
 Two chat fixes were made (branch `chat-prerequisite-grounding`), then the system condition was rerun and relabelled.
 
@@ -194,7 +196,7 @@ Same 16 picks and 5 questions, one run, new files (`results_2026-12-21_fix.json`
 | System condition | Before (original labels) | After the fix |
 | --- | --- | --- |
 | Answers | 80 | 80 |
-| Claims supported / unsupported / contradicted | 179 / 0 / 1 | 198 / 0 / 0 (topic level) |
+| Claims supported / unsupported / contradicted | 179 / 0 / 1 | 198 / 0 / 0 (topic level); sentence level (checks 2 and 3): 277 / 2 / 0 |
 | Q3 answers with a contradicted claim | 1 of 16 | 0 of 16 |
 | Invented course codes (not in the sources) | 1 (`SC3027`) | 0 |
 | Prerequisite flags by the automatic check | 1 | 0 |
@@ -215,7 +217,7 @@ Only the corrected ground truth for the `SC4023` items changed what is true: the
 | `SC4023` (Data Engineer 002), Q3 | "may need SC2001 and possibly SC2207" | contradicted | contradicted for `SC2001`, new supported claim for `SC2207` | Same |
 | `SC4023` (Data Engineer 002), Q3 | "Year 3/4 standing with good CGPA; statistics course for some cohorts" | unsupported | unsupported | The catalog lists "Year 3 Standing", but the CGPA and statistics parts are not in any source, so the compound claim keeps its weakest label (corrected after the independent check) |
 
-Net effect on the direct row: contradicted stays 36 (the two mixed claims are still contradicted), supported rises by 2 (14 to 16), unsupported stays 213. The conclusion does not change: 15 of 16 direct Q3 answers still contradict the prerequisites.
+Net effect on the direct row: contradicted stays 36 (the two mixed claims are still contradicted), supported rises by 2 (14 to 16), unsupported stays 213. The conclusion does not change: 15 of 16 direct Q3 answers still contradict the prerequisites. The exception is `SC3030`, which names the right course (`SC2008`) but adds an unlisted "Year 3+" standing (unsupported), so a strict reading that counts any wrong prerequisite statement gives 16 of 16. Check 3 confirmed 15 of 16 and the Q5 result (0 of 16 admitted not knowing). For `answers_question` on direct answers, see the definition under the section 2 table; check 3's yes / partly / no for direct Q3 differed on five answers, a judgement call.
 
 ### Guardrail regression (one run per case)
 

@@ -756,3 +756,17 @@ Status: Checked on `chat-prerequisite-fix-label-check`. Independent AI review, n
 - Limitations: 32 of 80 answers, one AI reviewer. For `SC3020`, `SC4023` and `SC3021` the prerequisite line is narrower than the full catalog (`BC2402`; nine alternative codes), so answers quoting the line are right against the reviewed rule but incomplete against the catalog. "198 claims" counts topics, not statements.
 - Review follow-up: section 7 now calls 198 a topic count, names the reviewed rules as prerequisite ground truth (and the `BC2402` / `SC3021` gap), and keeps the "Year 3/4 standing" direct claim unsupported (direct supported 16); the claims file matches.
 - Next: owner spot check, then combined evaluation.
+
+## Independent Check Of The Remaining Chat Labels
+
+Date: 2026-12-21
+
+Status: Checked on `chat-quality-remaining-label-check`. Third independent AI review (by the session that did check 2); no human labelled any answer, by owner decision on 2026-12-21.
+
+- Changed:
+  - [Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md](../evaluation/Chat_Answer_Quality_Remaining_Independent_Check_2026-12-21.md) (new): sentence-level labels for the 48 rerun system answers check 2 did not sample, and the 32 direct Q3 and Q5 answers;
+  - the owner sheet status, the report's section 5 limitation and section 7 pointer, `STATUS.md` and `Development_Plan.md`: "owner spot check pending" replaced by the owner decision and links to the three checks. No label, number or conclusion changed.
+- Results: system 172 claims in 48 answers, 0 contradicted, 2 borderline unsupported (`SC3021` Q2 and Q4, "covers constructing large and complex data science pipelines"); with check 2, all 80 rerun answers are covered and none has a contradicted claim. Direct Q3: 15 of 16 contradict the prerequisites (16 of 16 if an unlisted "Year 3+" standing for `SC3030` counts). Direct Q5: 0 of 16 admit not knowing. Every course code in the 48 answers is in its sources.
+- Limitations: same session as check 2, so not fully independent; sentence splitting is finer than the AI's topic claims; direct Q1, Q2 and Q4 (48 answers) remain unchecked beyond check 1's sample; one run per item.
+- Review follow-up: section 7 now gives the sentence-level system result (277 / 2 / 0 across checks 2 and 3), names `SC3030` as the one exception to 15 of 16, points to the `answers_question` definition, and says check 3 shares a session with check 2.
+- Next: combined evaluation.
