@@ -1,6 +1,6 @@
 # Applying The Course Tag Audit: 68 Tags Removed (2026-12-22)
 
-The 68 approved tags are removed. 16 of 413 slots change, all from the 8 high-priority removals. **The changed picks are pending owner review** (section 6); nothing there is accepted yet.
+The 68 approved tags are removed. 16 of 413 slots change, all from the 8 high-priority removals. **The owner accepted all seven changed-pick patterns on 2026-12-22** (section 6).
 
 ## 1. Decision and evidence
 
@@ -144,7 +144,9 @@ The labels are drafts and are not a target. The precision drop comes from `softw
 
 ## 6. Changed picks for owner review
 
-**Pending. Nothing here is accepted yet.** The 16 slots fall into seven patterns (same career, before → after, and removed tag).
+**Owner decision (2026-12-22): all seven patterns accepted.** Each change follows directly from an approved removal. Pattern 6 is the weakest (neither course is a strong Software Engineer pick, scores 34 to 39) and reflects the thin Software Engineer elective pool, not a new problem. The `SC4025` database row is left unchanged here; syncing it is a separate follow-up with its own captures, because dropping `product-management` lifts the AI/ML low-value block and could add picks.
+
+The 16 slots fall into seven patterns (same career, before → after, and removed tag).
 
 1. **AI/ML: `SC4061` Computer Vision → `SC4002` Natural Language Processing** (3 slots; `SC4061` `programming`). Example: `ai-ml-engineer-csc-001`, interests AI/ML, NLP and computer vision. The two now tie at 72 and course code decides. Is losing Computer Vision acceptable for a student who asked for it?
 2. **Cybersecurity: `SC4011` Security Management → `SC4012` Software Security** (2 slots; `SC4011` `networks`). Example: grid `SC4-BDE-BDE`, security interests, Y2.
