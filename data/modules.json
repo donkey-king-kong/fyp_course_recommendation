@@ -69817,8 +69817,6 @@
         "backend-engineering",
         "frontend-engineering",
         "project-management",
-        "database",
-        "algorithms",
         "human-computer-interaction",
         "design",
         "project"
@@ -70248,10 +70246,7 @@
       "isCurrentSemester": true,
       "recommendationTags": [
         "machine-learning",
-        "programming",
         "algorithms",
-        "natural-language-processing",
-        "statistics",
         "communication",
         "education",
         "language"
@@ -70445,8 +70440,6 @@
         "quantum-computing",
         "programming",
         "algorithms",
-        "mathematics",
-        "optimization",
         "physics",
         "electrical-engineering"
       ]
