@@ -1,11 +1,12 @@
 import json
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 
 from backend.services.job_market_dictionaries import SKILL_DICTIONARIES
 from backend.services.job_market_factor import APPROVED_COURSE_TAGS, SKILL_LABELS
-from backend.services.prerequisite_rules import PREREQUISITE_EQUIVALENTS
+from backend.services.prerequisite_rules import PREREQUISITE_EQUIVALENTS, get_reviewed_prerequisite_groups
 from backend.services.prior_learning_settings import (
     OVERLAP_PENALTY,
+    PRIOR_LEARNING_BROAD_SKILLS,
     PRIOR_LEARNING_FACTOR_CAREERS,
     PROGRESSION_BONUS_CAP,
     PROGRESSION_BONUS_PER_SKILL,
@@ -39,15 +40,18 @@ class CoursePriorResult:
 class PriorLearningData:
     status: str
     role_skills: frozenset[str] = frozenset()
-    exposure: dict[str, SkillExposure] = field(default_factory=dict)
+    completed_codes: frozenset[str] = frozenset()
 
     def get_course_result(self, course_code: str) -> CoursePriorResult:
         if self.status != STATUS_ENABLED:
             return CoursePriorResult(adjustment=0)
 
-        course_skills = get_course_skills(course_code.upper(), self.role_skills)
+        code = course_code.upper()
+        course_skills = get_course_skills(code, self.role_skills)
+        # Exposure differs per course, because each course ignores its own prerequisites.
+        exposure = build_prior_exposure(self.completed_codes - get_own_prerequisite_codes(code), self.role_skills)
 
-        return compute_adjustment(course_skills, self.exposure)
+        return compute_adjustment(course_skills, exposure)
 
 # The same skill IDs the job-market factor uses for this career.
 def load_role_skills(career_goal: str) -> frozenset[str]:
@@ -67,10 +71,19 @@ def get_course_skills(course_code: str, role_skills: frozenset[str]) -> dict[str
 
     return skills
 
-# Highest depth per role skill over the completed courses. Old/new code pairs share tags, and the
-# course named later in an explanation is always the code the student actually submitted.
+# A course's direct prerequisites, from every reviewed alternative, with their old/new codes.
+# Every eligible student has them, so they say nothing personal about this course.
+def get_own_prerequisite_codes(course_code: str) -> frozenset[str]:
+    groups = get_reviewed_prerequisite_groups(course_code) or ()
+    codes = {code for group in groups for code in group}
+
+    return frozenset(codes | {PREREQUISITE_EQUIVALENTS[code] for code in codes if code in PREREQUISITE_EQUIVALENTS})
+
+# Highest depth per role skill over the given completed courses, leaving out broad skills.
+# Old/new code pairs share tags, and the course named later in an explanation is always the code
+# the student actually submitted.
 def build_prior_exposure(
-    completed_codes: set[str],
+    completed_codes: frozenset[str],
     role_skills: frozenset[str],
 ) -> dict[str, SkillExposure]:
     exposure: dict[str, SkillExposure] = {}
@@ -78,6 +91,9 @@ def build_prior_exposure(
     for completed_code in sorted(completed_codes):
         for tagged_code in (completed_code, PREREQUISITE_EQUIVALENTS.get(completed_code)):
             for skill_id, depth in get_course_skills(tagged_code, role_skills).items():
+                if skill_id in PRIOR_LEARNING_BROAD_SKILLS:
+                    continue
+
                 current = exposure.get(skill_id)
 
                 if current is None or DEPTH_RANKS[depth] > DEPTH_RANKS[current.depth]:
@@ -128,10 +144,8 @@ def load_prior_learning(career_goal: str, completed_codes: set[str]) -> PriorLea
     if not is_prior_learning_factor_enabled() or career_goal not in PRIOR_LEARNING_FACTOR_CAREERS:
         return PriorLearningData(status=STATUS_DISABLED)
 
-    role_skills = load_role_skills(career_goal)
-
     return PriorLearningData(
         status=STATUS_ENABLED,
-        role_skills=role_skills,
-        exposure=build_prior_exposure(completed_codes, role_skills),
+        role_skills=load_role_skills(career_goal),
+        completed_codes=frozenset(completed_codes),
     )
