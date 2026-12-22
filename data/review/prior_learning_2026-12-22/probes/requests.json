@@ -1,0 +1,660 @@
+{
+  "status": "probe-requests-not-benchmark",
+  "cases": [
+    {
+      "caseId": "probe-swe-1",
+      "description": "Probe: software-engineer-csc-002 plus completed SC4052. Report evidence only; not a benchmark case.",
+      "studentFaculty": "CSC",
+      "careerGoal": "software-engineer",
+      "preferredRecommendationTags": [
+        "ai-ml",
+        "computer-vision",
+        "natural-language-processing"
+      ],
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "EG1001",
+        "CC0001",
+        "CC0002",
+        "AB1501",
+        "SC1004",
+        "SC1006",
+        "SC2001",
+        "SC2002",
+        "CC0007",
+        "AD1102",
+        "SC2000",
+        "SC2005",
+        "SC2006",
+        "SC2207",
+        "CC0006",
+        "ML0004",
+        "AB1601",
+        "SC2008",
+        "SC2079",
+        "SC3000",
+        "SC3010",
+        "HW0288",
+        "AD2102",
+        "AB1301",
+        "SC4052"
+      ],
+      "choiceSlots": [
+        {
+          "slotId": "y3-s2-mpe1",
+          "courseCode": "SC3xxx",
+          "year": 3,
+          "semester": 2
+        },
+        {
+          "slotId": "y3-s2-mpe2",
+          "courseCode": "SC3xxx",
+          "year": 3,
+          "semester": 2
+        },
+        {
+          "slotId": "y4-s1-mpe3",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 1
+        },
+        {
+          "slotId": "y4-s2-mpe4",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 2
+        }
+      ],
+      "curriculumCourses": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "EG1001",
+        "CC0001",
+        "CC0002",
+        "SC1004",
+        "SC1006",
+        "SC2001",
+        "SC2002",
+        "CC0007",
+        "SC2000",
+        "SC2005",
+        "SC2006",
+        "SC2207",
+        "CC0006",
+        "ML0004",
+        "SC2008",
+        "SC2079",
+        "SC3000",
+        "SC3010",
+        "HW0288",
+        "SC4079"
+      ],
+      "baseCaseId": "software-engineer-csc-002",
+      "addedCompletedCourseCodes": [
+        "SC4052"
+      ]
+    },
+    {
+      "caseId": "probe-swe-2",
+      "description": "Probe: software-engineer-csc-010 plus completed SC4023. Report evidence only; not a benchmark case.",
+      "studentFaculty": "CSC",
+      "careerGoal": "software-engineer",
+      "preferredRecommendationTags": [],
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "AB1501",
+        "AD1102",
+        "CC0001",
+        "CC0002",
+        "EG1001",
+        "SC1004",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "CC0007",
+        "SC1006",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2006",
+        "AB1601",
+        "CC0006",
+        "ML0004",
+        "SC2005",
+        "SC2008",
+        "SC2207",
+        "SC2079",
+        "HW0288",
+        "AD2102",
+        "AB1301",
+        "SC4023"
+      ],
+      "choiceSlots": [
+        {
+          "slotId": "y3-s2-mpe1",
+          "courseCode": "SC3xxx",
+          "year": 3,
+          "semester": 2
+        },
+        {
+          "slotId": "y4-s1-mpe2",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 1
+        }
+      ],
+      "curriculumCourses": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "EG1001",
+        "CC0001",
+        "CC0002",
+        "SC1004",
+        "SC1006",
+        "SC2001",
+        "SC2002",
+        "CC0007",
+        "SC2000",
+        "SC2005",
+        "SC2006",
+        "SC2207",
+        "CC0006",
+        "ML0004",
+        "SC2008",
+        "SC2079",
+        "SC3000",
+        "SC3010",
+        "SC3099",
+        "HW0288",
+        "SC4079",
+        "SC3920"
+      ],
+      "baseCaseId": "software-engineer-csc-010",
+      "addedCompletedCourseCodes": [
+        "SC4023"
+      ]
+    },
+    {
+      "caseId": "probe-swe-3",
+      "description": "Probe: software-engineer-csc-012 plus completed SC3020. Report evidence only; not a benchmark case.",
+      "studentFaculty": "CSC",
+      "careerGoal": "software-engineer",
+      "preferredRecommendationTags": [
+        "computer-security",
+        "cryptography",
+        "privacy"
+      ],
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "AB1501",
+        "AD1102",
+        "CC0001",
+        "CC0002",
+        "EG1001",
+        "SC1004",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "CC0007",
+        "SC1006",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2006",
+        "AB1601",
+        "CC0006",
+        "ML0004",
+        "SC2005",
+        "SC2008",
+        "SC2207",
+        "SC3000",
+        "HW0288",
+        "AD2102",
+        "AB1301",
+        "SC3020"
+      ],
+      "choiceSlots": [
+        {
+          "slotId": "y3-s1-mpe1",
+          "courseCode": "SC3xxx",
+          "year": 3,
+          "semester": 1
+        },
+        {
+          "slotId": "y4-s1-mpe2",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 1
+        }
+      ],
+      "curriculumCourses": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "EG1001",
+        "CC0001",
+        "CC0002",
+        "SC1004",
+        "SC1006",
+        "SC2001",
+        "SC2002",
+        "CC0007",
+        "SC2000",
+        "SC2005",
+        "SC2006",
+        "SC2207",
+        "CC0006",
+        "ML0004",
+        "SC2008",
+        "SC2079",
+        "SC3000",
+        "HW0288",
+        "SC4079"
+      ],
+      "baseCaseId": "software-engineer-csc-012",
+      "addedCompletedCourseCodes": [
+        "SC3020"
+      ]
+    },
+    {
+      "caseId": "probe-swe-4",
+      "description": "Probe: software-engineer-csc-014 plus completed SC4051. Report evidence only; not a benchmark case.",
+      "studentFaculty": "CSC",
+      "careerGoal": "software-engineer",
+      "preferredRecommendationTags": [
+        "computer-network",
+        "operating-systems"
+      ],
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "AB1201",
+        "AB1501",
+        "AD1102",
+        "CC0001",
+        "CC0002",
+        "EG1001",
+        "SC1004",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "CC0007",
+        "SC1006",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2006",
+        "AB1601",
+        "CC0006",
+        "ML0004",
+        "SC2005",
+        "SC2008",
+        "SC2207",
+        "SC2079",
+        "HW0288",
+        "AD2102",
+        "AB1301",
+        "SC4051"
+      ],
+      "choiceSlots": [
+        {
+          "slotId": "y3-s2-mpe1",
+          "courseCode": "SC3xxx",
+          "year": 3,
+          "semester": 2
+        },
+        {
+          "slotId": "y4-s1-mpe2",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 1
+        }
+      ],
+      "curriculumCourses": [
+        "SC1003",
+        "SC1013",
+        "MH1810",
+        "MH1812",
+        "CC0003",
+        "CC0005",
+        "SC1005",
+        "SC1007",
+        "SC1015",
+        "EG1001",
+        "CC0001",
+        "CC0002",
+        "SC1004",
+        "SC1006",
+        "SC2001",
+        "SC2002",
+        "CC0007",
+        "SC2000",
+        "SC2005",
+        "SC2006",
+        "SC2207",
+        "CC0006",
+        "ML0004",
+        "SC2008",
+        "SC2079",
+        "SC3000",
+        "SC3010",
+        "HW0288",
+        "SC4079",
+        "SC3920"
+      ],
+      "baseCaseId": "software-engineer-csc-014",
+      "addedCompletedCourseCodes": [
+        "SC4051"
+      ]
+    },
+    {
+      "caseId": "probe-de-1",
+      "description": "Probe: data-engineer-csc-001 plus completed SC4052. Report evidence only; not a benchmark case.",
+      "studentFaculty": "CSC",
+      "careerGoal": "data-engineer",
+      "preferredRecommendationTags": [
+        "database",
+        "distributed-systems",
+        "backend-engineering"
+      ],
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "MH1810",
+        "MH1812",
+        "SC4052"
+      ],
+      "choiceSlots": [
+        {
+          "slotId": "y3-s1-mpe1",
+          "courseCode": "SC3xxx",
+          "year": 3,
+          "semester": 1
+        },
+        {
+          "slotId": "y4-s1-mpe2",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 1
+        }
+      ],
+      "curriculumCourses": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "MH1810",
+        "MH1812"
+      ],
+      "baseCaseId": "data-engineer-csc-001",
+      "addedCompletedCourseCodes": [
+        "SC4052"
+      ]
+    },
+    {
+      "caseId": "probe-de-2",
+      "description": "Probe: data-engineer-csc-001 plus completed SC3020, SC4051. Report evidence only; not a benchmark case.",
+      "studentFaculty": "CSC",
+      "careerGoal": "data-engineer",
+      "preferredRecommendationTags": [
+        "database",
+        "distributed-systems",
+        "backend-engineering"
+      ],
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "MH1810",
+        "MH1812",
+        "SC3020",
+        "SC4051"
+      ],
+      "choiceSlots": [
+        {
+          "slotId": "y3-s1-mpe1",
+          "courseCode": "SC3xxx",
+          "year": 3,
+          "semester": 1
+        },
+        {
+          "slotId": "y4-s1-mpe2",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 1
+        }
+      ],
+      "curriculumCourses": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "MH1810",
+        "MH1812"
+      ],
+      "baseCaseId": "data-engineer-csc-001",
+      "addedCompletedCourseCodes": [
+        "SC3020",
+        "SC4051"
+      ]
+    },
+    {
+      "caseId": "probe-de-3",
+      "description": "Probe: data-engineer-csc-002 plus completed SC4023. Report evidence only; not a benchmark case.",
+      "studentFaculty": "CSC",
+      "careerGoal": "data-engineer",
+      "preferredRecommendationTags": [
+        "cloud-computing",
+        "parallel-computing",
+        "database"
+      ],
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3020",
+        "MH1810",
+        "MH1812",
+        "SC4023"
+      ],
+      "choiceSlots": [
+        {
+          "slotId": "y4-s1-mpe1",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 1
+        },
+        {
+          "slotId": "y4-s2-mpe2",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 2
+        }
+      ],
+      "curriculumCourses": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3020",
+        "MH1810",
+        "MH1812"
+      ],
+      "baseCaseId": "data-engineer-csc-002",
+      "addedCompletedCourseCodes": [
+        "SC4023"
+      ]
+    },
+    {
+      "caseId": "probe-de-4",
+      "description": "Probe: data-engineer-csc-002 plus completed SC4052, SC4051. Report evidence only; not a benchmark case.",
+      "studentFaculty": "CSC",
+      "careerGoal": "data-engineer",
+      "preferredRecommendationTags": [
+        "cloud-computing",
+        "parallel-computing",
+        "database"
+      ],
+      "completedCourseCodes": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3020",
+        "MH1810",
+        "MH1812",
+        "SC4052",
+        "SC4051"
+      ],
+      "choiceSlots": [
+        {
+          "slotId": "y4-s1-mpe1",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 1
+        },
+        {
+          "slotId": "y4-s2-mpe2",
+          "courseCode": "SC4xxx",
+          "year": 4,
+          "semester": 2
+        }
+      ],
+      "curriculumCourses": [
+        "SC1003",
+        "SC1004",
+        "SC1005",
+        "SC1006",
+        "SC1007",
+        "SC1015",
+        "SC2000",
+        "SC2001",
+        "SC2002",
+        "SC2005",
+        "SC2006",
+        "SC2008",
+        "SC2207",
+        "SC3020",
+        "MH1810",
+        "MH1812"
+      ],
+      "baseCaseId": "data-engineer-csc-002",
+      "addedCompletedCourseCodes": [
+        "SC4052",
+        "SC4051"
+      ]
+    }
+  ]
+}

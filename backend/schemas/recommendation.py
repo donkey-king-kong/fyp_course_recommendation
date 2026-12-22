@@ -252,16 +252,29 @@ class RecommendationScoreBreakdown(BaseModel):
         ),
         examples=[3],
     )
+    priorLearningAdjustment: int = Field(
+        default=0,
+        ge=-3,
+        le=4,
+        description=(
+            "Prior-learning adjustment (-3 to +4) already included in finalScore. Positive when the "
+            "course goes deeper into a role skill that completed courses only introduced; negative "
+            "when it only repeats skills they already cover at introductory depth. It treats completed "
+            "courses as likely prior learning, not mastery, and is applied after the score gates. "
+            "Always 0 for interest picks, other careers and when the factor is off."
+        ),
+        examples=[2],
+    )
     finalScore: int = Field(
         description=(
             "Final score used for ranking after all deterministic components are applied, "
-            "including marketBonus."
+            "including marketBonus and priorLearningAdjustment."
         ),
         examples=[53],
     )
 
 RecommendationExplanationFactKind = Literal[
-    "career", "interest", "faculty", "mpe", "readiness", "unlock", "job-market"
+    "career", "interest", "faculty", "mpe", "readiness", "unlock", "job-market", "prior-learning"
 ]
 
 class RecommendationExplanationFact(BaseModel):
@@ -414,6 +427,20 @@ class RecommendationMarketFactor(BaseModel):
         examples=[["entry"]],
     )
 
+class RecommendationPriorLearningFactor(BaseModel):
+    status: Literal["enabled", "disabled"] = Field(
+        description=(
+            "'enabled' when completed courses could adjust career picks for this career goal. "
+            "'disabled' when the backend switch is off or the career is outside the pilot."
+        ),
+        examples=["enabled"],
+    )
+    careers: list[str] = Field(
+        default_factory=list,
+        description="Career goals the prior-learning factor applies to.",
+        examples=[["software-engineer", "data-engineer"]],
+    )
+
 class RecommendationResponse(BaseModel):
     careerGoal: str
     recommendations: list[CourseRecommendation] = Field(
@@ -431,6 +458,13 @@ class RecommendationResponse(BaseModel):
         description=(
             "How the job-market bonus was handled for this response. Omitted (null) only when the "
             "request returned early, for example for an unsupported career goal."
+        ),
+    )
+    priorLearningFactor: Optional[RecommendationPriorLearningFactor] = Field(
+        default=None,
+        description=(
+            "Whether prior learning could adjust this response. Omitted (null) only for an "
+            "unsupported career goal."
         ),
     )
 
@@ -498,6 +532,10 @@ class RecommendationResponse(BaseModel):
                     "runIds": [1],
                     "postings": 80,
                     "seniorityLevels": ["entry"],
+                },
+                "priorLearningFactor": {
+                    "status": "enabled",
+                    "careers": ["software-engineer", "data-engineer"],
                 },
             }
         }

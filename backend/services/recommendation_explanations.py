@@ -4,6 +4,7 @@ from typing import Optional
 from backend.schemas.recommendation import RecommendationExplanationFact, RecommendationMarketDetail
 from backend.services.job_market_factor import SOURCE_LABELS, CourseMarketResult, MarketFactorData
 from backend.services.job_market_settings import describe_seniority_levels
+from backend.services.prior_learning_factor import KIND_OVERLAP, KIND_PROGRESSION, CoursePriorResult
 
 # Small pure helpers that turn the ranking inputs into plain-English facts for the student.
 # Each fact reuses the same condition as build_recommendation_reason, so a fact never claims
@@ -93,6 +94,35 @@ def build_market_fact(
         f"on {source} mention {result.skill_label}{collected}.",
     )
 
+# Skill labels are lower-cased mid-sentence, but acronyms such as "SQL databases" keep their case.
+def lower_first_word(label: str) -> str:
+    return label[0].lower() + label[1:] if label[1:2].islower() else label
+
+def join_with_and(items: list[str]) -> str:
+    return items[0] if len(items) == 1 else f"{', '.join(items[:-1])} and {items[-1]}"
+
+# Hedged on purpose: a completed course shows likely exposure, not mastery.
+def build_prior_learning_fact(result: CoursePriorResult) -> Optional[RecommendationExplanationFact]:
+    if result.adjustment == 0 or not result.skills:
+        return None
+
+    skills = join_with_and([lower_first_word(label) for label, _ in result.skills])
+    courses = join_with_and(sorted({course_code for _, course_code in result.skills}))
+
+    if result.kind == KIND_PROGRESSION:
+        return make_fact(
+            "prior-learning",
+            f"Goes deeper into {skills}, which you likely met at an introductory level in {courses}.",
+        )
+
+    if result.kind == KIND_OVERLAP:
+        return make_fact(
+            "prior-learning",
+            f"Mostly repeats {skills}, which {courses} (completed) already covered at this level.",
+        )
+
+    return None
+
 def build_market_detail(
     result: CourseMarketResult,
     market: MarketFactorData,
@@ -140,7 +170,7 @@ def build_unlock_fact(unlock_value: int) -> Optional[RecommendationExplanationFa
 
     return make_fact("unlock", f"Opens up {unlock_value} later {noun} in your curriculum.")
 
-# Order: career or interest, job-market, readiness, mpe, faculty, unlock.
+# Order: career or interest, prior-learning, job-market, readiness, mpe, faculty, unlock.
 def build_career_pick_facts(
     career_label: str,
     career_skill: Optional[tuple[str, str, float]],
@@ -155,12 +185,14 @@ def build_career_pick_facts(
     unlock_value: int,
     market_result: CourseMarketResult,
     market: MarketFactorData,
+    prior_result: CoursePriorResult,
 ) -> list[RecommendationExplanationFact]:
     facts = [build_career_fact(career_label, career_skill, fallback_signals)]
 
     if preference_boost > 0:
         facts.append(make_fact("interest", "Also matches the interests you selected."))
 
+    facts.append(build_prior_learning_fact(prior_result))
     facts.append(build_market_fact(market_result, market, career_label))
     facts.append(build_readiness_fact(
         readiness_status,
