@@ -129,6 +129,7 @@ None.
 Recorded only; nothing else was changed.
 
 1. **Open question: is `CZ4125` the former code of `SC4025`?** NTUMods lists none, so this is unconfirmed. The old `SC4025` catalog description is word for word the `CZ4125` "Developing Data Products" description, which points that way. It matters for duplicate filtering: a student who completed `CZ4125` could still be shown `SC4025`.
+   **Owner decision (2026-12-22):** `CZ4125` is definitely an old code, but the owner cannot tell whether it is the same course. Because `SC4025` has been redesigned as a product management course, the two are treated as different courses. `CZ4125` stays out of `PREREQUISITE_EQUIVALENTS` and the duplicate filter, so a student who passed `CZ4125` can still be offered `SC4025`. Revisit this only if NTU states a mutual exclusion.
 2. **Open question: are other catalog entries stale in the same way?** After this fix, 8 courses have a `data/modules.json` title that differs from the catalog title once case, punctuation and `&`/"and" are normalised. There were 9 before, including `SC4025`. They are not judged here.
 
    | Course | `data/modules.json` | Catalog |
