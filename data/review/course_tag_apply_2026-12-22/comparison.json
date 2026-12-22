@@ -1,0 +1,4231 @@
+{
+ "responsesCompared": 228,
+ "highEffect": {
+  "from": "stage0",
+  "to": "stage1",
+  "changedSlotCount": 16,
+  "perCareer": {
+   "ai-ml-engineer": {
+    "totalSlots": 63,
+    "changedSlots": 3
+   },
+   "cloud-platform-engineer": {
+    "totalSlots": 61,
+    "changedSlots": 0
+   },
+   "cybersecurity-engineer": {
+    "totalSlots": 65,
+    "changedSlots": 3
+   },
+   "data-engineer": {
+    "totalSlots": 58,
+    "changedSlots": 4
+   },
+   "data-scientist": {
+    "totalSlots": 64,
+    "changedSlots": 2
+   },
+   "software-engineer": {
+    "totalSlots": 102,
+    "changedSlots": 4
+   }
+  },
+  "changedSlots": [
+   {
+    "source": "benchmark",
+    "key": "ai-ml-engineer-csc-001",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "courseBefore": "SC4061",
+    "courseAfter": "SC4002",
+    "scoreBefore": 74,
+    "scoreAfter": 72,
+    "removedTags": [
+     "SC4061 programming"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4061 candidate score 74 -> 72; SC4002 candidate score 72 -> 72"
+   },
+   {
+    "source": "benchmark",
+    "key": "software-engineer-csc-003",
+    "career": "software-engineer",
+    "slot": "y4-s2-bde1",
+    "courseBefore": "SC4053",
+    "courseAfter": "SC4063",
+    "scoreBefore": 44,
+    "scoreAfter": 44,
+    "removedTags": [
+     "SC4053 networks"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4053 candidate score 44 -> 39; SC4063 candidate score 44 -> 44"
+   },
+   {
+    "source": "benchmark",
+    "key": "software-engineer-csc-013",
+    "career": "software-engineer",
+    "slot": "y4-s2-mpe2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4017",
+    "scoreBefore": 37,
+    "scoreAfter": 34,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 37 -> none; SC4017 candidate score 34 -> 34"
+   },
+   {
+    "source": "counterfactual",
+    "key": "ai-ml-engineer-csc-001#6",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "courseBefore": "SC4061",
+    "courseAfter": "SC4002",
+    "scoreBefore": 74,
+    "scoreAfter": 72,
+    "removedTags": [
+     "SC4061 programming"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4061 candidate score 74 -> 72; SC4002 candidate score 72 -> 72"
+   },
+   {
+    "source": "counterfactual",
+    "key": "ai-ml-engineer-csc-001#7",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "courseBefore": "SC4061",
+    "courseAfter": "SC4002",
+    "scoreBefore": 74,
+    "scoreAfter": 72,
+    "removedTags": [
+     "SC4061 programming"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4061 candidate score 74 -> 72; SC4002 candidate score 72 -> 72"
+   },
+   {
+    "source": "grid",
+    "key": "cybersecurity-engineer/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "cybersecurity-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4011",
+    "courseAfter": "SC4012",
+    "scoreBefore": 52,
+    "scoreAfter": 51,
+    "removedTags": [
+     "SC4011 networks"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4011 candidate score 52 -> 47; SC4012 candidate score 51 -> 51"
+   },
+   {
+    "source": "grid",
+    "key": "cybersecurity-engineer/SC4-BDE-BDE/Y2-end/none",
+    "career": "cybersecurity-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4011",
+    "courseAfter": "SC3010",
+    "scoreBefore": 35,
+    "scoreAfter": 33,
+    "removedTags": [
+     "SC4011 networks"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4011 candidate score 35 -> 33; SC3010 candidate score 33 -> 33"
+   },
+   {
+    "source": "grid",
+    "key": "cybersecurity-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "cybersecurity-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4011",
+    "courseAfter": "SC4012",
+    "scoreBefore": 52,
+    "scoreAfter": 51,
+    "removedTags": [
+     "SC4011 networks"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4011 candidate score 52 -> 47; SC4012 candidate score 51 -> 51"
+   },
+   {
+    "source": "grid",
+    "key": "data-engineer/BDE-only/Y2-end/aligned",
+    "career": "data-engineer",
+    "slot": "audit-slot-2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4052",
+    "scoreBefore": 47,
+    "scoreAfter": 35,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 47 -> none; SC4052 candidate score 35 -> 35"
+   },
+   {
+    "source": "grid",
+    "key": "data-engineer/BDE-only/Y4-end/aligned",
+    "career": "data-engineer",
+    "slot": "audit-slot-2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4052",
+    "scoreBefore": 47,
+    "scoreAfter": 35,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 47 -> none; SC4052 candidate score 35 -> 35"
+   },
+   {
+    "source": "grid",
+    "key": "data-engineer/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "data-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4052",
+    "scoreBefore": 47,
+    "scoreAfter": 35,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 47 -> none; SC4052 candidate score 35 -> 35"
+   },
+   {
+    "source": "grid",
+    "key": "data-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "data-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4052",
+    "scoreBefore": 47,
+    "scoreAfter": 35,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 47 -> none; SC4052 candidate score 35 -> 35"
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4021",
+    "courseAfter": "SC3021",
+    "scoreBefore": 34,
+    "scoreAfter": 33,
+    "removedTags": [
+     "SC4021 artificial-intelligence"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4021 candidate score 34 -> none; SC3021 candidate score 33 -> 33"
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4021",
+    "courseAfter": "SC3021",
+    "scoreBefore": 34,
+    "scoreAfter": 33,
+    "removedTags": [
+     "SC4021 artificial-intelligence"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4021 candidate score 34 -> none; SC3021 candidate score 33 -> 33"
+   },
+   {
+    "source": "grid",
+    "key": "software-engineer/BDE-only/Y2-end/conflicting",
+    "career": "software-engineer",
+    "slot": "audit-slot-2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4017",
+    "scoreBefore": 42,
+    "scoreAfter": 39,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 42 -> none; SC4017 candidate score 39 -> 39"
+   },
+   {
+    "source": "grid",
+    "key": "software-engineer/BDE-only/Y4-end/conflicting",
+    "career": "software-engineer",
+    "slot": "audit-slot-2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4017",
+    "scoreBefore": 42,
+    "scoreAfter": 39,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 42 -> none; SC4017 candidate score 39 -> 39"
+   }
+  ],
+  "unchangedPicksWithScoreChange": [
+   {
+    "source": "benchmark",
+    "key": "ai-ml-engineer-csc-002",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s2-mpe1",
+    "course": "SC4061",
+    "scoreBefore": 62,
+    "scoreAfter": 60,
+    "difference": -2
+   },
+   {
+    "source": "benchmark",
+    "key": "data-scientist-csc-002",
+    "career": "data-scientist",
+    "slot": "y4-s1-mpe1",
+    "course": "SC4020",
+    "scoreBefore": 75,
+    "scoreAfter": 63,
+    "difference": -12
+   },
+   {
+    "source": "counterfactual",
+    "key": "cybersecurity-engineer-csc-001#14",
+    "career": "cybersecurity-engineer",
+    "slot": "y4-s2-mpe2",
+    "course": "SC4014",
+    "scoreBefore": 58,
+    "scoreAfter": 52,
+    "difference": -6
+   },
+   {
+    "source": "counterfactual",
+    "key": "software-engineer-csc-009#5",
+    "career": "software-engineer",
+    "slot": "y4-s1-mpe1",
+    "course": "SC4053",
+    "scoreBefore": 60,
+    "scoreAfter": 55,
+    "difference": -5
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4061",
+    "scoreBefore": 62,
+    "scoreAfter": 60,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4061",
+    "scoreBefore": 41,
+    "scoreAfter": 39,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4061",
+    "scoreBefore": 62,
+    "scoreAfter": 60,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "course": "SC4061",
+    "scoreBefore": 41,
+    "scoreAfter": 39,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4061",
+    "scoreBefore": 41,
+    "scoreAfter": 39,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "cybersecurity-engineer/SC4-BDE-BDE/Y4-end/none",
+    "career": "cybersecurity-engineer",
+    "slot": "audit-slot-3",
+    "course": "SC4011",
+    "scoreBefore": 35,
+    "scoreAfter": 33,
+    "difference": -2
+   }
+  ],
+  "explanationFacts": {
+   "factsOrSignalsStillNamingARemovedTag": [],
+   "replacedOnUnchangedPicks": [
+    {
+     "course": "SC4011",
+     "career": "cybersecurity-engineer",
+     "gone": "Involves networks, which supports networks and systems security for Cybersecurity Engineer roles.",
+     "new": "Covers cybersecurity, a core part of security analysis and defence for Cybersecurity Engineer roles.",
+     "picks": 1
+    }
+   ]
+  },
+  "safety": {
+   "checkedResponses": 228,
+   "contractAndExclusionViolations": [],
+   "openSlots": {
+    "before": 4,
+    "after": 4
+   },
+   "openSlotDifferences": [],
+   "benchmarkSupplementaryViolations": 0
+  },
+  "benchmarkMetrics": {
+   "metrics": {
+    "k": {
+     "before": 5,
+     "after": 5
+    },
+    "supplementaryViolationCount": {
+     "before": 0,
+     "after": 0
+    },
+    "caseCount": {
+     "before": 24,
+     "after": 24
+    },
+    "caseCoverage": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "totalPredictionsEvaluated": {
+     "before": 53,
+     "after": 53
+    },
+    "averagePrecisionAtK": {
+     "before": 0.325,
+     "after": 0.3166666666666667
+    },
+    "averageNdcgAtK": {
+     "before": 0.5198048325455671,
+     "after": 0.5139699782160941
+    },
+    "averagePrecisionAtReturned": {
+     "before": 0.7604166666666666,
+     "after": 0.7465277777777778
+    },
+    "averageNdcgAtReturned": {
+     "before": 0.7260824207634186,
+     "after": 0.7190116322415131
+    },
+    "averageSlotFillRate": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "averageExplanationCoverage": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "averageExplanationFidelity": {
+     "before": 0.4782608695652174,
+     "after": 0.4782608695652174
+    },
+    "averageSkillAreaDiversityAtK": {
+     "before": 1.625,
+     "after": 1.5833333333333333
+    },
+    "oldCodeExposure": {
+     "before": 0,
+     "after": 0
+    },
+    "averageConstraintValidity": {
+     "before": 1.0,
+     "after": 1.0
+    }
+   },
+   "casesWithDifferences": [
+    {
+     "caseId": "software-engineer-csc-003",
+     "before": {
+      "caseId": "software-engineer-csc-003",
+      "recommendationCount": 3,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4010",
+        "score": 62.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4012",
+        "score": 46.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       },
+       {
+        "courseCode": "SC4053",
+        "score": 44.0,
+        "matchedChoiceSlotId": "y4-s2-bde1"
+       }
+      ],
+      "precisionAtK": 0.4,
+      "ndcgAtK": 0.5601460156294084,
+      "precisionAtReturned": 0.6666666666666666,
+      "ndcgAtReturned": 0.6787956981029196,
+      "expectedSlotCount": 3,
+      "assignedSlotCount": 3,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 3,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 3,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "software-engineer-csc-003",
+      "recommendationCount": 3,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4010",
+        "score": 62.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4012",
+        "score": 46.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       },
+       {
+        "courseCode": "SC4063",
+        "score": 44.0,
+        "matchedChoiceSlotId": "y4-s2-bde1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.4201095117220563,
+      "precisionAtReturned": 0.3333333333333333,
+      "ndcgAtReturned": 0.5090967735771897,
+      "expectedSlotCount": 3,
+      "assignedSlotCount": 3,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 3,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    },
+    {
+     "caseId": "software-engineer-csc-013",
+     "before": {
+      "caseId": "software-engineer-csc-013",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4052",
+        "score": 44.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4020",
+        "score": 37.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       }
+      ],
+      "precisionAtK": 0.0,
+      "ndcgAtK": 0.0,
+      "precisionAtReturned": 0.0,
+      "ndcgAtReturned": 0.0,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": null,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "software-engineer-csc-013",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4052",
+        "score": 44.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4017",
+        "score": 34.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       }
+      ],
+      "precisionAtK": 0.0,
+      "ndcgAtK": 0.0,
+      "precisionAtReturned": 0.0,
+      "ndcgAtReturned": 0.0,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": null,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    },
+    {
+     "caseId": "ai-ml-engineer-csc-001",
+     "before": {
+      "caseId": "ai-ml-engineer-csc-001",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4061",
+        "score": 74.0,
+        "matchedChoiceSlotId": "y4-s1-mpe2"
+       },
+       {
+        "courseCode": "SC3021",
+        "score": 19.0,
+        "matchedChoiceSlotId": "y3-s2-mpe1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.5084627086233304,
+      "precisionAtReturned": 0.5,
+      "ndcgAtReturned": 0.7420981285103057,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "ai-ml-engineer-csc-001",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4002",
+        "score": 72.0,
+        "matchedChoiceSlotId": "y4-s1-mpe2"
+       },
+       {
+        "courseCode": "SC3021",
+        "score": 19.0,
+        "matchedChoiceSlotId": "y3-s2-mpe1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.5084627086233304,
+      "precisionAtReturned": 0.5,
+      "ndcgAtReturned": 0.7420981285103057,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    },
+    {
+     "caseId": "ai-ml-engineer-csc-002",
+     "before": {
+      "caseId": "ai-ml-engineer-csc-002",
+      "recommendationCount": 1,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4061",
+        "score": 62.0,
+        "matchedChoiceSlotId": "y4-s2-mpe1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.2656801787580439,
+      "precisionAtReturned": 1.0,
+      "ndcgAtReturned": 0.6666666666666666,
+      "expectedSlotCount": 1,
+      "assignedSlotCount": 1,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 1,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 1,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "ai-ml-engineer-csc-002",
+      "recommendationCount": 1,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4061",
+        "score": 60.0,
+        "matchedChoiceSlotId": "y4-s2-mpe1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.2656801787580439,
+      "precisionAtReturned": 1.0,
+      "ndcgAtReturned": 0.6666666666666666,
+      "expectedSlotCount": 1,
+      "assignedSlotCount": 1,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 1,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 1,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    },
+    {
+     "caseId": "data-scientist-csc-002",
+     "before": {
+      "caseId": "data-scientist-csc-002",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4020",
+        "score": 75.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4023",
+        "score": 56.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       }
+      ],
+      "precisionAtK": 0.4,
+      "ndcgAtK": 0.5968159055246046,
+      "precisionAtReturned": 1.0,
+      "ndcgAtReturned": 0.8710490642551529,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.5,
+      "skillAreaDiversityAtK": 1,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "data-scientist-csc-002",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4020",
+        "score": 63.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4023",
+        "score": 56.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       }
+      ],
+      "precisionAtK": 0.4,
+      "ndcgAtK": 0.5968159055246046,
+      "precisionAtReturned": 1.0,
+      "ndcgAtReturned": 0.8710490642551529,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.5,
+      "skillAreaDiversityAtK": 1,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    }
+   ]
+  },
+  "otherCaptures": {
+   "stage0": {
+    "gridCells": 180,
+    "gridSupplementaryViolations": 0,
+    "gridInvariantViolations": 0,
+    "gridEmptySlots": 0,
+    "positionedScenarios": 9,
+    "positionedViolations": 0,
+    "counterfactual": {
+     "totalChecks": 8,
+     "passed": 7,
+     "failed": 0,
+     "inconclusive": 1,
+     "supplementaryViolationCount": 0
+    }
+   },
+   "stage1": {
+    "gridCells": 180,
+    "gridSupplementaryViolations": 0,
+    "gridInvariantViolations": 0,
+    "gridEmptySlots": 0,
+    "positionedScenarios": 9,
+    "positionedViolations": 0,
+    "counterfactual": {
+     "totalChecks": 8,
+     "passed": 7,
+     "failed": 0,
+     "inconclusive": 1,
+     "supplementaryViolationCount": 0
+    }
+   }
+  }
+ },
+ "mediumEffect": {
+  "from": "stage1",
+  "to": "stage2",
+  "changedSlotCount": 0,
+  "perCareer": {
+   "ai-ml-engineer": {
+    "totalSlots": 63,
+    "changedSlots": 0
+   },
+   "cloud-platform-engineer": {
+    "totalSlots": 61,
+    "changedSlots": 0
+   },
+   "cybersecurity-engineer": {
+    "totalSlots": 65,
+    "changedSlots": 0
+   },
+   "data-engineer": {
+    "totalSlots": 58,
+    "changedSlots": 0
+   },
+   "data-scientist": {
+    "totalSlots": 64,
+    "changedSlots": 0
+   },
+   "software-engineer": {
+    "totalSlots": 102,
+    "changedSlots": 0
+   }
+  },
+  "changedSlots": [],
+  "unchangedPicksWithScoreChange": [],
+  "explanationFacts": {
+   "factsOrSignalsStillNamingARemovedTag": [],
+   "replacedOnUnchangedPicks": []
+  },
+  "safety": {
+   "checkedResponses": 228,
+   "contractAndExclusionViolations": [],
+   "openSlots": {
+    "before": 4,
+    "after": 4
+   },
+   "openSlotDifferences": [],
+   "benchmarkSupplementaryViolations": 0
+  },
+  "benchmarkMetrics": {
+   "metrics": {
+    "k": {
+     "before": 5,
+     "after": 5
+    },
+    "supplementaryViolationCount": {
+     "before": 0,
+     "after": 0
+    },
+    "caseCount": {
+     "before": 24,
+     "after": 24
+    },
+    "caseCoverage": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "totalPredictionsEvaluated": {
+     "before": 53,
+     "after": 53
+    },
+    "averagePrecisionAtK": {
+     "before": 0.3166666666666667,
+     "after": 0.3166666666666667
+    },
+    "averageNdcgAtK": {
+     "before": 0.5139699782160941,
+     "after": 0.5139699782160941
+    },
+    "averagePrecisionAtReturned": {
+     "before": 0.7465277777777778,
+     "after": 0.7465277777777778
+    },
+    "averageNdcgAtReturned": {
+     "before": 0.7190116322415131,
+     "after": 0.7190116322415131
+    },
+    "averageSlotFillRate": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "averageExplanationCoverage": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "averageExplanationFidelity": {
+     "before": 0.4782608695652174,
+     "after": 0.4782608695652174
+    },
+    "averageSkillAreaDiversityAtK": {
+     "before": 1.5833333333333333,
+     "after": 1.5833333333333333
+    },
+    "oldCodeExposure": {
+     "before": 0,
+     "after": 0
+    },
+    "averageConstraintValidity": {
+     "before": 1.0,
+     "after": 1.0
+    }
+   },
+   "casesWithDifferences": []
+  },
+  "otherCaptures": {
+   "stage1": {
+    "gridCells": 180,
+    "gridSupplementaryViolations": 0,
+    "gridInvariantViolations": 0,
+    "gridEmptySlots": 0,
+    "positionedScenarios": 9,
+    "positionedViolations": 0,
+    "counterfactual": {
+     "totalChecks": 8,
+     "passed": 7,
+     "failed": 0,
+     "inconclusive": 1,
+     "supplementaryViolationCount": 0
+    }
+   },
+   "stage2": {
+    "gridCells": 180,
+    "gridSupplementaryViolations": 0,
+    "gridInvariantViolations": 0,
+    "gridEmptySlots": 0,
+    "positionedScenarios": 9,
+    "positionedViolations": 0,
+    "counterfactual": {
+     "totalChecks": 8,
+     "passed": 7,
+     "failed": 0,
+     "inconclusive": 1,
+     "supplementaryViolationCount": 0
+    }
+   }
+  }
+ },
+ "lowEffect": {
+  "from": "stage2",
+  "to": "stage3",
+  "changedSlotCount": 0,
+  "perCareer": {
+   "ai-ml-engineer": {
+    "totalSlots": 63,
+    "changedSlots": 0
+   },
+   "cloud-platform-engineer": {
+    "totalSlots": 61,
+    "changedSlots": 0
+   },
+   "cybersecurity-engineer": {
+    "totalSlots": 65,
+    "changedSlots": 0
+   },
+   "data-engineer": {
+    "totalSlots": 58,
+    "changedSlots": 0
+   },
+   "data-scientist": {
+    "totalSlots": 64,
+    "changedSlots": 0
+   },
+   "software-engineer": {
+    "totalSlots": 102,
+    "changedSlots": 0
+   }
+  },
+  "changedSlots": [],
+  "unchangedPicksWithScoreChange": [],
+  "explanationFacts": {
+   "factsOrSignalsStillNamingARemovedTag": [],
+   "replacedOnUnchangedPicks": []
+  },
+  "safety": {
+   "checkedResponses": 228,
+   "contractAndExclusionViolations": [],
+   "openSlots": {
+    "before": 4,
+    "after": 4
+   },
+   "openSlotDifferences": [],
+   "benchmarkSupplementaryViolations": 0
+  },
+  "benchmarkMetrics": {
+   "metrics": {
+    "k": {
+     "before": 5,
+     "after": 5
+    },
+    "supplementaryViolationCount": {
+     "before": 0,
+     "after": 0
+    },
+    "caseCount": {
+     "before": 24,
+     "after": 24
+    },
+    "caseCoverage": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "totalPredictionsEvaluated": {
+     "before": 53,
+     "after": 53
+    },
+    "averagePrecisionAtK": {
+     "before": 0.3166666666666667,
+     "after": 0.3166666666666667
+    },
+    "averageNdcgAtK": {
+     "before": 0.5139699782160941,
+     "after": 0.5139699782160941
+    },
+    "averagePrecisionAtReturned": {
+     "before": 0.7465277777777778,
+     "after": 0.7465277777777778
+    },
+    "averageNdcgAtReturned": {
+     "before": 0.7190116322415131,
+     "after": 0.7190116322415131
+    },
+    "averageSlotFillRate": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "averageExplanationCoverage": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "averageExplanationFidelity": {
+     "before": 0.4782608695652174,
+     "after": 0.4782608695652174
+    },
+    "averageSkillAreaDiversityAtK": {
+     "before": 1.5833333333333333,
+     "after": 1.5833333333333333
+    },
+    "oldCodeExposure": {
+     "before": 0,
+     "after": 0
+    },
+    "averageConstraintValidity": {
+     "before": 1.0,
+     "after": 1.0
+    }
+   },
+   "casesWithDifferences": []
+  },
+  "otherCaptures": {
+   "stage2": {
+    "gridCells": 180,
+    "gridSupplementaryViolations": 0,
+    "gridInvariantViolations": 0,
+    "gridEmptySlots": 0,
+    "positionedScenarios": 9,
+    "positionedViolations": 0,
+    "counterfactual": {
+     "totalChecks": 8,
+     "passed": 7,
+     "failed": 0,
+     "inconclusive": 1,
+     "supplementaryViolationCount": 0
+    }
+   },
+   "stage3": {
+    "gridCells": 180,
+    "gridSupplementaryViolations": 0,
+    "gridInvariantViolations": 0,
+    "gridEmptySlots": 0,
+    "positionedScenarios": 9,
+    "positionedViolations": 0,
+    "counterfactual": {
+     "totalChecks": 8,
+     "passed": 7,
+     "failed": 0,
+     "inconclusive": 1,
+     "supplementaryViolationCount": 0
+    }
+   }
+  }
+ },
+ "net": {
+  "from": "stage0",
+  "to": "stage3",
+  "changedSlotCount": 16,
+  "perCareer": {
+   "ai-ml-engineer": {
+    "totalSlots": 63,
+    "changedSlots": 3
+   },
+   "cloud-platform-engineer": {
+    "totalSlots": 61,
+    "changedSlots": 0
+   },
+   "cybersecurity-engineer": {
+    "totalSlots": 65,
+    "changedSlots": 3
+   },
+   "data-engineer": {
+    "totalSlots": 58,
+    "changedSlots": 4
+   },
+   "data-scientist": {
+    "totalSlots": 64,
+    "changedSlots": 2
+   },
+   "software-engineer": {
+    "totalSlots": 102,
+    "changedSlots": 4
+   }
+  },
+  "changedSlots": [
+   {
+    "source": "benchmark",
+    "key": "ai-ml-engineer-csc-001",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "courseBefore": "SC4061",
+    "courseAfter": "SC4002",
+    "scoreBefore": 74,
+    "scoreAfter": 72,
+    "removedTags": [
+     "SC4061 programming"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4061 candidate score 74 -> 72; SC4002 candidate score 72 -> 72"
+   },
+   {
+    "source": "benchmark",
+    "key": "software-engineer-csc-003",
+    "career": "software-engineer",
+    "slot": "y4-s2-bde1",
+    "courseBefore": "SC4053",
+    "courseAfter": "SC4063",
+    "scoreBefore": 44,
+    "scoreAfter": 44,
+    "removedTags": [
+     "SC4053 networks"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4053 candidate score 44 -> 39; SC4063 candidate score 44 -> 44"
+   },
+   {
+    "source": "benchmark",
+    "key": "software-engineer-csc-013",
+    "career": "software-engineer",
+    "slot": "y4-s2-mpe2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4017",
+    "scoreBefore": 37,
+    "scoreAfter": 34,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 37 -> none; SC4017 candidate score 34 -> 34"
+   },
+   {
+    "source": "counterfactual",
+    "key": "ai-ml-engineer-csc-001#6",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "courseBefore": "SC4061",
+    "courseAfter": "SC4002",
+    "scoreBefore": 74,
+    "scoreAfter": 72,
+    "removedTags": [
+     "SC4061 programming"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4061 candidate score 74 -> 72; SC4002 candidate score 72 -> 72"
+   },
+   {
+    "source": "counterfactual",
+    "key": "ai-ml-engineer-csc-001#7",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "courseBefore": "SC4061",
+    "courseAfter": "SC4002",
+    "scoreBefore": 74,
+    "scoreAfter": 72,
+    "removedTags": [
+     "SC4061 programming"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4061 candidate score 74 -> 72; SC4002 candidate score 72 -> 72"
+   },
+   {
+    "source": "grid",
+    "key": "cybersecurity-engineer/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "cybersecurity-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4011",
+    "courseAfter": "SC4012",
+    "scoreBefore": 52,
+    "scoreAfter": 51,
+    "removedTags": [
+     "SC4011 networks"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4011 candidate score 52 -> 47; SC4012 candidate score 51 -> 51"
+   },
+   {
+    "source": "grid",
+    "key": "cybersecurity-engineer/SC4-BDE-BDE/Y2-end/none",
+    "career": "cybersecurity-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4011",
+    "courseAfter": "SC3010",
+    "scoreBefore": 35,
+    "scoreAfter": 33,
+    "removedTags": [
+     "SC4011 networks"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4011 candidate score 35 -> 33; SC3010 candidate score 33 -> 33"
+   },
+   {
+    "source": "grid",
+    "key": "cybersecurity-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "cybersecurity-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4011",
+    "courseAfter": "SC4012",
+    "scoreBefore": 52,
+    "scoreAfter": 51,
+    "removedTags": [
+     "SC4011 networks"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4011 candidate score 52 -> 47; SC4012 candidate score 51 -> 51"
+   },
+   {
+    "source": "grid",
+    "key": "data-engineer/BDE-only/Y2-end/aligned",
+    "career": "data-engineer",
+    "slot": "audit-slot-2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4052",
+    "scoreBefore": 47,
+    "scoreAfter": 35,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 47 -> none; SC4052 candidate score 35 -> 35"
+   },
+   {
+    "source": "grid",
+    "key": "data-engineer/BDE-only/Y4-end/aligned",
+    "career": "data-engineer",
+    "slot": "audit-slot-2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4052",
+    "scoreBefore": 47,
+    "scoreAfter": 35,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 47 -> none; SC4052 candidate score 35 -> 35"
+   },
+   {
+    "source": "grid",
+    "key": "data-engineer/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "data-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4052",
+    "scoreBefore": 47,
+    "scoreAfter": 35,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 47 -> none; SC4052 candidate score 35 -> 35"
+   },
+   {
+    "source": "grid",
+    "key": "data-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "data-engineer",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4052",
+    "scoreBefore": 47,
+    "scoreAfter": 35,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 47 -> none; SC4052 candidate score 35 -> 35"
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4021",
+    "courseAfter": "SC3021",
+    "scoreBefore": 34,
+    "scoreAfter": 33,
+    "removedTags": [
+     "SC4021 artificial-intelligence"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4021 candidate score 34 -> none; SC3021 candidate score 33 -> 33"
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "courseBefore": "SC4021",
+    "courseAfter": "SC3021",
+    "scoreBefore": 34,
+    "scoreAfter": 33,
+    "removedTags": [
+     "SC4021 artificial-intelligence"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4021 candidate score 34 -> none; SC3021 candidate score 33 -> 33"
+   },
+   {
+    "source": "grid",
+    "key": "software-engineer/BDE-only/Y2-end/conflicting",
+    "career": "software-engineer",
+    "slot": "audit-slot-2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4017",
+    "scoreBefore": 42,
+    "scoreAfter": 39,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 42 -> none; SC4017 candidate score 39 -> 39"
+   },
+   {
+    "source": "grid",
+    "key": "software-engineer/BDE-only/Y4-end/conflicting",
+    "career": "software-engineer",
+    "slot": "audit-slot-2",
+    "courseBefore": "SC4020",
+    "courseAfter": "SC4017",
+    "scoreBefore": 42,
+    "scoreAfter": 39,
+    "removedTags": [
+     "SC4020 database"
+    ],
+    "removedTagsNeeded": "single",
+    "reason": "SC4020 candidate score 42 -> none; SC4017 candidate score 39 -> 39"
+   }
+  ],
+  "unchangedPicksWithScoreChange": [
+   {
+    "source": "benchmark",
+    "key": "ai-ml-engineer-csc-002",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s2-mpe1",
+    "course": "SC4061",
+    "scoreBefore": 62,
+    "scoreAfter": 60,
+    "difference": -2
+   },
+   {
+    "source": "benchmark",
+    "key": "data-scientist-csc-002",
+    "career": "data-scientist",
+    "slot": "y4-s1-mpe1",
+    "course": "SC4020",
+    "scoreBefore": 75,
+    "scoreAfter": 63,
+    "difference": -12
+   },
+   {
+    "source": "counterfactual",
+    "key": "cybersecurity-engineer-csc-001#14",
+    "career": "cybersecurity-engineer",
+    "slot": "y4-s2-mpe2",
+    "course": "SC4014",
+    "scoreBefore": 58,
+    "scoreAfter": 52,
+    "difference": -6
+   },
+   {
+    "source": "counterfactual",
+    "key": "software-engineer-csc-009#5",
+    "career": "software-engineer",
+    "slot": "y4-s1-mpe1",
+    "course": "SC4053",
+    "scoreBefore": 60,
+    "scoreAfter": 55,
+    "difference": -5
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4061",
+    "scoreBefore": 62,
+    "scoreAfter": 60,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4061",
+    "scoreBefore": 41,
+    "scoreAfter": 39,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4061",
+    "scoreBefore": 62,
+    "scoreAfter": 60,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "course": "SC4061",
+    "scoreBefore": 41,
+    "scoreAfter": 39,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "course": "SC4061",
+    "scoreBefore": 41,
+    "scoreAfter": 39,
+    "difference": -2
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 62,
+    "scoreAfter": 61,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "course": "SC4001",
+    "scoreBefore": 41,
+    "scoreAfter": 40,
+    "difference": -1
+   },
+   {
+    "source": "grid",
+    "key": "cybersecurity-engineer/SC4-BDE-BDE/Y4-end/none",
+    "career": "cybersecurity-engineer",
+    "slot": "audit-slot-3",
+    "course": "SC4011",
+    "scoreBefore": 35,
+    "scoreAfter": 33,
+    "difference": -2
+   }
+  ],
+  "explanationFacts": {
+   "factsOrSignalsStillNamingARemovedTag": [],
+   "replacedOnUnchangedPicks": [
+    {
+     "course": "SC4011",
+     "career": "cybersecurity-engineer",
+     "gone": "Involves networks, which supports networks and systems security for Cybersecurity Engineer roles.",
+     "new": "Covers cybersecurity, a core part of security analysis and defence for Cybersecurity Engineer roles.",
+     "picks": 1
+    }
+   ]
+  },
+  "safety": {
+   "checkedResponses": 228,
+   "contractAndExclusionViolations": [],
+   "openSlots": {
+    "before": 4,
+    "after": 4
+   },
+   "openSlotDifferences": [],
+   "benchmarkSupplementaryViolations": 0
+  },
+  "benchmarkMetrics": {
+   "metrics": {
+    "k": {
+     "before": 5,
+     "after": 5
+    },
+    "supplementaryViolationCount": {
+     "before": 0,
+     "after": 0
+    },
+    "caseCount": {
+     "before": 24,
+     "after": 24
+    },
+    "caseCoverage": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "totalPredictionsEvaluated": {
+     "before": 53,
+     "after": 53
+    },
+    "averagePrecisionAtK": {
+     "before": 0.325,
+     "after": 0.3166666666666667
+    },
+    "averageNdcgAtK": {
+     "before": 0.5198048325455671,
+     "after": 0.5139699782160941
+    },
+    "averagePrecisionAtReturned": {
+     "before": 0.7604166666666666,
+     "after": 0.7465277777777778
+    },
+    "averageNdcgAtReturned": {
+     "before": 0.7260824207634186,
+     "after": 0.7190116322415131
+    },
+    "averageSlotFillRate": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "averageExplanationCoverage": {
+     "before": 1.0,
+     "after": 1.0
+    },
+    "averageExplanationFidelity": {
+     "before": 0.4782608695652174,
+     "after": 0.4782608695652174
+    },
+    "averageSkillAreaDiversityAtK": {
+     "before": 1.625,
+     "after": 1.5833333333333333
+    },
+    "oldCodeExposure": {
+     "before": 0,
+     "after": 0
+    },
+    "averageConstraintValidity": {
+     "before": 1.0,
+     "after": 1.0
+    }
+   },
+   "casesWithDifferences": [
+    {
+     "caseId": "software-engineer-csc-003",
+     "before": {
+      "caseId": "software-engineer-csc-003",
+      "recommendationCount": 3,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4010",
+        "score": 62.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4012",
+        "score": 46.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       },
+       {
+        "courseCode": "SC4053",
+        "score": 44.0,
+        "matchedChoiceSlotId": "y4-s2-bde1"
+       }
+      ],
+      "precisionAtK": 0.4,
+      "ndcgAtK": 0.5601460156294084,
+      "precisionAtReturned": 0.6666666666666666,
+      "ndcgAtReturned": 0.6787956981029196,
+      "expectedSlotCount": 3,
+      "assignedSlotCount": 3,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 3,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 3,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "software-engineer-csc-003",
+      "recommendationCount": 3,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4010",
+        "score": 62.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4012",
+        "score": 46.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       },
+       {
+        "courseCode": "SC4063",
+        "score": 44.0,
+        "matchedChoiceSlotId": "y4-s2-bde1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.4201095117220563,
+      "precisionAtReturned": 0.3333333333333333,
+      "ndcgAtReturned": 0.5090967735771897,
+      "expectedSlotCount": 3,
+      "assignedSlotCount": 3,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 3,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 3,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    },
+    {
+     "caseId": "software-engineer-csc-013",
+     "before": {
+      "caseId": "software-engineer-csc-013",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4052",
+        "score": 44.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4020",
+        "score": 37.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       }
+      ],
+      "precisionAtK": 0.0,
+      "ndcgAtK": 0.0,
+      "precisionAtReturned": 0.0,
+      "ndcgAtReturned": 0.0,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": null,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "software-engineer-csc-013",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4052",
+        "score": 44.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4017",
+        "score": 34.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       }
+      ],
+      "precisionAtK": 0.0,
+      "ndcgAtK": 0.0,
+      "precisionAtReturned": 0.0,
+      "ndcgAtReturned": 0.0,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": null,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    },
+    {
+     "caseId": "ai-ml-engineer-csc-001",
+     "before": {
+      "caseId": "ai-ml-engineer-csc-001",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4061",
+        "score": 74.0,
+        "matchedChoiceSlotId": "y4-s1-mpe2"
+       },
+       {
+        "courseCode": "SC3021",
+        "score": 19.0,
+        "matchedChoiceSlotId": "y3-s2-mpe1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.5084627086233304,
+      "precisionAtReturned": 0.5,
+      "ndcgAtReturned": 0.7420981285103057,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "ai-ml-engineer-csc-001",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4002",
+        "score": 72.0,
+        "matchedChoiceSlotId": "y4-s1-mpe2"
+       },
+       {
+        "courseCode": "SC3021",
+        "score": 19.0,
+        "matchedChoiceSlotId": "y3-s2-mpe1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.5084627086233304,
+      "precisionAtReturned": 0.5,
+      "ndcgAtReturned": 0.7420981285103057,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 2,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    },
+    {
+     "caseId": "ai-ml-engineer-csc-002",
+     "before": {
+      "caseId": "ai-ml-engineer-csc-002",
+      "recommendationCount": 1,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4061",
+        "score": 62.0,
+        "matchedChoiceSlotId": "y4-s2-mpe1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.2656801787580439,
+      "precisionAtReturned": 1.0,
+      "ndcgAtReturned": 0.6666666666666666,
+      "expectedSlotCount": 1,
+      "assignedSlotCount": 1,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 1,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 1,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "ai-ml-engineer-csc-002",
+      "recommendationCount": 1,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4061",
+        "score": 60.0,
+        "matchedChoiceSlotId": "y4-s2-mpe1"
+       }
+      ],
+      "precisionAtK": 0.2,
+      "ndcgAtK": 0.2656801787580439,
+      "precisionAtReturned": 1.0,
+      "ndcgAtReturned": 0.6666666666666666,
+      "expectedSlotCount": 1,
+      "assignedSlotCount": 1,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.0,
+      "skillAreaDiversityAtK": 1,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 1,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    },
+    {
+     "caseId": "data-scientist-csc-002",
+     "before": {
+      "caseId": "data-scientist-csc-002",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4020",
+        "score": 75.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4023",
+        "score": 56.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       }
+      ],
+      "precisionAtK": 0.4,
+      "ndcgAtK": 0.5968159055246046,
+      "precisionAtReturned": 1.0,
+      "ndcgAtReturned": 0.8710490642551529,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.5,
+      "skillAreaDiversityAtK": 1,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     },
+     "after": {
+      "caseId": "data-scientist-csc-002",
+      "recommendationCount": 2,
+      "rankedCourseOrder": [
+       {
+        "courseCode": "SC4020",
+        "score": 63.0,
+        "matchedChoiceSlotId": "y4-s1-mpe1"
+       },
+       {
+        "courseCode": "SC4023",
+        "score": 56.0,
+        "matchedChoiceSlotId": "y4-s2-mpe2"
+       }
+      ],
+      "precisionAtK": 0.4,
+      "ndcgAtK": 0.5968159055246046,
+      "precisionAtReturned": 1.0,
+      "ndcgAtReturned": 0.8710490642551529,
+      "expectedSlotCount": 2,
+      "assignedSlotCount": 2,
+      "slotFillRate": 1.0,
+      "explanationCoverage": 1.0,
+      "explanationFidelity": 0.5,
+      "skillAreaDiversityAtK": 1,
+      "oldCodeExposure": 0,
+      "constraintValidity": 1.0,
+      "supplementaryValidation": {
+       "scope": "request-response-contract-only",
+       "recommendationCount": 2,
+       "checks": {
+        "resultBudget": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "knownExactSlots": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueSlotAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "uniqueModuleAssignments": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "scoreConsistency": {
+         "status": "pass",
+         "checked": 2,
+         "skipped": 0,
+         "violations": []
+        },
+        "planningEdgeEndpoints": {
+         "status": "pass",
+         "checked": 1,
+         "skipped": 0,
+         "violations": []
+        },
+        "precedingPrerequisitePlacement": {
+         "status": "not-observable",
+         "checked": 0,
+         "skipped": 0,
+         "violations": []
+        }
+       },
+       "violations": []
+      }
+     }
+    }
+   ]
+  },
+  "otherCaptures": {
+   "stage0": {
+    "gridCells": 180,
+    "gridSupplementaryViolations": 0,
+    "gridInvariantViolations": 0,
+    "gridEmptySlots": 0,
+    "positionedScenarios": 9,
+    "positionedViolations": 0,
+    "counterfactual": {
+     "totalChecks": 8,
+     "passed": 7,
+     "failed": 0,
+     "inconclusive": 1,
+     "supplementaryViolationCount": 0
+    }
+   },
+   "stage3": {
+    "gridCells": 180,
+    "gridSupplementaryViolations": 0,
+    "gridInvariantViolations": 0,
+    "gridEmptySlots": 0,
+    "positionedScenarios": 9,
+    "positionedViolations": 0,
+    "counterfactual": {
+     "totalChecks": 8,
+     "passed": 7,
+     "failed": 0,
+     "inconclusive": 1,
+     "supplementaryViolationCount": 0
+    }
+   }
+  }
+ },
+ "changedThenChangedBack": [],
+ "coursesNoLongerCareerCandidates": [
+  {
+   "course": "SC3099",
+   "career": "data-scientist",
+   "skillScoreByStage": [
+    14,
+    14,
+    0,
+    0
+   ],
+   "strongByStage": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4020",
+   "career": "data-engineer",
+   "skillScoreByStage": [
+    10,
+    6,
+    6,
+    6
+   ],
+   "strongByStage": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4020",
+   "career": "software-engineer",
+   "skillScoreByStage": [
+    6,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    12,
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "course": "SC4021",
+   "career": "ai-ml-engineer",
+   "skillScoreByStage": [
+    14,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4021",
+   "career": "data-scientist",
+   "skillScoreByStage": [
+    14,
+    6,
+    6,
+    6
+   ],
+   "strongByStage": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "careerScoreChanges": [
+  {
+   "course": "SC3099",
+   "career": "ai-ml-engineer",
+   "skillScoreByStage": [
+    3,
+    3,
+    0,
+    0
+   ],
+   "strongByStage": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC3099",
+   "career": "data-engineer",
+   "skillScoreByStage": [
+    15,
+    15,
+    5,
+    5
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC3099",
+   "career": "data-scientist",
+   "skillScoreByStage": [
+    14,
+    14,
+    0,
+    0
+   ],
+   "strongByStage": [
+    true,
+    true,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC3099",
+   "career": "software-engineer",
+   "skillScoreByStage": [
+    22,
+    22,
+    17,
+    17
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    26,
+    26,
+    21,
+    21
+   ]
+  },
+  {
+   "course": "SC4001",
+   "career": "ai-ml-engineer",
+   "skillScoreByStage": [
+    18,
+    17,
+    17,
+    17
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4001",
+   "career": "data-engineer",
+   "skillScoreByStage": [
+    6,
+    5,
+    5,
+    5
+   ],
+   "strongByStage": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4001",
+   "career": "data-scientist",
+   "skillScoreByStage": [
+    18,
+    8,
+    8,
+    8
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4001",
+   "career": "software-engineer",
+   "skillScoreByStage": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "strongByStage": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    7,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "course": "SC4011",
+   "career": "cybersecurity-engineer",
+   "skillScoreByStage": [
+    12,
+    10,
+    10,
+    10
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4011",
+   "career": "data-engineer",
+   "skillScoreByStage": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4011",
+   "career": "software-engineer",
+   "skillScoreByStage": [
+    11,
+    6,
+    6,
+    6
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    11,
+    11,
+    11,
+    11
+   ]
+  },
+  {
+   "course": "SC4014",
+   "career": "cybersecurity-engineer",
+   "skillScoreByStage": [
+    12,
+    10,
+    10,
+    10
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4014",
+   "career": "data-engineer",
+   "skillScoreByStage": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4014",
+   "career": "software-engineer",
+   "skillScoreByStage": [
+    11,
+    6,
+    6,
+    6
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    6,
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "course": "SC4020",
+   "career": "data-engineer",
+   "skillScoreByStage": [
+    10,
+    6,
+    6,
+    6
+   ],
+   "strongByStage": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4020",
+   "career": "software-engineer",
+   "skillScoreByStage": [
+    6,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    12,
+    13,
+    13,
+    13
+   ]
+  },
+  {
+   "course": "SC4021",
+   "career": "ai-ml-engineer",
+   "skillScoreByStage": [
+    14,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4021",
+   "career": "data-scientist",
+   "skillScoreByStage": [
+    14,
+    6,
+    6,
+    6
+   ],
+   "strongByStage": [
+    true,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4021",
+   "career": "software-engineer",
+   "skillScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    4,
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "course": "SC4053",
+   "career": "software-engineer",
+   "skillScoreByStage": [
+    19,
+    19,
+    19,
+    19
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    8,
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "course": "SC4061",
+   "career": "ai-ml-engineer",
+   "skillScoreByStage": [
+    18,
+    16,
+    16,
+    16
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4061",
+   "career": "cybersecurity-engineer",
+   "skillScoreByStage": [
+    3,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4061",
+   "career": "data-engineer",
+   "skillScoreByStage": [
+    4,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4061",
+   "career": "data-scientist",
+   "skillScoreByStage": [
+    11,
+    8,
+    8,
+    8
+   ],
+   "strongByStage": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "tagScoreByStage": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "course": "SC4061",
+   "career": "software-engineer",
+   "skillScoreByStage": [
+    7,
+    0,
+    0,
+    0
+   ],
+   "strongByStage": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "tagScoreByStage": [
+    0,
+    2,
+    2,
+    2
+   ]
+  }
+ ],
+ "keptTagCareerCheck": {
+  "SC4064 ai-ml-engineer": true,
+  "SC4064 data-scientist": true,
+  "SC3000 ai-ml-engineer": true
+ },
+ "picksByCourseAndStage": {
+  "SC1104": [
+   {
+    "data-scientist": 1
+   },
+   {
+    "data-scientist": 1
+   },
+   {
+    "data-scientist": 1
+   },
+   {
+    "data-scientist": 1
+   }
+  ],
+  "SC2002": [
+   {
+    "software-engineer": 1
+   },
+   {
+    "software-engineer": 1
+   },
+   {
+    "software-engineer": 1
+   },
+   {
+    "software-engineer": 1
+   }
+  ],
+  "SC3000": [
+   {
+    "ai-ml-engineer": 11,
+    "data-scientist": 1
+   },
+   {
+    "ai-ml-engineer": 11,
+    "data-scientist": 1
+   },
+   {
+    "ai-ml-engineer": 11,
+    "data-scientist": 1
+   },
+   {
+    "ai-ml-engineer": 11,
+    "data-scientist": 1
+   }
+  ],
+  "SC3010": [
+   {
+    "software-engineer": 1,
+    "cybersecurity-engineer": 6
+   },
+   {
+    "software-engineer": 1,
+    "cybersecurity-engineer": 7
+   },
+   {
+    "software-engineer": 1,
+    "cybersecurity-engineer": 7
+   },
+   {
+    "software-engineer": 1,
+    "cybersecurity-engineer": 7
+   }
+  ],
+  "SC3020": [
+   {
+    "software-engineer": 22,
+    "data-engineer": 25
+   },
+   {
+    "software-engineer": 22,
+    "data-engineer": 25
+   },
+   {
+    "software-engineer": 22,
+    "data-engineer": 25
+   },
+   {
+    "software-engineer": 22,
+    "data-engineer": 25
+   }
+  ],
+  "SC3021": [
+   {
+    "ai-ml-engineer": 10,
+    "data-scientist": 14
+   },
+   {
+    "ai-ml-engineer": 10,
+    "data-scientist": 16
+   },
+   {
+    "ai-ml-engineer": 10,
+    "data-scientist": 16
+   },
+   {
+    "ai-ml-engineer": 10,
+    "data-scientist": 16
+   }
+  ],
+  "SC3030": [
+   {
+    "cloud-platform-engineer": 13,
+    "cybersecurity-engineer": 6
+   },
+   {
+    "cloud-platform-engineer": 13,
+    "cybersecurity-engineer": 6
+   },
+   {
+    "cloud-platform-engineer": 13,
+    "cybersecurity-engineer": 6
+   },
+   {
+    "cloud-platform-engineer": 13,
+    "cybersecurity-engineer": 6
+   }
+  ],
+  "SC3040": [
+   {
+    "software-engineer": 5
+   },
+   {
+    "software-engineer": 5
+   },
+   {
+    "software-engineer": 5
+   },
+   {
+    "software-engineer": 5
+   }
+  ],
+  "SC3060": [
+   {
+    "cybersecurity-engineer": 1
+   },
+   {
+    "cybersecurity-engineer": 1
+   },
+   {
+    "cybersecurity-engineer": 1
+   },
+   {
+    "cybersecurity-engineer": 1
+   }
+  ],
+  "SC4000": [
+   {
+    "data-scientist": 15,
+    "ai-ml-engineer": 11
+   },
+   {
+    "data-scientist": 15,
+    "ai-ml-engineer": 11
+   },
+   {
+    "data-scientist": 15,
+    "ai-ml-engineer": 11
+   },
+   {
+    "data-scientist": 15,
+    "ai-ml-engineer": 11
+   }
+  ],
+  "SC4001": [
+   {
+    "ai-ml-engineer": 12
+   },
+   {
+    "ai-ml-engineer": 12
+   },
+   {
+    "ai-ml-engineer": 12
+   },
+   {
+    "ai-ml-engineer": 12
+   }
+  ],
+  "SC4002": [
+   {},
+   {
+    "ai-ml-engineer": 3
+   },
+   {
+    "ai-ml-engineer": 3
+   },
+   {
+    "ai-ml-engineer": 3
+   }
+  ],
+  "SC4010": [
+   {
+    "software-engineer": 4,
+    "cybersecurity-engineer": 24
+   },
+   {
+    "software-engineer": 4,
+    "cybersecurity-engineer": 24
+   },
+   {
+    "software-engineer": 4,
+    "cybersecurity-engineer": 24
+   },
+   {
+    "software-engineer": 4,
+    "cybersecurity-engineer": 24
+   }
+  ],
+  "SC4011": [
+   {
+    "cybersecurity-engineer": 4
+   },
+   {
+    "cybersecurity-engineer": 1
+   },
+   {
+    "cybersecurity-engineer": 1
+   },
+   {
+    "cybersecurity-engineer": 1
+   }
+  ],
+  "SC4012": [
+   {
+    "software-engineer": 3
+   },
+   {
+    "software-engineer": 3,
+    "cybersecurity-engineer": 2
+   },
+   {
+    "software-engineer": 3,
+    "cybersecurity-engineer": 2
+   },
+   {
+    "software-engineer": 3,
+    "cybersecurity-engineer": 2
+   }
+  ],
+  "SC4013": [
+   {
+    "software-engineer": 7
+   },
+   {
+    "software-engineer": 7
+   },
+   {
+    "software-engineer": 7
+   },
+   {
+    "software-engineer": 7
+   }
+  ],
+  "SC4014": [
+   {
+    "cybersecurity-engineer": 1
+   },
+   {
+    "cybersecurity-engineer": 1
+   },
+   {
+    "cybersecurity-engineer": 1
+   },
+   {
+    "cybersecurity-engineer": 1
+   }
+  ],
+  "SC4017": [
+   {
+    "software-engineer": 3,
+    "ai-ml-engineer": 8,
+    "cybersecurity-engineer": 8,
+    "data-scientist": 3
+   },
+   {
+    "software-engineer": 6,
+    "ai-ml-engineer": 8,
+    "cybersecurity-engineer": 8,
+    "data-scientist": 3
+   },
+   {
+    "software-engineer": 6,
+    "ai-ml-engineer": 8,
+    "cybersecurity-engineer": 8,
+    "data-scientist": 3
+   },
+   {
+    "software-engineer": 6,
+    "ai-ml-engineer": 8,
+    "cybersecurity-engineer": 8,
+    "data-scientist": 3
+   }
+  ],
+  "SC4020": [
+   {
+    "software-engineer": 3,
+    "data-scientist": 20,
+    "ai-ml-engineer": 2,
+    "data-engineer": 4
+   },
+   {
+    "data-scientist": 20,
+    "ai-ml-engineer": 2
+   },
+   {
+    "data-scientist": 20,
+    "ai-ml-engineer": 2
+   },
+   {
+    "data-scientist": 20,
+    "ai-ml-engineer": 2
+   }
+  ],
+  "SC4021": [
+   {
+    "data-scientist": 2
+   },
+   {},
+   {},
+   {}
+  ],
+  "SC4022": [
+   {
+    "data-scientist": 6
+   },
+   {
+    "data-scientist": 6
+   },
+   {
+    "data-scientist": 6
+   },
+   {
+    "data-scientist": 6
+   }
+  ],
+  "SC4023": [
+   {
+    "software-engineer": 7,
+    "data-engineer": 20,
+    "data-scientist": 2
+   },
+   {
+    "software-engineer": 7,
+    "data-engineer": 20,
+    "data-scientist": 2
+   },
+   {
+    "software-engineer": 7,
+    "data-engineer": 20,
+    "data-scientist": 2
+   },
+   {
+    "software-engineer": 7,
+    "data-engineer": 20,
+    "data-scientist": 2
+   }
+  ],
+  "SC4050": [
+   {
+    "software-engineer": 4,
+    "cloud-platform-engineer": 12,
+    "data-engineer": 4
+   },
+   {
+    "software-engineer": 4,
+    "cloud-platform-engineer": 12,
+    "data-engineer": 4
+   },
+   {
+    "software-engineer": 4,
+    "cloud-platform-engineer": 12,
+    "data-engineer": 4
+   },
+   {
+    "software-engineer": 4,
+    "cloud-platform-engineer": 12,
+    "data-engineer": 4
+   }
+  ],
+  "SC4051": [
+   {
+    "software-engineer": 17,
+    "cloud-platform-engineer": 14
+   },
+   {
+    "software-engineer": 17,
+    "cloud-platform-engineer": 14
+   },
+   {
+    "software-engineer": 17,
+    "cloud-platform-engineer": 14
+   },
+   {
+    "software-engineer": 17,
+    "cloud-platform-engineer": 14
+   }
+  ],
+  "SC4052": [
+   {
+    "software-engineer": 23,
+    "data-engineer": 5,
+    "cloud-platform-engineer": 13
+   },
+   {
+    "software-engineer": 23,
+    "data-engineer": 9,
+    "cloud-platform-engineer": 13
+   },
+   {
+    "software-engineer": 23,
+    "data-engineer": 9,
+    "cloud-platform-engineer": 13
+   },
+   {
+    "software-engineer": 23,
+    "data-engineer": 9,
+    "cloud-platform-engineer": 13
+   }
+  ],
+  "SC4053": [
+   {
+    "software-engineer": 2
+   },
+   {
+    "software-engineer": 1
+   },
+   {
+    "software-engineer": 1
+   },
+   {
+    "software-engineer": 1
+   }
+  ],
+  "SC4061": [
+   {
+    "ai-ml-engineer": 9
+   },
+   {
+    "ai-ml-engineer": 6
+   },
+   {
+    "ai-ml-engineer": 6
+   },
+   {
+    "ai-ml-engineer": 6
+   }
+  ],
+  "SC4063": [
+   {
+    "cloud-platform-engineer": 9,
+    "cybersecurity-engineer": 15
+   },
+   {
+    "software-engineer": 1,
+    "cloud-platform-engineer": 9,
+    "cybersecurity-engineer": 15
+   },
+   {
+    "software-engineer": 1,
+    "cloud-platform-engineer": 9,
+    "cybersecurity-engineer": 15
+   },
+   {
+    "software-engineer": 1,
+    "cloud-platform-engineer": 9,
+    "cybersecurity-engineer": 15
+   }
+  ]
+ }
+}
