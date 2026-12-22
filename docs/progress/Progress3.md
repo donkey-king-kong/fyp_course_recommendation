@@ -973,7 +973,7 @@ Status: Done on `prior-learning-ranking`. Changed picks are waiting for owner re
 
 Date: 2026-12-22
 
-Status: Done on `prior-learning-ranking`. Changed picks are waiting for owner review.
+Status: Done on `prior-learning-ranking`. The owner accepted all three changed-pick patterns on 2026-12-22.
 
 - Changed:
   - `backend/services/prior_learning_factor.py` and `prior_learning_settings.py`: a candidate's own prerequisites and the broad `performance` skill no longer count as prior learning; the factor stays on by default;
@@ -982,4 +982,4 @@ Status: Done on `prior-learning-ranking`. Changed picks are waiting for owner re
   - [Prior_Learning_Factor_V2_2026-12-22.md](../evaluation/Prior_Learning_Factor_V2_2026-12-22.md) (new report); the version 1 report marked superseded; `STATUS.md`, `Development_Plan.md` and `Evaluation.md` updated.
 - Results: prior-off captures match version 1 exactly. 1 of 413 slots changes in each market condition; all ten invariants pass and no benchmark metric moves. Candidate bonuses in the 99 original requests fell from 294 to 6 and penalties from 100 to 6; both version 1 bad picks are gone. 7 of 16 new students have an adjusted pick; with the market factor on none gets different courses.
 - Limitations: fixes chosen after seeing version 1's failures; untrusted browser completions, AI-drafted tags, synthetic students, direct prerequisites only, no new browser check, no model call; the replay script is not in the repo.
-- Next: owner review of the three changed-pick patterns in the report.
+- Next: no open decision for this factor; continue with the priorities in `STATUS.md`.

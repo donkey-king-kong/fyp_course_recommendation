@@ -108,7 +108,7 @@ See [Evaluation.md](../evaluation/Evaluation.md) for existing tools and evidence
 - Describe transcript-derived skills as likely prior learning, not demonstrated mastery. Introductory exposure must not suppress useful advanced study.
 - Rank useful remaining learning using static role mappings first. Retain interests, slot fit, prerequisites, unlock value and diversity.
 - Compare against the frozen baseline before attributing improvements to job data.
-- Result so far (2026-12-22): a bounded prior-learning factor (+2 per advanced skill met only at introductory level, cap +4; −3 for introductory repeats; applied after the score gates; on by default) is at version 2, which ignores a candidate's own prerequisites and the broad `performance` skill. 1 of 413 slots changes in each market condition, no benchmark metric moves and all ten invariants pass; it adjusts 2 of 160 pilot picks. The fixes were chosen after seeing version 1's failures. Changed picks await owner review. See the [report](../evaluation/Prior_Learning_Factor_V2_2026-12-22.md).
+- Result so far (2026-12-22): a bounded prior-learning factor (+2 per advanced skill met only at introductory level, cap +4; −3 for introductory repeats; applied after the score gates; on by default) is at version 2, which ignores a candidate's own prerequisites and the broad `performance` skill. 1 of 413 slots changes in each market condition, no benchmark metric moves and all ten invariants pass; it adjusts 2 of 160 pilot picks. The fixes were chosen after seeing version 1's failures. The owner accepted the changed picks on 2026-12-22. See the [report](../evaluation/Prior_Learning_Factor_V2_2026-12-22.md).
 
 ### Step 3: Job-Market Evidence
 

@@ -1,6 +1,6 @@
 # Prior-Learning Ranking Factor, Version 2, Off Versus On (2026-12-22)
 
-Version 2 of the bounded ranking factor for the Software Engineer and Data Engineer pilot. It treats completed courses as **likely prior learning, not mastery**. It replaces [version 1](Prior_Learning_Factor_2026-12-22.md). The owner decided to make two rule fixes and to keep the factor **on by default**. **The changed picks in section 10 are waiting for owner review; none is marked accepted.**
+Version 2 of the bounded ranking factor for the Software Engineer and Data Engineer pilot. It treats completed courses as **likely prior learning, not mastery**. It replaces [version 1](Prior_Learning_Factor_2026-12-22.md). The owner decided to make two rule fixes and to keep the factor **on by default**. **The owner accepted all three changed-pick patterns in section 10 on 2026-12-22.**
 
 ## 1. Why version 1 was changed
 
@@ -214,6 +214,8 @@ The last three run every tagged course against every captured pilot request. Cou
 
 ## 10. Changed picks for owner review
 
+**Owner decision (2026-12-22): all three patterns accepted.**
+
 1. **A completed `SC4052` moves `SC4023` ahead of `SC4050`** (1 captured slot in each market condition; the only change in the default backend). Example: `software-engineer-csc-001` with `SC4052` completed, `SC4050` (59) → `SC4023` (54), because slot assignment uses diversity-adjusted scores.
 2. **Market off only: a completed `SC4063` brings in `SC4017`** (1 probe slot). Example: `elective-swe-5`, `SC4015` (38) → `SC4017` (40).
 3. **Market off only: several small bonuses reshuffle a many-slot upload** (4 probe slots). Example: `elective-swe-7`, `SC4023` comes in, `SC4017` drops out, and `SC4013`, `SC4063` and `SC4050` change slots.
@@ -232,4 +234,4 @@ The last three run every tagged course against every captured pilot request. Cou
 
 Possible follow-ups, not part of this work: `SC3010` has no approved skill tag, and its interest points are cut from 21 to 8 because its career-skill score is 6 out of the 15 needed for full interest points.
 
-**Next:** the owner reviews the three patterns above.
+**Next:** no open decision here. Any further change to the rule or tags is a separate work unit with a new comparison.
