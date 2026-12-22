@@ -804,7 +804,7 @@ Status: Done on `module-reviewed-prerequisites`.
 
 Date: 2026-12-22
 
-Status: Done on `sc4052-database-tag`; changed picks pending owner review.
+Status: Done on `sc4052-database-tag`. The owner accepted all five changed-pick decisions (13 slots) on 2026-12-22.
 
 - Changed:
   - `data/modules.json`: removed `database` from `SC4052`'s `recommendationTags` (one line), and updated only that row in local PostgreSQL;
@@ -813,4 +813,4 @@ Status: Done on `sc4052-database-tag`; changed picks pending owner review.
   - `data/recommendation_tag_review_notes.json` left alone: it lists modules tagged from title and code because they had no description, which does not fit a reviewed tag change.
 - Results: 13 of 413 slots change (Software Engineer 3, Data Engineer 10, other careers 0); 35 unchanged `SC4052` picks score lower; no fact says "Covers database"; no violations and open slots unchanged (4). Draft-label nDCG@returned 0.7328 to 0.7533, precision@returned unchanged.
 - Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; no browser check; the 2026-12-21 factor comparison was not rerun.
-- Next: owner reviews the five decisions in section 6 of the report; `SC4052`'s `data-science`, `algorithms` and `networks` tags are candidates for a separate review.
+- Next: `SC4052`'s `data-science`, `algorithms` and `networks` tags, and `SC4001`'s `networks` defect, are candidates for a separate review; the January 2027 off versus on comparison will refresh the four Data Engineer slots.

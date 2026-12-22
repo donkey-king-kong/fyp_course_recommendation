@@ -1,6 +1,6 @@
 # `SC4052` Cloud Computing: `database` Tag Removal (2026-12-22)
 
-The tag is removed. The changed picks below are **pending owner review**; none is marked accepted.
+The tag is removed. **The owner accepted all five changed-pick decisions (13 slots) on 2026-12-22** (section 6).
 
 ## 1. Decision and evidence
 
@@ -120,6 +120,8 @@ The labels are drafts and are not a target; neither a rise nor a drop decides wh
 | `software-engineer-csc-014` | 77 → 72 | `y4-s1-mpe2` → same |
 
 ## 6. Changed picks for owner review
+
+**Owner decision (2026-12-22): all five accepted.** Notes from the review: in item 3, part of `SC4001`'s score may come from its known `networks` tag defect (neural, not computer, networks; listed in `docs/STATUS.md`); item 4 is borderline, since `SC4020` leans towards data science, but it still fits a database interest better than `SC4052`; item 5 reverses the four picks accepted on 2026-12-21, which rested partly on the weak tag.
 
 1. **`data-engineer-csc-002` (slots 1-2):** should `SC4023` Big Data Management take the earlier slot and `SC4052` the later one, for a student interested in cloud computing, parallel computing and databases?
 2. **`software-engineer-csc-004` (slot 3):** should `SC4051` Distributed Systems replace `SC4052`, for a student interested in databases and backend engineering?
