@@ -1,0 +1,596 @@
+{
+ "responsesCompared": 228,
+ "identicalResponses": 228,
+ "changedSlotCount": 0,
+ "changedSlots": [],
+ "perCareer": {
+  "software-engineer": {
+   "totalSlots": 102,
+   "changedSlots": 0
+  },
+  "ai-ml-engineer": {
+   "totalSlots": 63,
+   "changedSlots": 0
+  },
+  "data-engineer": {
+   "totalSlots": 58,
+   "changedSlots": 0
+  },
+  "cloud-platform-engineer": {
+   "totalSlots": 61,
+   "changedSlots": 0
+  },
+  "cybersecurity-engineer": {
+   "totalSlots": 65,
+   "changedSlots": 0
+  },
+  "data-scientist": {
+   "totalSlots": 64,
+   "changedSlots": 0
+  }
+ },
+ "unchangedPicksWithScoreChange": [],
+ "appearances": {
+  "SC1301": {
+   "requestsNamingIt": 9,
+   "responsesNamingIt": 0
+  },
+  "BC2410": {
+   "requestsNamingIt": 9,
+   "responsesNamingIt": 0
+  },
+  "ML0004": {
+   "requestsNamingIt": 120,
+   "responsesNamingIt": 0
+  },
+  "MH2500": {
+   "requestsNamingIt": 9,
+   "responsesNamingIt": 0
+  }
+ },
+ "fourCourses": {
+  "before": {
+   "courses": {
+    "SC1301": {
+     "faculty": "CSC",
+     "level": 1,
+     "careers": {
+      "ai-ml-engineer": {
+       "skill": 14,
+       "tag": 0,
+       "strong": true,
+       "signals": [
+        "skill:machine learning systems:artificial-intelligence",
+        "skill:applied model specialisation:artificial-intelligence"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "cloud-platform-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "cybersecurity-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-scientist": {
+       "skill": 8,
+       "tag": 0,
+       "strong": true,
+       "signals": [
+        "skill:machine learning and statistical reasoning:artificial-intelligence"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "software-engineer": {
+       "skill": 0,
+       "tag": 5,
+       "strong": false,
+       "signals": [
+        "engineering",
+        "tag:artificial-intelligence"
+       ],
+       "loadedByRelevanceQuery": true
+      }
+     }
+    },
+    "BC2410": {
+     "faculty": "BUS",
+     "level": 2,
+     "careers": {
+      "ai-ml-engineer": {
+       "skill": 18,
+       "tag": 0,
+       "strong": true,
+       "signals": [
+        "skill:machine learning systems:artificial-intelligence",
+        "skill:applied model specialisation:artificial-intelligence",
+        "skill:model implementation foundations:data-science"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "cloud-platform-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "cybersecurity-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-engineer": {
+       "skill": 6,
+       "tag": 0,
+       "strong": false,
+       "signals": [
+        "skill:data storage and modelling:data-science"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "data-scientist": {
+       "skill": 18,
+       "tag": 0,
+       "strong": true,
+       "signals": [
+        "skill:data modelling and analytics:data-science",
+        "skill:machine learning and statistical reasoning:artificial-intelligence"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "software-engineer": {
+       "skill": 0,
+       "tag": 4,
+       "strong": false,
+       "signals": [
+        "tag:artificial-intelligence",
+        "tag:data-science"
+       ],
+       "loadedByRelevanceQuery": true
+      }
+     }
+    },
+    "ML0004": {
+     "faculty": "SSM",
+     "level": 0,
+     "careers": {
+      "ai-ml-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": true
+      },
+      "cloud-platform-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "cybersecurity-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-scientist": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "software-engineer": {
+       "skill": 0,
+       "tag": 4,
+       "strong": false,
+       "signals": [
+        "development"
+       ],
+       "loadedByRelevanceQuery": true
+      }
+     }
+    },
+    "MH2500": {
+     "faculty": "MATH",
+     "level": 2,
+     "careers": {
+      "ai-ml-engineer": {
+       "skill": 4,
+       "tag": 0,
+       "strong": false,
+       "signals": [
+        "skill:model implementation foundations:statistics"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "cloud-platform-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "cybersecurity-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-scientist": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "software-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      }
+     }
+    }
+   },
+   "candidacies": [],
+   "picks": []
+  },
+  "after": {
+   "courses": {
+    "SC1301": {
+     "faculty": "CSC",
+     "level": 1,
+     "careers": {
+      "ai-ml-engineer": {
+       "skill": 14,
+       "tag": 0,
+       "strong": true,
+       "signals": [
+        "skill:machine learning systems:artificial-intelligence",
+        "skill:applied model specialisation:artificial-intelligence"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "cloud-platform-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "cybersecurity-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-scientist": {
+       "skill": 8,
+       "tag": 0,
+       "strong": true,
+       "signals": [
+        "skill:machine learning and statistical reasoning:artificial-intelligence"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "software-engineer": {
+       "skill": 0,
+       "tag": 4,
+       "strong": false,
+       "signals": [
+        "systems",
+        "tag:artificial-intelligence"
+       ],
+       "loadedByRelevanceQuery": true
+      }
+     }
+    },
+    "BC2410": {
+     "faculty": "BUS",
+     "level": 2,
+     "careers": {
+      "ai-ml-engineer": {
+       "skill": 18,
+       "tag": 0,
+       "strong": true,
+       "signals": [
+        "skill:machine learning systems:artificial-intelligence",
+        "skill:applied model specialisation:artificial-intelligence",
+        "skill:model implementation foundations:data-science"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "cloud-platform-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": true
+      },
+      "cybersecurity-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": true
+      },
+      "data-engineer": {
+       "skill": 6,
+       "tag": 0,
+       "strong": false,
+       "signals": [
+        "skill:data storage and modelling:data-science"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "data-scientist": {
+       "skill": 18,
+       "tag": 0,
+       "strong": true,
+       "signals": [
+        "skill:data modelling and analytics:data-science",
+        "skill:machine learning and statistical reasoning:artificial-intelligence"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "software-engineer": {
+       "skill": 0,
+       "tag": 7,
+       "strong": false,
+       "signals": [
+        "engineering",
+        "tag:artificial-intelligence",
+        "tag:data-science"
+       ],
+       "loadedByRelevanceQuery": true
+      }
+     }
+    },
+    "ML0004": {
+     "faculty": "SSM",
+     "level": 0,
+     "careers": {
+      "ai-ml-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "cloud-platform-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": true
+      },
+      "cybersecurity-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": true
+      },
+      "data-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-scientist": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "software-engineer": {
+       "skill": 0,
+       "tag": 4,
+       "strong": false,
+       "signals": [
+        "development"
+       ],
+       "loadedByRelevanceQuery": true
+      }
+     }
+    },
+    "MH2500": {
+     "faculty": "MATH",
+     "level": 2,
+     "careers": {
+      "ai-ml-engineer": {
+       "skill": 4,
+       "tag": 0,
+       "strong": false,
+       "signals": [
+        "skill:model implementation foundations:statistics"
+       ],
+       "loadedByRelevanceQuery": true
+      },
+      "cloud-platform-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "cybersecurity-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "data-scientist": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      },
+      "software-engineer": {
+       "skill": 0,
+       "tag": 0,
+       "strong": false,
+       "signals": [],
+       "loadedByRelevanceQuery": false
+      }
+     }
+    }
+   },
+   "candidacies": [],
+   "picks": []
+  }
+ },
+ "explanationFacts": {
+  "picksOfTheFourCourses": []
+ },
+ "year1BdeProbeOutsideCaptures": "AI/ML and Data Scientist, one year-1 BDE slot, higher picks excluded one at a time: the slot opens without any of the four courses being picked (SC1301 is on SPECIAL_TRACK_ONLY_COURSE_CODES)",
+ "safety": {
+  "violations": {
+   "before": [],
+   "after": []
+  },
+  "openSlots": {
+   "before": 4,
+   "after": 4
+  },
+  "benchmarkSupplementaryViolations": {
+   "before": 0,
+   "after": 0
+  },
+  "gridSupplementaryViolations": {
+   "before": 0,
+   "after": 0
+  },
+  "counterfactual": {
+   "before": {
+    "totalChecks": 8,
+    "passed": 7,
+    "failed": 0,
+    "inconclusive": 1
+   },
+   "after": {
+    "totalChecks": 8,
+    "passed": 7,
+    "failed": 0,
+    "inconclusive": 1
+   }
+  }
+ },
+ "benchmarkMetrics": {
+  "k": {
+   "before": 5,
+   "after": 5
+  },
+  "supplementaryViolationCount": {
+   "before": 0,
+   "after": 0
+  },
+  "caseCount": {
+   "before": 24,
+   "after": 24
+  },
+  "caseCoverage": {
+   "before": 1.0,
+   "after": 1.0
+  },
+  "totalPredictionsEvaluated": {
+   "before": 53,
+   "after": 53
+  },
+  "averagePrecisionAtK": {
+   "before": 0.3166666666666667,
+   "after": 0.3166666666666667
+  },
+  "averageNdcgAtK": {
+   "before": 0.5139699782160941,
+   "after": 0.5139699782160941
+  },
+  "averagePrecisionAtReturned": {
+   "before": 0.7465277777777778,
+   "after": 0.7465277777777778
+  },
+  "averageNdcgAtReturned": {
+   "before": 0.7190116322415131,
+   "after": 0.7190116322415131
+  },
+  "averageSlotFillRate": {
+   "before": 1.0,
+   "after": 1.0
+  },
+  "averageExplanationCoverage": {
+   "before": 1.0,
+   "after": 1.0
+  },
+  "averageExplanationFidelity": {
+   "before": 0.4782608695652174,
+   "after": 0.4782608695652174
+  },
+  "averageSkillAreaDiversityAtK": {
+   "before": 1.5833333333333333,
+   "after": 1.5833333333333333
+  },
+  "oldCodeExposure": {
+   "before": 0,
+   "after": 0
+  },
+  "averageConstraintValidity": {
+   "before": 1.0,
+   "after": 1.0
+  }
+ }
+}
