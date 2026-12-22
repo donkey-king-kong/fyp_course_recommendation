@@ -939,3 +939,16 @@ Status: Done on `catalog-title-check`. No pick changed.
 - Results: all 228 responses are identical before and after, and none of the four is a candidate or pick. Safety checks and draft-label metrics unchanged. Undo tested for real.
 - Limitations: descriptions from a student-run site; benchmark and synthetic profiles; one local database; no browser check or model call.
 - Next: four catalog titles are still stale; `BC2410`'s prerequisites and the "Not offered as Broadening and Deepening Elective" descriptions need a look.
+
+## Rerun The Market Factor Comparison On The Cleaned Tags
+
+Date: 2026-12-22
+
+Status: Done on `market-factor-comparison-rerun`. The owner accepted all four changed-pick patterns (2026-12-22).
+
+- Changed:
+  - `data/review/market_comparison_2026-12-22/` (new): factor-off and factor-on captures, provenance, `comparison.json` and `delta_vs_2026-12-21.json`;
+  - [Market_Factor_Comparison_2026-12-22.md](../evaluation/Market_Factor_Comparison_2026-12-22.md) (new report); the 2026-12-21 report marked superseded; `STATUS.md` updated.
+- Results: same job-market runs and constants. 13 of 413 slots change (Software Engineer 4, Data Engineer 9), none of them among the 6 of 2026-12-21; all six invariants pass. The factor moves no draft-label metric except diversity. The causes trace to tag removals in #100, #101, #102 and #104, checked by an in-memory replay that reproduced both dates' captures.
+- Limitations: one market snapshot, benchmark and synthetic profiles, draft labels; the replay script is not in the repo; no browser check.
+- Next: rerun after the January 2027 job-market run, and watch the one-point margins and the `SC4052` concentration for Data Engineer.

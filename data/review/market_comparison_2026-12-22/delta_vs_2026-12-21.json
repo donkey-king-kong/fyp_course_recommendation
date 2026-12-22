@@ -1,0 +1,2145 @@
+{
+  "method": "Reasons come from an in-memory SQLite copy of the database with tags set to data/modules.json at each merge commit (SC4025 kept at its old database tags before PR #105). The replay reproduced all 228 captured responses, off and on, for both dates, and putting single removed tags back was used to find the removal behind each flip.",
+  "changedSlotCount": {
+    "2026-12-21": 6,
+    "2026-12-22": 13
+  },
+  "changedInBoth": [],
+  "onlyIn2026-12-21": [
+    {
+      "source": "benchmark",
+      "key": "software-engineer-csc-014",
+      "slot": "y4-s1-mpe2",
+      "2026-12-21": {
+        "courseBefore": "SC4050",
+        "courseAfter": "SC4052",
+        "scoreBefore": 67,
+        "scoreAfter": 77,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 4,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 49,
+        "marketPostings": 213
+      },
+      "2026-12-22": null,
+      "reason": "PR #100 removed `database` from SC4052, so SC4052 became the pick off and on; PR #101 removed `networks` from SC4052, so SC4050 became the pick off and on.",
+      "pullRequests": [
+        "#100",
+        "#101"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4050",
+            67
+          ],
+          "on": [
+            "SC4052",
+            77
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4052",
+            68
+          ],
+          "on": [
+            "SC4052",
+            72
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4050",
+            67
+          ],
+          "on": [
+            "SC4050",
+            68
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4050",
+            67
+          ],
+          "on": [
+            "SC4050",
+            68
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4050",
+            67
+          ],
+          "on": [
+            "SC4050",
+            68
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4050",
+            67
+          ],
+          "on": [
+            "SC4050",
+            68
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4050",
+            67
+          ],
+          "on": [
+            "SC4050",
+            68
+          ]
+        }
+      ]
+    },
+    {
+      "source": "counterfactual",
+      "key": "software-engineer-csc-009#5",
+      "slot": "y4-s2-mpe2",
+      "2026-12-21": {
+        "courseBefore": "SC4022",
+        "courseAfter": "SC4010",
+        "scoreBefore": 58,
+        "scoreAfter": 51,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 1,
+        "marketSkill": "Encryption and PKI",
+        "marketSkillPostings": 8,
+        "marketPostings": 213
+      },
+      "2026-12-22": null,
+      "reason": "PR #102 removed `cybersecurity` from SC4022, so SC4022 is no longer a Software Engineer career candidate; SC4010 is picked off and on.",
+      "pullRequests": [
+        "#102"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4022",
+            58
+          ],
+          "on": [
+            "SC4010",
+            51
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4022",
+            58
+          ],
+          "on": [
+            "SC4010",
+            51
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4022",
+            58
+          ],
+          "on": [
+            "SC4010",
+            51
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4010",
+            50
+          ],
+          "on": [
+            "SC4010",
+            51
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4010",
+            50
+          ],
+          "on": [
+            "SC4010",
+            51
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4010",
+            50
+          ],
+          "on": [
+            "SC4010",
+            51
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4010",
+            50
+          ],
+          "on": [
+            "SC4010",
+            51
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/BDE-only/Y2-end/none",
+      "slot": "audit-slot-2",
+      "2026-12-21": {
+        "courseBefore": "SC4050",
+        "courseAfter": "SC4052",
+        "scoreBefore": 36,
+        "scoreAfter": 40,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "2026-12-22": null,
+      "reason": "PR #100 removed `database` from SC4052: with the bonus it now scores 37, not 40, against SC4050 at 36, and SC4050 is picked off and on.",
+      "pullRequests": [
+        "#100"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4052",
+            40
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/BDE-only/Y4-end/none",
+      "slot": "audit-slot-2",
+      "2026-12-21": {
+        "courseBefore": "SC4050",
+        "courseAfter": "SC4052",
+        "scoreBefore": 36,
+        "scoreAfter": 40,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "2026-12-22": null,
+      "reason": "PR #100 removed `database` from SC4052: with the bonus it now scores 37, not 40, against SC4050 at 36, and SC4050 is picked off and on.",
+      "pullRequests": [
+        "#100"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4052",
+            40
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/SC4-BDE-BDE/Y2-end/none",
+      "slot": "audit-slot-3",
+      "2026-12-21": {
+        "courseBefore": "SC4050",
+        "courseAfter": "SC4052",
+        "scoreBefore": 36,
+        "scoreAfter": 40,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "2026-12-22": null,
+      "reason": "PR #100 removed `database` from SC4052: with the bonus it now scores 37, not 40, against SC4050 at 36, and SC4050 is picked off and on.",
+      "pullRequests": [
+        "#100"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4052",
+            40
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/SC4-BDE-BDE/Y4-end/none",
+      "slot": "audit-slot-3",
+      "2026-12-21": {
+        "courseBefore": "SC4050",
+        "courseAfter": "SC4052",
+        "scoreBefore": 36,
+        "scoreAfter": 40,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "2026-12-22": null,
+      "reason": "PR #100 removed `database` from SC4052: with the bonus it now scores 37, not 40, against SC4050 at 36, and SC4050 is picked off and on.",
+      "pullRequests": [
+        "#100"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4052",
+            40
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4050",
+            36
+          ],
+          "on": [
+            "SC4050",
+            37
+          ]
+        }
+      ]
+    }
+  ],
+  "onlyIn2026-12-22": [
+    {
+      "source": "benchmark",
+      "key": "data-engineer-csc-002",
+      "slot": "y4-s2-mpe2",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4050",
+        "courseAfter": "SC4052",
+        "scoreBefore": 53,
+        "scoreAfter": 55,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "reason": "PR #100 removed `database` from SC4052, which moved SC4023 to the first slot and left SC4050 against SC4052 for this one: 53 against 50 off, 54 against 55 on.",
+      "pullRequests": [
+        "#100"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4023",
+            60
+          ],
+          "on": [
+            "SC4023",
+            65
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4050",
+            53
+          ],
+          "on": [
+            "SC4052",
+            57
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4050",
+            53
+          ],
+          "on": [
+            "SC4052",
+            55
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4050",
+            53
+          ],
+          "on": [
+            "SC4052",
+            55
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4050",
+            53
+          ],
+          "on": [
+            "SC4052",
+            55
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4050",
+            53
+          ],
+          "on": [
+            "SC4052",
+            55
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4050",
+            53
+          ],
+          "on": [
+            "SC4052",
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "source": "benchmark",
+      "key": "software-engineer-csc-005",
+      "slot": "y4-s2-mpe2",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4023",
+        "courseAfter": "SC4013",
+        "scoreBefore": 47,
+        "scoreAfter": 42,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 3,
+        "marketSkill": "Secure coding",
+        "marketSkillPostings": 36,
+        "marketPostings": 213
+      },
+      "reason": "PR #101 removed `data-science` from SC4052. SC4023 then competes with SC4013 under the repeat-tag penalty: off 47 - 8 = 39 ties SC4013 (39) and SC4023 wins on raw score; on 48 - 8 = 40 is below SC4013 (42).",
+      "pullRequests": [
+        "#101"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "source": "benchmark",
+      "key": "software-engineer-csc-005",
+      "slot": "y4-s2-mpe3",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4013",
+        "courseAfter": "SC4023",
+        "scoreBefore": 39,
+        "scoreAfter": 48,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 1,
+        "marketSkill": "NoSQL",
+        "marketSkillPostings": 18,
+        "marketPostings": 213
+      },
+      "reason": "PR #101 removed `data-science` from SC4052. SC4023 then competes with SC4013 under the repeat-tag penalty: off 47 - 8 = 39 ties SC4013 (39) and SC4023 wins on raw score; on 48 - 8 = 40 is below SC4013 (42).",
+      "pullRequests": [
+        "#101"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4051",
+            49
+          ],
+          "on": [
+            "SC4051",
+            50
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4051",
+            49
+          ],
+          "on": [
+            "SC4051",
+            50
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4023",
+            48
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4023",
+            48
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4023",
+            48
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4023",
+            48
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4023",
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "source": "benchmark",
+      "key": "software-engineer-csc-009",
+      "slot": "y4-s2-mpe2",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4023",
+        "courseAfter": "SC4013",
+        "scoreBefore": 47,
+        "scoreAfter": 42,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 3,
+        "marketSkill": "Secure coding",
+        "marketSkillPostings": 36,
+        "marketPostings": 213
+      },
+      "reason": "PR #101 removed `data-science` from SC4052. SC4023 then competes with SC4013 under the repeat-tag penalty: off 47 - 8 = 39 ties SC4013 (39) and SC4023 wins on raw score; on 48 - 8 = 40 is below SC4013 (42).",
+      "pullRequests": [
+        "#101"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "source": "counterfactual",
+      "key": "software-engineer-csc-009#4",
+      "slot": "y4-s2-mpe2",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4023",
+        "courseAfter": "SC4013",
+        "scoreBefore": 47,
+        "scoreAfter": 42,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 3,
+        "marketSkill": "Secure coding",
+        "marketSkillPostings": 36,
+        "marketPostings": 213
+      },
+      "reason": "PR #101 removed `data-science` from SC4052. SC4023 then competes with SC4013 under the repeat-tag penalty: off 47 - 8 = 39 ties SC4013 (39) and SC4023 wins on raw score; on 48 - 8 = 40 is below SC4013 (42).",
+      "pullRequests": [
+        "#101"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4013",
+            39
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4023",
+            47
+          ],
+          "on": [
+            "SC4013",
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/BDE-only/Y2-end/aligned",
+      "slot": "audit-slot-2",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4051",
+        "courseAfter": "SC4052",
+        "scoreBefore": 34,
+        "scoreAfter": 35,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "reason": "PR #104 removed `database` from SC4020, which left SC4051 (34) against SC4052 (30 off, 35 on). PR #100 had first removed SC4052's `database`.",
+      "pullRequests": [
+        "#104",
+        "#100"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4052",
+            56
+          ],
+          "on": [
+            "SC4052",
+            61
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/BDE-only/Y2-end/conflicting",
+      "slot": "audit-slot-2",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4051",
+        "courseAfter": "SC4052",
+        "scoreBefore": 34,
+        "scoreAfter": 35,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "reason": "PR #100 removed `database` from SC4052, leaving it behind SC4051 (34) off and ahead with the bonus; PR #101 narrowed the on score from 36 to 35.",
+      "pullRequests": [
+        "#100",
+        "#101"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4052",
+            35
+          ],
+          "on": [
+            "SC4052",
+            40
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            36
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/BDE-only/Y4-end/aligned",
+      "slot": "audit-slot-2",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4051",
+        "courseAfter": "SC4052",
+        "scoreBefore": 34,
+        "scoreAfter": 35,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "reason": "PR #104 removed `database` from SC4020, which left SC4051 (34) against SC4052 (30 off, 35 on). PR #100 had first removed SC4052's `database`.",
+      "pullRequests": [
+        "#104",
+        "#100"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4052",
+            56
+          ],
+          "on": [
+            "SC4052",
+            61
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/BDE-only/Y4-end/conflicting",
+      "slot": "audit-slot-2",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4051",
+        "courseAfter": "SC4052",
+        "scoreBefore": 34,
+        "scoreAfter": 35,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "reason": "PR #100 removed `database` from SC4052, leaving it behind SC4051 (34) off and ahead with the bonus; PR #101 narrowed the on score from 36 to 35.",
+      "pullRequests": [
+        "#100",
+        "#101"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4052",
+            35
+          ],
+          "on": [
+            "SC4052",
+            40
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            36
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/SC4-BDE-BDE/Y2-end/aligned",
+      "slot": "audit-slot-3",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4051",
+        "courseAfter": "SC4052",
+        "scoreBefore": 34,
+        "scoreAfter": 35,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "reason": "PR #104 removed `database` from SC4020, which left SC4051 (34) against SC4052 (30 off, 35 on). PR #100 had first removed SC4052's `database`.",
+      "pullRequests": [
+        "#104",
+        "#100"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4052",
+            56
+          ],
+          "on": [
+            "SC4052",
+            61
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+      "slot": "audit-slot-3",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4051",
+        "courseAfter": "SC4052",
+        "scoreBefore": 34,
+        "scoreAfter": 35,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "reason": "PR #100 removed `database` from SC4052, leaving it behind SC4051 (34) off and ahead with the bonus; PR #101 narrowed the on score from 36 to 35.",
+      "pullRequests": [
+        "#100",
+        "#101"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4052",
+            35
+          ],
+          "on": [
+            "SC4052",
+            40
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            36
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/SC4-BDE-BDE/Y4-end/aligned",
+      "slot": "audit-slot-3",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4051",
+        "courseAfter": "SC4052",
+        "scoreBefore": 34,
+        "scoreAfter": 35,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "reason": "PR #104 removed `database` from SC4020, which left SC4051 (34) against SC4052 (30 off, 35 on). PR #100 had first removed SC4052's `database`.",
+      "pullRequests": [
+        "#104",
+        "#100"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4052",
+            56
+          ],
+          "on": [
+            "SC4052",
+            61
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4020",
+            47
+          ],
+          "on": [
+            "SC4020",
+            47
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "source": "grid",
+      "key": "data-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+      "slot": "audit-slot-3",
+      "2026-12-21": null,
+      "2026-12-22": {
+        "courseBefore": "SC4051",
+        "courseAfter": "SC4052",
+        "scoreBefore": 34,
+        "scoreAfter": 35,
+        "marketBonusBefore": 0,
+        "marketBonusAfter": 5,
+        "marketSkill": "Cloud computing",
+        "marketSkillPostings": 25,
+        "marketPostings": 63
+      },
+      "reason": "PR #100 removed `database` from SC4052, leaving it behind SC4051 (34) off and ahead with the bonus; PR #101 narrowed the on score from 36 to 35.",
+      "pullRequests": [
+        "#100",
+        "#101"
+      ],
+      "picksByStage": [
+        {
+          "stage": "2026-12-21 state",
+          "off": [
+            "SC4052",
+            35
+          ],
+          "on": [
+            "SC4052",
+            40
+          ]
+        },
+        {
+          "stage": "#100",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            36
+          ]
+        },
+        {
+          "stage": "#101",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#102",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#104",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#106",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        },
+        {
+          "stage": "#107",
+          "off": [
+            "SC4051",
+            34
+          ],
+          "on": [
+            "SC4052",
+            35
+          ]
+        }
+      ]
+    }
+  ],
+  "marketBonusPerCourse": {
+    "2026-12-21": {
+      "software-engineer": {
+        "SC2002": {
+          "marketBonus": 3,
+          "skill": "Object-oriented design",
+          "skillPostings": 36,
+          "picks": 1
+        },
+        "SC3010": {
+          "marketBonus": 0,
+          "skill": null,
+          "skillPostings": null,
+          "picks": 1
+        },
+        "SC3020": {
+          "marketBonus": 2,
+          "skill": "Relational databases",
+          "skillPostings": 25,
+          "picks": 22
+        },
+        "SC3040": {
+          "marketBonus": 2,
+          "skill": "Software development life cycle",
+          "skillPostings": 28,
+          "picks": 3
+        },
+        "SC4001": {
+          "marketBonus": 1,
+          "skill": "Machine learning",
+          "skillPostings": 18,
+          "picks": 2
+        },
+        "SC4010": {
+          "marketBonus": 1,
+          "skill": "Encryption and PKI",
+          "skillPostings": 8,
+          "picks": 4
+        },
+        "SC4012": {
+          "marketBonus": 3,
+          "skill": "Secure coding",
+          "skillPostings": 36,
+          "picks": 2
+        },
+        "SC4013": {
+          "marketBonus": 3,
+          "skill": "Secure coding",
+          "skillPostings": 36,
+          "picks": 7
+        },
+        "SC4020": {
+          "marketBonus": 0,
+          "skill": null,
+          "skillPostings": null,
+          "picks": 2
+        },
+        "SC4022": {
+          "marketBonus": 0,
+          "skill": null,
+          "skillPostings": null,
+          "picks": 6
+        },
+        "SC4050": {
+          "marketBonus": 1,
+          "skill": "Performance optimization",
+          "skillPostings": 14,
+          "picks": 1
+        },
+        "SC4051": {
+          "marketBonus": 1,
+          "skill": "Distributed systems",
+          "skillPostings": 13,
+          "picks": 17
+        },
+        "SC4052": {
+          "marketBonus": 4,
+          "skill": "Cloud computing",
+          "skillPostings": 49,
+          "picks": 33
+        },
+        "SC4053": {
+          "marketBonus": 1,
+          "skill": "Distributed systems",
+          "skillPostings": 13,
+          "picks": 1
+        }
+      },
+      "data-engineer": {
+        "SC3020": {
+          "marketBonus": 3,
+          "skill": "Relational databases",
+          "skillPostings": 12,
+          "picks": 25
+        },
+        "SC4023": {
+          "marketBonus": 5,
+          "skill": "Big data processing",
+          "skillPostings": 21,
+          "picks": 20
+        },
+        "SC4052": {
+          "marketBonus": 5,
+          "skill": "Cloud computing",
+          "skillPostings": 25,
+          "picks": 13
+        }
+      }
+    },
+    "2026-12-22": {
+      "software-engineer": {
+        "SC2002": {
+          "marketBonus": 3,
+          "skill": "Object-oriented design",
+          "skillPostings": 36,
+          "picks": 1
+        },
+        "SC3010": {
+          "marketBonus": 0,
+          "skill": null,
+          "skillPostings": null,
+          "picks": 1
+        },
+        "SC3020": {
+          "marketBonus": 2,
+          "skill": "Relational databases",
+          "skillPostings": 25,
+          "picks": 22
+        },
+        "SC3040": {
+          "marketBonus": 2,
+          "skill": "Software development life cycle",
+          "skillPostings": 28,
+          "picks": 5
+        },
+        "SC4010": {
+          "marketBonus": 1,
+          "skill": "Encryption and PKI",
+          "skillPostings": 8,
+          "picks": 4
+        },
+        "SC4012": {
+          "marketBonus": 3,
+          "skill": "Secure coding",
+          "skillPostings": 36,
+          "picks": 3
+        },
+        "SC4013": {
+          "marketBonus": 3,
+          "skill": "Secure coding",
+          "skillPostings": 36,
+          "picks": 7
+        },
+        "SC4017": {
+          "marketBonus": 1,
+          "skill": "Encryption and PKI",
+          "skillPostings": 8,
+          "picks": 6
+        },
+        "SC4023": {
+          "marketBonus": 1,
+          "skill": "NoSQL",
+          "skillPostings": 18,
+          "picks": 7
+        },
+        "SC4050": {
+          "marketBonus": 1,
+          "skill": "Performance optimization",
+          "skillPostings": 14,
+          "picks": 4
+        },
+        "SC4051": {
+          "marketBonus": 1,
+          "skill": "Distributed systems",
+          "skillPostings": 13,
+          "picks": 17
+        },
+        "SC4052": {
+          "marketBonus": 4,
+          "skill": "Cloud computing",
+          "skillPostings": 49,
+          "picks": 23
+        },
+        "SC4053": {
+          "marketBonus": 1,
+          "skill": "Distributed systems",
+          "skillPostings": 13,
+          "picks": 1
+        },
+        "SC4063": {
+          "marketBonus": 1,
+          "skill": "Networking",
+          "skillPostings": 18,
+          "picks": 1
+        }
+      },
+      "data-engineer": {
+        "SC3020": {
+          "marketBonus": 3,
+          "skill": "Relational databases",
+          "skillPostings": 12,
+          "picks": 25
+        },
+        "SC4023": {
+          "marketBonus": 5,
+          "skill": "Big data processing",
+          "skillPostings": 21,
+          "picks": 20
+        },
+        "SC4050": {
+          "marketBonus": 1,
+          "skill": "Performance optimization",
+          "skillPostings": 5,
+          "picks": 4
+        },
+        "SC4052": {
+          "marketBonus": 5,
+          "skill": "Cloud computing",
+          "skillPostings": 25,
+          "picks": 9
+        }
+      }
+    }
+  }
+}
