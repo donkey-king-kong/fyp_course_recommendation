@@ -819,7 +819,7 @@ Status: Done on `sc4052-database-tag`. The owner accepted all five changed-pick 
 
 Date: 2026-12-22
 
-Status: Done on `remove-weak-course-tags`; changed picks pending owner review.
+Status: Done on `remove-weak-course-tags`. The owner accepted all nine changed-pick decisions (52 slots) on 2026-12-22.
 
 - Changed:
   - `data/modules.json`: removed `networks` from `SC4001` and `data-science` and `networks` from `SC4052`, and updated only those two rows in local PostgreSQL;
@@ -827,4 +827,4 @@ Status: Done on `remove-weak-course-tags`; changed picks pending owner review.
   - [Weak_Course_Tags_Review_2026-12-22.md](../evaluation/Weak_Course_Tags_Review_2026-12-22.md) (new report); `STATUS.md` updated.
 - Results: 52 of 413 slots change net (`SC4001` step 4, `SC4052` step 49; one slot changes twice); none changes back; no violations; open slots unchanged (4). Draft-label nDCG@returned 0.7533 to 0.7190, precision@returned 0.7778 to 0.7465.
 - Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; step 2 removes two tags together; no browser check; the factor comparison was not rerun.
-- Next: owner reviews the nine items in section 6 of the report; `SC4022`'s `networks` tag and the missing Software Engineer evidence for `SC4001` are candidates for a separate review.
+- Next: review `SC4022` Network Science's `networks` and `cybersecurity` tags with the same staged method (it gained 8 Software Engineer grid slots here); the missing Software Engineer evidence for `SC4001` stays a ranking-policy question.

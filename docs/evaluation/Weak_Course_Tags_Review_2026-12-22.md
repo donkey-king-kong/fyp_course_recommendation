@@ -1,6 +1,6 @@
 # Weak Course Tags: `SC4001` `networks`, `SC4052` `data-science` And `networks` (2026-12-22)
 
-The three tags are removed. The changed picks below are **pending owner review**; none is marked accepted.
+The three tags are removed. **The owner accepted all nine changed-pick decisions (52 slots) on 2026-12-22** (section 6), with `SC4022`'s tags to be reviewed next.
 
 ## 1. Decision and evidence
 
@@ -163,6 +163,8 @@ After the changes, no fact says "Covers networks" or "Involves networks" for `SC
 The labels are drafts and are not a target; a drop is not a reason to restore a tag. It does show where to look: the step 1 drop comes from `software-engineer-csc-002` and `-013` losing `SC4001`, and the fidelity drop from `-005` (0.5 → 0.0) and `-014` (now scored, at 0.0).
 
 ## 6. Changed picks for owner review
+
+**Owner decision (2026-12-22): all nine accepted.** Notes from the review: the largest winner, `SC4022` Network Science (8 Software Engineer grid slots, item 5), is a complex-network theory course whose own `networks` tag is only partly supported and whose `cybersecurity` tag is already contested, so item 5 is accepted on the understanding that `SC4022`'s tags are reviewed next with the same method. Keeping tags known to be unsupported to protect other picks was rejected. `SC4001` cannot return through interests for AI-focused Software Engineers because career picks fill the slots first; that is the existing career-first policy, not a defect of this change. The draft-label metric drop reflects labels written while these tags existed.
 
 1. **`software-engineer-csc-002`** (AI/ML, computer vision, NLP): is it right that `SC4001` Deep Learning disappears, leaving `SC4052` and `SC4017` Data Privacy & Security?
 2. **`software-engineer-csc-013`** (AI/ML, NLP): is it right that `SC4001` disappears, leaving `SC4052` and `SC4020` Data Analytics & Mining?
