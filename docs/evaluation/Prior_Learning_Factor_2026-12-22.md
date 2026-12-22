@@ -107,7 +107,8 @@ All are benchmark cases; no grid cell, positioned scenario or counterfactual cap
 No captured pick carries −3, but the penalty did apply to candidates. The API shows only winners, so the pilot requests were replayed in process (read only, all captured picks reproduced), recording every candidate that passed the score gate ([`candidate_replay.txt`](../../data/review/prior_learning_2026-12-22/candidate_replay.txt)):
 
 - 85 candidate results at −3, in 42 of 89 pilot requests, all Software Engineer: `SC4030` and `SC4031` (introductory networking, already met in core `SC2008`) in 42 each, and `SC4053` in 1.
-- Rerunning with the penalty set to 0 changes **no pick** in any capture or probe. Those courses were not close to winning.
+- Rerunning with the penalty set to 0 changes **no pick** in any frozen capture or probe. Those requests have few open slots, so these courses were not close to winning.
+- It **does** change a pick on a full uploaded curriculum with many open slots (see the browser check below).
 
 ## 4. Probes
 
@@ -125,6 +126,17 @@ The frozen cases mostly hold the same core courses, so 8 extra requests add comp
 | de-4 | `data-engineer-csc-002` | `SC4052`, `SC4051` | `SC4023`, `SC4050` | same; `SC4050` +2 |
 
 With the market factor off, no probe slot changes. Adjustments on probe picks (both market conditions): Software Engineer 4 at 0 and 6 at +2, Data Engineer 3 at 0 and 4 at +2. Among candidates, 13 results were −3 (`SC4030` 4, `SC4031` 4, `SC4053` 5), again changing no pick.
+
+### Browser check (sample upload)
+
+Run after the first version of this report. Headless Chromium through the real UI: upload `CSC 2324 Curriculum Guide.pdf` and `sample_transcript.pdf`, choose the career, load recommendations, open picks and ask "Why is this recommended?". The check used its own backend on port 8001 with the chat model off (template replies, no DeepSeek call), with the browser's port 8000 requests redirected to it. Factor on and then off, market factor on.
+
+- Both careers loaded, every returned course appeared on the roadmap, no console or page errors, and no score wording on the page.
+- With the factor on, the `prior-learning` line appears in the chat answer for adjusted picks; with it off, it does not.
+- **Data Engineer:** the same five courses on and off.
+- **Software Engineer:** 12 picks either way. `SC4031` (off) is not picked with the factor on and `SC4017` is, and several courses move between slots.
+
+Replaying the captured requests ([`browser_check/`](../../data/review/prior_learning_2026-12-22/browser_check/)) with only the penalty set to 0 brings `SC4031` back (in place of `SC4012` with the market factor on, `SC4063` with it off). So the penalty removes `SC4031`; `SC4017` enters even without it.
 
 ## 5. Explanation facts
 
@@ -179,7 +191,7 @@ The interest-pick check is thin (2 picks). Counterfactual results (7 pass, 1 inc
 
 1. **The effect is mostly the same for every CSC student.** 63 of the 64 adjusted picks come from core `SC2207`, `SC2006` or `SC2008`; only 1 (`SC4051`) depends on an elective, `SC4052`. In the probes, only `SC4023` in `probe-de-1` does. In practice the factor is close to a fixed +2 for `SC3020`, `SC3040`, `SC4050` and `SC4063`. It personalises very little on this data.
 2. **It changes few picks:** 2 slots in the default backend, 3 more with the market factor off. Most adjusted courses were already winning or too far behind.
-3. **The overlap penalty changes nothing.** It reaches only low-ranked introductory courses. The cases it was meant for, an elective repeating an earlier elective, mostly involve courses that are not close to being picked.
+3. **The overlap penalty only matters when many slots are open.** It changes nothing in the frozen captures or probes. On the sample upload, whose many BDE slots reach low-ranked courses, it removes `SC4031`.
 4. **+4 never occurs.** It needs two skills with both an `advanced` tag on the candidate and `introductory` exposure; no captured request and course had both.
 5. **One skill ID spans two meanings.** `performance` is tagged on `SC2207` from "Query Processing and Optimization" and on `SC4050` from parallel "performance optimization and scalability". The rule reads database query optimisation as an introduction to parallel performance. This drives the Data Engineer change and all 9 adjusted `SC4050` picks. It was reported, not changed.
 6. **It can work against stated interests.** In `software-engineer-csc-012` the student chose security topics, and `SC3020` now beats `SC3010` by one point. It takes both the market bonus (+2) and this adjustment (+2) to do so.
@@ -187,11 +199,13 @@ The interest-pick check is thin (2 picks). Counterfactual results (7 pass, 1 inc
 
 ## 9. Changed picks for owner review
 
-Decisions 1 and 2 concern what the default backend now returns. Decision 3 applies only with the market factor off.
+Decisions 1, 2 and 4 concern what the default backend now returns. Decision 3 applies only with the market factor off.
 
 1. **`software-engineer-csc-012`: `SC3010` → `SC3020`** (1 slot). Example: year 3 semester 1, 34 against 33; security interests selected; `SC3020` "goes deeper into relational databases" from `SC2207`.
 2. **`SC4050` rises over `SC4052` for Data Engineer** (1 benchmark slot, plus 2 probe slots that swap in `probe-de-3`). Example: `data-engineer-csc-002`, year 4 semester 2, 56 against 55, on the `performance` skill from `SC2207` (finding 5). This undoes, for this case, the market-factor pick you accepted earlier on 2026-12-22 (`SC4050` → `SC4052`).
 3. **Market off only: `SC4063` moves ahead of `SC4012`** (3 slots). Example: `software-engineer-csc-008`, year 4 semester 2 BDE, `SC4012` (43) → `SC4063` (45), on networking from `SC2008`. In `csc-003` the two courses only swap slots.
+
+4. **Sample upload, Software Engineer: `SC4031` is replaced in a BDE slot** (default backend). The course set differs by one: `SC4031` (23) drops out as repeating networking from `SC2008`, and `SC4017` (26) comes in. This is from the browser check, not the frozen set.
 
 ## 10. Limitations and next
 
@@ -201,6 +215,6 @@ Decisions 1 and 2 concern what the default backend now returns. Decision 3 appli
 - The tags were drafted by AI and reviewed by the owner and an AI reviewer, not by a supervisor or TA.
 - One CSC cohort shape, two careers, draft labels, synthetic profiles. This measures what changes, not whether students are better served.
 - The candidate replay uses a throwaway script that is not in the repository.
-- No browser check and no model call.
+- The browser check used one curriculum guide and one sample transcript, with template chat replies. No model call.
 
-**Next:** the owner reviews the three decisions above. Findings 1, 3 and 5 are the ones to weigh before relying on the factor: a change to the rule or tags would be a separate, approved work unit with a new comparison.
+**Next:** the owner reviews the four decisions above. Findings 1, 3 and 5 are the ones to weigh before relying on the factor: a change to the rule or tags would be a separate, approved work unit with a new comparison.
