@@ -546,6 +546,7 @@ def recommend_courses(
                         unlock_value=readiness.unlock_value,
                         market_result=market_result,
                         market=market_factor,
+                        prior_result=prior_result,
                     ),
                     marketDetail=build_market_detail(market_result, market_factor),
                 )

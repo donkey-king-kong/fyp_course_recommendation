@@ -274,7 +274,7 @@ class RecommendationScoreBreakdown(BaseModel):
     )
 
 RecommendationExplanationFactKind = Literal[
-    "career", "interest", "faculty", "mpe", "readiness", "unlock", "job-market"
+    "career", "interest", "faculty", "mpe", "readiness", "unlock", "job-market", "prior-learning"
 ]
 
 class RecommendationExplanationFact(BaseModel):
