@@ -1,0 +1,3637 @@
+[
+  {
+    "code": "SC3000",
+    "title": "Artificial Intelligence",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "supported",
+    "catalogQuote": "field artificial intelligence",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3000",
+    "title": "Artificial Intelligence",
+    "tag": "machine-learning",
+    "meaning": "machine learning methods",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC3000",
+    "title": "Artificial Intelligence",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC3010",
+    "title": "Computer Security",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "supported",
+    "catalogQuote": "important security issues and techniques required for cyber security",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3010",
+    "title": "Computer Security",
+    "tag": "systems",
+    "meaning": "computer systems, their performance and reliability",
+    "label": "partial",
+    "catalogQuote": "discover pitfalls in computing systems, including the operating system and software",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3020",
+    "title": "Database System Principles",
+    "tag": "backend-engineering",
+    "meaning": "building server-side application software",
+    "label": "application-only",
+    "catalogQuote": "This will help students to develop and design software systems utilizing databases",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC3020",
+    "title": "Database System Principles",
+    "tag": "database",
+    "meaning": "database design, implementation and use",
+    "label": "supported",
+    "catalogQuote": "fundamentals of the implementation of database management systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3020",
+    "title": "Database System Principles",
+    "tag": "data-engineering",
+    "meaning": "building data pipelines and storage at scale",
+    "label": "partial",
+    "catalogQuote": "equip students with the knowledge of managing data of large scale",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3021",
+    "title": "Data Science Fundamentals",
+    "tag": "data-science",
+    "meaning": "data modelling and analytics",
+    "label": "supported",
+    "catalogQuote": "an overview of data science",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3021",
+    "title": "Data Science Fundamentals",
+    "tag": "data-analytics",
+    "meaning": "analysing data to find insights",
+    "label": "partial",
+    "catalogQuote": "hands-on data science pipelines",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3021",
+    "title": "Data Science Fundamentals",
+    "tag": "statistics",
+    "meaning": "statistical methods",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC3021",
+    "title": "Data Science Fundamentals",
+    "tag": "programming",
+    "meaning": "writing programs as a taught skill (broad)",
+    "label": "partial",
+    "catalogQuote": "Python will be the language of choice to introduce hands-on data science pipelines",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3021",
+    "title": "Data Science Fundamentals",
+    "tag": "business",
+    "meaning": "business as a subject",
+    "label": "application-only",
+    "catalogQuote": "Data is radically transforming businesses",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3021",
+    "title": "Data Science Fundamentals",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "design of solutions to data science problems",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3021",
+    "title": "Data Science Fundamentals",
+    "tag": "language",
+    "meaning": "human or programming languages as a subject",
+    "label": "application-only",
+    "catalogQuote": "Python will be the language of choice",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3030",
+    "title": "Advanced Computer Networks",
+    "tag": "network-infrastructure",
+    "meaning": "computer network design, routing and protocols",
+    "label": "supported",
+    "catalogQuote": "practical network design and management methodologies will be introduced",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer",
+      "cybersecurity-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3030",
+    "title": "Advanced Computer Networks",
+    "tag": "networks",
+    "meaning": "computer networks (not neural or graph networks)",
+    "label": "supported",
+    "catalogQuote": "practical use and construction of networks",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3030",
+    "title": "Advanced Computer Networks",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "practical network design and management methodologies",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3030",
+    "title": "Advanced Computer Networks",
+    "tag": "media",
+    "meaning": "media and multimedia",
+    "label": "application-only",
+    "catalogQuote": "with a bias toward multimedia applications",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3030",
+    "title": "Advanced Computer Networks",
+    "tag": "materials",
+    "meaning": "physical materials",
+    "label": "wrong-meaning",
+    "catalogQuote": "Advanced materials, such as, peer-to-peer networking",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3030",
+    "title": "Advanced Computer Networks",
+    "tag": "civil-engineering",
+    "meaning": "civil engineering",
+    "label": "wrong-meaning",
+    "catalogQuote": "practical use and construction of networks",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3040",
+    "title": "Advanced Software Engineering",
+    "tag": "software-engineering",
+    "meaning": "engineering and managing software",
+    "label": "supported",
+    "catalogQuote": "advanced software engineering management topics",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3040",
+    "title": "Advanced Software Engineering",
+    "tag": "software-architecture",
+    "meaning": "software architecture",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3040",
+    "title": "Advanced Software Engineering",
+    "tag": "software-testing",
+    "meaning": "testing software",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3040",
+    "title": "Advanced Software Engineering",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "application-only",
+    "catalogQuote": "Building upon software engineering and design concepts covered in Software Engineering (SC2006)",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3040",
+    "title": "Advanced Software Engineering",
+    "tag": "project",
+    "meaning": "project-based work",
+    "label": "partial",
+    "catalogQuote": "Project Management",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3050",
+    "title": "Advanced Computer Architecture",
+    "tag": "computer-architecture",
+    "meaning": "processor and memory architecture",
+    "label": "supported",
+    "catalogQuote": "The CPU Architecture: including ISA",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3050",
+    "title": "Advanced Computer Architecture",
+    "tag": "embedded-systems",
+    "meaning": "software and hardware inside devices",
+    "label": "partial",
+    "catalogQuote": "embedded systems issues",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3060",
+    "title": "Computer Graphics & Visualisation",
+    "tag": "computer-graphics",
+    "meaning": "rendering and computer graphics",
+    "label": "supported",
+    "catalogQuote": "Foundation mathematics for computer graphics; Visual rendering pipeline",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3060",
+    "title": "Computer Graphics & Visualisation",
+    "tag": "mathematics",
+    "meaning": "mathematics",
+    "label": "supported",
+    "catalogQuote": "Foundation mathematics for computer graphics",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3060",
+    "title": "Computer Graphics & Visualisation",
+    "tag": "language",
+    "meaning": "human or programming languages as a subject",
+    "label": "wrong-meaning",
+    "catalogQuote": "Virtual reality Modelling Language (VRML)",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3061",
+    "title": "Human Computer Interaction",
+    "tag": "frontend-engineering",
+    "meaning": "building user interfaces",
+    "label": "supported",
+    "catalogQuote": "Practical UI development concepts",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3061",
+    "title": "Human Computer Interaction",
+    "tag": "human-computer-interaction",
+    "meaning": "how people use computer interfaces",
+    "label": "supported",
+    "catalogQuote": "Usability and application spaces; Guidelines and principles for text-based interactions",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3061",
+    "title": "Human Computer Interaction",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "Design Issues",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3098",
+    "title": "Design Project - Ai In Society",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "unverifiable",
+    "catalogQuote": "no mention",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3098",
+    "title": "Design Project - Ai In Society",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "unverifiable",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3098",
+    "title": "Design Project - Ai In Society",
+    "tag": "sociology",
+    "meaning": "society and sociology",
+    "label": "unverifiable",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3098",
+    "title": "Design Project - Ai In Society",
+    "tag": "project",
+    "meaning": "project-based work",
+    "label": "unverifiable",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3099",
+    "title": "Capstone Project",
+    "tag": "software-engineering",
+    "meaning": "engineering and managing software",
+    "label": "supported",
+    "catalogQuote": "practical knowledge of various engineering methodologies and tools",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3099",
+    "title": "Capstone Project",
+    "tag": "backend-engineering",
+    "meaning": "building server-side application software",
+    "label": "supported",
+    "catalogQuote": "software development of an end-to-end system from the frontend to the backend",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3099",
+    "title": "Capstone Project",
+    "tag": "frontend-engineering",
+    "meaning": "building user interfaces",
+    "label": "supported",
+    "catalogQuote": "software development of an end-to-end system from the frontend to the backend",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3099",
+    "title": "Capstone Project",
+    "tag": "project-management",
+    "meaning": "managing projects",
+    "label": "partial",
+    "catalogQuote": "working effectively in small sub-teams",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3099",
+    "title": "Capstone Project",
+    "tag": "database",
+    "meaning": "database design, implementation and use",
+    "label": "application-only",
+    "catalogQuote": "These subsystems may involve the development of working solutions in areas such as",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "medium"
+  },
+  {
+    "code": "SC3099",
+    "title": "Capstone Project",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "application-only",
+    "catalogQuote": "These subsystems may involve the development of working solutions in areas such as",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "medium"
+  },
+  {
+    "code": "SC3099",
+    "title": "Capstone Project",
+    "tag": "human-computer-interaction",
+    "meaning": "how people use computer interfaces",
+    "label": "application-only",
+    "catalogQuote": "graphical user interface design",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3099",
+    "title": "Capstone Project",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "application-only",
+    "catalogQuote": "graphical user interface design",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3099",
+    "title": "Capstone Project",
+    "tag": "project",
+    "meaning": "project-based work",
+    "label": "supported",
+    "catalogQuote": "The capstone project is a group-based project",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3102",
+    "title": "Signals, Systems & Transforms",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "techniques and algorithms used in signal processing systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3102",
+    "title": "Signals, Systems & Transforms",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3102",
+    "title": "Signals, Systems & Transforms",
+    "tag": "electrical-engineering",
+    "meaning": "electrical engineering (signals, circuits)",
+    "label": "supported",
+    "catalogQuote": "signals and linear time invariant (LTI) systems",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3103",
+    "title": "Embedded Programming",
+    "tag": "programming",
+    "meaning": "writing programs as a taught skill (broad)",
+    "label": "supported",
+    "catalogQuote": "develop programs for OS based embedded systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3103",
+    "title": "Embedded Programming",
+    "tag": "systems-programming",
+    "meaning": "low-level and operating-system programming",
+    "label": "supported",
+    "catalogQuote": "kernel modules development",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3103",
+    "title": "Embedded Programming",
+    "tag": "systems",
+    "meaning": "computer systems, their performance and reliability",
+    "label": "supported",
+    "catalogQuote": "programming techniques used in Linux based systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3103",
+    "title": "Embedded Programming",
+    "tag": "embedded-systems",
+    "meaning": "software and hardware inside devices",
+    "label": "supported",
+    "catalogQuote": "embedded systems based on RTOS",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3270",
+    "title": "Reasoning About Programs",
+    "tag": "software-engineering",
+    "meaning": "engineering and managing software",
+    "label": "partial",
+    "catalogQuote": "how software design can be guided by contract-based reasoning",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3270",
+    "title": "Reasoning About Programs",
+    "tag": "programming",
+    "meaning": "writing programs as a taught skill (broad)",
+    "label": "supported",
+    "catalogQuote": "principles of rigorous program reasoning",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3270",
+    "title": "Reasoning About Programs",
+    "tag": "theory-of-computing",
+    "meaning": "formal foundations of computation",
+    "label": "supported",
+    "catalogQuote": "mathematical foundations behind programming languages",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3270",
+    "title": "Reasoning About Programs",
+    "tag": "law",
+    "meaning": "law and regulation",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3270",
+    "title": "Reasoning About Programs",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "partial",
+    "catalogQuote": "how software design can be guided by contract-based reasoning",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC3270",
+    "title": "Reasoning About Programs",
+    "tag": "philosophy",
+    "meaning": "philosophy",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC3270",
+    "title": "Reasoning About Programs",
+    "tag": "language",
+    "meaning": "human or programming languages as a subject",
+    "label": "supported",
+    "catalogQuote": "mathematical foundations behind programming languages",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC3270",
+    "title": "Reasoning About Programs",
+    "tag": "research",
+    "meaning": "research methods or current research",
+    "label": "application-only",
+    "catalogQuote": "gateway to more advanced research topics",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4000",
+    "title": "Machine Learning",
+    "tag": "data-science",
+    "meaning": "data modelling and analytics",
+    "label": "supported",
+    "catalogQuote": "Clustering. Dimension Reduction. Classification.",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4000",
+    "title": "Machine Learning",
+    "tag": "statistics",
+    "meaning": "statistical methods",
+    "label": "supported",
+    "catalogQuote": "Decision Theory. Density Estimation.",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4000",
+    "title": "Machine Learning",
+    "tag": "machine-learning",
+    "meaning": "machine learning methods",
+    "label": "supported",
+    "catalogQuote": "concepts and methodologies for machine learning",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4000",
+    "title": "Machine Learning",
+    "tag": "education",
+    "meaning": "education as a subject domain",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4000",
+    "title": "Machine Learning",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "supported",
+    "catalogQuote": "machine learning",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4001",
+    "title": "Neural Network & Deep Learning",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "supported",
+    "catalogQuote": "neural networks and deep learning",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4001",
+    "title": "Neural Network & Deep Learning",
+    "tag": "data-science",
+    "meaning": "data modelling and analytics",
+    "label": "application-only",
+    "catalogQuote": "essential for future applications of artificial intelligence and data science",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC4001",
+    "title": "Neural Network & Deep Learning",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "learning algorithms of various types of deep neural networks",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4001",
+    "title": "Neural Network & Deep Learning",
+    "tag": "education",
+    "meaning": "education as a subject domain",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4002",
+    "title": "Natural Language Processing",
+    "tag": "natural-language-processing",
+    "meaning": "processing human language",
+    "label": "supported",
+    "catalogQuote": "introduces natural language processing",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4002",
+    "title": "Natural Language Processing",
+    "tag": "language",
+    "meaning": "human or programming languages as a subject",
+    "label": "supported",
+    "catalogQuote": "syntax, semantics, and grammar formalisms",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4002",
+    "title": "Natural Language Processing",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "supported",
+    "catalogQuote": "natural language processing",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4003",
+    "title": "Intelligent Agents",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "supported",
+    "catalogQuote": "Introduction to Intelligent Agents",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4010",
+    "title": "Applied Cryptography",
+    "tag": "cryptography",
+    "meaning": "cryptographic methods",
+    "label": "supported",
+    "catalogQuote": "fundamentals of symmetric key ciphers, hash functions and public key ciphers",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4010",
+    "title": "Applied Cryptography",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "how cryptographic algorithms work",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4010",
+    "title": "Applied Cryptography",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "supported",
+    "catalogQuote": "develop secure cryptography solutions",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4010",
+    "title": "Applied Cryptography",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "application-only",
+    "catalogQuote": "security and privacy of all forms of digital communication",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4011",
+    "title": "Security Management",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "supported",
+    "catalogQuote": "(cyber and information) security management",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4011",
+    "title": "Security Management",
+    "tag": "networks",
+    "meaning": "computer networks (not neural or graph networks)",
+    "label": "application-only",
+    "catalogQuote": "network/system administration",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC4011",
+    "title": "Security Management",
+    "tag": "law",
+    "meaning": "law and regulation",
+    "label": "partial",
+    "catalogQuote": "(internal as well as external) regulations",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4011",
+    "title": "Security Management",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "design solutions that encompass multiple dimensions",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4012",
+    "title": "Software Security",
+    "tag": "software-security",
+    "meaning": "securing software",
+    "label": "supported",
+    "catalogQuote": "skills in software security",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4012",
+    "title": "Software Security",
+    "tag": "programming",
+    "meaning": "writing programs as a taught skill (broad)",
+    "label": "supported",
+    "catalogQuote": "secure coding techniques (defences)",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4012",
+    "title": "Software Security",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "supported",
+    "catalogQuote": "software security attack and defence techniques",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4012",
+    "title": "Software Security",
+    "tag": "psychology",
+    "meaning": "psychology",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4013",
+    "title": "Application Security",
+    "tag": "software-security",
+    "meaning": "securing software",
+    "label": "supported",
+    "catalogQuote": "web application security principles",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4013",
+    "title": "Application Security",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "supported",
+    "catalogQuote": "identify, assess, and mitigate threats",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4013",
+    "title": "Application Security",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4013",
+    "title": "Application Security",
+    "tag": "environmental",
+    "meaning": "the natural environment or sustainability",
+    "label": "wrong-meaning",
+    "catalogQuote": "exploit vulnerabilities in simulated environments",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4014",
+    "title": "Concepts & Techniques For Malware Analysis",
+    "tag": "malware-analysis",
+    "meaning": "analysing malicious software",
+    "label": "supported",
+    "catalogQuote": "perform triage on malicious software",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4014",
+    "title": "Concepts & Techniques For Malware Analysis",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "supported",
+    "catalogQuote": "Malware analysis is a specialization within cyber security",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4014",
+    "title": "Concepts & Techniques For Malware Analysis",
+    "tag": "networks",
+    "meaning": "computer networks (not neural or graph networks)",
+    "label": "application-only",
+    "catalogQuote": "using a variety of system and network monitoring utilities",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC4014",
+    "title": "Concepts & Techniques For Malware Analysis",
+    "tag": "business",
+    "meaning": "business as a subject",
+    "label": "application-only",
+    "catalogQuote": "Malware attacks are often detrimental to companies or organizations",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4014",
+    "title": "Concepts & Techniques For Malware Analysis",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "application-only",
+    "catalogQuote": "to block further communications from the attacker",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4015",
+    "title": "Cyber Physical System Security",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "supported",
+    "catalogQuote": "security challenges for cyber physical systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4015",
+    "title": "Cyber Physical System Security",
+    "tag": "cyber-physical-systems",
+    "meaning": "systems joining software and physical devices",
+    "label": "supported",
+    "catalogQuote": "basics of cyber physical systems",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4015",
+    "title": "Cyber Physical System Security",
+    "tag": "networks",
+    "meaning": "computer networks (not neural or graph networks)",
+    "label": "wrong-meaning",
+    "catalogQuote": "designed as a network of interacting elements",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "medium"
+  },
+  {
+    "code": "SC4015",
+    "title": "Cyber Physical System Security",
+    "tag": "embedded-systems",
+    "meaning": "software and hardware inside devices",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4015",
+    "title": "Cyber Physical System Security",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "partial",
+    "catalogQuote": "key management and wireless/RFID communication",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4015",
+    "title": "Cyber Physical System Security",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "design principles and methodologies",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4015",
+    "title": "Cyber Physical System Security",
+    "tag": "materials",
+    "meaning": "physical materials",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4015",
+    "title": "Cyber Physical System Security",
+    "tag": "environmental",
+    "meaning": "the natural environment or sustainability",
+    "label": "wrong-meaning",
+    "catalogQuote": "diverse nature of the application environment",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4015",
+    "title": "Cyber Physical System Security",
+    "tag": "energy",
+    "meaning": "energy as a subject",
+    "label": "application-only",
+    "catalogQuote": "extremely low energy budget",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4016",
+    "title": "Cyber Threat Intelligence",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "supported",
+    "catalogQuote": "Cyber Threat Intelligence",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4016",
+    "title": "Cyber Threat Intelligence",
+    "tag": "computing",
+    "meaning": "computing in general",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4017",
+    "title": "Data Privacy & Security",
+    "tag": "privacy",
+    "meaning": "data privacy",
+    "label": "supported",
+    "catalogQuote": "design privacy-preserving systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4017",
+    "title": "Data Privacy & Security",
+    "tag": "machine-learning",
+    "meaning": "machine learning methods",
+    "label": "partial",
+    "catalogQuote": "privacy-preserving machine learning, federated learning",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4017",
+    "title": "Data Privacy & Security",
+    "tag": "data-science",
+    "meaning": "data modelling and analytics",
+    "label": "application-only",
+    "catalogQuote": "reason about privacy risks in modern data science pipelines",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC4017",
+    "title": "Data Privacy & Security",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "partial",
+    "catalogQuote": "secure multi-party computation",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4017",
+    "title": "Data Privacy & Security",
+    "tag": "ethics",
+    "meaning": "ethics of computing",
+    "label": "partial",
+    "catalogQuote": "responsible data use",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4017",
+    "title": "Data Privacy & Security",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "design privacy-preserving systems",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4017",
+    "title": "Data Privacy & Security",
+    "tag": "education",
+    "meaning": "education as a subject domain",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4020",
+    "title": "Data Analytics & Mining",
+    "tag": "data-science",
+    "meaning": "data modelling and analytics",
+    "label": "supported",
+    "catalogQuote": "the exciting and ever-evolving world of data analytics and mining",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4020",
+    "title": "Data Analytics & Mining",
+    "tag": "data-analytics",
+    "meaning": "analysing data to find insights",
+    "label": "supported",
+    "catalogQuote": "data analytics and mining",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4020",
+    "title": "Data Analytics & Mining",
+    "tag": "data-mining",
+    "meaning": "finding patterns in large data sets",
+    "label": "supported",
+    "catalogQuote": "data analytics and mining",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4020",
+    "title": "Data Analytics & Mining",
+    "tag": "machine-learning",
+    "meaning": "machine learning methods",
+    "label": "partial",
+    "catalogQuote": "Data mining methods are to a large extent based on machine learning methods",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4020",
+    "title": "Data Analytics & Mining",
+    "tag": "database",
+    "meaning": "database design, implementation and use",
+    "label": "application-only",
+    "catalogQuote": "Courses on Database systems give methods to extract information, but they fail",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC4020",
+    "title": "Data Analytics & Mining",
+    "tag": "statistics",
+    "meaning": "statistical methods",
+    "label": "partial",
+    "catalogQuote": "data mining is partly based on statistical methods",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4020",
+    "title": "Data Analytics & Mining",
+    "tag": "education",
+    "meaning": "education as a subject domain",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4021",
+    "title": "Information Retrieval",
+    "tag": "information-retrieval",
+    "meaning": "search and retrieval systems",
+    "label": "supported",
+    "catalogQuote": "understand and build information retrieval systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer",
+      "data-scientist"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4021",
+    "title": "Information Retrieval",
+    "tag": "data-mining",
+    "meaning": "finding patterns in large data sets",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4021",
+    "title": "Information Retrieval",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "application-only",
+    "catalogQuote": "applications in artificial intelligence were also introduced",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC4022",
+    "title": "Network Science",
+    "tag": "data-science",
+    "meaning": "data modelling and analytics",
+    "label": "supported",
+    "catalogQuote": "algorithmic, computational, and statistical methods of network science",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4022",
+    "title": "Network Science",
+    "tag": "data-analytics",
+    "meaning": "analysing data to find insights",
+    "label": "supported",
+    "catalogQuote": "network querying and analytics",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4022",
+    "title": "Network Science",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "algorithmic, computational, and statistical methods",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4022",
+    "title": "Network Science",
+    "tag": "statistics",
+    "meaning": "statistical methods",
+    "label": "supported",
+    "catalogQuote": "statistical methods of network science",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4022",
+    "title": "Network Science",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "application-only",
+    "catalogQuote": "applications in solving real-world problems in communications, biology, sociology, and cyber security",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4022",
+    "title": "Network Science",
+    "tag": "psychology",
+    "meaning": "psychology",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4022",
+    "title": "Network Science",
+    "tag": "sociology",
+    "meaning": "society and sociology",
+    "label": "application-only",
+    "catalogQuote": "applications in solving real-world problems in communications, biology, sociology, and cyber security",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4022",
+    "title": "Network Science",
+    "tag": "biology",
+    "meaning": "biology as a subject",
+    "label": "application-only",
+    "catalogQuote": "applications in solving real-world problems in communications, biology, sociology, and cyber security",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4022",
+    "title": "Network Science",
+    "tag": "research",
+    "meaning": "research methods or current research",
+    "label": "partial",
+    "catalogQuote": "presenting research that reveals",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4023",
+    "title": "Big Data Management",
+    "tag": "database",
+    "meaning": "database design, implementation and use",
+    "label": "supported",
+    "catalogQuote": "NoSQL key-value stores",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4023",
+    "title": "Big Data Management",
+    "tag": "data-engineering",
+    "meaning": "building data pipelines and storage at scale",
+    "label": "supported",
+    "catalogQuote": "building scalable data infrastructures",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4023",
+    "title": "Big Data Management",
+    "tag": "big-data",
+    "meaning": "storing and processing very large data",
+    "label": "supported",
+    "catalogQuote": "current technologies in managing and processing them",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4023",
+    "title": "Big Data Management",
+    "tag": "distributed-systems",
+    "meaning": "systems spread across machines",
+    "label": "supported",
+    "catalogQuote": "distributed storage and computation of big data",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4023",
+    "title": "Big Data Management",
+    "tag": "data-science",
+    "meaning": "data modelling and analytics",
+    "label": "partial",
+    "catalogQuote": "how queries and analytics run in parallel",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4023",
+    "title": "Big Data Management",
+    "tag": "systems",
+    "meaning": "computer systems, their performance and reliability",
+    "label": "supported",
+    "catalogQuote": "big data systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4024",
+    "title": "Data Visualisation",
+    "tag": "data-science",
+    "meaning": "data modelling and analytics",
+    "label": "partial",
+    "catalogQuote": "visualising, exploring and interacting with both abstract and scientific data",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4024",
+    "title": "Data Visualisation",
+    "tag": "data-analytics",
+    "meaning": "analysing data to find insights",
+    "label": "partial",
+    "catalogQuote": "visualising, exploring and interacting with both abstract and scientific data",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4024",
+    "title": "Data Visualisation",
+    "tag": "computer-graphics",
+    "meaning": "rendering and computer graphics",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4024",
+    "title": "Data Visualisation",
+    "tag": "ethics",
+    "meaning": "ethics of computing",
+    "label": "partial",
+    "catalogQuote": "effective and ethical visuals",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4024",
+    "title": "Data Visualisation",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "design and present effective data visualisation solutions",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4024",
+    "title": "Data Visualisation",
+    "tag": "philosophy",
+    "meaning": "philosophy",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4025",
+    "title": "Digital Product Management",
+    "tag": "machine-learning",
+    "meaning": "machine learning methods",
+    "label": "supported",
+    "catalogQuote": "application of machine learning techniques for decision support",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4025",
+    "title": "Digital Product Management",
+    "tag": "programming",
+    "meaning": "writing programs as a taught skill (broad)",
+    "label": "application-only",
+    "catalogQuote": "may choose other tools, programming languages",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "medium"
+  },
+  {
+    "code": "SC4025",
+    "title": "Digital Product Management",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "partial",
+    "catalogQuote": "systems and algorithms to support, analyze and learn",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4025",
+    "title": "Digital Product Management",
+    "tag": "natural-language-processing",
+    "meaning": "processing human language",
+    "label": "application-only",
+    "catalogQuote": "e.g., natural language data",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "medium"
+  },
+  {
+    "code": "SC4025",
+    "title": "Digital Product Management",
+    "tag": "statistics",
+    "meaning": "statistical methods",
+    "label": "application-only",
+    "catalogQuote": "algorithmic and statistical tools such as machine learning",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "medium"
+  },
+  {
+    "code": "SC4025",
+    "title": "Digital Product Management",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4025",
+    "title": "Digital Product Management",
+    "tag": "education",
+    "meaning": "education as a subject domain",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4025",
+    "title": "Digital Product Management",
+    "tag": "language",
+    "meaning": "human or programming languages as a subject",
+    "label": "application-only",
+    "catalogQuote": "e.g., natural language data",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4030",
+    "title": "Wireless & Mobile Networks",
+    "tag": "network-infrastructure",
+    "meaning": "computer network design, routing and protocols",
+    "label": "supported",
+    "catalogQuote": "wireless voice and data network standards and technologies",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer",
+      "cybersecurity-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4030",
+    "title": "Wireless & Mobile Networks",
+    "tag": "networks",
+    "meaning": "computer networks (not neural or graph networks)",
+    "label": "supported",
+    "catalogQuote": "the realm of mobile networks and communications",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4030",
+    "title": "Wireless & Mobile Networks",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "supported",
+    "catalogQuote": "wireless communications and networks",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4030",
+    "title": "Wireless & Mobile Networks",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "wrong-meaning",
+    "catalogQuote": "It is designed for those taking",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4030",
+    "title": "Wireless & Mobile Networks",
+    "tag": "biology",
+    "meaning": "biology as a subject",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4030",
+    "title": "Wireless & Mobile Networks",
+    "tag": "energy",
+    "meaning": "energy as a subject",
+    "label": "wrong-meaning",
+    "catalogQuote": "Bluetooth Low Energy",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4031",
+    "title": "Internet Of Things: Communications & Networking",
+    "tag": "network-infrastructure",
+    "meaning": "computer network design, routing and protocols",
+    "label": "supported",
+    "catalogQuote": "wireless networking to support IoT applications",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer",
+      "cybersecurity-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4031",
+    "title": "Internet Of Things: Communications & Networking",
+    "tag": "hardware-embedded",
+    "meaning": "hardware and embedded devices",
+    "label": "partial",
+    "catalogQuote": "IoT devices",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4031",
+    "title": "Internet Of Things: Communications & Networking",
+    "tag": "networks",
+    "meaning": "computer networks (not neural or graph networks)",
+    "label": "supported",
+    "catalogQuote": "data communications and networking",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4031",
+    "title": "Internet Of Things: Communications & Networking",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "supported",
+    "catalogQuote": "wireless communications",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4031",
+    "title": "Internet Of Things: Communications & Networking",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "design and evaluate wireless communications and networking systems",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4040",
+    "title": "Advanced Topics In Algorithms",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "provably computationally efficient solutions",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4040",
+    "title": "Advanced Topics In Algorithms",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "algorithmic design patterns",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4040",
+    "title": "Advanced Topics In Algorithms",
+    "tag": "civil-engineering",
+    "meaning": "civil engineering",
+    "label": "wrong-meaning",
+    "catalogQuote": "key structural components in algorithms",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4040",
+    "title": "Advanced Topics In Algorithms",
+    "tag": "research",
+    "meaning": "research methods or current research",
+    "label": "application-only",
+    "catalogQuote": "such roles as an algorithms engineer/developer or an applied researcher",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "parallel-computing",
+    "meaning": "parallel and GPU computation",
+    "label": "supported",
+    "catalogQuote": "foundational knowledge and practical skills in parallel computing",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "programming",
+    "meaning": "writing programs as a taught skill (broad)",
+    "label": "supported",
+    "catalogQuote": "programming techniques",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "Parallel Algorithm Design and Programming",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "networks",
+    "meaning": "computer networks (not neural or graph networks)",
+    "label": "partial",
+    "catalogQuote": "interconnection networks and communication basics",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "systems",
+    "meaning": "computer systems, their performance and reliability",
+    "label": "supported",
+    "catalogQuote": "parallel programming on actual parallel systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "cloud-computing",
+    "meaning": "cloud platforms and services",
+    "label": "partial",
+    "catalogQuote": "grid, cloud, and GPGPU computing",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "optimization",
+    "meaning": "optimisation and performance tuning",
+    "label": "supported",
+    "catalogQuote": "performance optimization and scalability",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "partial",
+    "catalogQuote": "interconnection networks and communication basics",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "Parallel Algorithm Design",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "education",
+    "meaning": "education as a subject domain",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4050",
+    "title": "Parallel Computing",
+    "tag": "research",
+    "meaning": "research methods or current research",
+    "label": "application-only",
+    "catalogQuote": "preparing them for advanced research",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4051",
+    "title": "Distributed Systems",
+    "tag": "backend-engineering",
+    "meaning": "building server-side application software",
+    "label": "partial",
+    "catalogQuote": "remote method invocation, remote procedure call",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4051",
+    "title": "Distributed Systems",
+    "tag": "distributed-systems",
+    "meaning": "systems spread across machines",
+    "label": "supported",
+    "catalogQuote": "concepts and design of distributed systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4051",
+    "title": "Distributed Systems",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "Distributed Algorithms",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4051",
+    "title": "Distributed Systems",
+    "tag": "systems",
+    "meaning": "computer systems, their performance and reliability",
+    "label": "supported",
+    "catalogQuote": "System Infrastructure: distributed file systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4051",
+    "title": "Distributed Systems",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "supported",
+    "catalogQuote": "interprocess communication",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4051",
+    "title": "Distributed Systems",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "concepts and design of distributed systems",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4051",
+    "title": "Distributed Systems",
+    "tag": "philosophy",
+    "meaning": "philosophy",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4052",
+    "title": "Cloud Computing",
+    "tag": "distributed-systems",
+    "meaning": "systems spread across machines",
+    "label": "supported",
+    "catalogQuote": "distributed computing",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4052",
+    "title": "Cloud Computing",
+    "tag": "cloud-computing",
+    "meaning": "cloud platforms and services",
+    "label": "supported",
+    "catalogQuote": "basic concepts and theory behind cloud computing",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4052",
+    "title": "Cloud Computing",
+    "tag": "infrastructure",
+    "meaning": "computing infrastructure",
+    "label": "supported",
+    "catalogQuote": "IaaS (Infrastructure as a Service)",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4052",
+    "title": "Cloud Computing",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "Techniques and algorithms in distributed computing",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4053",
+    "title": "Blockchain Technology",
+    "tag": "distributed-systems",
+    "meaning": "systems spread across machines",
+    "label": "supported",
+    "catalogQuote": "encompassing distributed systems, consensus protocols",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4053",
+    "title": "Blockchain Technology",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "partial",
+    "catalogQuote": "anonymity, security, privacy",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4053",
+    "title": "Blockchain Technology",
+    "tag": "networks",
+    "meaning": "computer networks (not neural or graph networks)",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC4053",
+    "title": "Blockchain Technology",
+    "tag": "systems",
+    "meaning": "computer systems, their performance and reliability",
+    "label": "partial",
+    "catalogQuote": "distributed systems, consensus protocols",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4053",
+    "title": "Blockchain Technology",
+    "tag": "business",
+    "meaning": "business as a subject",
+    "label": "application-only",
+    "catalogQuote": "business use-cases",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4053",
+    "title": "Blockchain Technology",
+    "tag": "law",
+    "meaning": "law and regulation",
+    "label": "partial",
+    "catalogQuote": "regulatory aspects of the technology",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4053",
+    "title": "Blockchain Technology",
+    "tag": "environmental",
+    "meaning": "the natural environment or sustainability",
+    "label": "wrong-meaning",
+    "catalogQuote": "decentralized operating environment",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4054",
+    "title": "Simulation  &  Modelling",
+    "tag": "simulation-modelling",
+    "meaning": "simulation and modelling",
+    "label": "supported",
+    "catalogQuote": "Different types of simulation",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4054",
+    "title": "Simulation  &  Modelling",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "partial",
+    "catalogQuote": "Comparison of alternative designs",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4055",
+    "title": "Introduction To Quantum Computing",
+    "tag": "quantum-computing",
+    "meaning": "quantum computing",
+    "label": "supported",
+    "catalogQuote": "introduction to quantum computing",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4055",
+    "title": "Introduction To Quantum Computing",
+    "tag": "programming",
+    "meaning": "writing programs as a taught skill (broad)",
+    "label": "partial",
+    "catalogQuote": "programming assignments",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4055",
+    "title": "Introduction To Quantum Computing",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "designing quantum algorithms",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4055",
+    "title": "Introduction To Quantum Computing",
+    "tag": "mathematics",
+    "meaning": "mathematics",
+    "label": "application-only",
+    "catalogQuote": "particularly those in computer science, mathematics, physics, and engineering",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "medium"
+  },
+  {
+    "code": "SC4055",
+    "title": "Introduction To Quantum Computing",
+    "tag": "optimization",
+    "meaning": "optimisation and performance tuning",
+    "label": "application-only",
+    "catalogQuote": "applications in areas like optimization",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "medium"
+  },
+  {
+    "code": "SC4055",
+    "title": "Introduction To Quantum Computing",
+    "tag": "physics",
+    "meaning": "physics",
+    "label": "supported",
+    "catalogQuote": "quantum mechanical principles",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4055",
+    "title": "Introduction To Quantum Computing",
+    "tag": "electrical-engineering",
+    "meaning": "electrical engineering (signals, circuits)",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4060",
+    "title": "Virtual & Augmented Reality",
+    "tag": "computer-graphics",
+    "meaning": "rendering and computer graphics",
+    "label": "supported",
+    "catalogQuote": "3D real-time computer graphics",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4060",
+    "title": "Virtual & Augmented Reality",
+    "tag": "embedded-systems",
+    "meaning": "software and hardware inside devices",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4061",
+    "title": "Computer Vision",
+    "tag": "computer-vision",
+    "meaning": "image and video understanding",
+    "label": "supported",
+    "catalogQuote": "Geometry for 3D vision",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4061",
+    "title": "Computer Vision",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "supported",
+    "catalogQuote": "Pattern recognition using neural networks",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4061",
+    "title": "Computer Vision",
+    "tag": "programming",
+    "meaning": "writing programs as a taught skill (broad)",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "remove",
+    "priority": "high"
+  },
+  {
+    "code": "SC4062",
+    "title": "Generative Artificial Intelligence - Advanced Topics",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "supported",
+    "catalogQuote": "fundamental principles of generative AI",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4062",
+    "title": "Generative Artificial Intelligence - Advanced Topics",
+    "tag": "algorithms",
+    "meaning": "designing and analysing algorithms",
+    "label": "supported",
+    "catalogQuote": "fundamental concepts, techniques, and algorithms of generative AI",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4062",
+    "title": "Generative Artificial Intelligence - Advanced Topics",
+    "tag": "natural-language-processing",
+    "meaning": "processing human language",
+    "label": "supported",
+    "catalogQuote": "large language models",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4062",
+    "title": "Generative Artificial Intelligence - Advanced Topics",
+    "tag": "law",
+    "meaning": "law and regulation",
+    "label": "wrong-meaning",
+    "catalogQuote": "scaling laws",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4062",
+    "title": "Generative Artificial Intelligence - Advanced Topics",
+    "tag": "art",
+    "meaning": "art as a subject",
+    "label": "unsupported",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "low"
+  },
+  {
+    "code": "SC4062",
+    "title": "Generative Artificial Intelligence - Advanced Topics",
+    "tag": "language",
+    "meaning": "human or programming languages as a subject",
+    "label": "supported",
+    "catalogQuote": "large language models",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4062",
+    "title": "Generative Artificial Intelligence - Advanced Topics",
+    "tag": "research",
+    "meaning": "research methods or current research",
+    "label": "partial",
+    "catalogQuote": "cutting-edge research",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4063",
+    "title": "Network Security",
+    "tag": "network-infrastructure",
+    "meaning": "computer network design, routing and protocols",
+    "label": "supported",
+    "catalogQuote": "robust network security architecture",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer",
+      "cybersecurity-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4063",
+    "title": "Network Security",
+    "tag": "network-security",
+    "meaning": "securing computer networks",
+    "label": "supported",
+    "catalogQuote": "network and cybersecurity principles",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer",
+      "cybersecurity-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4063",
+    "title": "Network Security",
+    "tag": "cybersecurity",
+    "meaning": "security attack, defence and secure practice",
+    "label": "supported",
+    "catalogQuote": "network and cybersecurity principles",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4063",
+    "title": "Network Security",
+    "tag": "networks",
+    "meaning": "computer networks (not neural or graph networks)",
+    "label": "supported",
+    "catalogQuote": "network protocol analysis",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4063",
+    "title": "Network Security",
+    "tag": "communication",
+    "meaning": "data communication between devices (not soft skills)",
+    "label": "supported",
+    "catalogQuote": "secure communication protocols",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4063",
+    "title": "Network Security",
+    "tag": "design",
+    "meaning": "designing systems, solutions or interfaces",
+    "label": "supported",
+    "catalogQuote": "analyze, design, and implement",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": true,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4064",
+    "title": "Gpu Programming",
+    "tag": "systems-programming",
+    "meaning": "low-level and operating-system programming",
+    "label": "partial",
+    "catalogQuote": "program modern computer systems efficiently",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4064",
+    "title": "Gpu Programming",
+    "tag": "parallel-computing",
+    "meaning": "parallel and GPU computation",
+    "label": "supported",
+    "catalogQuote": "multi-GPU systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4064",
+    "title": "Gpu Programming",
+    "tag": "hardware-embedded",
+    "meaning": "hardware and embedded devices",
+    "label": "partial",
+    "catalogQuote": "GPU architecture",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4064",
+    "title": "Gpu Programming",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "application-only",
+    "catalogQuote": "GPUs drive advancements in AI",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "remove",
+    "priority": "medium"
+  },
+  {
+    "code": "SC4064",
+    "title": "Gpu Programming",
+    "tag": "programming",
+    "meaning": "writing programs as a taught skill (broad)",
+    "label": "supported",
+    "catalogQuote": "GPU architecture, programming, profiling",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4064",
+    "title": "Gpu Programming",
+    "tag": "systems",
+    "meaning": "computer systems, their performance and reliability",
+    "label": "supported",
+    "catalogQuote": "multi-GPU systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4064",
+    "title": "Gpu Programming",
+    "tag": "optimization",
+    "meaning": "optimisation and performance tuning",
+    "label": "supported",
+    "catalogQuote": "performance optimization",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4090",
+    "title": "Applications Of Data Science & Ai In Accounting",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "partial",
+    "catalogQuote": "current applications of data science and artifi cial intelligence",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4090",
+    "title": "Applications Of Data Science & Ai In Accounting",
+    "tag": "data-science",
+    "meaning": "data modelling and analytics",
+    "label": "partial",
+    "catalogQuote": "current applications of data science",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4090",
+    "title": "Applications Of Data Science & Ai In Accounting",
+    "tag": "accounting",
+    "meaning": "the accounting domain",
+    "label": "supported",
+    "catalogQuote": "in accounting and fi nance sector",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4090",
+    "title": "Applications Of Data Science & Ai In Accounting",
+    "tag": "project",
+    "meaning": "project-based work",
+    "label": "supported",
+    "catalogQuote": "work on a specifi c project",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4172",
+    "title": "Internet Of Things: Tiny Machine Learning",
+    "tag": "machine-learning",
+    "meaning": "machine learning methods",
+    "label": "supported",
+    "catalogQuote": "implement machine learning on resource constrained devices",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4172",
+    "title": "Internet Of Things: Tiny Machine Learning",
+    "tag": "artificial-intelligence",
+    "meaning": "artificial intelligence methods",
+    "label": "supported",
+    "catalogQuote": "deep learning based applications",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4172",
+    "title": "Internet Of Things: Tiny Machine Learning",
+    "tag": "embedded-systems",
+    "meaning": "software and hardware inside devices",
+    "label": "supported",
+    "catalogQuote": "typically a microcontroller",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4172",
+    "title": "Internet Of Things: Tiny Machine Learning",
+    "tag": "internet-of-things",
+    "meaning": "connected devices",
+    "label": "supported",
+    "catalogQuote": "smart IoT devices",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep",
+    "priority": null
+  },
+  {
+    "code": "SC4242",
+    "title": "Compiler Techniques",
+    "tag": "compiler",
+    "meaning": "how compilers work",
+    "label": "unverifiable",
+    "catalogQuote": "no mention",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "software-engineer"
+    ],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  },
+  {
+    "code": "SC4242",
+    "title": "Compiler Techniques",
+    "tag": "computing",
+    "meaning": "computing in general",
+    "label": "unverifiable",
+    "catalogQuote": "no mention",
+    "usage": "unused",
+    "scoredCareers": [],
+    "recommendedInLatestCaptures": false,
+    "proposal": "keep, flagged",
+    "priority": null
+  }
+]
