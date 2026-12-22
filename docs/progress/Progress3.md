@@ -893,3 +893,17 @@ Status: Done on `apply-course-tag-audit`. The owner accepted all seven changed-p
 - Results: 16 of 413 slots change (Software Engineer 4, Data Engineer 4, AI/ML 3, Cybersecurity 3, Data Scientist 2), all at the high stage; 22 picks score lower; no violations; open slots unchanged (4). Draft-label nDCG@returned 0.7261 to 0.7190, precision@returned 0.7604 to 0.7465. The medium-stage undo was tested for real.
 - Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; `SC4025`'s stale database row was not synced; no browser check.
 - Next: sync the stale `SC4025` database row to the JSON in its own work unit, with before/after captures and owner review of any new picks.
+
+## Sync The Stale `SC4025` Database Row
+
+Date: 2026-12-22
+
+Status: Done on `sync-sc4025-tags`. No pick changed.
+
+- Changed:
+  - local PostgreSQL only: `SC4025`'s `recommendation_tags` set to `machine-learning`, `algorithms`;
+  - `data/review/sc4025_sync_2026-12-22/` (new): before and after captures, provenance and `comparison.json`;
+  - [SC4025_Sync_Review_2026-12-22.md](../evaluation/SC4025_Sync_Review_2026-12-22.md) (new report); `STATUS.md` and the apply review updated.
+- Results: all 228 responses are identical; `before` matches the apply review's `stage3`. `SC4025` becomes a candidate in 58 AI/ML and Data Scientist requests and is never picked. Safety checks and draft-label metrics unchanged. Undo tested for real.
+- Limitations: benchmark and synthetic profiles, one local database, one market snapshot; no browser check.
+- Next: the owner looks at the `SC4025` title, the likely `CZ4125` duplicate and the "Product Management" interest option, which now matches no course.

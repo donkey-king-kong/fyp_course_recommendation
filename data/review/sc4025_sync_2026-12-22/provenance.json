@@ -1,0 +1,28 @@
+{
+  "commit": "d1c63f0",
+  "branch": "sync-sc4025-tags",
+  "workingTree": "clean apart from the untracked handoff note",
+  "tagsBefore": {
+    "modulesJson": {
+      "SC4025": [
+        "machine-learning",
+        "algorithms"
+      ]
+    },
+    "postgresql": {
+      "SC4025": [
+        "product-management",
+        "design",
+        "strategy",
+        "metrics",
+        "ethics"
+      ]
+    }
+  },
+  "otherRowDrift": "none: 4317 courses in data/modules.json compared; SC3271 exists only in PostgreSQL",
+  "stages": {
+    "before": "stale row",
+    "after": "row synced to data/modules.json"
+  },
+  "backend": "Own backend on port 8001, no --reload, job-market factor at default (on), stopped by process id. The owner's server on port 8000 was left running."
+}

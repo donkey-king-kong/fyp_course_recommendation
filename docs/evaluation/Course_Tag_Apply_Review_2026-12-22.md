@@ -161,6 +161,7 @@ The 16 slots fall into seven patterns (same career, before → after, and remove
 Recorded only; nothing else was changed.
 
 1. **The `SC4025` database row is stale.** The recommender has been reading `product-management`, `design`, `strategy`, `metrics` and `ethics`, while the audit judged the JSON tags. The audit therefore did not review `product-management`, `strategy` or `metrics`, and its `SC4025` impact does not describe live behaviour. From the seed code (not run here), a full seed would replace the row with the JSON tags, giving `SC4025` `machine-learning` and `algorithms`. It needs an owner decision before any reseed.
+   Follow-up: the row was synced on 2026-12-22 ([sync review](SC4025_Sync_Review_2026-12-22.md)).
 2. **60 of the 68 removals had no observed effect.** The medium and low stages changed no captured pick or score. This covers these captures only; interest combinations not in them could differ.
 3. **Two changed patterns rest on course-code order** (patterns 1 and 3).
 4. **`SC4021` is no longer picked anywhere**, and `SC4020` is no longer picked for Software Engineer or Data Engineer.
