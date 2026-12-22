@@ -968,3 +968,18 @@ Status: Done on `prior-learning-ranking`. Changed picks are waiting for owner re
 - Results: both regression checks are identical in picks and scores. 2 of 413 slots change with the market factor on (Software Engineer 1, Data Engineer 1), 3 with it off (all Software Engineer); all invariants pass. Draft-label precision@returned falls from 0.7465 to 0.7257 with the market factor on. 63 of 64 adjusted picks come from core courses; the overlap penalty applies to candidates but changes no frozen or probe pick. A headless browser check of the real upload flow (factor on and off, chat model off) passed with no console errors, and showed the penalty dropping `SC4031` there. The `SC4025` tag change altered nothing.
 - Limitations: untrusted browser completions, 53 approved tags, depth describes the course, AI-drafted tags, one skill ID (`performance`) spans database and parallel computing, two Data Engineer benchmark cases, one sample upload in the browser check, no model call.
 - Next: owner review of the four changed-pick decisions in the report.
+
+## Fix The Prior-Learning Rule (Version 2)
+
+Date: 2026-12-22
+
+Status: Done on `prior-learning-ranking`. Changed picks are waiting for owner review.
+
+- Changed:
+  - `backend/services/prior_learning_factor.py` and `prior_learning_settings.py`: a candidate's own prerequisites and the broad `performance` skill no longer count as prior learning; the factor stays on by default;
+  - `scripts/compare_prior_learning_runs.py`: two new invariants; `scripts/run_recommendation_benchmark_predictions.py`: a case may carry a saved request that is sent as is;
+  - `data/review/prior_learning_v2_2026-12-22/` (new): 26 probe requests (16 new students committed before capture), captures, candidate replay, provenance and `comparison.json`;
+  - [Prior_Learning_Factor_V2_2026-12-22.md](../evaluation/Prior_Learning_Factor_V2_2026-12-22.md) (new report); the version 1 report marked superseded; `STATUS.md`, `Development_Plan.md` and `Evaluation.md` updated.
+- Results: prior-off captures match version 1 exactly. 1 of 413 slots changes in each market condition; all ten invariants pass and no benchmark metric moves. Candidate bonuses in the 99 original requests fell from 294 to 6 and penalties from 100 to 6; both version 1 bad picks are gone. 7 of 16 new students have an adjusted pick; with the market factor on none gets different courses.
+- Limitations: fixes chosen after seeing version 1's failures; untrusted browser completions, AI-drafted tags, synthetic students, direct prerequisites only, no new browser check, no model call; the replay script is not in the repo.
+- Next: owner review of the three changed-pick patterns in the report.

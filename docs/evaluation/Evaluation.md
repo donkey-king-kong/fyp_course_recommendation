@@ -353,7 +353,7 @@ Script `scripts/compare_market_factor_runs.py` compares two capture folders (fac
 
 ### 6.9 Prior-learning factor off versus on
 
-Script `scripts/compare_prior_learning_runs.py` compares prior-learning off and on within each job-market condition (four capture folders plus 8 probe requests) and writes `comparison.json`: changed slots with the skill and completed course behind them, adjustment counts, eight invariants and the benchmark metrics. Run it with the project virtualenv from the repository root. Data in `data/review/prior_learning_2026-12-22/`. See the [report](Prior_Learning_Factor_2026-12-22.md).
+Script `scripts/compare_prior_learning_runs.py` compares prior-learning off and on within each job-market condition (four capture folders plus 26 probe requests, including two saved upload requests and 16 students with varied electives) and writes `comparison.json`: changed slots with the skill and completed course behind them, adjustment counts, ten invariants and the benchmark metrics. Run it with the project virtualenv from the repository root. Current data in `data/review/prior_learning_v2_2026-12-22/`; see the [version 2 report](Prior_Learning_Factor_V2_2026-12-22.md). Version 1 data and [report](Prior_Learning_Factor_2026-12-22.md) are kept as history.
 
 ---
 

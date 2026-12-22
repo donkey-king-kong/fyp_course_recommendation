@@ -1,5 +1,7 @@
 # Prior-Learning Ranking Factor, Off Versus On (2026-12-22)
 
+**Superseded by [version 2](Prior_Learning_Factor_V2_2026-12-22.md) (2026-12-22).**
+
 A bounded ranking factor for the Software Engineer and Data Engineer pilot that treats completed courses as **likely prior learning, not mastery** (development plan Step 2; owner decisions, 2026-12-22). This report measures what it changes. **The changed picks in section 9 are waiting for owner review; none is marked accepted.**
 
 ## 1. Question and setup
