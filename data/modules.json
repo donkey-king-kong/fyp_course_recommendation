@@ -69683,7 +69683,6 @@
       "recommendationTags": [
         "data-science",
         "data-analytics",
-        "statistics",
         "programming",
         "business",
         "design",
@@ -69923,7 +69922,6 @@
       "notAvailableToProgramme": "ACBS, ACC, ADM, ADMC, AERO, ARED, ASEC, BASA, BEEC, BIE, BMS, BS, BSB, BSPY, BUS, BUSD, BUSS, CBE, CBEC, CEE, CEEC, CHEM, CHIN, CMED, COMP, CS, CVEC, ECMA, ECON, ECPP, ECPS, EEE, EEEC, EESS, ELAH, ELH, ENE, ENEC, ENG, ESPP, HIST, IEEC, IEM, LMS, MAEC, MAEO(BA), MAEO(PMAS), MAEO(STAT), MAT, MATH(BA), MATH(PMAS), MATH(STAT), ME(DES), ME(IDMS), ME(IMS), ME(NULL), ME(RMS), MEEC(DES), MEEC(IDMS), MEEC(IMS), MEEC(NULL), MEEC(RMS), MS, MS-2ndMaj/Spec(MSB), MTEC, PESC, PHIL, PHY, PPGA, PSLM, PSMA, PSY, REP(ASEN), REP(BIE), REP(CBE), REP(CVEN), REP(EEE), REP(ENE), REP(MAT), REP(ME), ROBO, SCED, SOC, SPPE, SSM",
       "recommendationTags": [
         "artificial-intelligence",
-        "data-science",
         "algorithms",
         "education"
       ]
@@ -70000,7 +69998,6 @@
       "recommendationProfile": "specialist",
       "recommendationTags": [
         "cybersecurity",
-        "networks",
         "law",
         "design"
       ]
@@ -70062,7 +70059,6 @@
       "recommendationTags": [
         "malware-analysis",
         "cybersecurity",
-        "networks",
         "business",
         "communication"
       ]
@@ -70148,7 +70144,6 @@
         "data-analytics",
         "data-mining",
         "machine-learning",
-        "database",
         "statistics",
         "education"
       ]
@@ -70167,8 +70162,7 @@
       "isCurrentSemester": false,
       "recommendationTags": [
         "information-retrieval",
-        "data-mining",
-        "artificial-intelligence"
+        "data-mining"
       ]
     },
     {
@@ -70412,7 +70406,6 @@
       "recommendationTags": [
         "distributed-systems",
         "cybersecurity",
-        "networks",
         "systems",
         "business",
         "law",
@@ -70490,8 +70483,7 @@
       "notAvailableToProgramme": "EEE, EEEC, IEEC, IEM",
       "recommendationTags": [
         "computer-vision",
-        "artificial-intelligence",
-        "programming"
+        "artificial-intelligence"
       ]
     },
     {
