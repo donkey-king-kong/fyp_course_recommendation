@@ -173,7 +173,8 @@ def capture_predictions(
 ) -> dict[str, Any]:
     cases = []
     for case in benchmark.get("cases", []):
-        request_payload = build_recommendation_request(case, limit_override)
+        # A case may carry a saved API request (for example from the browser), which is sent as is.
+        request_payload = case.get("request") or build_recommendation_request(case, limit_override)
         try:
             response_payload = post_json(api_url, request_payload, timeout)
             cases.append(
