@@ -1,0 +1,2957 @@
+{
+  "benchmarkMetrics": {
+    "casesWithDifferences": [
+      {
+        "after": {
+          "explanationFidelity": 0.5,
+          "ndcgAtReturned": 0.9134015924715543,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 84.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 69.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": 0.5,
+          "ndcgAtReturned": 0.9134015924715543,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 89.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 69.0
+            }
+          ]
+        },
+        "caseId": "software-engineer-csc-001"
+      },
+      {
+        "after": {
+          "explanationFidelity": 1.0,
+          "ndcgAtReturned": 0.6012224312081847,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4001",
+              "matchedChoiceSlotId": "y4-s1-mpe3",
+              "score": 52.0
+            },
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s2-mpe4",
+              "score": 51.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 32.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 26.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": 1.0,
+          "ndcgAtReturned": 0.44859091644534477,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s2-mpe4",
+              "score": 56.0
+            },
+            {
+              "courseCode": "SC4001",
+              "matchedChoiceSlotId": "y4-s1-mpe3",
+              "score": 52.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 32.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 26.0
+            }
+          ]
+        },
+        "caseId": "software-engineer-csc-002"
+      },
+      {
+        "after": {
+          "explanationFidelity": 1.0,
+          "ndcgAtReturned": 0.6787956981029196,
+          "precisionAtReturned": 0.6666666666666666,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 65.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s1-mpe3",
+              "score": 57.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 26.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": 1.0,
+          "ndcgAtReturned": 0.4909032264228103,
+          "precisionAtReturned": 0.6666666666666666,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe3",
+              "score": 77.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 65.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 26.0
+            }
+          ]
+        },
+        "caseId": "software-engineer-csc-004"
+      },
+      {
+        "after": {
+          "explanationFidelity": 0.5,
+          "ndcgAtReturned": 0.5307212739772434,
+          "precisionAtReturned": 0.6666666666666666,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 65.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe3",
+              "score": 50.0
+            },
+            {
+              "courseCode": "SC4013",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 42.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": 0.5,
+          "ndcgAtReturned": 0.5307212739772434,
+          "precisionAtReturned": 0.6666666666666666,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 70.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe3",
+              "score": 50.0
+            },
+            {
+              "courseCode": "SC4013",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 42.0
+            }
+          ]
+        },
+        "caseId": "software-engineer-csc-005"
+      },
+      {
+        "after": {
+          "explanationFidelity": 0.5,
+          "ndcgAtReturned": 1.0,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 84.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 69.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": 0.5,
+          "ndcgAtReturned": 1.0,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 89.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 69.0
+            }
+          ]
+        },
+        "caseId": "software-engineer-csc-007"
+      },
+      {
+        "after": {
+          "explanationFidelity": 0.0,
+          "ndcgAtReturned": 1.0,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 65.0
+            },
+            {
+              "courseCode": "SC4013",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 42.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": 0.0,
+          "ndcgAtReturned": 1.0,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 70.0
+            },
+            {
+              "courseCode": "SC4013",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 42.0
+            }
+          ]
+        },
+        "caseId": "software-engineer-csc-009"
+      },
+      {
+        "after": {
+          "explanationFidelity": 1.0,
+          "ndcgAtReturned": 0.38685280723454163,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 65.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 32.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": 1.0,
+          "ndcgAtReturned": 0.38685280723454163,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 70.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 32.0
+            }
+          ]
+        },
+        "caseId": "software-engineer-csc-010"
+      },
+      {
+        "after": {
+          "explanationFidelity": null,
+          "ndcgAtReturned": 0.6131471927654584,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4001",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 52.0
+            },
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 51.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": null,
+          "ndcgAtReturned": 0.3868528072345416,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 56.0
+            },
+            {
+              "courseCode": "SC4001",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 52.0
+            }
+          ]
+        },
+        "caseId": "software-engineer-csc-013"
+      },
+      {
+        "after": {
+          "explanationFidelity": null,
+          "ndcgAtReturned": 0.0,
+          "precisionAtReturned": 0.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 72.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 32.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": null,
+          "ndcgAtReturned": 0.0,
+          "precisionAtReturned": 0.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 77.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 32.0
+            }
+          ]
+        },
+        "caseId": "software-engineer-csc-014"
+      },
+      {
+        "after": {
+          "explanationFidelity": 0.5,
+          "ndcgAtReturned": 0.7956176024115139,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4023",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 65.0
+            },
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 57.0
+            }
+          ]
+        },
+        "before": {
+          "explanationFidelity": 0.5,
+          "ndcgAtReturned": 0.8710490642551529,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 73.0
+            },
+            {
+              "courseCode": "SC4023",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 65.0
+            }
+          ]
+        },
+        "caseId": "data-engineer-csc-002"
+      }
+    ],
+    "metrics": {
+      "averageConstraintValidity": {
+        "after": 1.0,
+        "before": 1.0,
+        "difference": 0.0
+      },
+      "averageExplanationCoverage": {
+        "after": 1.0,
+        "before": 1.0,
+        "difference": 0.0
+      },
+      "averageExplanationFidelity": {
+        "after": 0.5227272727272727,
+        "before": 0.5227272727272727,
+        "difference": 0.0
+      },
+      "averageNdcgAtK": {
+        "after": 0.5461306624452412,
+        "before": 0.5272843875065484,
+        "difference": 0.018846
+      },
+      "averageNdcgAtReturned": {
+        "after": 0.7532750325683032,
+        "before": 0.7328005779795438,
+        "difference": 0.020474
+      },
+      "averagePrecisionAtK": {
+        "after": 0.3333333333333333,
+        "before": 0.3333333333333333,
+        "difference": 0.0
+      },
+      "averagePrecisionAtReturned": {
+        "after": 0.7777777777777778,
+        "before": 0.7777777777777778,
+        "difference": 0.0
+      },
+      "averageSkillAreaDiversityAtK": {
+        "after": 1.5416666666666667,
+        "before": 1.5416666666666667,
+        "difference": 0.0
+      },
+      "averageSlotFillRate": {
+        "after": 1.0,
+        "before": 1.0,
+        "difference": 0.0
+      },
+      "caseCount": {
+        "after": 24,
+        "before": 24,
+        "difference": 0
+      },
+      "caseCoverage": {
+        "after": 1.0,
+        "before": 1.0,
+        "difference": 0.0
+      },
+      "k": {
+        "after": 5,
+        "before": 5,
+        "difference": 0
+      },
+      "oldCodeExposure": {
+        "after": 0,
+        "before": 0,
+        "difference": 0
+      },
+      "supplementaryViolationCount": {
+        "after": 0,
+        "before": 0,
+        "difference": 0
+      },
+      "totalPredictionsEvaluated": {
+        "after": 53,
+        "before": 53,
+        "difference": 0
+      }
+    },
+    "scope": "Draft labels; not an optimisation target."
+  },
+  "changedSlotCount": 13,
+  "changedSlots": [
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4023",
+      "courseBefore": "SC4052",
+      "key": "data-engineer-csc-002",
+      "scoreAfter": 65,
+      "scoreBefore": 73,
+      "slot": "y4-s1-mpe1",
+      "source": "benchmark"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4023",
+      "key": "data-engineer-csc-002",
+      "scoreAfter": 57,
+      "scoreBefore": 65,
+      "slot": "y4-s2-mpe2",
+      "source": "benchmark"
+    },
+    {
+      "career": "software-engineer",
+      "courseAfter": "SC4051",
+      "courseBefore": "SC4052",
+      "key": "software-engineer-csc-004",
+      "scoreAfter": 57,
+      "scoreBefore": 77,
+      "slot": "y4-s1-mpe3",
+      "source": "benchmark"
+    },
+    {
+      "career": "software-engineer",
+      "courseAfter": "SC4001",
+      "courseBefore": "SC4052",
+      "key": "software-engineer-csc-013",
+      "scoreAfter": 52,
+      "scoreBefore": 56,
+      "slot": "y4-s1-mpe1",
+      "source": "benchmark"
+    },
+    {
+      "career": "software-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4001",
+      "key": "software-engineer-csc-013",
+      "scoreAfter": 51,
+      "scoreBefore": 52,
+      "slot": "y4-s2-mpe2",
+      "source": "benchmark"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4020",
+      "courseBefore": "SC4052",
+      "key": "data-engineer/BDE-only/Y2-end/aligned",
+      "scoreAfter": 47,
+      "scoreBefore": 61,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4050",
+      "courseBefore": "SC4052",
+      "key": "data-engineer/BDE-only/Y2-end/none",
+      "scoreAfter": 37,
+      "scoreBefore": 40,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4020",
+      "courseBefore": "SC4052",
+      "key": "data-engineer/BDE-only/Y4-end/aligned",
+      "scoreAfter": 47,
+      "scoreBefore": 61,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4050",
+      "courseBefore": "SC4052",
+      "key": "data-engineer/BDE-only/Y4-end/none",
+      "scoreAfter": 37,
+      "scoreBefore": 40,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4020",
+      "courseBefore": "SC4052",
+      "key": "data-engineer/SC4-BDE-BDE/Y2-end/aligned",
+      "scoreAfter": 47,
+      "scoreBefore": 61,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4050",
+      "courseBefore": "SC4052",
+      "key": "data-engineer/SC4-BDE-BDE/Y2-end/none",
+      "scoreAfter": 37,
+      "scoreBefore": 40,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4020",
+      "courseBefore": "SC4052",
+      "key": "data-engineer/SC4-BDE-BDE/Y4-end/aligned",
+      "scoreAfter": 47,
+      "scoreBefore": 61,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4050",
+      "courseBefore": "SC4052",
+      "key": "data-engineer/SC4-BDE-BDE/Y4-end/none",
+      "scoreAfter": 37,
+      "scoreBefore": 40,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    }
+  ],
+  "counterfactualResultDifferences": [],
+  "otherCaptures": {
+    "after": {
+      "counterfactualChecks": 8,
+      "counterfactualFailed": 0,
+      "counterfactualInconclusive": 1,
+      "counterfactualPassed": 7,
+      "counterfactualSupplementaryViolations": 0,
+      "gridCells": 180,
+      "gridEmptySlots": 0,
+      "gridSupplementaryViolations": 0,
+      "gridWeakFitCells": 0,
+      "positionedScenarios": 9,
+      "positionedStatuses": {
+        "inconclusive": 1,
+        "pass": 8
+      }
+    },
+    "before": {
+      "counterfactualChecks": 8,
+      "counterfactualFailed": 0,
+      "counterfactualInconclusive": 1,
+      "counterfactualPassed": 7,
+      "counterfactualSupplementaryViolations": 0,
+      "gridCells": 180,
+      "gridEmptySlots": 0,
+      "gridSupplementaryViolations": 0,
+      "gridWeakFitCells": 0,
+      "positionedScenarios": 9,
+      "positionedStatuses": {
+        "inconclusive": 1,
+        "pass": 8
+      }
+    }
+  },
+  "perCareer": {
+    "ai-ml-engineer": {
+      "changedSlots": 0,
+      "totalSlots": 63
+    },
+    "cloud-platform-engineer": {
+      "changedSlots": 0,
+      "totalSlots": 61
+    },
+    "cybersecurity-engineer": {
+      "changedSlots": 0,
+      "totalSlots": 65
+    },
+    "data-engineer": {
+      "changedSlots": 10,
+      "totalSlots": 58
+    },
+    "data-scientist": {
+      "changedSlots": 0,
+      "totalSlots": 64
+    },
+    "software-engineer": {
+      "changedSlots": 3,
+      "totalSlots": 102
+    }
+  },
+  "responsesCompared": 228,
+  "safety": {
+    "benchmarkSupplementaryViolations": 0,
+    "checkedAfterResponses": 228,
+    "contractAndExclusionViolations": [],
+    "openSlotDifferences": [],
+    "openSlots": {
+      "after": 4,
+      "before": 4
+    }
+  },
+  "sc4052ExplanationFacts": [
+    {
+      "after": 19,
+      "before": 19,
+      "career": "cloud-platform-engineer",
+      "kind": "career",
+      "text": "Covers cloud computing, a core part of cloud and distributed infrastructure for Cloud / Platform Engineer roles."
+    },
+    {
+      "after": 19,
+      "before": 19,
+      "career": "cloud-platform-engineer",
+      "kind": "faculty",
+      "text": "Offered by your faculty."
+    },
+    {
+      "after": 17,
+      "before": 17,
+      "career": "cloud-platform-engineer",
+      "kind": "interest",
+      "text": "Also matches the interests you selected."
+    },
+    {
+      "after": 19,
+      "before": 19,
+      "career": "cloud-platform-engineer",
+      "kind": "mpe",
+      "text": "Part of an official MPE specialisation for Cloud / Platform Engineer."
+    },
+    {
+      "after": 19,
+      "before": 19,
+      "career": "cloud-platform-engineer",
+      "kind": "readiness",
+      "text": "You have completed its prerequisites (SC1004)."
+    },
+    {
+      "after": 0,
+      "before": 13,
+      "career": "data-engineer",
+      "kind": "career",
+      "text": "Covers database, a core part of data storage and modelling for Data Engineer roles."
+    },
+    {
+      "after": 5,
+      "before": 0,
+      "career": "data-engineer",
+      "kind": "career",
+      "text": "Covers distributed systems, a core part of distributed data platforms for Data Engineer roles."
+    },
+    {
+      "after": 5,
+      "before": 13,
+      "career": "data-engineer",
+      "kind": "faculty",
+      "text": "Offered by your faculty."
+    },
+    {
+      "after": 1,
+      "before": 5,
+      "career": "data-engineer",
+      "kind": "interest",
+      "text": "Also matches the interests you selected."
+    },
+    {
+      "after": 5,
+      "before": 13,
+      "career": "data-engineer",
+      "kind": "job-market",
+      "text": "25 of 63 non-senior Data Engineer job ads on Indeed Singapore mention Cloud computing (collected Dec 2026)."
+    },
+    {
+      "after": 5,
+      "before": 13,
+      "career": "data-engineer",
+      "kind": "mpe",
+      "text": "Part of an official MPE specialisation for Data Engineer."
+    },
+    {
+      "after": 5,
+      "before": 13,
+      "career": "data-engineer",
+      "kind": "readiness",
+      "text": "You have completed its prerequisites (SC1004)."
+    },
+    {
+      "after": 9,
+      "before": 9,
+      "career": "data-scientist",
+      "kind": "career",
+      "text": "Covers data science, a core part of data modelling and analytics for Data Scientist roles."
+    },
+    {
+      "after": 9,
+      "before": 9,
+      "career": "data-scientist",
+      "kind": "faculty",
+      "text": "Offered by your faculty."
+    },
+    {
+      "after": 9,
+      "before": 9,
+      "career": "data-scientist",
+      "kind": "interest",
+      "text": "Also matches the interests you selected."
+    },
+    {
+      "after": 9,
+      "before": 9,
+      "career": "data-scientist",
+      "kind": "readiness",
+      "text": "You have completed its prerequisites (SC1004)."
+    },
+    {
+      "after": 32,
+      "before": 33,
+      "career": "software-engineer",
+      "kind": "career",
+      "text": "Covers distributed systems, a core part of systems and infrastructure for Software Engineer roles."
+    },
+    {
+      "after": 32,
+      "before": 33,
+      "career": "software-engineer",
+      "kind": "faculty",
+      "text": "Offered by your faculty."
+    },
+    {
+      "after": 16,
+      "before": 17,
+      "career": "software-engineer",
+      "kind": "interest",
+      "text": "Also matches the interests you selected."
+    },
+    {
+      "after": 32,
+      "before": 33,
+      "career": "software-engineer",
+      "kind": "job-market",
+      "text": "49 of 213 non-senior Software Engineer job ads on Indeed Singapore mention Cloud computing (collected Dec 2026)."
+    },
+    {
+      "after": 1,
+      "before": 1,
+      "career": "software-engineer",
+      "kind": "readiness",
+      "text": "Needs MH2802 first; your roadmap plans them earlier."
+    },
+    {
+      "after": 31,
+      "before": 32,
+      "career": "software-engineer",
+      "kind": "readiness",
+      "text": "You have completed its prerequisites (SC1004)."
+    }
+  ],
+  "unchangedPicksWithScoreChange": [
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 84,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 89,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-001",
+      "scoreAfter": 84,
+      "scoreBefore": 89,
+      "slot": "y4-s1-mpe1",
+      "source": "benchmark"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 51,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 56,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-002",
+      "scoreAfter": 51,
+      "scoreBefore": 56,
+      "slot": "y4-s2-mpe4",
+      "source": "benchmark"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-005",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "y4-s1-mpe1",
+      "source": "benchmark"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 84,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 89,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-007",
+      "scoreAfter": 84,
+      "scoreBefore": 89,
+      "slot": "y4-s1-mpe1",
+      "source": "benchmark"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-009",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "y4-s1-mpe1",
+      "source": "benchmark"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-010",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "y4-s1-mpe2",
+      "source": "benchmark"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-014",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "y4-s1-mpe2",
+      "source": "benchmark"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 84,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 89,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-001#9",
+      "scoreAfter": 84,
+      "scoreBefore": 89,
+      "slot": "y4-s1-mpe1",
+      "source": "counterfactual"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 84,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 89,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-007#0",
+      "scoreAfter": 84,
+      "scoreBefore": 89,
+      "slot": "y4-s1-mpe1",
+      "source": "counterfactual"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 84,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 89,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 33,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 33,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-007#2",
+      "scoreAfter": 84,
+      "scoreBefore": 89,
+      "slot": "y4-s1-mpe1",
+      "source": "counterfactual"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer-csc-009#4",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "y4-s1-mpe1",
+      "source": "counterfactual"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "data-engineer",
+          "contributionScore": 9.0,
+          "rationale": "Distributed systems directly support scalable data pipelines and platforms.",
+          "relationshipWeight": 1.0,
+          "skillArea": "distributed data platforms",
+          "skillAreaWeight": 9,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 15,
+        "careerTagScore": 0,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 36,
+        "legacyCodePenalty": 0,
+        "marketBonus": 5,
+        "mpeSpecialisationBoost": 8,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "data-engineer",
+          "contributionScore": 10.0,
+          "rationale": "Databases are the core storage and modelling foundation for data engineering.",
+          "relationshipWeight": 1.0,
+          "skillArea": "data storage and modelling",
+          "skillAreaWeight": 10,
+          "tag": "database",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 19,
+        "careerTagScore": 0,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 40,
+        "legacyCodePenalty": 0,
+        "marketBonus": 5,
+        "mpeSpecialisationBoost": 8,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "data-engineer",
+      "course": "SC4052",
+      "difference": -4,
+      "key": "data-engineer/BDE-only/Y2-end/conflicting",
+      "scoreAfter": 36,
+      "scoreBefore": 40,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "data-engineer",
+          "contributionScore": 9.0,
+          "rationale": "Distributed systems directly support scalable data pipelines and platforms.",
+          "relationshipWeight": 1.0,
+          "skillArea": "distributed data platforms",
+          "skillAreaWeight": 9,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 15,
+        "careerTagScore": 0,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 36,
+        "legacyCodePenalty": 0,
+        "marketBonus": 5,
+        "mpeSpecialisationBoost": 8,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "data-engineer",
+          "contributionScore": 10.0,
+          "rationale": "Databases are the core storage and modelling foundation for data engineering.",
+          "relationshipWeight": 1.0,
+          "skillArea": "data storage and modelling",
+          "skillAreaWeight": 10,
+          "tag": "database",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 19,
+        "careerTagScore": 0,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 40,
+        "legacyCodePenalty": 0,
+        "marketBonus": 5,
+        "mpeSpecialisationBoost": 8,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "data-engineer",
+      "course": "SC4052",
+      "difference": -4,
+      "key": "data-engineer/BDE-only/Y4-end/conflicting",
+      "scoreAfter": 36,
+      "scoreBefore": 40,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "data-engineer",
+          "contributionScore": 9.0,
+          "rationale": "Distributed systems directly support scalable data pipelines and platforms.",
+          "relationshipWeight": 1.0,
+          "skillArea": "distributed data platforms",
+          "skillAreaWeight": 9,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 15,
+        "careerTagScore": 0,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 36,
+        "legacyCodePenalty": 0,
+        "marketBonus": 5,
+        "mpeSpecialisationBoost": 8,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "data-engineer",
+          "contributionScore": 10.0,
+          "rationale": "Databases are the core storage and modelling foundation for data engineering.",
+          "relationshipWeight": 1.0,
+          "skillArea": "data storage and modelling",
+          "skillAreaWeight": 10,
+          "tag": "database",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 19,
+        "careerTagScore": 0,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 40,
+        "legacyCodePenalty": 0,
+        "marketBonus": 5,
+        "mpeSpecialisationBoost": 8,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "data-engineer",
+      "course": "SC4052",
+      "difference": -4,
+      "key": "data-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+      "scoreAfter": 36,
+      "scoreBefore": 40,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "data-engineer",
+          "contributionScore": 9.0,
+          "rationale": "Distributed systems directly support scalable data pipelines and platforms.",
+          "relationshipWeight": 1.0,
+          "skillArea": "distributed data platforms",
+          "skillAreaWeight": 9,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 15,
+        "careerTagScore": 0,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 36,
+        "legacyCodePenalty": 0,
+        "marketBonus": 5,
+        "mpeSpecialisationBoost": 8,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "data-engineer",
+          "contributionScore": 10.0,
+          "rationale": "Databases are the core storage and modelling foundation for data engineering.",
+          "relationshipWeight": 1.0,
+          "skillArea": "data storage and modelling",
+          "skillAreaWeight": 10,
+          "tag": "database",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 19,
+        "careerTagScore": 0,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 40,
+        "legacyCodePenalty": 0,
+        "marketBonus": 5,
+        "mpeSpecialisationBoost": 8,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "data-engineer",
+      "course": "SC4052",
+      "difference": -4,
+      "key": "data-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+      "scoreAfter": 36,
+      "scoreBefore": 40,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/BDE-only/Y2-end/conflicting",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/BDE-only/Y2-end/none",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/BDE-only/Y4-end/conflicting",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/BDE-only/Y4-end/none",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC3-and-SC4/Y2-end/conflicting",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC3-and-SC4/Y2-end/none",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC3-and-SC4/Y4-end/conflicting",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC3-and-SC4/Y4-end/none",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 51,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 56,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4-BDE-BDE/Y2-end/aligned",
+      "scoreAfter": 51,
+      "scoreBefore": 56,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4-BDE-BDE/Y2-end/none",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 51,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 56,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4-BDE-BDE/Y4-end/aligned",
+      "scoreAfter": 51,
+      "scoreBefore": 56,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4-BDE-BDE/Y4-end/none",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4xxx-only/Y2-end/conflicting",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4xxx-only/Y2-end/none",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4xxx-only/Y4-end/conflicting",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 65,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 14,
+        "finalScore": 70,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 0,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 0,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "software-engineer/SC4xxx-only/Y4-end/none",
+      "scoreAfter": 65,
+      "scoreBefore": 70,
+      "slot": "audit-slot-1",
+      "source": "grid"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "completed-cloud-alternative",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "target",
+      "source": "positioned"
+    },
+    {
+      "breakdownAfter": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 21,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 72,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "breakdownBefore": {
+        "careerSkillEvidence": {
+          "careerGoal": "software-engineer",
+          "contributionScore": 6.6499999999999995,
+          "rationale": "Strong signal for infrastructure and networked software behavior.",
+          "relationshipWeight": 0.95,
+          "skillArea": "systems and infrastructure",
+          "skillAreaWeight": 7,
+          "tag": "distributed-systems",
+          "tagConfidence": 1.0
+        },
+        "careerSkillScore": 18,
+        "careerTagScore": 26,
+        "currentSemesterBonus": 0,
+        "defaultProfileAdjustment": 0,
+        "finalScore": 77,
+        "legacyCodePenalty": 0,
+        "marketBonus": 4,
+        "mpeSpecialisationBoost": 0,
+        "preferenceBoost": 21,
+        "prerequisitePlanningPenalty": 0,
+        "rawPreferenceBoost": 21,
+        "sameFacultyBoost": 8,
+        "unlockContribution": 0
+      },
+      "career": "software-engineer",
+      "course": "SC4052",
+      "difference": -5,
+      "key": "earlier-fixed-prerequisite",
+      "scoreAfter": 72,
+      "scoreBefore": 77,
+      "slot": "target",
+      "source": "positioned"
+    }
+  ]
+}
