@@ -132,6 +132,8 @@ Recorded only; nothing else was changed.
    **Owner decision (2026-12-22):** `CZ4125` is definitely an old code, but the owner cannot tell whether it is the same course. Because `SC4025` has been redesigned as a product management course, the two are treated as different courses. `CZ4125` stays out of `PREREQUISITE_EQUIVALENTS` and the duplicate filter, so a student who passed `CZ4125` can still be offered `SC4025`. Revisit this only if NTU states a mutual exclusion.
 2. **Open question: are other catalog entries stale in the same way?** After this fix, 8 courses have a `data/modules.json` title that differs from the catalog title once case, punctuation and `&`/"and" are normalised. There were 9 before, including `SC4025`. They are not judged here.
 
+   **Follow-up (2026-12-22):** four of these were updated; see the [catalog text fix](Catalog_Text_Fix_2026-12-22.md).
+
    | Course | `data/modules.json` | Catalog |
    | --- | --- | --- |
    | `AC3104` | Enterprise Risk Management & Sustainability | Risk Management & Advanced Auditing |

@@ -923,3 +923,19 @@ Status: Done on `sc4025-current-course-content`. No pick changed.
 - Results: all 228 responses are identical before and after. `SC4025` drops from 58 candidate requests to none, and can appear only as an interest alternative. Safety checks and draft-label metrics unchanged. Undo tested for real.
 - Limitations: description from a student-run site; benchmark and synthetic profiles; one local database; no browser check or model call.
 - Next: confirm whether `CZ4125` is the former code, and check the 8 other courses with differing titles.
+
+## Update Four Stale Catalog Titles And Descriptions
+
+Date: 2026-12-22
+
+Status: Done on `catalog-title-check`. No pick changed.
+
+- Changed:
+  - `data/course_catalog.json`: titles and descriptions of `SC1301`, `BC2410`, `ML0004` and `MH2500`;
+  - `data/modules.json`: `ML0004` title;
+  - local PostgreSQL: those four rows;
+  - `data/review/catalog_text_fix_2026-12-22/` (new): captures, provenance and `comparison.json`;
+  - [Catalog_Text_Fix_2026-12-22.md](../evaluation/Catalog_Text_Fix_2026-12-22.md) (new report); `STATUS.md` and the `SC4025` report updated.
+- Results: all 228 responses are identical before and after, and none of the four is a candidate or pick. Safety checks and draft-label metrics unchanged. Undo tested for real.
+- Limitations: descriptions from a student-run site; benchmark and synthetic profiles; one local database; no browser check or model call.
+- Next: four catalog titles are still stale; `BC2410`'s prerequisites and the "Not offered as Broadening and Deepening Elective" descriptions need a look.
