@@ -1,0 +1,1099 @@
+{
+ "responsesCompared": 228,
+ "identicalResponses": 228,
+ "changedSlotCount": 0,
+ "changedSlots": [],
+ "perCareer": {
+  "software-engineer": {
+   "totalSlots": 102,
+   "changedSlots": 0
+  },
+  "ai-ml-engineer": {
+   "totalSlots": 63,
+   "changedSlots": 0
+  },
+  "data-engineer": {
+   "totalSlots": 58,
+   "changedSlots": 0
+  },
+  "cloud-platform-engineer": {
+   "totalSlots": 61,
+   "changedSlots": 0
+  },
+  "cybersecurity-engineer": {
+   "totalSlots": 65,
+   "changedSlots": 0
+  },
+  "data-scientist": {
+   "totalSlots": 64,
+   "changedSlots": 0
+  }
+ },
+ "unchangedPicksWithScoreChange": [],
+ "sc4025": {
+  "picksBefore": 0,
+  "picksAfter": 0,
+  "candidateRequestsBefore": 0,
+  "candidateRequestsAfter": 58,
+  "variants": {
+   "oldTagsWithoutProductManagement": {
+    "candidateRequests": 0,
+    "candidateSlots": 0
+   },
+   "oldTagsPlusNewTags": {
+    "candidateRequests": 54,
+    "candidateSlots": 80
+   },
+   "syncedRow": {
+    "candidateRequests": 58,
+    "candidateSlots": 96
+   }
+  },
+  "newlyEligibleSlots": [
+   {
+    "source": "benchmark",
+    "key": "ai-ml-engineer-csc-001",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4002",
+    "pickScore": 72
+   },
+   {
+    "source": "benchmark",
+    "key": "ai-ml-engineer-csc-002",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s2-mpe1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4061",
+    "pickScore": 60
+   },
+   {
+    "source": "benchmark",
+    "key": "data-scientist-csc-001",
+    "career": "data-scientist",
+    "slot": "y4-s1-mpe2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "benchmark",
+    "key": "data-scientist-csc-002",
+    "career": "data-scientist",
+    "slot": "y4-s1-mpe1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4020",
+    "pickScore": 63
+   },
+   {
+    "source": "benchmark",
+    "key": "data-scientist-csc-002",
+    "career": "data-scientist",
+    "slot": "y4-s2-mpe2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4023",
+    "pickScore": 56
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y2-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y2-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y2-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4017",
+    "pickScore": 51
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4001",
+    "pickScore": 40
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4001",
+    "pickScore": 61
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4xxx-only/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4017",
+    "pickScore": 51
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4017",
+    "pickScore": 51
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4001",
+    "pickScore": 40
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4001",
+    "pickScore": 61
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4017",
+    "pickScore": 51
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC3000",
+    "pickScore": 41
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4001",
+    "pickScore": 40
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 56,
+    "pick": "SC3000",
+    "pickScore": 74
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 56,
+    "pick": "SC4001",
+    "pickScore": 61
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC3000",
+    "pickScore": 41
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4017",
+    "pickScore": 51
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4061",
+    "pickScore": 39
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4020",
+    "pickScore": 36
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4001",
+    "pickScore": 40
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 56,
+    "pick": "SC4061",
+    "pickScore": 60
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 56,
+    "pick": "SC4020",
+    "pickScore": 57
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4001",
+    "pickScore": 61
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4001",
+    "pickScore": 40
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4061",
+    "pickScore": 39
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4017",
+    "pickScore": 51
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y2-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y2-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC3000",
+    "pickScore": 41
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y2-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 56,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y2-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 56,
+    "pick": "SC3000",
+    "pickScore": 74
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y2-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4017",
+    "pickScore": 51
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y2-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4001",
+    "pickScore": 40
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/none",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4061",
+    "pickScore": 39
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 56,
+    "pick": "SC4001",
+    "pickScore": 61
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/aligned",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 56,
+    "pick": "SC4061",
+    "pickScore": 60
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4017",
+    "pickScore": 51
+   },
+   {
+    "source": "grid",
+    "key": "ai-ml-engineer/BDE-only/Y4-end/conflicting",
+    "career": "ai-ml-engineer",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 35,
+    "pick": "SC4001",
+    "pickScore": 40
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4xxx-only/Y2-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4xxx-only/Y2-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4xxx-only/Y2-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4xxx-only/Y4-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4xxx-only/Y4-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4020",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4xxx-only/Y4-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC3-and-SC4/Y2-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC3-and-SC4/Y2-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC3-and-SC4/Y2-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC3-and-SC4/Y4-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC3-and-SC4/Y4-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4020",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC3-and-SC4/Y4-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y2-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y2-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4022",
+    "pickScore": 36
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y2-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 45,
+    "pick": "SC4020",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 45,
+    "pick": "SC4017",
+    "pickScore": 63
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y2-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y2-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y2-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4022",
+    "pickScore": 36
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y2-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4022",
+    "pickScore": 36
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC3021",
+    "pickScore": 33
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 45,
+    "pick": "SC4017",
+    "pickScore": 63
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 45,
+    "pick": "SC1104",
+    "pickScore": 60
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4020",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4022",
+    "pickScore": 36
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-3",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC3021",
+    "pickScore": 33
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y2-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y2-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y2-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 45,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y2-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 45,
+    "pick": "SC4020",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y2-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y2-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y4-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y4-end/none",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4022",
+    "pickScore": 36
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y4-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 45,
+    "pick": "SC4020",
+    "pickScore": 75
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y4-end/aligned",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 45,
+    "pick": "SC4017",
+    "pickScore": 63
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y4-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-1",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "grid",
+    "key": "data-scientist/BDE-only/Y4-end/conflicting",
+    "career": "data-scientist",
+    "slot": "audit-slot-2",
+    "slotCode": "BDE",
+    "sc4025Score": 32,
+    "pick": "SC4022",
+    "pickScore": 36
+   },
+   {
+    "source": "counterfactual",
+    "key": "software-engineer-csc-007#1",
+    "career": "data-scientist",
+    "slot": "y4-s1-mpe1",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4023",
+    "pickScore": 56
+   },
+   {
+    "source": "counterfactual",
+    "key": "software-engineer-csc-007#1",
+    "career": "data-scientist",
+    "slot": "y4-s2-mpe2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 32,
+    "pick": "SC4020",
+    "pickScore": 42
+   },
+   {
+    "source": "counterfactual",
+    "key": "ai-ml-engineer-csc-001#6",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4002",
+    "pickScore": 72
+   },
+   {
+    "source": "counterfactual",
+    "key": "ai-ml-engineer-csc-001#7",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 56,
+    "pick": "SC4002",
+    "pickScore": 72
+   },
+   {
+    "source": "counterfactual",
+    "key": "ai-ml-engineer-csc-001#8",
+    "career": "ai-ml-engineer",
+    "slot": "y4-s1-mpe2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 35,
+    "pick": "SC4000",
+    "pickScore": 42
+   },
+   {
+    "source": "counterfactual",
+    "key": "data-scientist-csc-001#11",
+    "career": "data-scientist",
+    "slot": "y4-s1-mpe2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4000",
+    "pickScore": 75
+   },
+   {
+    "source": "counterfactual",
+    "key": "data-scientist-csc-001#12",
+    "career": "data-scientist",
+    "slot": "y4-s1-mpe2",
+    "slotCode": "SC4xxx",
+    "sc4025Score": 45,
+    "pick": "SC4000",
+    "pickScore": 75
+   }
+  ]
+ },
+ "explanationFacts": {
+  "sc4025PickFacts": [],
+  "candidateCareerFactsName": [
+   "machine learning"
+  ],
+  "candidateSkillSignalsName": [
+   "machine-learning",
+   "algorithms"
+  ]
+ },
+ "safety": {
+  "checkedResponses": 228,
+  "contractAndExclusionViolations": [],
+  "openSlots": {
+   "before": 4,
+   "after": 4
+  },
+  "benchmarkSupplementaryViolations": {
+   "before": 0,
+   "after": 0
+  }
+ },
+ "benchmarkMetrics": {
+  "k": {
+   "before": 5,
+   "after": 5
+  },
+  "supplementaryViolationCount": {
+   "before": 0,
+   "after": 0
+  },
+  "caseCount": {
+   "before": 24,
+   "after": 24
+  },
+  "caseCoverage": {
+   "before": 1.0,
+   "after": 1.0
+  },
+  "totalPredictionsEvaluated": {
+   "before": 53,
+   "after": 53
+  },
+  "averagePrecisionAtK": {
+   "before": 0.3166666666666667,
+   "after": 0.3166666666666667
+  },
+  "averageNdcgAtK": {
+   "before": 0.5139699782160941,
+   "after": 0.5139699782160941
+  },
+  "averagePrecisionAtReturned": {
+   "before": 0.7465277777777778,
+   "after": 0.7465277777777778
+  },
+  "averageNdcgAtReturned": {
+   "before": 0.7190116322415131,
+   "after": 0.7190116322415131
+  },
+  "averageSlotFillRate": {
+   "before": 1.0,
+   "after": 1.0
+  },
+  "averageExplanationCoverage": {
+   "before": 1.0,
+   "after": 1.0
+  },
+  "averageExplanationFidelity": {
+   "before": 0.4782608695652174,
+   "after": 0.4782608695652174
+  },
+  "averageSkillAreaDiversityAtK": {
+   "before": 1.5833333333333333,
+   "after": 1.5833333333333333
+  },
+  "oldCodeExposure": {
+   "before": 0,
+   "after": 0
+  },
+  "averageConstraintValidity": {
+   "before": 1.0,
+   "after": 1.0
+  }
+ }
+}
