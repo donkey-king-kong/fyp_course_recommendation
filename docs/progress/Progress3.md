@@ -855,3 +855,16 @@ Status: Done on `course-tag-audit`. The proposals are pending owner decision.
 - Results: 241 tags on 49 courses: 123 supported, 37 partial, 33 application-only, 11 wrong-meaning, 31 unsupported, 6 unverifiable. 75 removals proposed: 12 high, 9 medium, 54 low. No data, scoring or database change.
 - Limitations: one AI labeller, catalog text only, inferred tag meanings, `SC3xxx`/`SC4xxx` only; the impact preview is not a measurement.
 - Next: the owner decides each proposal, then a separate work unit applies the approved removals and measures them.
+
+## Independent Check Of The Course Tag Audit
+
+Date: 2026-12-22
+
+Status: Done on `course-tag-audit`. The six conflicts are pending owner decision.
+
+- Changed:
+  - [Course_Tag_Audit_Independent_Check_2026-12-22.md](../evaluation/Course_Tag_Audit_Independent_Check_2026-12-22.md) (new report);
+  - a pointer above the owner decision sheet in the [audit report](../evaluation/Course_Tag_Audit_2026-12-22.md).
+- Results: 36 proposals labelled before seeing the audit's labels (all 21 high and medium, 15 sampled low). Same label 29, same keep/remove 30. All six conflicts are `partial` here against a removal in the audit. No label, data or code change.
+- Limitations: one AI reviewer, catalog text only, not fully blind; 39 low-priority proposals not checked.
+- Next: the owner decides the audit's proposals, starting with the six conflicts.

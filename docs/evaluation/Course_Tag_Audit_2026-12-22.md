@@ -295,6 +295,8 @@ Other things noticed, not proposed for change:
 
 ## 8. Owner decision sheet
 
+An [independent AI check](Course_Tag_Audit_Independent_Check_2026-12-22.md) of 36 proposals found 6 keep/remove conflicts (rows 3, 30, 33, 39, 43 and 75); read it before deciding. Labels and proposals below are unchanged.
+
 Write `approve` or `reject` in the last column. Rows are grouped by course.
 
 | # | Course | Tag | Label | Priority | Decision |
