@@ -1,0 +1,15 @@
+Running counterfactual sensitivity checks against http://127.0.0.1:8001/recommendations...
+
+  [PASS] career-swap: software-engineer-csc-007 -> data-scientist
+  [PASS] career-swap: software-engineer-csc-007 -> cybersecurity-engineer
+  [PASS] preference-swap: software-engineer-csc-009 + tag 'computer-security'
+  [INCONCLUSIVE] preference-swap: ai-ml-engineer-csc-001 + tag 'database'
+         -> Reviewed career-first profile: adding 'database' left all slots assigned to the same career picks ['SC3021', 'SC4002'], without a new matched keyword. This is INCONCLUSIVE preference sensitivity, not a passing positive control.
+  [PASS] career-conflict: ai-ml-engineer-csc-001 career=ai-ml-engineer vs conflicting prefs ['backend-engineering', 'software-engineering', 'web-development']
+  [PASS] completion-change: software-engineer-csc-001
+  [PASS] completion-change: data-scientist-csc-001
+  [PASS] completion-change: cybersecurity-engineer-csc-001
+
+Results: 7 passed, 0 failed, 1 inconclusive out of 8 checks.
+  INCONCLUSIVE = no observable change; check documents a known property, not a failure.
+Results written to data/review/prior_learning_2026-12-22/market-off_prior-on/counterfactual.json

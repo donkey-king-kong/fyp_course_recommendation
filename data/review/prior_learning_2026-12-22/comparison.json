@@ -1,0 +1,1871 @@
+{
+  "market-off": {
+    "adjustedPickDrivers": [
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC3020",
+        "fact": "Goes deeper into relational databases, which you likely met at an introductory level in SC2207.",
+        "picks": 25
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4050",
+        "fact": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207.",
+        "picks": 5
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC3020",
+        "fact": "Goes deeper into relational databases, which you likely met at an introductory level in SC2207.",
+        "picks": 22
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC3040",
+        "fact": "Goes deeper into software development life cycle, which you likely met at an introductory level in SC2006.",
+        "picks": 5
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4050",
+        "fact": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207.",
+        "picks": 4
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4063",
+        "fact": "Goes deeper into networking, which you likely met at an introductory level in SC2008.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4051",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      }
+    ],
+    "allInvariantsPass": true,
+    "benchmarkMetrics": {
+      "casesWithDifferentRankOrMetrics": [
+        {
+          "caseId": "software-engineer-csc-002",
+          "off": {
+            "ndcgAtK": 0.16957883577479216,
+            "ndcgAtReturned": 0.1876656185421934,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.25,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4052",
+                "matchedChoiceSlotId": "y4-s1-mpe3",
+                "score": 40.0
+              },
+              {
+                "courseCode": "SC4017",
+                "matchedChoiceSlotId": "y4-s2-mpe4",
+                "score": 33.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 30.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 24.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.16957883577479216,
+            "ndcgAtReturned": 0.1876656185421934,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.25,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4052",
+                "matchedChoiceSlotId": "y4-s1-mpe3",
+                "score": 40.0
+              },
+              {
+                "courseCode": "SC4017",
+                "matchedChoiceSlotId": "y4-s2-mpe4",
+                "score": 33.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 32.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 26.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-003",
+          "off": {
+            "ndcgAtK": 0.4201095117220563,
+            "ndcgAtReturned": 0.5090967735771897,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.3333333333333333,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 61.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 43.0
+              },
+              {
+                "courseCode": "SC4063",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 43.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.4201095117220563,
+            "ndcgAtReturned": 0.5090967735771897,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.3333333333333333,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 61.0
+              },
+              {
+                "courseCode": "SC4063",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 45.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 43.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-004",
+          "off": {
+            "ndcgAtK": 0.5601460156294084,
+            "ndcgAtReturned": 0.6787956981029196,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 0.6666666666666666,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 63.0
+              },
+              {
+                "courseCode": "SC4051",
+                "matchedChoiceSlotId": "y4-s1-mpe3",
+                "score": 56.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 24.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.5601460156294084,
+            "ndcgAtReturned": 0.6787956981029196,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 0.6666666666666666,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 65.0
+              },
+              {
+                "courseCode": "SC4051",
+                "matchedChoiceSlotId": "y4-s1-mpe3",
+                "score": 56.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 26.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-008",
+          "off": {
+            "ndcgAtK": 0.6300059872618923,
+            "ndcgAtReturned": 0.7039180890341347,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 61.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 43.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.6300059872618923,
+            "ndcgAtReturned": 0.7039180890341347,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 61.0
+              },
+              {
+                "courseCode": "SC4063",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 45.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-010",
+          "off": {
+            "ndcgAtK": 0.2960819109658652,
+            "ndcgAtReturned": 0.38685280723454163,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4052",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 54.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 30.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.2960819109658652,
+            "ndcgAtReturned": 0.38685280723454163,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4052",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 54.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 32.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-011",
+          "off": {
+            "ndcgAtK": 0.894999002123018,
+            "ndcgAtReturned": 1.0,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 51.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 24.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.894999002123018,
+            "ndcgAtReturned": 1.0,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 53.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 26.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-014",
+          "off": {
+            "ndcgAtK": 0.15814112524003557,
+            "ndcgAtReturned": 0.20438239758848614,
+            "precisionAtK": 0.0,
+            "precisionAtReturned": 0.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4050",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 67.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 30.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.15814112524003557,
+            "ndcgAtReturned": 0.20438239758848614,
+            "precisionAtK": 0.0,
+            "precisionAtReturned": 0.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4050",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 69.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 32.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "data-engineer-csc-001",
+          "off": {
+            "ndcgAtK": 0.6403340327839019,
+            "ndcgAtReturned": 1.0,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4023",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 72.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s1-mpe1",
+                "score": 71.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.6403340327839019,
+            "ndcgAtReturned": 1.0,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s1-mpe1",
+                "score": 73.0
+              },
+              {
+                "courseCode": "SC4023",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 72.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "data-engineer-csc-002",
+          "off": {
+            "ndcgAtK": 0.48491068402371723,
+            "ndcgAtReturned": 0.7956176024115139,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4023",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 60.0
+              },
+              {
+                "courseCode": "SC4050",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 53.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.48491068402371723,
+            "ndcgAtReturned": 0.7956176024115139,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4023",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 60.0
+              },
+              {
+                "courseCode": "SC4050",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 55.0
+              }
+            ]
+          }
+        }
+      ],
+      "metrics": {
+        "averageConstraintValidity": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "averageExplanationCoverage": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "averageExplanationFidelity": {
+          "difference": 0.0,
+          "off": 0.4782608695652174,
+          "on": 0.4782608695652174
+        },
+        "averageNdcgAtK": {
+          "difference": 0.0,
+          "off": 0.5139699782160941,
+          "on": 0.5139699782160941
+        },
+        "averageNdcgAtReturned": {
+          "difference": 0.0,
+          "off": 0.7190116322415131,
+          "on": 0.7190116322415131
+        },
+        "averagePrecisionAtK": {
+          "difference": 0.0,
+          "off": 0.3166666666666667,
+          "on": 0.3166666666666667
+        },
+        "averagePrecisionAtReturned": {
+          "difference": 0.0,
+          "off": 0.7465277777777778,
+          "on": 0.7465277777777778
+        },
+        "averageSkillAreaDiversityAtK": {
+          "difference": -0.041667,
+          "off": 1.5416666666666667,
+          "on": 1.5
+        },
+        "averageSlotFillRate": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "caseCount": {
+          "difference": 0,
+          "off": 24,
+          "on": 24
+        },
+        "caseCoverage": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "k": {
+          "difference": 0,
+          "off": 5,
+          "on": 5
+        },
+        "oldCodeExposure": {
+          "difference": 0,
+          "off": 0,
+          "on": 0
+        },
+        "supplementaryViolationCount": {
+          "difference": 0,
+          "off": 0,
+          "on": 0
+        },
+        "totalPredictionsEvaluated": {
+          "difference": 0,
+          "off": 53,
+          "on": 53
+        }
+      },
+      "scope": "Draft benchmark labels; not an optimisation target."
+    },
+    "changedSlotCount": 3,
+    "changedSlots": [
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4012",
+        "courseBefore": "SC4063",
+        "key": "software-engineer-csc-003",
+        "priorAfter": {
+          "adjustment": 0,
+          "course": "SC4012",
+          "why": null
+        },
+        "priorBefore": {
+          "adjustment": 2,
+          "course": "SC4063",
+          "why": "Goes deeper into networking, which you likely met at an introductory level in SC2008."
+        },
+        "scoreAfter": 43,
+        "scoreBefore": 43,
+        "slot": "y4-s2-bde1",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4012",
+        "key": "software-engineer-csc-003",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC4063",
+          "why": "Goes deeper into networking, which you likely met at an introductory level in SC2008."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4012",
+          "why": null
+        },
+        "scoreAfter": 45,
+        "scoreBefore": 43,
+        "slot": "y4-s2-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4012",
+        "key": "software-engineer-csc-008",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC4063",
+          "why": "Goes deeper into networking, which you likely met at an introductory level in SC2008."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4012",
+          "why": null
+        },
+        "scoreAfter": 45,
+        "scoreBefore": 43,
+        "slot": "y4-s2-bde1",
+        "source": "benchmark"
+      }
+    ],
+    "invariants": [
+      {
+        "checked": 139,
+        "description": "Careers outside the pilot have the same courses, order and scores off and on.",
+        "name": "non-pilot-careers-identical",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 413,
+        "description": "With the factor off, every priorLearningAdjustment is 0.",
+        "name": "off-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 2,
+        "description": "Interest picks have priorLearningAdjustment 0.",
+        "name": "interest-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 228,
+        "description": "The factor never adds or removes an open slot (count and reason).",
+        "name": "open-slots-unchanged",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 456,
+        "description": "No pick is completed/fixed, has a CE/CPE/CSC/CZ prefix, or breaks the response contract (slot fit, uniqueness, score consistency), using the scripts' supplementaryValidation.",
+        "name": "contract-and-exclusions",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 410,
+        "description": "For unchanged picks, finalScore on minus off equals priorLearningAdjustment.",
+        "name": "score-difference-equals-adjustment",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 826,
+        "description": "Every adjustment lies in [-3, +4].",
+        "name": "adjustment-in-range",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 1602,
+        "description": "No course with an advanced role skill is penalised for any captured pilot request.",
+        "name": "advanced-never-penalised",
+        "offenders": [],
+        "passed": true
+      }
+    ],
+    "otherCaptures": {
+      "counterfactualResultDifferences": [],
+      "priorOff": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      },
+      "priorOn": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      }
+    },
+    "perCareer": {
+      "ai-ml-engineer": {
+        "adjustmentDistribution": {
+          "0": 63
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 35
+        },
+        "responses": 35,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 63
+      },
+      "cloud-platform-engineer": {
+        "adjustmentDistribution": {
+          "0": 61
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 33
+        },
+        "responses": 33,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 61
+      },
+      "cybersecurity-engineer": {
+        "adjustmentDistribution": {
+          "0": 65
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 36
+        },
+        "responses": 36,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 65
+      },
+      "data-engineer": {
+        "adjustmentDistribution": {
+          "0": 28,
+          "2": 30
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "enabled": 32
+        },
+        "responses": 32,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 58
+      },
+      "data-scientist": {
+        "adjustmentDistribution": {
+          "0": 64
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 35
+        },
+        "responses": 35,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 64
+      },
+      "software-engineer": {
+        "adjustmentDistribution": {
+          "0": 68,
+          "2": 34
+        },
+        "changedSlots": 3,
+        "changedSlotsBySource": {
+          "benchmark": 3
+        },
+        "factorStatusOn": {
+          "enabled": 57
+        },
+        "responses": 57,
+        "responsesWithDifferentCourseSet": 1,
+        "totalSlots": 102
+      }
+    },
+    "responses": {
+      "keyMismatches": {
+        "onlyInOff": [],
+        "onlyInOn": []
+      },
+      "priorOff": 228,
+      "priorOn": 228
+    }
+  },
+  "market-on": {
+    "adjustedPickDrivers": [
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC3020",
+        "fact": "Goes deeper into relational databases, which you likely met at an introductory level in SC2207.",
+        "picks": 25
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4050",
+        "fact": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207.",
+        "picks": 5
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC3020",
+        "fact": "Goes deeper into relational databases, which you likely met at an introductory level in SC2207.",
+        "picks": 23
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC3040",
+        "fact": "Goes deeper into software development life cycle, which you likely met at an introductory level in SC2006.",
+        "picks": 5
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4050",
+        "fact": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207.",
+        "picks": 4
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4051",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4063",
+        "fact": "Goes deeper into networking, which you likely met at an introductory level in SC2008.",
+        "picks": 1
+      }
+    ],
+    "allInvariantsPass": true,
+    "benchmarkMetrics": {
+      "casesWithDifferentRankOrMetrics": [
+        {
+          "caseId": "software-engineer-csc-002",
+          "off": {
+            "ndcgAtK": 0.16957883577479216,
+            "ndcgAtReturned": 0.1876656185421934,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.25,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4052",
+                "matchedChoiceSlotId": "y4-s1-mpe3",
+                "score": 44.0
+              },
+              {
+                "courseCode": "SC4017",
+                "matchedChoiceSlotId": "y4-s2-mpe4",
+                "score": 34.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 32.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 26.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.18588828180726016,
+            "ndcgAtReturned": 0.20571458239891194,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.25,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4052",
+                "matchedChoiceSlotId": "y4-s1-mpe3",
+                "score": 44.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 34.0
+              },
+              {
+                "courseCode": "SC4017",
+                "matchedChoiceSlotId": "y4-s2-mpe4",
+                "score": 34.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 28.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-003",
+          "off": {
+            "ndcgAtK": 0.4201095117220563,
+            "ndcgAtReturned": 0.5090967735771897,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.3333333333333333,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 46.0
+              },
+              {
+                "courseCode": "SC4063",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 44.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.4201095117220563,
+            "ndcgAtReturned": 0.5090967735771897,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.3333333333333333,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 46.0
+              },
+              {
+                "courseCode": "SC4063",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 46.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-004",
+          "off": {
+            "ndcgAtK": 0.5601460156294084,
+            "ndcgAtReturned": 0.6787956981029196,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 0.6666666666666666,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 65.0
+              },
+              {
+                "courseCode": "SC4051",
+                "matchedChoiceSlotId": "y4-s1-mpe3",
+                "score": 57.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 26.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.5601460156294084,
+            "ndcgAtReturned": 0.6787956981029196,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 0.6666666666666666,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 67.0
+              },
+              {
+                "courseCode": "SC4051",
+                "matchedChoiceSlotId": "y4-s1-mpe3",
+                "score": 57.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 28.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-010",
+          "off": {
+            "ndcgAtK": 0.2960819109658652,
+            "ndcgAtReturned": 0.38685280723454163,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4052",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 58.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 32.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.2960819109658652,
+            "ndcgAtReturned": 0.38685280723454163,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4052",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 58.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 34.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-011",
+          "off": {
+            "ndcgAtK": 0.894999002123018,
+            "ndcgAtReturned": 1.0,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 53.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 26.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.894999002123018,
+            "ndcgAtReturned": 1.0,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 55.0
+              },
+              {
+                "courseCode": "SC3040",
+                "matchedChoiceSlotId": "y3-s2-mpe2",
+                "score": 28.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-012",
+          "off": {
+            "ndcgAtK": 0.9072836011519267,
+            "ndcgAtReturned": 1.0,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC3010",
+                "matchedChoiceSlotId": "y3-s1-mpe1",
+                "score": 33.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.5562983930884396,
+            "ndcgAtReturned": 0.6131471927654584,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s1-mpe1",
+                "score": 34.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "software-engineer-csc-014",
+          "off": {
+            "ndcgAtK": 0.15814112524003557,
+            "ndcgAtReturned": 0.20438239758848614,
+            "precisionAtK": 0.0,
+            "precisionAtReturned": 0.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4050",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 68.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 32.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.15814112524003557,
+            "ndcgAtReturned": 0.20438239758848614,
+            "precisionAtK": 0.0,
+            "precisionAtReturned": 0.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4050",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 70.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s2-mpe1",
+                "score": 34.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "data-engineer-csc-001",
+          "off": {
+            "ndcgAtK": 0.6403340327839019,
+            "ndcgAtReturned": 1.0,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4023",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 77.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s1-mpe1",
+                "score": 74.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.6403340327839019,
+            "ndcgAtReturned": 1.0,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4023",
+                "matchedChoiceSlotId": "y4-s1-mpe2",
+                "score": 77.0
+              },
+              {
+                "courseCode": "SC3020",
+                "matchedChoiceSlotId": "y3-s1-mpe1",
+                "score": 76.0
+              }
+            ]
+          }
+        },
+        {
+          "caseId": "data-engineer-csc-002",
+          "off": {
+            "ndcgAtK": 0.48491068402371723,
+            "ndcgAtReturned": 0.7956176024115139,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4023",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 65.0
+              },
+              {
+                "courseCode": "SC4052",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 55.0
+              }
+            ]
+          },
+          "on": {
+            "ndcgAtK": 0.48491068402371723,
+            "ndcgAtReturned": 0.7956176024115139,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 1.0,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4023",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 65.0
+              },
+              {
+                "courseCode": "SC4050",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 56.0
+              }
+            ]
+          }
+        }
+      ],
+      "metrics": {
+        "averageConstraintValidity": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "averageExplanationCoverage": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "averageExplanationFidelity": {
+          "difference": 0.0,
+          "off": 0.4782608695652174,
+          "on": 0.4782608695652174
+        },
+        "averageNdcgAtK": {
+          "difference": -0.013945,
+          "off": 0.5139699782160941,
+          "on": 0.500025154798135
+        },
+        "averageNdcgAtReturned": {
+          "difference": -0.015367,
+          "off": 0.7190116322415131,
+          "on": 0.7036448054341039
+        },
+        "averagePrecisionAtK": {
+          "difference": -0.008333,
+          "off": 0.3166666666666667,
+          "on": 0.30833333333333335
+        },
+        "averagePrecisionAtReturned": {
+          "difference": -0.020833,
+          "off": 0.7465277777777778,
+          "on": 0.7256944444444445
+        },
+        "averageSkillAreaDiversityAtK": {
+          "difference": 0.041667,
+          "off": 1.5833333333333333,
+          "on": 1.625
+        },
+        "averageSlotFillRate": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "caseCount": {
+          "difference": 0,
+          "off": 24,
+          "on": 24
+        },
+        "caseCoverage": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "k": {
+          "difference": 0,
+          "off": 5,
+          "on": 5
+        },
+        "oldCodeExposure": {
+          "difference": 0,
+          "off": 0,
+          "on": 0
+        },
+        "supplementaryViolationCount": {
+          "difference": 0,
+          "off": 0,
+          "on": 0
+        },
+        "totalPredictionsEvaluated": {
+          "difference": 0,
+          "off": 53,
+          "on": 53
+        }
+      },
+      "scope": "Draft benchmark labels; not an optimisation target."
+    },
+    "changedSlotCount": 2,
+    "changedSlots": [
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4052",
+        "key": "data-engineer-csc-002",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC4050",
+          "why": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4052",
+          "why": null
+        },
+        "scoreAfter": 56,
+        "scoreBefore": 55,
+        "slot": "y4-s2-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC3020",
+        "courseBefore": "SC3010",
+        "key": "software-engineer-csc-012",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC3020",
+          "why": "Goes deeper into relational databases, which you likely met at an introductory level in SC2207."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC3010",
+          "why": null
+        },
+        "scoreAfter": 34,
+        "scoreBefore": 33,
+        "slot": "y3-s1-mpe1",
+        "source": "benchmark"
+      }
+    ],
+    "invariants": [
+      {
+        "checked": 139,
+        "description": "Careers outside the pilot have the same courses, order and scores off and on.",
+        "name": "non-pilot-careers-identical",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 413,
+        "description": "With the factor off, every priorLearningAdjustment is 0.",
+        "name": "off-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 2,
+        "description": "Interest picks have priorLearningAdjustment 0.",
+        "name": "interest-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 228,
+        "description": "The factor never adds or removes an open slot (count and reason).",
+        "name": "open-slots-unchanged",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 456,
+        "description": "No pick is completed/fixed, has a CE/CPE/CSC/CZ prefix, or breaks the response contract (slot fit, uniqueness, score consistency), using the scripts' supplementaryValidation.",
+        "name": "contract-and-exclusions",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 411,
+        "description": "For unchanged picks, finalScore on minus off equals priorLearningAdjustment.",
+        "name": "score-difference-equals-adjustment",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 826,
+        "description": "Every adjustment lies in [-3, +4].",
+        "name": "adjustment-in-range",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 1602,
+        "description": "No course with an advanced role skill is penalised for any captured pilot request.",
+        "name": "advanced-never-penalised",
+        "offenders": [],
+        "passed": true
+      }
+    ],
+    "otherCaptures": {
+      "counterfactualResultDifferences": [],
+      "priorOff": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      },
+      "priorOn": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      }
+    },
+    "perCareer": {
+      "ai-ml-engineer": {
+        "adjustmentDistribution": {
+          "0": 63
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 35
+        },
+        "responses": 35,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 63
+      },
+      "cloud-platform-engineer": {
+        "adjustmentDistribution": {
+          "0": 61
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 33
+        },
+        "responses": 33,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 61
+      },
+      "cybersecurity-engineer": {
+        "adjustmentDistribution": {
+          "0": 65
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 36
+        },
+        "responses": 36,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 65
+      },
+      "data-engineer": {
+        "adjustmentDistribution": {
+          "0": 28,
+          "2": 30
+        },
+        "changedSlots": 1,
+        "changedSlotsBySource": {
+          "benchmark": 1
+        },
+        "factorStatusOn": {
+          "enabled": 32
+        },
+        "responses": 32,
+        "responsesWithDifferentCourseSet": 1,
+        "totalSlots": 58
+      },
+      "data-scientist": {
+        "adjustmentDistribution": {
+          "0": 64
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 35
+        },
+        "responses": 35,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 64
+      },
+      "software-engineer": {
+        "adjustmentDistribution": {
+          "0": 68,
+          "2": 34
+        },
+        "changedSlots": 1,
+        "changedSlotsBySource": {
+          "benchmark": 1
+        },
+        "factorStatusOn": {
+          "enabled": 57
+        },
+        "responses": 57,
+        "responsesWithDifferentCourseSet": 1,
+        "totalSlots": 102
+      }
+    },
+    "responses": {
+      "keyMismatches": {
+        "onlyInOff": [],
+        "onlyInOn": []
+      },
+      "priorOff": 228,
+      "priorOn": 228
+    }
+  },
+  "pilotCareers": [
+    "software-engineer",
+    "data-engineer"
+  ],
+  "probes-market-off": {
+    "adjustedPickDrivers": [
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4050",
+        "fact": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC3020",
+        "fact": "Goes deeper into relational databases, which you likely met at an introductory level in SC2207.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4023",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC3020",
+        "fact": "Goes deeper into relational databases, which you likely met at an introductory level in SC2207.",
+        "picks": 3
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4050",
+        "fact": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC3040",
+        "fact": "Goes deeper into software development life cycle, which you likely met at an introductory level in SC2006.",
+        "picks": 1
+      }
+    ],
+    "allInvariantsPass": true,
+    "changedSlotCount": 0,
+    "changedSlots": [],
+    "invariants": [
+      {
+        "checked": 0,
+        "description": "Careers outside the pilot have the same courses, order and scores off and on.",
+        "name": "non-pilot-careers-identical",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 17,
+        "description": "With the factor off, every priorLearningAdjustment is 0.",
+        "name": "off-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 0,
+        "description": "Interest picks have priorLearningAdjustment 0.",
+        "name": "interest-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 8,
+        "description": "The factor never adds or removes an open slot (count and reason).",
+        "name": "open-slots-unchanged",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 16,
+        "description": "No pick is completed/fixed, has a CE/CPE/CSC/CZ prefix, or breaks the response contract (slot fit, uniqueness, score consistency), using the scripts' supplementaryValidation.",
+        "name": "contract-and-exclusions",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 17,
+        "description": "For unchanged picks, finalScore on minus off equals priorLearningAdjustment.",
+        "name": "score-difference-equals-adjustment",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 34,
+        "description": "Every adjustment lies in [-3, +4].",
+        "name": "adjustment-in-range",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 144,
+        "description": "No course with an advanced role skill is penalised for any captured pilot request.",
+        "name": "advanced-never-penalised",
+        "offenders": [],
+        "passed": true
+      }
+    ],
+    "perCareer": {
+      "data-engineer": {
+        "adjustmentDistribution": {
+          "0": 3,
+          "2": 4
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "enabled": 4
+        },
+        "responses": 4,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 7
+      },
+      "software-engineer": {
+        "adjustmentDistribution": {
+          "0": 4,
+          "2": 6
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "enabled": 4
+        },
+        "responses": 4,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 10
+      }
+    },
+    "responses": {
+      "keyMismatches": {
+        "onlyInOff": [],
+        "onlyInOn": []
+      },
+      "priorOff": 8,
+      "priorOn": 8
+    }
+  },
+  "probes-market-on": {
+    "adjustedPickDrivers": [
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4050",
+        "fact": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC3020",
+        "fact": "Goes deeper into relational databases, which you likely met at an introductory level in SC2207.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4023",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC3020",
+        "fact": "Goes deeper into relational databases, which you likely met at an introductory level in SC2207.",
+        "picks": 3
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4050",
+        "fact": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC3040",
+        "fact": "Goes deeper into software development life cycle, which you likely met at an introductory level in SC2006.",
+        "picks": 1
+      }
+    ],
+    "allInvariantsPass": true,
+    "changedSlotCount": 2,
+    "changedSlots": [
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4052",
+        "key": "probe-de-3",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC4050",
+          "why": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4052",
+          "why": null
+        },
+        "scoreAfter": 56,
+        "scoreBefore": 55,
+        "slot": "y4-s1-mpe1",
+        "source": "probe"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4052",
+        "courseBefore": "SC4050",
+        "key": "probe-de-3",
+        "priorAfter": {
+          "adjustment": 0,
+          "course": "SC4052",
+          "why": null
+        },
+        "priorBefore": {
+          "adjustment": 2,
+          "course": "SC4050",
+          "why": "Goes deeper into performance optimization, which you likely met at an introductory level in SC2207."
+        },
+        "scoreAfter": 55,
+        "scoreBefore": 54,
+        "slot": "y4-s2-mpe2",
+        "source": "probe"
+      }
+    ],
+    "invariants": [
+      {
+        "checked": 0,
+        "description": "Careers outside the pilot have the same courses, order and scores off and on.",
+        "name": "non-pilot-careers-identical",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 17,
+        "description": "With the factor off, every priorLearningAdjustment is 0.",
+        "name": "off-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 0,
+        "description": "Interest picks have priorLearningAdjustment 0.",
+        "name": "interest-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 8,
+        "description": "The factor never adds or removes an open slot (count and reason).",
+        "name": "open-slots-unchanged",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 16,
+        "description": "No pick is completed/fixed, has a CE/CPE/CSC/CZ prefix, or breaks the response contract (slot fit, uniqueness, score consistency), using the scripts' supplementaryValidation.",
+        "name": "contract-and-exclusions",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 15,
+        "description": "For unchanged picks, finalScore on minus off equals priorLearningAdjustment.",
+        "name": "score-difference-equals-adjustment",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 34,
+        "description": "Every adjustment lies in [-3, +4].",
+        "name": "adjustment-in-range",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 144,
+        "description": "No course with an advanced role skill is penalised for any captured pilot request.",
+        "name": "advanced-never-penalised",
+        "offenders": [],
+        "passed": true
+      }
+    ],
+    "perCareer": {
+      "data-engineer": {
+        "adjustmentDistribution": {
+          "0": 3,
+          "2": 4
+        },
+        "changedSlots": 2,
+        "changedSlotsBySource": {
+          "probe": 2
+        },
+        "factorStatusOn": {
+          "enabled": 4
+        },
+        "responses": 4,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 7
+      },
+      "software-engineer": {
+        "adjustmentDistribution": {
+          "0": 4,
+          "2": 6
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "enabled": 4
+        },
+        "responses": 4,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 10
+      }
+    },
+    "responses": {
+      "keyMismatches": {
+        "onlyInOff": [],
+        "onlyInOn": []
+      },
+      "priorOff": 8,
+      "priorOn": 8
+    }
+  }
+}

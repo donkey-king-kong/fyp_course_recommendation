@@ -1,0 +1,66 @@
+Running coverage audit against http://127.0.0.1:8001/recommendations...
+Grid: 6 careers × 5 slot configs × 2 progress stages × 3 pref modes = 180 cells
+
+  ... 30/180 cells done
+  ... 60/180 cells done
+  ... 90/180 cells done
+  ... 120/180 cells done
+  ... 150/180 cells done
+  ... 180/180 cells done
+
+Coverage audit summary (slotFillRate by career × slot config × progress × pref mode)
+
+  Progress stage: Y2-end
+  Career                         SC3xxx-only      SC4xxx-only      SC3-and-SC4      SC4-BDE-BDE      BDE-only        
+  -------------------------------------------------------------------------------------------------------------------
+  software-engineer [none]       ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  software-engineer [aligned]    ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  software-engineer [conflicting] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  ai-ml-engineer [none]          ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  ai-ml-engineer [aligned]       ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  ai-ml-engineer [conflicting]   ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-engineer [none]           ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-engineer [aligned]        ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-engineer [conflicting]    ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cloud-platform-engineer [none] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cloud-platform-engineer [aligned] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cloud-platform-engineer [conflicting] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cybersecurity-engineer [none]  ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cybersecurity-engineer [aligned] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cybersecurity-engineer [conflicting] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-scientist [none]          ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-scientist [aligned]       ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-scientist [conflicting]   ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+
+  Progress stage: Y4-end
+  Career                         SC3xxx-only      SC4xxx-only      SC3-and-SC4      SC4-BDE-BDE      BDE-only        
+  -------------------------------------------------------------------------------------------------------------------
+  software-engineer [none]       ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  software-engineer [aligned]    ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  software-engineer [conflicting] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  ai-ml-engineer [none]          ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  ai-ml-engineer [aligned]       ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  ai-ml-engineer [conflicting]   ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-engineer [none]           ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-engineer [aligned]        ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-engineer [conflicting]    ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cloud-platform-engineer [none] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cloud-platform-engineer [aligned] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cloud-platform-engineer [conflicting] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cybersecurity-engineer [none]  ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cybersecurity-engineer [aligned] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  cybersecurity-engineer [conflicting] ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-scientist [none]          ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-scientist [aligned]       ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+  data-scientist [conflicting]   ✓1.00            ✓1.00            ✓1.00            ✓1.00            ✓1.00           
+
+  Invariant violations: 0
+
+  No empty slot findings.
+
+  Pass-2 interest picks: none fired (all slots filled by career picks).
+
+  Weak-fit picks: none (all filled slots have adequate career signal).
+
+Results written to data/review/prior_learning_2026-12-22/market-on_prior-off/coverage_grid.json
+Audit complete. No invariant violations.

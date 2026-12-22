@@ -1,0 +1,16 @@
+{
+  "branch": "prior-learning-ranking",
+  "stage0": "captured at a981cec (SC4025 tag fix), default backend of that commit",
+  "conditions": "captured at 093e795; tree clean apart from the untracked captures and handoff note; the comparison script was committed afterwards",
+  "backend": "Started by this work on port 8001, no --reload, one condition at a time, each stopped by its process id. The owner's server on port 8000 was not touched.",
+  "environment": {
+    "market-off_prior-off": {"JOB_MARKET_FACTOR_ENABLED": "false", "PRIOR_LEARNING_FACTOR_ENABLED": "false"},
+    "market-off_prior-on": {"JOB_MARKET_FACTOR_ENABLED": "false", "PRIOR_LEARNING_FACTOR_ENABLED": "true"},
+    "market-on_prior-off": {"JOB_MARKET_FACTOR_ENABLED": "true", "PRIOR_LEARNING_FACTOR_ENABLED": "false"},
+    "market-on_prior-on": {"JOB_MARKET_FACTOR_ENABLED": "true", "PRIOR_LEARNING_FACTOR_ENABLED": "true"}
+  },
+  "exitCodes": "all five captures and the probe capture exited 0 in every condition (stage0 has no probes); comparison script exited 0",
+  "tagDriftCheck": {"databaseRows": 4318, "modulesJsonCourses": 4317, "rowsWithDifferentRecommendationTags": [], "databaseOnlyRows": ["SC3271 (no tags)"]},
+  "constants": {"PRIOR_LEARNING_FACTOR_CAREERS": ["software-engineer", "data-engineer"], "PROGRESSION_BONUS_PER_SKILL": 2, "PROGRESSION_BONUS_CAP": 4, "OVERLAP_PENALTY": 3},
+  "candidateReplay": "candidate_replay.txt: in-process, read-only replay of the pilot requests that records every gate-passing candidate and reruns with OVERLAP_PENALTY set to 0. The replay script is a throwaway and is not in the repository."
+}
