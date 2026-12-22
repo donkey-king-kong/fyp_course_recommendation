@@ -1,0 +1,445 @@
+{
+  "decidedBy": "owner",
+  "decidedOn": "2026-12-22",
+  "note": "68 of the audit's 75 proposed removals approved. Kept: SC3000 machine-learning and algorithms (owner-supplied official course outline, AY2025 S1: supervised/unsupervised/reinforcement learning, generative models, search algorithms); SC3020 backend-engineering, SC4017 data-science, SC4064 artificial-intelligence, SC4015 networks (partial, after the independent check); SC3030 media (likely partial per the independent check).",
+  "kept": [
+    {
+      "code": "SC3000",
+      "tag": "algorithms"
+    },
+    {
+      "code": "SC3000",
+      "tag": "machine-learning"
+    },
+    {
+      "code": "SC3020",
+      "tag": "backend-engineering"
+    },
+    {
+      "code": "SC3030",
+      "tag": "media"
+    },
+    {
+      "code": "SC4015",
+      "tag": "networks"
+    },
+    {
+      "code": "SC4017",
+      "tag": "data-science"
+    },
+    {
+      "code": "SC4064",
+      "tag": "artificial-intelligence"
+    }
+  ],
+  "approvedRemovals": [
+    {
+      "code": "SC3021",
+      "tag": "statistics",
+      "priority": "high",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4001",
+      "tag": "data-science",
+      "priority": "high",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4011",
+      "tag": "networks",
+      "priority": "high",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4014",
+      "tag": "networks",
+      "priority": "high",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4020",
+      "tag": "database",
+      "priority": "high",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4021",
+      "tag": "artificial-intelligence",
+      "priority": "high",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4053",
+      "tag": "networks",
+      "priority": "high",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4061",
+      "tag": "programming",
+      "priority": "high",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC3099",
+      "tag": "algorithms",
+      "priority": "medium",
+      "label": "application-only"
+    },
+    {
+      "code": "SC3099",
+      "tag": "database",
+      "priority": "medium",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4025",
+      "tag": "natural-language-processing",
+      "priority": "medium",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4025",
+      "tag": "programming",
+      "priority": "medium",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4025",
+      "tag": "statistics",
+      "priority": "medium",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4055",
+      "tag": "mathematics",
+      "priority": "medium",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4055",
+      "tag": "optimization",
+      "priority": "medium",
+      "label": "application-only"
+    },
+    {
+      "code": "SC3021",
+      "tag": "business",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC3021",
+      "tag": "language",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC3030",
+      "tag": "civil-engineering",
+      "priority": "low",
+      "label": "wrong-meaning"
+    },
+    {
+      "code": "SC3030",
+      "tag": "materials",
+      "priority": "low",
+      "label": "wrong-meaning"
+    },
+    {
+      "code": "SC3040",
+      "tag": "design",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC3040",
+      "tag": "software-architecture",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC3040",
+      "tag": "software-testing",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC3060",
+      "tag": "language",
+      "priority": "low",
+      "label": "wrong-meaning"
+    },
+    {
+      "code": "SC3099",
+      "tag": "design",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC3099",
+      "tag": "human-computer-interaction",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC3102",
+      "tag": "communication",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC3270",
+      "tag": "law",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC3270",
+      "tag": "philosophy",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC3270",
+      "tag": "research",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4000",
+      "tag": "education",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4001",
+      "tag": "education",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4010",
+      "tag": "communication",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4012",
+      "tag": "psychology",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4013",
+      "tag": "design",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4013",
+      "tag": "environmental",
+      "priority": "low",
+      "label": "wrong-meaning"
+    },
+    {
+      "code": "SC4014",
+      "tag": "business",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4014",
+      "tag": "communication",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4015",
+      "tag": "embedded-systems",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4015",
+      "tag": "energy",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4015",
+      "tag": "environmental",
+      "priority": "low",
+      "label": "wrong-meaning"
+    },
+    {
+      "code": "SC4015",
+      "tag": "materials",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4016",
+      "tag": "computing",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4017",
+      "tag": "education",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4020",
+      "tag": "education",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4021",
+      "tag": "data-mining",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4022",
+      "tag": "biology",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4022",
+      "tag": "communication",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4022",
+      "tag": "psychology",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4022",
+      "tag": "sociology",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4024",
+      "tag": "computer-graphics",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4024",
+      "tag": "philosophy",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4025",
+      "tag": "communication",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4025",
+      "tag": "education",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4025",
+      "tag": "language",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4030",
+      "tag": "biology",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4030",
+      "tag": "design",
+      "priority": "low",
+      "label": "wrong-meaning"
+    },
+    {
+      "code": "SC4030",
+      "tag": "energy",
+      "priority": "low",
+      "label": "wrong-meaning"
+    },
+    {
+      "code": "SC4040",
+      "tag": "civil-engineering",
+      "priority": "low",
+      "label": "wrong-meaning"
+    },
+    {
+      "code": "SC4040",
+      "tag": "research",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4050",
+      "tag": "education",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4050",
+      "tag": "research",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4051",
+      "tag": "philosophy",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4053",
+      "tag": "business",
+      "priority": "low",
+      "label": "application-only"
+    },
+    {
+      "code": "SC4053",
+      "tag": "environmental",
+      "priority": "low",
+      "label": "wrong-meaning"
+    },
+    {
+      "code": "SC4055",
+      "tag": "electrical-engineering",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4060",
+      "tag": "embedded-systems",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4062",
+      "tag": "art",
+      "priority": "low",
+      "label": "unsupported"
+    },
+    {
+      "code": "SC4062",
+      "tag": "law",
+      "priority": "low",
+      "label": "wrong-meaning"
+    }
+  ]
+}

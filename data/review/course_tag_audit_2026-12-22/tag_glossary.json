@@ -1,0 +1,1449 @@
+{
+  "accounting": {
+    "meaning": "the accounting domain",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "algorithms": {
+    "meaning": "designing and analysing algorithms",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "backend and data services",
+        "skillWeight": 8,
+        "relationshipWeight": 0.5,
+        "tagConfidence": 0.85
+      },
+      {
+        "career": "software-engineer",
+        "skill": "algorithmic problem solving",
+        "skillWeight": 5,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "data-scientist",
+        "skill": "machine learning and statistical reasoning",
+        "skillWeight": 9,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "model implementation foundations",
+        "skillWeight": 7,
+        "relationshipWeight": 0.45,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "data-engineer",
+        "skill": "data storage and modelling",
+        "skillWeight": 10,
+        "relationshipWeight": 0.55,
+        "tagConfidence": 0.85
+      }
+    ],
+    "softwareEngineerTagWeight": 5,
+    "interestOptions": [
+      "algorithms"
+    ],
+    "otherRules": [
+      "AI/ML weak standalone tag"
+    ]
+  },
+  "art": {
+    "meaning": "art as a subject",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "artificial-intelligence": {
+    "meaning": "artificial intelligence methods",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-scientist",
+        "skill": "machine learning and statistical reasoning",
+        "skillWeight": 9,
+        "relationshipWeight": 0.9,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "machine learning systems",
+        "skillWeight": 10,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "applied model specialisation",
+        "skillWeight": 6,
+        "relationshipWeight": 0.65,
+        "tagConfidence": 0.9
+      }
+    ],
+    "softwareEngineerTagWeight": 2,
+    "interestOptions": [
+      "ai-ml"
+    ],
+    "otherRules": [
+      "AI/ML BDE default tag"
+    ]
+  },
+  "backend-engineering": {
+    "meaning": "building server-side application software",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "software design and delivery",
+        "skillWeight": 10,
+        "relationshipWeight": 0.85,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "software-engineer",
+        "skill": "backend and data services",
+        "skillWeight": 8,
+        "relationshipWeight": 0.9,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "data-engineer",
+        "skill": "software implementation for pipelines",
+        "skillWeight": 6,
+        "relationshipWeight": 0.8,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": 4,
+    "interestOptions": [
+      "backend-engineering"
+    ],
+    "otherRules": []
+  },
+  "big-data": {
+    "meaning": "storing and processing very large data",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-engineer",
+        "skill": "data storage and modelling",
+        "skillWeight": 10,
+        "relationshipWeight": 0.85,
+        "tagConfidence": 0.9
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "biology": {
+    "meaning": "biology as a subject",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "business": {
+    "meaning": "business as a subject",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "civil-engineering": {
+    "meaning": "civil engineering",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "cloud-computing": {
+    "meaning": "cloud platforms and services",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "backend and data services",
+        "skillWeight": 8,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "software-engineer",
+        "skill": "systems and infrastructure",
+        "skillWeight": 7,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "data-scientist",
+        "skill": "data systems and scalable processing",
+        "skillWeight": 6,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "networks and systems security",
+        "skillWeight": 8,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "scalable AI infrastructure",
+        "skillWeight": 5,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "data-engineer",
+        "skill": "distributed data platforms",
+        "skillWeight": 9,
+        "relationshipWeight": 0.95,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "skill": "cloud and distributed infrastructure",
+        "skillWeight": 10,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": 4,
+    "interestOptions": [
+      "cloud-computing"
+    ],
+    "otherRules": [
+      "AI/ML BDE infrastructure tag"
+    ]
+  },
+  "communication": {
+    "meaning": "data communication between devices (not soft skills)",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "compiler": {
+    "meaning": "how compilers work",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "software-engineer"
+    ],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": 3,
+    "interestOptions": [
+      "compiler"
+    ],
+    "otherRules": []
+  },
+  "computer-architecture": {
+    "meaning": "processor and memory architecture",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "cloud-platform-engineer",
+        "skill": "systems performance and reliability",
+        "skillWeight": 7,
+        "relationshipWeight": 0.55,
+        "tagConfidence": 0.85
+      }
+    ],
+    "softwareEngineerTagWeight": 3,
+    "interestOptions": [
+      "computer-architecture"
+    ],
+    "otherRules": [
+      "AI/ML BDE infrastructure tag"
+    ]
+  },
+  "computer-graphics": {
+    "meaning": "rendering and computer graphics",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "computer-graphics"
+    ],
+    "otherRules": []
+  },
+  "computer-vision": {
+    "meaning": "image and video understanding",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-scientist",
+        "skill": "machine learning and statistical reasoning",
+        "skillWeight": 9,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "machine learning systems",
+        "skillWeight": 10,
+        "relationshipWeight": 0.9,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "applied model specialisation",
+        "skillWeight": 6,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "computer-vision"
+    ],
+    "otherRules": [
+      "AI/ML BDE default tag"
+    ]
+  },
+  "computing": {
+    "meaning": "computing in general",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "cryptography": {
+    "meaning": "cryptographic methods",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "secure software practice",
+        "skillWeight": 6,
+        "relationshipWeight": 0.65,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "cryptography and secure implementation",
+        "skillWeight": 6,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "cryptography"
+    ],
+    "otherRules": []
+  },
+  "cyber-physical-systems": {
+    "meaning": "systems joining software and physical devices",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "cyber-physical-systems"
+    ],
+    "otherRules": [
+      "Cloud skip tag"
+    ]
+  },
+  "cybersecurity": {
+    "meaning": "security attack, defence and secure practice",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "secure software practice",
+        "skillWeight": 6,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "security analysis and defence",
+        "skillWeight": 10,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": 5,
+    "interestOptions": [
+      "computer-security"
+    ],
+    "otherRules": []
+  },
+  "data-analytics": {
+    "meaning": "analysing data to find insights",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-engineer",
+        "skill": "data storage and modelling",
+        "skillWeight": 10,
+        "relationshipWeight": 0.6,
+        "tagConfidence": 0.85
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "data-engineering": {
+    "meaning": "building data pipelines and storage at scale",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-engineer",
+        "skill": "data storage and modelling",
+        "skillWeight": 10,
+        "relationshipWeight": 0.9,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "data-mining": {
+    "meaning": "finding patterns in large data sets",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "data-science": {
+    "meaning": "data modelling and analytics",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-scientist",
+        "skill": "data modelling and analytics",
+        "skillWeight": 10,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "model implementation foundations",
+        "skillWeight": 7,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "data-engineer",
+        "skill": "data storage and modelling",
+        "skillWeight": 10,
+        "relationshipWeight": 0.65,
+        "tagConfidence": 0.85
+      }
+    ],
+    "softwareEngineerTagWeight": 2,
+    "interestOptions": [
+      "data-science"
+    ],
+    "otherRules": [
+      "AI/ML BDE default tag"
+    ]
+  },
+  "database": {
+    "meaning": "database design, implementation and use",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "backend and data services",
+        "skillWeight": 8,
+        "relationshipWeight": 0.8,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "data-scientist",
+        "skill": "data modelling and analytics",
+        "skillWeight": 10,
+        "relationshipWeight": 0.85,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "model implementation foundations",
+        "skillWeight": 7,
+        "relationshipWeight": 0.3,
+        "tagConfidence": 0.85
+      },
+      {
+        "career": "data-engineer",
+        "skill": "data storage and modelling",
+        "skillWeight": 10,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": 5,
+    "interestOptions": [
+      "database"
+    ],
+    "otherRules": [
+      "AI/ML weak standalone tag"
+    ]
+  },
+  "design": {
+    "meaning": "designing systems, solutions or interfaces",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "distributed-systems": {
+    "meaning": "systems spread across machines",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "backend and data services",
+        "skillWeight": 8,
+        "relationshipWeight": 0.8,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "software-engineer",
+        "skill": "systems and infrastructure",
+        "skillWeight": 7,
+        "relationshipWeight": 0.95,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "data-scientist",
+        "skill": "data systems and scalable processing",
+        "skillWeight": 6,
+        "relationshipWeight": 0.85,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "networks and systems security",
+        "skillWeight": 8,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 0.8
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "scalable AI infrastructure",
+        "skillWeight": 5,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "data-engineer",
+        "skill": "distributed data platforms",
+        "skillWeight": 9,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "skill": "cloud and distributed infrastructure",
+        "skillWeight": 10,
+        "relationshipWeight": 0.95,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": 5,
+    "interestOptions": [
+      "distributed-systems"
+    ],
+    "otherRules": [
+      "AI/ML BDE infrastructure tag"
+    ]
+  },
+  "education": {
+    "meaning": "education as a subject domain",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "electrical-engineering": {
+    "meaning": "electrical engineering (signals, circuits)",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "embedded-systems": {
+    "meaning": "software and hardware inside devices",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "hardware-embedded"
+    ],
+    "otherRules": [
+      "AI/ML BDE infrastructure tag"
+    ]
+  },
+  "energy": {
+    "meaning": "energy as a subject",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "environmental": {
+    "meaning": "the natural environment or sustainability",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "ethics": {
+    "meaning": "ethics of computing",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "ethics"
+    ],
+    "otherRules": []
+  },
+  "frontend-engineering": {
+    "meaning": "building user interfaces",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "software design and delivery",
+        "skillWeight": 10,
+        "relationshipWeight": 0.8,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": 4,
+    "interestOptions": [
+      "frontend-engineering"
+    ],
+    "otherRules": []
+  },
+  "hardware-embedded": {
+    "meaning": "hardware and embedded devices",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "human-computer-interaction": {
+    "meaning": "how people use computer interfaces",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "human-computer-interaction"
+    ],
+    "otherRules": []
+  },
+  "information-retrieval": {
+    "meaning": "search and retrieval systems",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer",
+      "data-scientist"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-scientist",
+        "skill": "data modelling and analytics",
+        "skillWeight": 10,
+        "relationshipWeight": 0.65,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "data-engineer",
+        "skill": "data storage and modelling",
+        "skillWeight": 10,
+        "relationshipWeight": 0.55,
+        "tagConfidence": 0.85
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "information-retrieval"
+    ],
+    "otherRules": []
+  },
+  "infrastructure": {
+    "meaning": "computing infrastructure",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "internet-of-things": {
+    "meaning": "connected devices",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "internet-of-things"
+    ],
+    "otherRules": []
+  },
+  "language": {
+    "meaning": "human or programming languages as a subject",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "law": {
+    "meaning": "law and regulation",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "machine-learning": {
+    "meaning": "machine learning methods",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-scientist",
+        "skill": "machine learning and statistical reasoning",
+        "skillWeight": 9,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "machine learning systems",
+        "skillWeight": 10,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "applied model specialisation",
+        "skillWeight": 6,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": 2,
+    "interestOptions": [
+      "ai-ml"
+    ],
+    "otherRules": [
+      "AI/ML BDE default tag"
+    ]
+  },
+  "malware-analysis": {
+    "meaning": "analysing malicious software",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "security analysis and defence",
+        "skillWeight": 10,
+        "relationshipWeight": 0.85,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "malware-analysis"
+    ],
+    "otherRules": []
+  },
+  "materials": {
+    "meaning": "physical materials",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "mathematics": {
+    "meaning": "mathematics",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "ai-ml-engineer",
+        "skill": "model implementation foundations",
+        "skillWeight": 7,
+        "relationshipWeight": 0.45,
+        "tagConfidence": 0.8
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "media": {
+    "meaning": "media and multimedia",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "natural-language-processing": {
+    "meaning": "processing human language",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "data-scientist"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-scientist",
+        "skill": "machine learning and statistical reasoning",
+        "skillWeight": 9,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "machine learning systems",
+        "skillWeight": 10,
+        "relationshipWeight": 0.9,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "applied model specialisation",
+        "skillWeight": 6,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "natural-language-processing"
+    ],
+    "otherRules": [
+      "AI/ML BDE default tag"
+    ]
+  },
+  "network-infrastructure": {
+    "meaning": "computer network design, routing and protocols",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer",
+      "cybersecurity-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "networks and systems security",
+        "skillWeight": 8,
+        "relationshipWeight": 0.9,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "skill": "cloud and distributed infrastructure",
+        "skillWeight": 10,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "network-security": {
+    "meaning": "securing computer networks",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer",
+      "cybersecurity-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "networks and systems security",
+        "skillWeight": 8,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "skill": "secure platform operation",
+        "skillWeight": 5,
+        "relationshipWeight": 0.9,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "networks": {
+    "meaning": "computer networks (not neural or graph networks)",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "systems and infrastructure",
+        "skillWeight": 7,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "networks and systems security",
+        "skillWeight": 8,
+        "relationshipWeight": 0.3,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "data-engineer",
+        "skill": "distributed data platforms",
+        "skillWeight": 9,
+        "relationshipWeight": 0.55,
+        "tagConfidence": 0.85
+      }
+    ],
+    "softwareEngineerTagWeight": 5,
+    "interestOptions": [
+      "computer-network"
+    ],
+    "otherRules": [
+      "AI/ML BDE infrastructure tag"
+    ]
+  },
+  "optimization": {
+    "meaning": "optimisation and performance tuning",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-engineer",
+        "skill": "software implementation for pipelines",
+        "skillWeight": 6,
+        "relationshipWeight": 0.6,
+        "tagConfidence": 0.85
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "parallel-computing": {
+    "meaning": "parallel and GPU computation",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cloud-platform-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "systems and infrastructure",
+        "skillWeight": 7,
+        "relationshipWeight": 0.6,
+        "tagConfidence": 0.85
+      },
+      {
+        "career": "data-scientist",
+        "skill": "data systems and scalable processing",
+        "skillWeight": 6,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 0.85
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "scalable AI infrastructure",
+        "skillWeight": 5,
+        "relationshipWeight": 0.85,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "data-engineer",
+        "skill": "distributed data platforms",
+        "skillWeight": 9,
+        "relationshipWeight": 0.8,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "skill": "systems performance and reliability",
+        "skillWeight": 7,
+        "relationshipWeight": 0.8,
+        "tagConfidence": 0.9
+      }
+    ],
+    "softwareEngineerTagWeight": 2,
+    "interestOptions": [
+      "parallel-computing"
+    ],
+    "otherRules": [
+      "AI/ML BDE infrastructure tag"
+    ]
+  },
+  "philosophy": {
+    "meaning": "philosophy",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "physics": {
+    "meaning": "physics",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "privacy": {
+    "meaning": "data privacy",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "secure software practice",
+        "skillWeight": 6,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "data-scientist",
+        "skill": "data modelling and analytics",
+        "skillWeight": 10,
+        "relationshipWeight": 0.55,
+        "tagConfidence": 0.8
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "security analysis and defence",
+        "skillWeight": 10,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 0.9
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "privacy"
+    ],
+    "otherRules": [
+      "Cloud skip tag"
+    ]
+  },
+  "programming": {
+    "meaning": "writing programs as a taught skill (broad)",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer",
+      "cybersecurity-engineer",
+      "data-engineer",
+      "data-scientist",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "software design and delivery",
+        "skillWeight": 10,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "data-scientist",
+        "skill": "data systems and scalable processing",
+        "skillWeight": 6,
+        "relationshipWeight": 0.65,
+        "tagConfidence": 0.85
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "cryptography and secure implementation",
+        "skillWeight": 6,
+        "relationshipWeight": 0.6,
+        "tagConfidence": 0.85
+      },
+      {
+        "career": "ai-ml-engineer",
+        "skill": "model implementation foundations",
+        "skillWeight": 7,
+        "relationshipWeight": 0.3,
+        "tagConfidence": 0.9
+      },
+      {
+        "career": "data-engineer",
+        "skill": "software implementation for pipelines",
+        "skillWeight": 6,
+        "relationshipWeight": 0.65,
+        "tagConfidence": 0.9
+      }
+    ],
+    "softwareEngineerTagWeight": 3,
+    "interestOptions": [
+      "programming"
+    ],
+    "otherRules": [
+      "AI/ML weak standalone tag",
+      "broad tag"
+    ]
+  },
+  "project": {
+    "meaning": "project-based work",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "project-management": {
+    "meaning": "managing projects",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "project-management"
+    ],
+    "otherRules": []
+  },
+  "psychology": {
+    "meaning": "psychology",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "quantum-computing": {
+    "meaning": "quantum computing",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "quantum-computing"
+    ],
+    "otherRules": []
+  },
+  "research": {
+    "meaning": "research methods or current research",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "simulation-modelling": {
+    "meaning": "simulation and modelling",
+    "usage": "interest-only",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "simulation-modelling"
+    ],
+    "otherRules": []
+  },
+  "sociology": {
+    "meaning": "society and sociology",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "software-architecture": {
+    "meaning": "software architecture",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "software-engineering": {
+    "meaning": "engineering and managing software",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cybersecurity-engineer",
+      "data-engineer",
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "software design and delivery",
+        "skillWeight": 10,
+        "relationshipWeight": 1.0,
+        "tagConfidence": 1.0
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "skill": "cryptography and secure implementation",
+        "skillWeight": 6,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 0.85
+      },
+      {
+        "career": "data-engineer",
+        "skill": "software implementation for pipelines",
+        "skillWeight": 6,
+        "relationshipWeight": 0.7,
+        "tagConfidence": 1.0
+      }
+    ],
+    "softwareEngineerTagWeight": 6,
+    "interestOptions": [
+      "software-engineering"
+    ],
+    "otherRules": []
+  },
+  "software-security": {
+    "meaning": "securing software",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "software-testing": {
+    "meaning": "testing software",
+    "usage": "unused",
+    "scoredCareers": [],
+    "skillMappings": [],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "statistics": {
+    "meaning": "statistical methods",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "ai-ml-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "ai-ml-engineer",
+        "skill": "model implementation foundations",
+        "skillWeight": 7,
+        "relationshipWeight": 0.6,
+        "tagConfidence": 0.9
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "systems": {
+    "meaning": "computer systems, their performance and reliability",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "cloud-platform-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "cloud-platform-engineer",
+        "skill": "systems performance and reliability",
+        "skillWeight": 7,
+        "relationshipWeight": 0.5,
+        "tagConfidence": 0.8
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": [
+      "AI/ML BDE infrastructure tag"
+    ]
+  },
+  "systems-programming": {
+    "meaning": "low-level and operating-system programming",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "data-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "data-engineer",
+        "skill": "software implementation for pipelines",
+        "skillWeight": 6,
+        "relationshipWeight": 0.75,
+        "tagConfidence": 0.9
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [],
+    "otherRules": []
+  },
+  "theory-of-computing": {
+    "meaning": "formal foundations of computation",
+    "usage": "career-scored",
+    "scoredCareers": [
+      "software-engineer"
+    ],
+    "skillMappings": [
+      {
+        "career": "software-engineer",
+        "skill": "algorithmic problem solving",
+        "skillWeight": 5,
+        "relationshipWeight": 0.55,
+        "tagConfidence": 0.8
+      }
+    ],
+    "softwareEngineerTagWeight": null,
+    "interestOptions": [
+      "theory-of-computing"
+    ],
+    "otherRules": []
+  }
+}

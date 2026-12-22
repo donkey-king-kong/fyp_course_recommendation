@@ -1,0 +1,1367 @@
+[
+  {
+    "code": "SC3000",
+    "tag": "machine-learning",
+    "picksWhereTagLeads": [
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3xxx-only/Y2-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3xxx-only/Y2-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 74,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3xxx-only/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 74,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 41,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 74,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-3",
+        "score": 41,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y2-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 41,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y2-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 74,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "counterfactual",
+        "key": "data-scientist-csc-001#12",
+        "career": "data-scientist",
+        "slot": "y3-s1-mpe1",
+        "score": 33,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      }
+    ],
+    "otherPicksInCareersScoringTag": []
+  },
+  {
+    "code": "SC3000",
+    "tag": "algorithms",
+    "picksWhereTagLeads": [],
+    "otherPicksInCareersScoringTag": [
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3xxx-only/Y2-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3xxx-only/Y2-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3xxx-only/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-3",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y2-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y2-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 74
+      },
+      {
+        "source": "counterfactual",
+        "key": "data-scientist-csc-001#12",
+        "career": "data-scientist",
+        "slot": "y3-s1-mpe1",
+        "score": 33
+      }
+    ]
+  },
+  {
+    "code": "SC3020",
+    "tag": "backend-engineering",
+    "picksWhereTagLeads": [
+      {
+        "source": "benchmark",
+        "key": "software-engineer-csc-002",
+        "career": "software-engineer",
+        "slot": "y3-s2-mpe1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "benchmark",
+        "key": "software-engineer-csc-004",
+        "career": "software-engineer",
+        "slot": "y3-s2-mpe1",
+        "score": 65,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "benchmark",
+        "key": "software-engineer-csc-010",
+        "career": "software-engineer",
+        "slot": "y3-s2-mpe1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "benchmark",
+        "key": "software-engineer-csc-011",
+        "career": "software-engineer",
+        "slot": "y3-s2-mpe1",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "benchmark",
+        "key": "software-engineer-csc-014",
+        "career": "software-engineer",
+        "slot": "y3-s2-mpe1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3xxx-only/Y2-end/none",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3xxx-only/Y2-end/aligned",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3xxx-only/Y2-end/conflicting",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3xxx-only/Y4-end/none",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3xxx-only/Y4-end/aligned",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3xxx-only/Y4-end/conflicting",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3-and-SC4/Y2-end/none",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3-and-SC4/Y2-end/aligned",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3-and-SC4/Y4-end/none",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3-and-SC4/Y4-end/aligned",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC3-and-SC4/Y4-end/conflicting",
+        "career": "software-engineer",
+        "slot": "audit-slot-1",
+        "score": 32,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "career": "software-engineer",
+        "slot": "audit-slot-2",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "career": "software-engineer",
+        "slot": "audit-slot-2",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/BDE-only/Y2-end/aligned",
+        "career": "software-engineer",
+        "slot": "audit-slot-2",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/BDE-only/Y4-end/aligned",
+        "career": "software-engineer",
+        "slot": "audit-slot-2",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "positioned",
+        "key": "title-equivalence-control",
+        "career": "software-engineer",
+        "slot": "target",
+        "score": 53,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      }
+    ],
+    "otherPicksInCareersScoringTag": [
+      {
+        "source": "benchmark",
+        "key": "data-engineer-csc-001",
+        "career": "data-engineer",
+        "slot": "y3-s1-mpe1",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3xxx-only/Y2-end/none",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3xxx-only/Y2-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3xxx-only/Y2-end/conflicting",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3xxx-only/Y4-end/none",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3xxx-only/Y4-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3xxx-only/Y4-end/conflicting",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3-and-SC4/Y2-end/none",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3-and-SC4/Y2-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3-and-SC4/Y4-end/none",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3-and-SC4/Y4-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC3-and-SC4/Y4-end/conflicting",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC4-BDE-BDE/Y2-end/none",
+        "career": "data-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-2",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "career": "data-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC4-BDE-BDE/Y4-end/none",
+        "career": "data-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-2",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "career": "data-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/BDE-only/Y2-end/none",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/BDE-only/Y2-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/BDE-only/Y2-end/conflicting",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/BDE-only/Y4-end/none",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/BDE-only/Y4-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 74
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/BDE-only/Y4-end/conflicting",
+        "career": "data-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      }
+    ]
+  },
+  {
+    "code": "SC3021",
+    "tag": "statistics",
+    "picksWhereTagLeads": [],
+    "otherPicksInCareersScoringTag": [
+      {
+        "source": "benchmark",
+        "key": "ai-ml-engineer-csc-001",
+        "career": "ai-ml-engineer",
+        "slot": "y3-s2-mpe1",
+        "score": 19
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3xxx-only/Y4-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 19
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3xxx-only/Y4-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 19
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3xxx-only/Y4-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 19
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 19
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 19
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 19
+      },
+      {
+        "source": "counterfactual",
+        "key": "ai-ml-engineer-csc-001#6",
+        "career": "ai-ml-engineer",
+        "slot": "y3-s2-mpe1",
+        "score": 19
+      },
+      {
+        "source": "counterfactual",
+        "key": "ai-ml-engineer-csc-001#7",
+        "career": "ai-ml-engineer",
+        "slot": "y3-s2-mpe1",
+        "score": 19
+      },
+      {
+        "source": "counterfactual",
+        "key": "ai-ml-engineer-csc-001#8",
+        "career": "ai-ml-engineer",
+        "slot": "y3-s2-mpe1",
+        "score": 19
+      }
+    ]
+  },
+  {
+    "code": "SC4001",
+    "tag": "data-science",
+    "picksWhereTagLeads": [],
+    "otherPicksInCareersScoringTag": [
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4xxx-only/Y4-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4xxx-only/Y4-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 62
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 62
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-3",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-3",
+        "score": 62
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 62
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y4-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y4-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 62
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y4-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      }
+    ]
+  },
+  {
+    "code": "SC4011",
+    "tag": "networks",
+    "picksWhereTagLeads": [
+      {
+        "source": "grid",
+        "key": "cybersecurity-engineer/SC4-BDE-BDE/Y2-end/none",
+        "career": "cybersecurity-engineer",
+        "slot": "audit-slot-3",
+        "score": 35,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "cybersecurity-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "career": "cybersecurity-engineer",
+        "slot": "audit-slot-3",
+        "score": 52,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "cybersecurity-engineer/SC4-BDE-BDE/Y4-end/none",
+        "career": "cybersecurity-engineer",
+        "slot": "audit-slot-3",
+        "score": 35,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "cybersecurity-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "career": "cybersecurity-engineer",
+        "slot": "audit-slot-3",
+        "score": 52,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      }
+    ],
+    "otherPicksInCareersScoringTag": []
+  },
+  {
+    "code": "SC4014",
+    "tag": "networks",
+    "picksWhereTagLeads": [],
+    "otherPicksInCareersScoringTag": [
+      {
+        "source": "counterfactual",
+        "key": "cybersecurity-engineer-csc-001#14",
+        "career": "cybersecurity-engineer",
+        "slot": "y4-s2-mpe2",
+        "score": 58
+      }
+    ]
+  },
+  {
+    "code": "SC4017",
+    "tag": "data-science",
+    "picksWhereTagLeads": [
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y2-end/aligned",
+        "career": "data-scientist",
+        "slot": "audit-slot-3",
+        "score": 63,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/aligned",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 63,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/BDE-only/Y4-end/aligned",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 63,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      }
+    ],
+    "otherPicksInCareersScoringTag": [
+      {
+        "source": "benchmark",
+        "key": "software-engineer-csc-002",
+        "career": "software-engineer",
+        "slot": "y4-s2-mpe4",
+        "score": 34
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "career": "software-engineer",
+        "slot": "audit-slot-3",
+        "score": 39
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "career": "software-engineer",
+        "slot": "audit-slot-3",
+        "score": 39
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4xxx-only/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 51
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4xxx-only/Y4-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 51
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 51
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC3-and-SC4/Y4-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 51
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 51
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 51
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y2-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 51
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y4-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-1",
+        "score": 51
+      }
+    ]
+  },
+  {
+    "code": "SC4020",
+    "tag": "database",
+    "picksWhereTagLeads": [
+      {
+        "source": "benchmark",
+        "key": "software-engineer-csc-013",
+        "career": "software-engineer",
+        "slot": "y4-s2-mpe2",
+        "score": 37,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/BDE-only/Y2-end/conflicting",
+        "career": "software-engineer",
+        "slot": "audit-slot-2",
+        "score": 42,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "software-engineer/BDE-only/Y4-end/conflicting",
+        "career": "software-engineer",
+        "slot": "audit-slot-2",
+        "score": 42,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-3",
+        "score": 47,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-3",
+        "score": 47,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/BDE-only/Y2-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-2",
+        "score": 47,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "data-engineer/BDE-only/Y4-end/aligned",
+        "career": "data-engineer",
+        "slot": "audit-slot-2",
+        "score": 47,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      }
+    ],
+    "otherPicksInCareersScoringTag": [
+      {
+        "source": "benchmark",
+        "key": "data-scientist-csc-002",
+        "career": "data-scientist",
+        "slot": "y4-s1-mpe1",
+        "score": 75
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-3",
+        "score": 36
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-3",
+        "score": 57
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4xxx-only/Y4-end/none",
+        "career": "data-scientist",
+        "slot": "audit-slot-1",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4xxx-only/Y4-end/aligned",
+        "career": "data-scientist",
+        "slot": "audit-slot-1",
+        "score": 75
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4xxx-only/Y4-end/conflicting",
+        "career": "data-scientist",
+        "slot": "audit-slot-1",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC3-and-SC4/Y4-end/none",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC3-and-SC4/Y4-end/aligned",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 75
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC3-and-SC4/Y4-end/conflicting",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y2-end/none",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y2-end/aligned",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 75
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y2-end/conflicting",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/none",
+        "career": "data-scientist",
+        "slot": "audit-slot-1",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/aligned",
+        "career": "data-scientist",
+        "slot": "audit-slot-1",
+        "score": 75
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+        "career": "data-scientist",
+        "slot": "audit-slot-1",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/BDE-only/Y2-end/none",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/BDE-only/Y2-end/aligned",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 75
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/BDE-only/Y2-end/conflicting",
+        "career": "data-scientist",
+        "slot": "audit-slot-2",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/BDE-only/Y4-end/none",
+        "career": "data-scientist",
+        "slot": "audit-slot-1",
+        "score": 42
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/BDE-only/Y4-end/aligned",
+        "career": "data-scientist",
+        "slot": "audit-slot-1",
+        "score": 75
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/BDE-only/Y4-end/conflicting",
+        "career": "data-scientist",
+        "slot": "audit-slot-1",
+        "score": 42
+      },
+      {
+        "source": "counterfactual",
+        "key": "software-engineer-csc-007#1",
+        "career": "data-scientist",
+        "slot": "y4-s2-mpe2",
+        "score": 42
+      }
+    ]
+  },
+  {
+    "code": "SC4021",
+    "tag": "artificial-intelligence",
+    "picksWhereTagLeads": [
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/none",
+        "career": "data-scientist",
+        "slot": "audit-slot-3",
+        "score": 34,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      },
+      {
+        "source": "grid",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+        "career": "data-scientist",
+        "slot": "audit-slot-3",
+        "score": 34,
+        "matchedAs": [
+          "top career contribution",
+          "career fact"
+        ]
+      }
+    ],
+    "otherPicksInCareersScoringTag": []
+  },
+  {
+    "code": "SC4053",
+    "tag": "networks",
+    "picksWhereTagLeads": [],
+    "otherPicksInCareersScoringTag": [
+      {
+        "source": "benchmark",
+        "key": "software-engineer-csc-003",
+        "career": "software-engineer",
+        "slot": "y4-s2-bde1",
+        "score": 44
+      },
+      {
+        "source": "counterfactual",
+        "key": "software-engineer-csc-009#5",
+        "career": "software-engineer",
+        "slot": "y4-s1-mpe1",
+        "score": 60
+      }
+    ]
+  },
+  {
+    "code": "SC4061",
+    "tag": "programming",
+    "picksWhereTagLeads": [],
+    "otherPicksInCareersScoringTag": [
+      {
+        "source": "benchmark",
+        "key": "ai-ml-engineer-csc-001",
+        "career": "ai-ml-engineer",
+        "slot": "y4-s1-mpe2",
+        "score": 74
+      },
+      {
+        "source": "benchmark",
+        "key": "ai-ml-engineer-csc-002",
+        "career": "ai-ml-engineer",
+        "slot": "y4-s2-mpe1",
+        "score": 62
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 62
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-3",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y4-end/none",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 41
+      },
+      {
+        "source": "grid",
+        "key": "ai-ml-engineer/BDE-only/Y4-end/aligned",
+        "career": "ai-ml-engineer",
+        "slot": "audit-slot-2",
+        "score": 62
+      },
+      {
+        "source": "counterfactual",
+        "key": "ai-ml-engineer-csc-001#6",
+        "career": "ai-ml-engineer",
+        "slot": "y4-s1-mpe2",
+        "score": 74
+      },
+      {
+        "source": "counterfactual",
+        "key": "ai-ml-engineer-csc-001#7",
+        "career": "ai-ml-engineer",
+        "slot": "y4-s1-mpe2",
+        "score": 74
+      }
+    ]
+  }
+]

@@ -842,3 +842,41 @@ Status: Done on `sc4022-weak-tags`. The owner accepted all six changed-pick deci
 - Results: 15 of 413 slots change net, all Software Engineer (`networks` step 4, `cybersecurity` step 14); one slot changes and changes back; no violations; open slots unchanged (4). Of the 8 grid slots `SC4022` won in the previous change, 6 go to `SC4023` and 2 to `SC4052`; its 6 Data Scientist picks are unchanged. Draft-label nDCG@returned 0.7190 to 0.7261, precision@returned 0.7465 to 0.7604. Both reverse commands were run for real against the JSON and the database, then re-applied.
 - Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; no browser check; the factor comparison was not rerun.
 - Next: the January 2027 job-market run and off-versus-on rerun, which also refreshes the slots changed by this week's tag reviews.
+
+## Course Tag Audit
+
+Date: 2026-12-22
+
+Status: Done on `course-tag-audit`. The proposals are pending owner decision.
+
+- Changed:
+  - `data/review/course_tag_audit_2026-12-22/` (new): `tag_glossary.json`, `tag_labels.json` and `impact_preview.json`;
+  - [Course_Tag_Audit_2026-12-22.md](../evaluation/Course_Tag_Audit_2026-12-22.md) (new report); `STATUS.md` updated.
+- Results: 241 tags on 49 courses: 123 supported, 37 partial, 33 application-only, 11 wrong-meaning, 31 unsupported, 6 unverifiable. 75 removals proposed: 12 high, 9 medium, 54 low. No data, scoring or database change.
+- Limitations: one AI labeller, catalog text only, inferred tag meanings, `SC3xxx`/`SC4xxx` only; the impact preview is not a measurement.
+- Next: the owner decides each proposal, then a separate work unit applies the approved removals and measures them.
+
+## Independent Check Of The Course Tag Audit
+
+Date: 2026-12-22
+
+Status: Done on `course-tag-audit`. The six conflicts are pending owner decision.
+
+- Changed:
+  - [Course_Tag_Audit_Independent_Check_2026-12-22.md](../evaluation/Course_Tag_Audit_Independent_Check_2026-12-22.md) (new report);
+  - a pointer above the owner decision sheet in the [audit report](../evaluation/Course_Tag_Audit_2026-12-22.md).
+- Results: 36 proposals labelled before seeing the audit's labels (all 21 high and medium, 15 sampled low). Same label 29, same keep/remove 30. All six conflicts are `partial` here against a removal in the audit. No label, data or code change.
+- Limitations: one AI reviewer, catalog text only, not fully blind; 39 low-priority proposals not checked.
+- Next: the owner decides the audit's proposals, starting with the six conflicts.
+
+## Course Tag Audit Owner Decision
+
+Date: 2026-12-22
+
+Status: Decided on `course-tag-audit`. 68 of 75 proposed removals approved; applying them is the next work unit.
+
+- Changed: `data/review/course_tag_audit_2026-12-22/approved_removals.json` (new; the approved list and the 7 kept pairs); the audit report section 8 (decision and reasons); an owner correction in the independent check for `SC3000`.
+- Results: kept `SC3000` `machine-learning` and `algorithms` (official course outline supplied by the owner), `SC3020` `backend-engineering`, `SC4017` `data-science`, `SC4064` `artificial-intelligence`, `SC4015` `networks` and `SC3030` `media`; removed by one rule (introducing where a subject is applied is application-only): `SC4014` `networks`, `SC4021` `artificial-intelligence`, `SC4055` `optimization`.
+- Limitations: the 39 low-priority proposals outside the check sample were labelled by the audit only; catalog descriptions can miss taught content, as `SC3000` showed. The outline is in `data/course_outline/`.
+- Next: apply the 68 removals in three staged captures (high, medium, low) and review the changed picks.
+
