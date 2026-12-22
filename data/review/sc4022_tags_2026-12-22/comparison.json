@@ -1,0 +1,1394 @@
+{
+  "changedThenChangedBack": [
+    [
+      "counterfactual",
+      "software-engineer-csc-009#5",
+      "y4-s2-mpe2"
+    ]
+  ],
+  "cybersecurityEffect": {
+    "bannedFactsRemaining": [],
+    "benchmarkMetrics": {
+      "casesWithDifferences": [
+        {
+          "after": {
+            "ndcgAtK": 0.5601460156294084,
+            "ndcgAtReturned": 0.6787956981029196,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 0.6666666666666666,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 46.0
+              },
+              {
+                "courseCode": "SC4053",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 44.0
+              }
+            ]
+          },
+          "before": {
+            "ndcgAtK": 0.4201095117220563,
+            "ndcgAtReturned": 0.5090967735771897,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.3333333333333333,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4022",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 52.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 46.0
+              }
+            ]
+          },
+          "caseId": "software-engineer-csc-003"
+        }
+      ],
+      "metrics": {
+        "averageConstraintValidity": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "averageExplanationCoverage": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "averageExplanationFidelity": {
+          "after": 0.4782608695652174,
+          "before": 0.4782608695652174,
+          "difference": 0.0
+        },
+        "averageNdcgAtK": {
+          "after": 0.5198048325455671,
+          "before": 0.5139699782160941,
+          "difference": 0.005835
+        },
+        "averageNdcgAtReturned": {
+          "after": 0.7260824207634186,
+          "before": 0.7190116322415131,
+          "difference": 0.007071
+        },
+        "averagePrecisionAtK": {
+          "after": 0.325,
+          "before": 0.3166666666666667,
+          "difference": 0.008333
+        },
+        "averagePrecisionAtReturned": {
+          "after": 0.7604166666666666,
+          "before": 0.7465277777777778,
+          "difference": 0.013889
+        },
+        "averageSkillAreaDiversityAtK": {
+          "after": 1.625,
+          "before": 1.5833333333333333,
+          "difference": 0.041667
+        },
+        "averageSlotFillRate": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "caseCount": {
+          "after": 24,
+          "before": 24,
+          "difference": 0
+        },
+        "caseCoverage": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "k": {
+          "after": 5,
+          "before": 5,
+          "difference": 0
+        },
+        "oldCodeExposure": {
+          "after": 0,
+          "before": 0,
+          "difference": 0
+        },
+        "supplementaryViolationCount": {
+          "after": 0,
+          "before": 0,
+          "difference": 0
+        },
+        "totalPredictionsEvaluated": {
+          "after": 53,
+          "before": 53,
+          "difference": 0
+        }
+      }
+    },
+    "changedSlotCount": 14,
+    "changedSlots": [
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4053",
+        "courseBefore": "SC4022",
+        "key": "software-engineer-csc-003",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4053 (44) is next.",
+        "scoreAfter": 44,
+        "scoreBefore": 52,
+        "slot": "y4-s2-bde1",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4010",
+        "courseBefore": "SC4022",
+        "key": "software-engineer-csc-009#5",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4010 (51) is next.",
+        "scoreAfter": 51,
+        "scoreBefore": 52,
+        "slot": "y4-s2-mpe2",
+        "source": "counterfactual"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4052",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/BDE-only/Y2-end/conflicting",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4052 (44) takes the slot.",
+        "scoreAfter": 44,
+        "scoreBefore": 52,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4052",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/BDE-only/Y4-end/conflicting",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4052 (44) takes the slot.",
+        "scoreAfter": 44,
+        "scoreBefore": 52,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 52,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC3-and-SC4/Y4-end/conflicting",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 52,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 52,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4020",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "reason": "With SC4023 instead of SC4022 in the first slot, SC4020 takes a larger repeat-tag penalty (adjusted 32), so SC4050 (38) wins.",
+        "scoreAfter": 38,
+        "scoreBefore": 42,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "reason": "SC4052 shares tags with SC4023 and SC4050 (adjusted 20), so SC4017 (adjusted 37) wins.",
+        "scoreAfter": 39,
+        "scoreBefore": 44,
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 52,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4020",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "reason": "With SC4023 instead of SC4022 in the first slot, SC4020 takes a larger repeat-tag penalty (adjusted 32), so SC4050 (38) wins.",
+        "scoreAfter": 38,
+        "scoreBefore": 42,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "reason": "SC4052 shares tags with SC4023 and SC4050 (adjusted 20), so SC4017 (adjusted 37) wins.",
+        "scoreAfter": 39,
+        "scoreBefore": 44,
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4xxx-only/Y2-end/conflicting",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 52,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4xxx-only/Y4-end/conflicting",
+        "reason": "SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 52,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      }
+    ],
+    "counterfactualResultDifferences": [],
+    "explanationFacts": [
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "career",
+        "text": "Covers data science, a core part of data modelling and analytics for Data Scientist roles."
+      },
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "faculty",
+        "text": "Offered by your faculty."
+      },
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "mpe",
+        "text": "Part of an official MPE specialisation for Data Scientist."
+      },
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "readiness",
+        "text": "You have completed its prerequisites (SC2001)."
+      },
+      {
+        "after": 0,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "career",
+        "text": "Covers cybersecurity, a core part of secure software practice for Software Engineer roles."
+      },
+      {
+        "after": 0,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "faculty",
+        "text": "Offered by your faculty."
+      },
+      {
+        "after": 0,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "interest",
+        "text": "Also matches the interests you selected."
+      },
+      {
+        "after": 0,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "readiness",
+        "text": "You have completed its prerequisites (SC2001)."
+      }
+    ],
+    "from": "stage1",
+    "otherCaptures": {
+      "stage1": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      },
+      "stage2": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      }
+    },
+    "perCareer": {
+      "ai-ml-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 63
+      },
+      "cloud-platform-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 61
+      },
+      "cybersecurity-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 65
+      },
+      "data-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 58
+      },
+      "data-scientist": {
+        "changedSlots": 0,
+        "totalSlots": 64
+      },
+      "software-engineer": {
+        "changedSlots": 14,
+        "totalSlots": 102
+      }
+    },
+    "picksByCareer": {
+      "SC4022": {
+        "after": {
+          "data-scientist": 6
+        },
+        "before": {
+          "data-scientist": 6,
+          "software-engineer": 10
+        }
+      }
+    },
+    "safety": {
+      "benchmarkSupplementaryViolations": 0,
+      "checkedResponses": 228,
+      "contractAndExclusionViolations": [],
+      "openSlotDifferences": [],
+      "openSlots": {
+        "after": 4,
+        "before": 4
+      }
+    },
+    "to": "stage2",
+    "unchangedPicksWithScoreChange": []
+  },
+  "net": {
+    "bannedFactsRemaining": [],
+    "benchmarkMetrics": {
+      "casesWithDifferences": [
+        {
+          "after": {
+            "ndcgAtK": 0.5601460156294084,
+            "ndcgAtReturned": 0.6787956981029196,
+            "precisionAtK": 0.4,
+            "precisionAtReturned": 0.6666666666666666,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 46.0
+              },
+              {
+                "courseCode": "SC4053",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 44.0
+              }
+            ]
+          },
+          "before": {
+            "ndcgAtK": 0.4201095117220563,
+            "ndcgAtReturned": 0.5090967735771897,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.3333333333333333,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4022",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 58.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 46.0
+              }
+            ]
+          },
+          "caseId": "software-engineer-csc-003"
+        },
+        {
+          "after": {
+            "ndcgAtK": 0.6300059872618923,
+            "ndcgAtReturned": 0.7039180890341347,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 46.0
+              }
+            ]
+          },
+          "before": {
+            "ndcgAtK": 0.6300059872618923,
+            "ndcgAtReturned": 0.7039180890341347,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4022",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 58.0
+              }
+            ]
+          },
+          "caseId": "software-engineer-csc-008"
+        }
+      ],
+      "metrics": {
+        "averageConstraintValidity": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "averageExplanationCoverage": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "averageExplanationFidelity": {
+          "after": 0.4782608695652174,
+          "before": 0.4782608695652174,
+          "difference": 0.0
+        },
+        "averageNdcgAtK": {
+          "after": 0.5198048325455671,
+          "before": 0.5139699782160941,
+          "difference": 0.005835
+        },
+        "averageNdcgAtReturned": {
+          "after": 0.7260824207634186,
+          "before": 0.7190116322415131,
+          "difference": 0.007071
+        },
+        "averagePrecisionAtK": {
+          "after": 0.325,
+          "before": 0.3166666666666667,
+          "difference": 0.008333
+        },
+        "averagePrecisionAtReturned": {
+          "after": 0.7604166666666666,
+          "before": 0.7465277777777778,
+          "difference": 0.013889
+        },
+        "averageSkillAreaDiversityAtK": {
+          "after": 1.625,
+          "before": 1.5416666666666667,
+          "difference": 0.083333
+        },
+        "averageSlotFillRate": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "caseCount": {
+          "after": 24,
+          "before": 24,
+          "difference": 0
+        },
+        "caseCoverage": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "k": {
+          "after": 5,
+          "before": 5,
+          "difference": 0
+        },
+        "oldCodeExposure": {
+          "after": 0,
+          "before": 0,
+          "difference": 0
+        },
+        "supplementaryViolationCount": {
+          "after": 0,
+          "before": 0,
+          "difference": 0
+        },
+        "totalPredictionsEvaluated": {
+          "after": 53,
+          "before": 53,
+          "difference": 0
+        }
+      }
+    },
+    "changedSlotCount": 15,
+    "changedSlots": [
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4053",
+        "courseBefore": "SC4012",
+        "key": "software-engineer-csc-003",
+        "reason": "networks step: SC4012 moved to the earlier slot, so SC4022 (52) takes this one. cybersecurity step: SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4053 (44) is next.",
+        "scoreAfter": 44,
+        "scoreBefore": 46,
+        "slot": "y4-s2-bde1",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4012",
+        "courseBefore": "SC4022",
+        "key": "software-engineer-csc-003",
+        "reason": "networks step: SC4022 (58 to 52: -6 career skill from losing networks, +1 tag score, -1 interest) now ranks below SC4012 after repeat-tag penalties (42 against 44).",
+        "scoreAfter": 46,
+        "scoreBefore": 58,
+        "slot": "y4-s2-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4012",
+        "courseBefore": "SC4022",
+        "key": "software-engineer-csc-008",
+        "reason": "networks step: SC4022 (58 to 52: -6 career skill from losing networks, +1 tag score, -1 interest) now ranks below SC4012 after repeat-tag penalties (42 against 44).",
+        "scoreAfter": 46,
+        "scoreBefore": 58,
+        "slot": "y4-s2-bde1",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4052",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/BDE-only/Y2-end/conflicting",
+        "reason": "cybersecurity step: SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4052 (44) takes the slot.",
+        "scoreAfter": 44,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4052",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/BDE-only/Y4-end/conflicting",
+        "reason": "cybersecurity step: SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4052 (44) takes the slot.",
+        "scoreAfter": 44,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "reason": "cybersecurity step: SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC3-and-SC4/Y4-end/conflicting",
+        "reason": "cybersecurity step: SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "reason": "cybersecurity step: SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4020",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "reason": "cybersecurity step: With SC4023 instead of SC4022 in the first slot, SC4020 takes a larger repeat-tag penalty (adjusted 32), so SC4050 (38) wins.",
+        "scoreAfter": 38,
+        "scoreBefore": 42,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "reason": "cybersecurity step: SC4052 shares tags with SC4023 and SC4050 (adjusted 20), so SC4017 (adjusted 37) wins.",
+        "scoreAfter": 39,
+        "scoreBefore": 44,
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "reason": "cybersecurity step: SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4020",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "reason": "cybersecurity step: With SC4023 instead of SC4022 in the first slot, SC4020 takes a larger repeat-tag penalty (adjusted 32), so SC4050 (38) wins.",
+        "scoreAfter": 38,
+        "scoreBefore": 42,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "reason": "cybersecurity step: SC4052 shares tags with SC4023 and SC4050 (adjusted 20), so SC4017 (adjusted 37) wins.",
+        "scoreAfter": 39,
+        "scoreBefore": 44,
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4xxx-only/Y2-end/conflicting",
+        "reason": "cybersecurity step: SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4xxx-only/Y4-end/conflicting",
+        "reason": "cybersecurity step: SC4022 loses cybersecurity, its last passing Software Engineer evidence, so it is no longer a career candidate; SC4023 (52) takes the slot.",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      }
+    ],
+    "counterfactualResultDifferences": [],
+    "explanationFacts": [
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "career",
+        "text": "Covers data science, a core part of data modelling and analytics for Data Scientist roles."
+      },
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "faculty",
+        "text": "Offered by your faculty."
+      },
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "mpe",
+        "text": "Part of an official MPE specialisation for Data Scientist."
+      },
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "readiness",
+        "text": "You have completed its prerequisites (SC2001)."
+      },
+      {
+        "after": 0,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "career",
+        "text": "Covers cybersecurity, a core part of secure software practice for Software Engineer roles."
+      },
+      {
+        "after": 0,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "faculty",
+        "text": "Offered by your faculty."
+      },
+      {
+        "after": 0,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "interest",
+        "text": "Also matches the interests you selected."
+      },
+      {
+        "after": 0,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "readiness",
+        "text": "You have completed its prerequisites (SC2001)."
+      }
+    ],
+    "from": "stage0",
+    "otherCaptures": {
+      "stage0": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      },
+      "stage2": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      }
+    },
+    "perCareer": {
+      "ai-ml-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 63
+      },
+      "cloud-platform-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 61
+      },
+      "cybersecurity-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 65
+      },
+      "data-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 58
+      },
+      "data-scientist": {
+        "changedSlots": 0,
+        "totalSlots": 64
+      },
+      "software-engineer": {
+        "changedSlots": 15,
+        "totalSlots": 102
+      }
+    },
+    "picksByCareer": {
+      "SC4022": {
+        "after": {
+          "data-scientist": 6
+        },
+        "before": {
+          "data-scientist": 6,
+          "software-engineer": 10
+        }
+      }
+    },
+    "safety": {
+      "benchmarkSupplementaryViolations": 0,
+      "checkedResponses": 228,
+      "contractAndExclusionViolations": [],
+      "openSlotDifferences": [],
+      "openSlots": {
+        "after": 4,
+        "before": 4
+      }
+    },
+    "to": "stage2",
+    "unchangedPicksWithScoreChange": []
+  },
+  "networksEffect": {
+    "bannedFactsRemaining": [],
+    "benchmarkMetrics": {
+      "casesWithDifferences": [
+        {
+          "after": {
+            "ndcgAtK": 0.4201095117220563,
+            "ndcgAtReturned": 0.5090967735771897,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.3333333333333333,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4022",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 52.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 46.0
+              }
+            ]
+          },
+          "before": {
+            "ndcgAtK": 0.4201095117220563,
+            "ndcgAtReturned": 0.5090967735771897,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.3333333333333333,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4022",
+                "matchedChoiceSlotId": "y4-s2-mpe2",
+                "score": 58.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 46.0
+              }
+            ]
+          },
+          "caseId": "software-engineer-csc-003"
+        },
+        {
+          "after": {
+            "ndcgAtK": 0.6300059872618923,
+            "ndcgAtReturned": 0.7039180890341347,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4012",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 46.0
+              }
+            ]
+          },
+          "before": {
+            "ndcgAtK": 0.6300059872618923,
+            "ndcgAtReturned": 0.7039180890341347,
+            "precisionAtK": 0.2,
+            "precisionAtReturned": 0.5,
+            "rankedCourseOrder": [
+              {
+                "courseCode": "SC4010",
+                "matchedChoiceSlotId": "y4-s1-mpe1",
+                "score": 62.0
+              },
+              {
+                "courseCode": "SC4022",
+                "matchedChoiceSlotId": "y4-s2-bde1",
+                "score": 58.0
+              }
+            ]
+          },
+          "caseId": "software-engineer-csc-008"
+        }
+      ],
+      "metrics": {
+        "averageConstraintValidity": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "averageExplanationCoverage": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "averageExplanationFidelity": {
+          "after": 0.4782608695652174,
+          "before": 0.4782608695652174,
+          "difference": 0.0
+        },
+        "averageNdcgAtK": {
+          "after": 0.5139699782160941,
+          "before": 0.5139699782160941,
+          "difference": 0.0
+        },
+        "averageNdcgAtReturned": {
+          "after": 0.7190116322415131,
+          "before": 0.7190116322415131,
+          "difference": 0.0
+        },
+        "averagePrecisionAtK": {
+          "after": 0.3166666666666667,
+          "before": 0.3166666666666667,
+          "difference": 0.0
+        },
+        "averagePrecisionAtReturned": {
+          "after": 0.7465277777777778,
+          "before": 0.7465277777777778,
+          "difference": 0.0
+        },
+        "averageSkillAreaDiversityAtK": {
+          "after": 1.5833333333333333,
+          "before": 1.5416666666666667,
+          "difference": 0.041667
+        },
+        "averageSlotFillRate": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "caseCount": {
+          "after": 24,
+          "before": 24,
+          "difference": 0
+        },
+        "caseCoverage": {
+          "after": 1.0,
+          "before": 1.0,
+          "difference": 0.0
+        },
+        "k": {
+          "after": 5,
+          "before": 5,
+          "difference": 0
+        },
+        "oldCodeExposure": {
+          "after": 0,
+          "before": 0,
+          "difference": 0
+        },
+        "supplementaryViolationCount": {
+          "after": 0,
+          "before": 0,
+          "difference": 0
+        },
+        "totalPredictionsEvaluated": {
+          "after": 53,
+          "before": 53,
+          "difference": 0
+        }
+      }
+    },
+    "changedSlotCount": 4,
+    "changedSlots": [
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4022",
+        "courseBefore": "SC4012",
+        "key": "software-engineer-csc-003",
+        "reason": "SC4012 moved to the earlier slot, so SC4022 (52) takes this one.",
+        "scoreAfter": 52,
+        "scoreBefore": 46,
+        "slot": "y4-s2-bde1",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4012",
+        "courseBefore": "SC4022",
+        "key": "software-engineer-csc-003",
+        "reason": "SC4022 (58 to 52: -6 career skill from losing networks, +1 tag score, -1 interest) now ranks below SC4012 after repeat-tag penalties (42 against 44).",
+        "scoreAfter": 46,
+        "scoreBefore": 58,
+        "slot": "y4-s2-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4012",
+        "courseBefore": "SC4022",
+        "key": "software-engineer-csc-008",
+        "reason": "SC4022 (58 to 52: -6 career skill from losing networks, +1 tag score, -1 interest) now ranks below SC4012 after repeat-tag penalties (42 against 44).",
+        "scoreAfter": 46,
+        "scoreBefore": 58,
+        "slot": "y4-s2-bde1",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4022",
+        "courseBefore": "SC4010",
+        "key": "software-engineer-csc-009#5",
+        "reason": "Without networks, SC4022 takes a smaller repeat-tag penalty after SC4053: adjusted 48 to 50, passing SC4010 (49).",
+        "scoreAfter": 52,
+        "scoreBefore": 51,
+        "slot": "y4-s2-mpe2",
+        "source": "counterfactual"
+      }
+    ],
+    "counterfactualResultDifferences": [],
+    "explanationFacts": [
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "career",
+        "text": "Covers data science, a core part of data modelling and analytics for Data Scientist roles."
+      },
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "faculty",
+        "text": "Offered by your faculty."
+      },
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "mpe",
+        "text": "Part of an official MPE specialisation for Data Scientist."
+      },
+      {
+        "after": 6,
+        "before": 6,
+        "career": "data-scientist",
+        "course": "SC4022",
+        "kind": "readiness",
+        "text": "You have completed its prerequisites (SC2001)."
+      },
+      {
+        "after": 10,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "career",
+        "text": "Covers cybersecurity, a core part of secure software practice for Software Engineer roles."
+      },
+      {
+        "after": 10,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "faculty",
+        "text": "Offered by your faculty."
+      },
+      {
+        "after": 10,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "interest",
+        "text": "Also matches the interests you selected."
+      },
+      {
+        "after": 10,
+        "before": 10,
+        "career": "software-engineer",
+        "course": "SC4022",
+        "kind": "readiness",
+        "text": "You have completed its prerequisites (SC2001)."
+      }
+    ],
+    "from": "stage0",
+    "otherCaptures": {
+      "stage0": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      },
+      "stage1": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      }
+    },
+    "perCareer": {
+      "ai-ml-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 63
+      },
+      "cloud-platform-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 61
+      },
+      "cybersecurity-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 65
+      },
+      "data-engineer": {
+        "changedSlots": 0,
+        "totalSlots": 58
+      },
+      "data-scientist": {
+        "changedSlots": 0,
+        "totalSlots": 64
+      },
+      "software-engineer": {
+        "changedSlots": 4,
+        "totalSlots": 102
+      }
+    },
+    "picksByCareer": {
+      "SC4022": {
+        "after": {
+          "data-scientist": 6,
+          "software-engineer": 10
+        },
+        "before": {
+          "data-scientist": 6,
+          "software-engineer": 10
+        }
+      }
+    },
+    "safety": {
+      "benchmarkSupplementaryViolations": 0,
+      "checkedResponses": 228,
+      "contractAndExclusionViolations": [],
+      "openSlotDifferences": [],
+      "openSlots": {
+        "after": 4,
+        "before": 4
+      }
+    },
+    "to": "stage1",
+    "unchangedPicksWithScoreChange": [
+      {
+        "career": "software-engineer",
+        "course": "SC4022",
+        "difference": -6,
+        "key": "software-engineer/BDE-only/Y2-end/conflicting",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "course": "SC4022",
+        "difference": -6,
+        "key": "software-engineer/BDE-only/Y4-end/conflicting",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "course": "SC4022",
+        "difference": -6,
+        "key": "software-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "course": "SC4022",
+        "difference": -6,
+        "key": "software-engineer/SC3-and-SC4/Y4-end/conflicting",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "course": "SC4022",
+        "difference": -6,
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "course": "SC4022",
+        "difference": -6,
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "course": "SC4022",
+        "difference": -6,
+        "key": "software-engineer/SC4xxx-only/Y2-end/conflicting",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "course": "SC4022",
+        "difference": -6,
+        "key": "software-engineer/SC4xxx-only/Y4-end/conflicting",
+        "scoreAfter": 52,
+        "scoreBefore": 58,
+        "slot": "audit-slot-1",
+        "source": "grid"
+      }
+    ]
+  },
+  "responsesCompared": 228
+}

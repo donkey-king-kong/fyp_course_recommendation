@@ -1,0 +1,16 @@
+{
+  "commit": "1ca2629",
+  "branch": "sc4022-weak-tags",
+  "workingTree": "clean apart from the untracked handoff note",
+  "tagsBefore": {
+    "modulesJsonAndPostgresql": {
+      "SC4022": ["data-science", "data-analytics", "algorithms", "cybersecurity", "networks", "statistics", "communication", "psychology", "sociology", "biology", "research"]
+    }
+  },
+  "stages": {
+    "stage0": "before",
+    "stage1": "networks removed from SC4022",
+    "stage2": "cybersecurity also removed from SC4022"
+  },
+  "backend": "Own backend on port 8001, no --reload, job-market factor at default (on), stopped by process id. The owner's server on port 8000 was left running."
+}
