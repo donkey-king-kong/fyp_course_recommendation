@@ -877,6 +877,6 @@ Status: Decided on `course-tag-audit`. 68 of 75 proposed removals approved; appl
 
 - Changed: `data/review/course_tag_audit_2026-12-22/approved_removals.json` (new; the approved list and the 7 kept pairs); the audit report section 8 (decision and reasons); an owner correction in the independent check for `SC3000`.
 - Results: kept `SC3000` `machine-learning` and `algorithms` (official course outline supplied by the owner), `SC3020` `backend-engineering`, `SC4017` `data-science`, `SC4064` `artificial-intelligence`, `SC4015` `networks` and `SC3030` `media`; removed by one rule (introducing where a subject is applied is application-only): `SC4014` `networks`, `SC4021` `artificial-intelligence`, `SC4055` `optimization`.
-- Limitations: the 39 low-priority proposals outside the check sample were labelled by the audit only; catalog descriptions can miss taught content, as `SC3000` showed; the outline is not in the repository.
+- Limitations: the 39 low-priority proposals outside the check sample were labelled by the audit only; catalog descriptions can miss taught content, as `SC3000` showed. The outline is in `data/course_outline/`.
 - Next: apply the 68 removals in three staged captures (high, medium, low) and review the changed picks.
 

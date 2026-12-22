@@ -299,7 +299,7 @@ Other things noticed, not proposed for change:
 
 | Course and tag | Why kept |
 | --- | --- |
-| `SC3000` `machine-learning`, `algorithms` | The official course outline (OBTL+, AY2025 S1, supplied by the owner) covers supervised, unsupervised and reinforcement learning, Markov decision processes, policy gradient, generative models (Naïve Bayes, language and diffusion models), search, constraint satisfaction, minimax and inference engines. The short catalog description misses this. |
+| `SC3000` `machine-learning`, `algorithms` | The official [course outline](../../data/course_outline/SC3000_OBTL+%2013Sep25.pdf) (OBTL+, AY2025 S1, supplied by the owner) covers supervised, unsupervised and reinforcement learning, Markov decision processes, policy gradient, generative models (Naïve Bayes, language and diffusion models), search, constraint satisfaction, minimax and inference engines. The short catalog description misses this. |
 | `SC3020` `backend-engineering` | A stated course purpose: "develop and design software systems utilizing databases" (`partial`). |
 | `SC4017` `data-science` | Privacy techniques taught on data-science and ML pipelines, such as privacy-preserving ML and federated learning (`partial`). |
 | `SC4064` `artificial-intelligence` | "hands-on experience running state-of-the-art AI models" (`partial`). |
