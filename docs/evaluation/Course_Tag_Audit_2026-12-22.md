@@ -295,7 +295,7 @@ Other things noticed, not proposed for change:
 
 ## 8. Owner decision sheet
 
-**Applied:** see the [apply review](Course_Tag_Apply_Review_2026-12-22.md); its changed picks are pending owner review.
+**Applied:** see the [apply review](Course_Tag_Apply_Review_2026-12-22.md); the owner accepted all seven changed-pick patterns on 2026-12-22.
 
 **Owner decision (2026-12-22): 68 of the 75 proposed removals approved**, as listed in [`approved_removals.json`](../../data/review/course_tag_audit_2026-12-22/approved_removals.json) (high 8, medium 7, low 53). The decision column below is left blank; the JSON file is the record. Seven proposals are rejected (kept):
 
