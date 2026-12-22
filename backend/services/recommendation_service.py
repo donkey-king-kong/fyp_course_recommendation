@@ -17,6 +17,7 @@ from backend.schemas.recommendation import (
     RecommendationPlannedRoadmapEdge,
     RecommendationPlannedRoadmapNode,
     RecommendationPrerequisite,
+    RecommendationPriorLearningFactor,
     RecommendationReadinessStatus,
     RecommendationResponse,
     RecommendationScoreBreakdown,
@@ -30,6 +31,8 @@ from backend.services.job_market_factor import (
     load_market_factor,
 )
 from backend.services.module_service import get_prerequisites_by_module, get_unlocks_by_module
+from backend.services.prior_learning_factor import load_prior_learning
+from backend.services.prior_learning_settings import PRIOR_LEARNING_FACTOR_CAREERS
 from backend.services.prerequisite_rules import (
     PREREQUISITE_EQUIVALENTS,
     get_prerequisite_groups,
@@ -307,12 +310,18 @@ def recommend_courses(
     slot_filters = build_slot_filters(mpe_levels, has_bde_slot)
     market_factor = load_market_factor(db, career_goal)
     market_factor_summary = build_market_factor_summary(market_factor)
+    prior_learning = load_prior_learning(career_goal, completed_codes)
+    prior_learning_summary = RecommendationPriorLearningFactor(
+        status=prior_learning.status,
+        careers=list(PRIOR_LEARNING_FACTOR_CAREERS),
+    )
 
     if not candidate_slots or not slot_filters:
         return RecommendationResponse(
             careerGoal=career_goal,
             recommendations=[],
             marketFactor=market_factor_summary,
+            priorLearningFactor=prior_learning_summary,
         )
 
     # Filter by keywords, tags, and mapped career skills so BDE does not load the entire catalog.
@@ -439,10 +448,12 @@ def recommend_courses(
             if adjusted_score < minimum_assignment_score:
                 continue
 
-            # The market bonus is added only after the gate, so it can never rescue a weak course.
+            # The market bonus and prior-learning adjustment are applied only after the gate, so
+            # neither can rescue a weak course or remove an eligible one.
             market_result = market_factor.get_course_result(module.code)
             market_bonus = market_result.bonus
-            ranked_score = adjusted_score + market_bonus
+            prior_result = prior_learning.get_course_result(module.code)
+            ranked_score = adjusted_score + market_bonus + prior_result.adjustment
             fact_contribution = get_fact_skill_contribution(career_match)
 
             score_breakdown = RecommendationScoreBreakdown(
@@ -462,6 +473,7 @@ def recommend_courses(
                 prerequisitePlanningPenalty=readiness.prerequisite_planning_penalty,
                 unlockContribution=unlock_contribution,
                 marketBonus=market_bonus,
+                priorLearningAdjustment=prior_result.adjustment,
                 finalScore=ranked_score,
             )
             slot_key = get_choice_slot_identity(slot)
@@ -614,6 +626,7 @@ def recommend_courses(
         recommendations=final_recommendations,
         openChoiceSlots=open_slots,
         marketFactor=market_factor_summary,
+        priorLearningFactor=prior_learning_summary,
     )
 
 # Converts the internal market data into the small block returned in the API response.
