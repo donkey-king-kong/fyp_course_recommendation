@@ -197,7 +197,7 @@ Number of picks in brackets; "-" means not picked.
 
 ### New changed picks for owner review
 
-None of these is marked as accepted. The factor-on side of each is what the default backend returns today; this report does not reopen or extend any earlier acceptance. The 2026-12-21 accepted pick (`SC4022` → `SC4010`) is no longer a change (section 7).
+**Owner decision (2026-12-22): all four patterns accepted.** Each new pick is a strong career match for its career, moved by a capped bonus. In 9 of the 13 slots the winner is ahead by one point; this is recorded to watch in the January 2027 run, and nothing is tuned for it. The factor-on side of each is what the default backend returns today; this report does not reopen or extend any earlier acceptance. The 2026-12-21 accepted pick (`SC4022` → `SC4010`) is no longer a change (section 7).
 
 1. **`software-engineer-csc-009`:** `SC4023` → `SC4013` (benchmark and counterfactual capture 4; slots 1-2).
 2. **`software-engineer-csc-005`:** `SC4023` and `SC4013` swap the two year 4 semester 2 slots; same courses (slots 3-4).
