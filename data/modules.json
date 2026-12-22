@@ -69684,9 +69684,7 @@
         "data-science",
         "data-analytics",
         "programming",
-        "business",
-        "design",
-        "language"
+        "design"
       ]
     },
     {
@@ -69705,9 +69703,7 @@
         "network-infrastructure",
         "networks",
         "design",
-        "media",
-        "materials",
-        "civil-engineering"
+        "media"
       ]
     },
     {
@@ -69724,9 +69720,6 @@
       "isCurrentSemester": true,
       "recommendationTags": [
         "software-engineering",
-        "software-architecture",
-        "software-testing",
-        "design",
         "project"
       ]
     },
@@ -69761,8 +69754,7 @@
       "isCurrentSemester": true,
       "recommendationTags": [
         "computer-graphics",
-        "mathematics",
-        "language"
+        "mathematics"
       ]
     },
     {
@@ -69817,8 +69809,6 @@
         "backend-engineering",
         "frontend-engineering",
         "project-management",
-        "human-computer-interaction",
-        "design",
         "project"
       ]
     },
@@ -69836,7 +69826,6 @@
       "notAvailableToProgramme": "BCG, CEE 1, CSC, CSEC, EEE, EEE 1, EEEC, ENE 1, ENG, ME 1",
       "recommendationTags": [
         "algorithms",
-        "communication",
         "electrical-engineering"
       ]
     },
@@ -69878,11 +69867,8 @@
         "software-engineering",
         "programming",
         "theory-of-computing",
-        "law",
         "design",
-        "philosophy",
-        "language",
-        "research"
+        "language"
       ]
     },
     {
@@ -69901,7 +69887,6 @@
         "data-science",
         "statistics",
         "machine-learning",
-        "education",
         "artificial-intelligence"
       ]
     },
@@ -69920,8 +69905,7 @@
       "notAvailableToProgramme": "ACBS, ACC, ADM, ADMC, AERO, ARED, ASEC, BASA, BEEC, BIE, BMS, BS, BSB, BSPY, BUS, BUSD, BUSS, CBE, CBEC, CEE, CEEC, CHEM, CHIN, CMED, COMP, CS, CVEC, ECMA, ECON, ECPP, ECPS, EEE, EEEC, EESS, ELAH, ELH, ENE, ENEC, ENG, ESPP, HIST, IEEC, IEM, LMS, MAEC, MAEO(BA), MAEO(PMAS), MAEO(STAT), MAT, MATH(BA), MATH(PMAS), MATH(STAT), ME(DES), ME(IDMS), ME(IMS), ME(NULL), ME(RMS), MEEC(DES), MEEC(IDMS), MEEC(IMS), MEEC(NULL), MEEC(RMS), MS, MS-2ndMaj/Spec(MSB), MTEC, PESC, PHIL, PHY, PPGA, PSLM, PSMA, PSY, REP(ASEN), REP(BIE), REP(CBE), REP(CVEN), REP(EEE), REP(ENE), REP(MAT), REP(ME), ROBO, SCED, SOC, SPPE, SSM",
       "recommendationTags": [
         "artificial-intelligence",
-        "algorithms",
-        "education"
+        "algorithms"
       ]
     },
     {
@@ -69976,8 +69960,7 @@
       "recommendationTags": [
         "cryptography",
         "algorithms",
-        "cybersecurity",
-        "communication"
+        "cybersecurity"
       ]
     },
     {
@@ -70016,8 +69999,7 @@
       "recommendationTags": [
         "software-security",
         "programming",
-        "cybersecurity",
-        "psychology"
+        "cybersecurity"
       ]
     },
     {
@@ -70036,9 +70018,7 @@
       "notAvailableToProgramme": "ACBS, ACC, ADM, ADMC, AERO, ARED, ASEC, BACF, BASA, BEEC, BIE, BMS, BS, BSB, BSPY, BUS, BUSD, BUSS, CBE, CBEC, CEE, CHEM, CHIN, CMED, CNEL, CNLM, COMP, CS, CVEC, ECDS, ECMA, ECON, ECPP, ECPS, EEE, EEEC, EESS, ELAH, ELH, ELHS, ELPL, ENE, ENEC, ENG, ESPP, HIST, HSCN, HSLM, IEEC, IEM, LMEL, LMPL, LMS, MAEC, MAEO, MAT, MATH, ME(DES), ME(IDMS), ME(IMS), ME(NULL), ME(RMS), MEEC(DES), MEEC(IDMS), MEEC(IMS), MEEC(NULL), MEEC(RMS), MS, MS-2ndMaj/Spec(MSB), MTEC, PESC, PHIL, PHMS, PHY, PLCN, PLHS, PPGA, PSLM, PSMA, PSY, REP 1, REP 2, REP 3, REP(ASEN) 4, REP(BIE) 4, REP(CBE) 4, REP(CVEN) 4, REP(EEE) 4, REP(ENE) 4, REP(MAT) 4, REP(ME) 4, ROBO, SCED, SOC, SPPE, SSM",
       "recommendationTags": [
         "software-security",
-        "cybersecurity",
-        "design",
-        "environmental"
+        "cybersecurity"
       ]
     },
     {
@@ -70056,9 +70036,7 @@
       "notAvailableToProgramme": "ACBS, ACC, ADM, AERO, ARED, ASEC, BACF, BASA, BEEC, BIE, BMS, BS, BSB, BSPY, BUS, CBE, CBEC, CEE, CHEM, CHIN, CMED, CNEL, CNLM, COMP, CS, CVEC, DSAI, ECDS, ECMA, ECON, ECPP, ECPS, EEE, EEEC, EESS, ELAH, ELH, ELHS, ELPL, ENE, ENEC, ENG, ESPP, HIST, HSCN, HSLM, IEEC, IEM, LMEL, LMPL, LMS, MAEC, MAEO, MAT, MATH, ME(DES), ME(IMS), ME(NULL), ME(RMS), MEEC(DES), MEEC(IMS), MEEC(NULL), MEEC(RMS), MS, MS-2ndMaj/Spec(MSB), MTEC, PHIL, PHMS, PHY, PLCN, PLHS, PPGA, PSLM, PSMA, PSY, REP(ASEN), REP(BIE), REP(CBE), REP(CVEN), REP(EEE), REP(ENE), REP(MAT), REP(ME), SCED, SOC, SPPE, SSM",
       "recommendationTags": [
         "malware-analysis",
-        "cybersecurity",
-        "business",
-        "communication"
+        "cybersecurity"
       ]
     },
     {
@@ -70078,12 +70056,8 @@
         "cybersecurity",
         "cyber-physical-systems",
         "networks",
-        "embedded-systems",
         "communication",
-        "design",
-        "materials",
-        "environmental",
-        "energy"
+        "design"
       ]
     },
     {
@@ -70099,8 +70073,7 @@
       "latestSemester": "1",
       "isCurrentSemester": true,
       "recommendationTags": [
-        "cybersecurity",
-        "computing"
+        "cybersecurity"
       ]
     },
     {
@@ -70121,8 +70094,7 @@
         "data-science",
         "cybersecurity",
         "ethics",
-        "design",
-        "education"
+        "design"
       ]
     },
     {
@@ -70142,8 +70114,7 @@
         "data-analytics",
         "data-mining",
         "machine-learning",
-        "statistics",
-        "education"
+        "statistics"
       ]
     },
     {
@@ -70159,8 +70130,7 @@
       "latestSemester": "2",
       "isCurrentSemester": false,
       "recommendationTags": [
-        "information-retrieval",
-        "data-mining"
+        "information-retrieval"
       ]
     },
     {
@@ -70181,10 +70151,6 @@
         "data-analytics",
         "algorithms",
         "statistics",
-        "communication",
-        "psychology",
-        "sociology",
-        "biology",
         "research"
       ]
     },
@@ -70227,10 +70193,8 @@
       "recommendationTags": [
         "data-science",
         "data-analytics",
-        "computer-graphics",
         "ethics",
-        "design",
-        "philosophy"
+        "design"
       ]
     },
     {
@@ -70246,10 +70210,7 @@
       "isCurrentSemester": true,
       "recommendationTags": [
         "machine-learning",
-        "algorithms",
-        "communication",
-        "education",
-        "language"
+        "algorithms"
       ]
     },
     {
@@ -70267,10 +70228,7 @@
       "recommendationTags": [
         "network-infrastructure",
         "networks",
-        "communication",
-        "design",
-        "biology",
-        "energy"
+        "communication"
       ]
     },
     {
@@ -70309,9 +70267,7 @@
       "recommendationProfile": "broad-default",
       "recommendationTags": [
         "algorithms",
-        "design",
-        "civil-engineering",
-        "research"
+        "design"
       ]
     },
     {
@@ -70336,9 +70292,7 @@
         "cloud-computing",
         "optimization",
         "communication",
-        "design",
-        "education",
-        "research"
+        "design"
       ]
     },
     {
@@ -70360,8 +70314,7 @@
         "algorithms",
         "systems",
         "communication",
-        "design",
-        "philosophy"
+        "design"
       ]
     },
     {
@@ -70402,9 +70355,7 @@
         "distributed-systems",
         "cybersecurity",
         "systems",
-        "business",
-        "law",
-        "environmental"
+        "law"
       ]
     },
     {
@@ -70440,8 +70391,7 @@
         "quantum-computing",
         "programming",
         "algorithms",
-        "physics",
-        "electrical-engineering"
+        "physics"
       ]
     },
     {
@@ -70457,8 +70407,7 @@
       "latestSemester": "2",
       "isCurrentSemester": false,
       "recommendationTags": [
-        "computer-graphics",
-        "embedded-systems"
+        "computer-graphics"
       ]
     },
     {
@@ -70495,8 +70444,6 @@
         "artificial-intelligence",
         "algorithms",
         "natural-language-processing",
-        "law",
-        "art",
         "language",
         "research"
       ]
