@@ -828,3 +828,17 @@ Status: Done on `remove-weak-course-tags`. The owner accepted all nine changed-p
 - Results: 52 of 413 slots change net (`SC4001` step 4, `SC4052` step 49; one slot changes twice); none changes back; no violations; open slots unchanged (4). Draft-label nDCG@returned 0.7533 to 0.7190, precision@returned 0.7778 to 0.7465.
 - Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; step 2 removes two tags together; no browser check; the factor comparison was not rerun.
 - Next: review `SC4022` Network Science's `networks` and `cybersecurity` tags with the same staged method (it gained 8 Software Engineer grid slots here); the missing Software Engineer evidence for `SC4001` stays a ranking-policy question.
+
+## SC4022 Tag Removals
+
+Date: 2026-12-22
+
+Status: Done on `sc4022-weak-tags`. The changed picks are pending owner review.
+
+- Changed:
+  - `data/modules.json`: removed `networks` and `cybersecurity` from `SC4022`, and updated only that row in local PostgreSQL;
+  - `data/review/sc4022_tags_2026-12-22/` (new): captures at three stages, provenance and `comparison.json`;
+  - [SC4022_Tags_Review_2026-12-22.md](../evaluation/SC4022_Tags_Review_2026-12-22.md) (new report); `STATUS.md` updated.
+- Results: 15 of 413 slots change net, all Software Engineer (`networks` step 4, `cybersecurity` step 14); one slot changes and changes back; no violations; open slots unchanged (4). Of the 8 grid slots `SC4022` won in the previous change, 6 go to `SC4023` and 2 to `SC4052`; its 6 Data Scientist picks are unchanged. Draft-label nDCG@returned 0.7190 to 0.7261, precision@returned 0.7465 to 0.7604. Both reverse commands were run for real against the JSON and the database, then re-applied.
+- Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; no browser check; the factor comparison was not rerun.
+- Next: owner reviews the six changed-pick items in section 6 of the report.
