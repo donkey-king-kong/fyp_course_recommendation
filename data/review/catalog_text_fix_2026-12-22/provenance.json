@@ -1,0 +1,355 @@
+{
+ "commit": "6650faa",
+ "branch": "catalog-title-check",
+ "workingTree": "clean apart from the untracked handoff note",
+ "stateBefore": {
+  "SC1301": {
+   "row": {
+    "code": "SC1301",
+    "title": "Language & Logic",
+    "description": "This course has two aims. The first supports you in thinking, reading and writing critically about concepts found in the various disciplines of the humanities. Writings in the humanities contain abstract concepts that often turn into scientifi c and technological reality. It is important for you as a scholar to learn how concepts in STEM disciplines have roots that go back to the humanities. It is also relevant for you to understand how scientifi c and engineering innovations have objectives that promote the quality of life for all members of our human race. You will learn to identify different methodologies and approaches to texts and discuss the rhetoric and reasoning employed in these texts. You will then apply these approaches to the real world of scientific and engineering technologies and events. The second aim is to support your communication and presentation of scientific and technical concepts to the lay public. You will learn to explain technical terms in STEM fields in language that the non-scientific public can understand. You will learn to write and present persuasively, so that the lay public will be convinced of the scientific findings and results. This is important for you as a STEM scholar, as you will be facing policy makers and politicians in your career, and you should acquire the skills and techniques of persuasion and rhetoric.",
+    "recommendation_tags": [
+     "artificial-intelligence",
+     "communication",
+     "writing",
+     "philosophy",
+     "language"
+    ]
+   },
+   "modulesJson": {
+    "code": "SC1301",
+    "title": "Language & Logic",
+    "au": "3.0",
+    "faculty": "CSC",
+    "categories": [
+     "CORE"
+    ],
+    "latestYear": "2026",
+    "latestSemester": "1",
+    "isCurrentSemester": true,
+    "recommendationTags": [
+     "artificial-intelligence",
+     "communication",
+     "writing",
+     "philosophy",
+     "language"
+    ]
+   },
+   "courseCatalog": {
+    "code": "SC1301",
+    "title": "WRITING ACROSS THE DISCIPLINES",
+    "no_of_credits": "3.0 AU",
+    "grading_type": null,
+    "prerequisites": [
+     "Must be a Turing AI Scholar"
+    ],
+    "mutually_exclusive": [
+     "CY0001",
+     "RE0011",
+     "SP0001"
+    ],
+    "not_available_to_programme": [],
+    "not_available_to_all_programme_with": [],
+    "not_available_as_bde_ue_to_programme": [],
+    "not_available_as_core_to_programme": [],
+    "not_offered_as_unrestricted_elective": false,
+    "description": "This course has two aims. The first supports you in thinking, reading and writing critically about concepts found in the various disciplines of the humanities. Writings in the humanities contain abstract concepts that often turn into scientifi c and technological reality. It is important for you as a scholar to learn how concepts in STEM disciplines have roots that go back to the humanities. It is also relevant for you to understand how scientifi c and engineering innovations have objectives that promote the quality of life for all members of our human race. You will learn to identify different methodologies and approaches to texts and discuss the rhetoric and reasoning employed in these texts. You will then apply these approaches to the real world of scientific and engineering technologies and events. The second aim is to support your communication and presentation of scientific and technical concepts to the lay public. You will learn to explain technical terms in STEM fields in language that the non-scientific public can understand. You will learn to write and present persuasively, so that the lay public will be convinced of the scientific findings and results. This is important for you as a STEM scholar, as you will be facing policy makers and politicians in your career, and you should acquire the skills and techniques of persuasion and rhetoric."
+   }
+  },
+  "BC2410": {
+   "row": {
+    "code": "BC2410",
+    "title": "Prescriptive Analytics With Generative Ai",
+    "description": "Not offered as Broadening and Deepening Elective",
+    "recommendation_tags": [
+     "artificial-intelligence",
+     "data-science"
+    ]
+   },
+   "modulesJson": {
+    "code": "BC2410",
+    "title": "Prescriptive Analytics With Generative Ai",
+    "au": "4.0",
+    "faculty": "BUS",
+    "categories": [
+     "CORE",
+     "MLOAD",
+     "GLOAD"
+    ],
+    "latestYear": "2025",
+    "latestSemester": "2",
+    "isCurrentSemester": false,
+    "recommendationTags": [
+     "artificial-intelligence",
+     "data-science"
+    ]
+   },
+   "courseCatalog": {
+    "code": "BC2410",
+    "title": "PRESCRIPTIVE ANALYTICS: FROM DATA TO DECISION",
+    "no_of_credits": "4.0 AU",
+    "grading_type": null,
+    "prerequisites": [
+     "AB0403 OR",
+     "BC0401 OR",
+     "CE1103 OR",
+     "CE2002 OR",
+     "CZ1103 OR",
+     "CZ2002",
+     "MH1201 OR",
+     "MH1403 OR",
+     "SC1003 OR",
+     "SC2002 OR"
+    ],
+    "mutually_exclusive": [
+     "BC2411"
+    ],
+    "not_available_to_programme": [
+     "BCE 2",
+     "BCG 2"
+    ],
+    "not_available_to_all_programme_with": [
+     "(Admyr 2021-onwards)"
+    ],
+    "not_available_as_bde_ue_to_programme": [],
+    "not_available_as_core_to_programme": [],
+    "not_offered_as_unrestricted_elective": false,
+    "description": "Not offered as Broadening and Deepening Elective"
+   }
+  },
+  "ML0004": {
+   "row": {
+    "code": "ML0004",
+    "title": "Career Design & Workplace Readiness In The V.U.C.A World",
+    "description": "In today's competitive and rapidly evolving world, students must equip themselves with critical career skills and a deep sense of workplace values and ethics and possess an innovative and enterprising ethos whether they are joining an established enterprise or starting a new enterprise. This course is a compulsory foundation module for all NTU students on essential career preparation and innovative enterprising skills and it should be completed by students before they start their internship. This course equips students with practical skills needed in their career preparation and development (including for internship and graduation job search) to help students succeed in a new disruptive workplace. Students will learn the fundamental techniques and concepts of Business Model Innovation, and apply them in teams to find innovative and viable solutions to real-life problems posed by partnering enterprises. In the process of working in teams, students will further hone their teamwork skills.",
+    "recommendation_tags": [
+     "business",
+     "ethics",
+     "design",
+     "art",
+     "internship"
+    ]
+   },
+   "modulesJson": {
+    "code": "ML0004",
+    "title": "Career Design & Workplace Readiness In The V.U.C.A World",
+    "au": "2.0",
+    "faculty": "SSM",
+    "categories": [
+     "CORE"
+    ],
+    "latestYear": "2026",
+    "latestSemester": "1",
+    "isCurrentSemester": true,
+    "notAvailableToProgramme": "ARED, SCED",
+    "recommendationTags": [
+     "business",
+     "ethics",
+     "design",
+     "art",
+     "internship"
+    ]
+   },
+   "courseCatalog": {
+    "code": "ML0004",
+    "title": "CAREER & INNOVATIVE ENTERPRISE FOR THE FUTURE WORLD",
+    "no_of_credits": "2.0 AU",
+    "grading_type": null,
+    "prerequisites": [],
+    "mutually_exclusive": [],
+    "not_available_to_programme": [
+     "ACBS(GB)(2023)",
+     "ACC(GB)(2023)",
+     "ACDA",
+     "ACDA(2023)",
+     "AERO",
+     "AERO(2023)",
+     "ARED",
+     "ASEC",
+     "ASEC(2023)",
+     "BEEC",
+     "BEEC(2023)",
+     "BIE",
+     "BIE(2023)",
+     "BMS",
+     "BMS(2023)",
+     "BS(2023)",
+     "BSB(2023)",
+     "BSPY",
+     "BSPY(2023)",
+     "BUS(GB)(2023)",
+     "CBE",
+     "CBE(2023)",
+     "CBEC",
+     "CBEC(2023)",
+     "CE(2023)",
+     "CEE",
+     "CEE(2023)",
+     "CEEC(2023)",
+     "CHEM-2ndMaj/Spec(DANA)(2023)",
+     "CHEM-2ndMaj/Spec(ESC)(2023)",
+     "CHEM-2ndMaj/Spec(ITG)(2023)",
+     "CHEM-2ndMaj/Spec(NULL)(2023)",
+     "CHIN(2023)",
+     "CNEL(2023)",
+     "CNLM(2023)",
+     "CS(2023)",
+     "CSC(2023)",
+     "CSEC(2023)",
+     "CVEC",
+     "CVEC(2023)",
+     "DSAI(2023)",
+     "ECDS",
+     "ECDS(2023)",
+     "ECMA(2023)",
+     "ECON(2023)",
+     "ECPP(2023)",
+     "ECPS(2023)",
+     "EEE",
+     "EEE(2023)",
+     "EEEC",
+     "EEEC(2023)",
+     "EESS(2023)",
+     "ELAH(2023)",
+     "ELH(2023)",
+     "ELHS(2023)",
+     "ELPL(2023)",
+     "ENE",
+     "ENE(2023)",
+     "ENEC",
+     "ENEC(2023)",
+     "ENG",
+     "ENG(2023)",
+     "ESPP(2023)",
+     "HIST(2023)",
+     "HSCN(2023)",
+     "HSLM(2023)",
+     "IEEC",
+     "IEEC(2023)",
+     "IEM",
+     "IEM(2023)",
+     "LMEL(2023)",
+     "LMPL(2023)",
+     "LMS(2023)",
+     "MACS",
+     "MACS(2023)",
+     "MAEC",
+     "MAEO",
+     "MAEO(2023)",
+     "MAT",
+     "MAT(2023)",
+     "MATH(2023)",
+     "ME(DES)",
+     "ME(DES)(2023)",
+     "ME(IMS)(2023)",
+     "ME(NULL)",
+     "ME(NULL)(2023)",
+     "ME(RMS)",
+     "ME(RMS)(2023)",
+     "MEEC(DES)",
+     "MEEC(DES)(2023)",
+     "MEEC(IMS)(2023)",
+     "MEEC(NULL)",
+     "MEEC(NULL)(2023)",
+     "MEEC(RMS)",
+     "MEEC(RMS)(2023)",
+     "MS",
+     "MS(2023)",
+     "MS-2ndMaj/Spec(MSB)",
+     "MS-2ndMaj/Spec(MSB)(2023)",
+     "MTEC",
+     "MTEC(2023)",
+     "PHIL(2023)",
+     "PHMS",
+     "PHMS(2023)",
+     "PHY",
+     "PHY(2023)",
+     "PLCN(2023)",
+     "PLHS(2023)",
+     "PPGA(2023)",
+     "PSLM(2023)",
+     "PSMA(2023)",
+     "PSY(2023)",
+     "REP(2023)",
+     "SCED",
+     "SOC(2023)",
+     "SSM(2023)"
+    ],
+    "not_available_to_all_programme_with": [
+     "(Admyr 2011-2020)-Non Direct Entry",
+     "(Admyr 2011-2021)-Direct Entry"
+    ],
+    "not_available_as_bde_ue_to_programme": [],
+    "not_available_as_core_to_programme": [],
+    "not_offered_as_unrestricted_elective": false,
+    "description": "In today's competitive and rapidly evolving world, students must equip themselves with critical career skills and a deep sense of workplace values and ethics and possess an innovative and enterprising ethos whether they are joining an established enterprise or starting a new enterprise. This course is a compulsory foundation module for all NTU students on essential career preparation and innovative enterprising skills and it should be completed by students before they start their internship. This course equips students with practical skills needed in their career preparation and development (including for internship and graduation job search) to help students succeed in a new disruptive workplace. Students will learn the fundamental techniques and concepts of Business Model Innovation, and apply them in teams to find innovative and viable solutions to real-life problems posed by partnering enterprises. In the process of working in teams, students will further hone their teamwork skills."
+   }
+  },
+  "MH2500": {
+   "row": {
+    "code": "MH2500",
+    "title": "Probability",
+    "description": "This is a core mathematical course, aiming to develop your understanding of fundamental concepts in probability and statistics such as random variables, independence, basic probability distributions, and confidence intervals. The course also prepares you for further statistics courses such as MH3500 in the Statistics Track.",
+    "recommendation_tags": [
+     "statistics"
+    ]
+   },
+   "modulesJson": {
+    "code": "MH2500",
+    "title": "Probability",
+    "au": "4.0",
+    "faculty": "MATH",
+    "categories": [
+     "CORE",
+     "MLOAD",
+     "GLOAD"
+    ],
+    "latestYear": "2026",
+    "latestSemester": "1",
+    "isCurrentSemester": true,
+    "notAvailableToProgramme": "CEE, CVEC, ENE, ENEC, MS",
+    "recommendationTags": [
+     "statistics"
+    ]
+   },
+   "courseCatalog": {
+    "code": "MH2500",
+    "title": "PROBABILITY & INTRODUCTION TO STATISTICS",
+    "no_of_credits": "4.0 AU",
+    "grading_type": null,
+    "prerequisites": [
+     "CY1601 OR",
+     "MH1100 & MH1101 OR",
+     "MH1100 & MH111S OR",
+     "MH1101 & MH110S OR",
+     "MH1800 & MH1801 OR",
+     "MH1802 OR",
+     "MH1805"
+    ],
+    "mutually_exclusive": [
+     "MH1820",
+     "MH2814",
+     "SC2000"
+    ],
+    "not_available_to_programme": [
+     "CEE",
+     "CVEC",
+     "ENE",
+     "ENEC",
+     "MS"
+    ],
+    "not_available_to_all_programme_with": [],
+    "not_available_as_bde_ue_to_programme": [],
+    "not_available_as_core_to_programme": [],
+    "not_offered_as_unrestricted_elective": false,
+    "description": "This is a core mathematical course, aiming to develop your understanding of fundamental concepts in probability and statistics such as random variables, independence, basic probability distributions, and confidence intervals. The course also prepares you for further statistics courses such as MH3500 in the Statistics Track."
+   }
+  }
+ },
+ "otherRowDrift": "none: recommendation_tags of 4317 courses in data/modules.json match their rows; SC3271 exists only in PostgreSQL",
+ "beforeMatchesSc4025After": "228 of 228 requests and responses identical",
+ "captureCommand": "per stage: uvicorn backend.main:app --port 8001 (no --reload, job-market factor at default), then run_recommendation_benchmark_predictions.py, evaluate_recommendation_benchmark.py, run_coverage_audit.py (grid and --mode positioned-scenarios) and run_counterfactual_sensitivity.py; own backend stopped by process id",
+ "stages": {
+  "before": "old titles and descriptions"
+ }
+}
