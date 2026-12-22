@@ -1,0 +1,492 @@
+{
+  "commit": "212289d",
+  "branch": "apply-course-tag-audit",
+  "workingTree": "clean apart from the untracked handoff note",
+  "tagsBefore": {
+    "modulesJson": {
+      "SC3021": [
+        "data-science",
+        "data-analytics",
+        "statistics",
+        "programming",
+        "business",
+        "design",
+        "language"
+      ],
+      "SC3030": [
+        "network-infrastructure",
+        "networks",
+        "design",
+        "media",
+        "materials",
+        "civil-engineering"
+      ],
+      "SC3040": [
+        "software-engineering",
+        "software-architecture",
+        "software-testing",
+        "design",
+        "project"
+      ],
+      "SC3060": [
+        "computer-graphics",
+        "mathematics",
+        "language"
+      ],
+      "SC3099": [
+        "software-engineering",
+        "backend-engineering",
+        "frontend-engineering",
+        "project-management",
+        "database",
+        "algorithms",
+        "human-computer-interaction",
+        "design",
+        "project"
+      ],
+      "SC3102": [
+        "algorithms",
+        "communication",
+        "electrical-engineering"
+      ],
+      "SC3270": [
+        "software-engineering",
+        "programming",
+        "theory-of-computing",
+        "law",
+        "design",
+        "philosophy",
+        "language",
+        "research"
+      ],
+      "SC4000": [
+        "data-science",
+        "statistics",
+        "machine-learning",
+        "education",
+        "artificial-intelligence"
+      ],
+      "SC4001": [
+        "artificial-intelligence",
+        "data-science",
+        "algorithms",
+        "education"
+      ],
+      "SC4010": [
+        "cryptography",
+        "algorithms",
+        "cybersecurity",
+        "communication"
+      ],
+      "SC4011": [
+        "cybersecurity",
+        "networks",
+        "law",
+        "design"
+      ],
+      "SC4012": [
+        "software-security",
+        "programming",
+        "cybersecurity",
+        "psychology"
+      ],
+      "SC4013": [
+        "software-security",
+        "cybersecurity",
+        "design",
+        "environmental"
+      ],
+      "SC4014": [
+        "malware-analysis",
+        "cybersecurity",
+        "networks",
+        "business",
+        "communication"
+      ],
+      "SC4015": [
+        "cybersecurity",
+        "cyber-physical-systems",
+        "networks",
+        "embedded-systems",
+        "communication",
+        "design",
+        "materials",
+        "environmental",
+        "energy"
+      ],
+      "SC4016": [
+        "cybersecurity",
+        "computing"
+      ],
+      "SC4017": [
+        "privacy",
+        "machine-learning",
+        "data-science",
+        "cybersecurity",
+        "ethics",
+        "design",
+        "education"
+      ],
+      "SC4020": [
+        "data-science",
+        "data-analytics",
+        "data-mining",
+        "machine-learning",
+        "database",
+        "statistics",
+        "education"
+      ],
+      "SC4021": [
+        "information-retrieval",
+        "data-mining",
+        "artificial-intelligence"
+      ],
+      "SC4022": [
+        "data-science",
+        "data-analytics",
+        "algorithms",
+        "statistics",
+        "communication",
+        "psychology",
+        "sociology",
+        "biology",
+        "research"
+      ],
+      "SC4024": [
+        "data-science",
+        "data-analytics",
+        "computer-graphics",
+        "ethics",
+        "design",
+        "philosophy"
+      ],
+      "SC4025": [
+        "machine-learning",
+        "programming",
+        "algorithms",
+        "natural-language-processing",
+        "statistics",
+        "communication",
+        "education",
+        "language"
+      ],
+      "SC4030": [
+        "network-infrastructure",
+        "networks",
+        "communication",
+        "design",
+        "biology",
+        "energy"
+      ],
+      "SC4040": [
+        "algorithms",
+        "design",
+        "civil-engineering",
+        "research"
+      ],
+      "SC4050": [
+        "parallel-computing",
+        "programming",
+        "algorithms",
+        "networks",
+        "systems",
+        "cloud-computing",
+        "optimization",
+        "communication",
+        "design",
+        "education",
+        "research"
+      ],
+      "SC4051": [
+        "backend-engineering",
+        "distributed-systems",
+        "algorithms",
+        "systems",
+        "communication",
+        "design",
+        "philosophy"
+      ],
+      "SC4053": [
+        "distributed-systems",
+        "cybersecurity",
+        "networks",
+        "systems",
+        "business",
+        "law",
+        "environmental"
+      ],
+      "SC4055": [
+        "quantum-computing",
+        "programming",
+        "algorithms",
+        "mathematics",
+        "optimization",
+        "physics",
+        "electrical-engineering"
+      ],
+      "SC4060": [
+        "computer-graphics",
+        "embedded-systems"
+      ],
+      "SC4061": [
+        "computer-vision",
+        "artificial-intelligence",
+        "programming"
+      ],
+      "SC4062": [
+        "artificial-intelligence",
+        "algorithms",
+        "natural-language-processing",
+        "law",
+        "art",
+        "language",
+        "research"
+      ]
+    },
+    "postgresql": {
+      "SC3021": [
+        "data-science",
+        "data-analytics",
+        "statistics",
+        "programming",
+        "business",
+        "design",
+        "language"
+      ],
+      "SC3030": [
+        "network-infrastructure",
+        "networks",
+        "design",
+        "media",
+        "materials",
+        "civil-engineering"
+      ],
+      "SC3040": [
+        "software-engineering",
+        "software-architecture",
+        "software-testing",
+        "design",
+        "project"
+      ],
+      "SC3060": [
+        "computer-graphics",
+        "mathematics",
+        "language"
+      ],
+      "SC3099": [
+        "software-engineering",
+        "backend-engineering",
+        "frontend-engineering",
+        "project-management",
+        "database",
+        "algorithms",
+        "human-computer-interaction",
+        "design",
+        "project"
+      ],
+      "SC3102": [
+        "algorithms",
+        "communication",
+        "electrical-engineering"
+      ],
+      "SC3270": [
+        "software-engineering",
+        "programming",
+        "theory-of-computing",
+        "law",
+        "design",
+        "philosophy",
+        "language",
+        "research"
+      ],
+      "SC4000": [
+        "data-science",
+        "statistics",
+        "machine-learning",
+        "education",
+        "artificial-intelligence"
+      ],
+      "SC4001": [
+        "artificial-intelligence",
+        "data-science",
+        "algorithms",
+        "education"
+      ],
+      "SC4010": [
+        "cryptography",
+        "algorithms",
+        "cybersecurity",
+        "communication"
+      ],
+      "SC4011": [
+        "cybersecurity",
+        "networks",
+        "law",
+        "design"
+      ],
+      "SC4012": [
+        "software-security",
+        "programming",
+        "cybersecurity",
+        "psychology"
+      ],
+      "SC4013": [
+        "software-security",
+        "cybersecurity",
+        "design",
+        "environmental"
+      ],
+      "SC4014": [
+        "malware-analysis",
+        "cybersecurity",
+        "networks",
+        "business",
+        "communication"
+      ],
+      "SC4015": [
+        "cybersecurity",
+        "cyber-physical-systems",
+        "networks",
+        "embedded-systems",
+        "communication",
+        "design",
+        "materials",
+        "environmental",
+        "energy"
+      ],
+      "SC4016": [
+        "cybersecurity",
+        "computing"
+      ],
+      "SC4017": [
+        "privacy",
+        "machine-learning",
+        "data-science",
+        "cybersecurity",
+        "ethics",
+        "design",
+        "education"
+      ],
+      "SC4020": [
+        "data-science",
+        "data-analytics",
+        "data-mining",
+        "machine-learning",
+        "database",
+        "statistics",
+        "education"
+      ],
+      "SC4021": [
+        "information-retrieval",
+        "data-mining",
+        "artificial-intelligence"
+      ],
+      "SC4022": [
+        "data-science",
+        "data-analytics",
+        "algorithms",
+        "statistics",
+        "communication",
+        "psychology",
+        "sociology",
+        "biology",
+        "research"
+      ],
+      "SC4024": [
+        "data-science",
+        "data-analytics",
+        "computer-graphics",
+        "ethics",
+        "design",
+        "philosophy"
+      ],
+      "SC4025": [
+        "product-management",
+        "design",
+        "strategy",
+        "metrics",
+        "ethics"
+      ],
+      "SC4030": [
+        "network-infrastructure",
+        "networks",
+        "communication",
+        "design",
+        "biology",
+        "energy"
+      ],
+      "SC4040": [
+        "algorithms",
+        "design",
+        "civil-engineering",
+        "research"
+      ],
+      "SC4050": [
+        "parallel-computing",
+        "programming",
+        "algorithms",
+        "networks",
+        "systems",
+        "cloud-computing",
+        "optimization",
+        "communication",
+        "design",
+        "education",
+        "research"
+      ],
+      "SC4051": [
+        "backend-engineering",
+        "distributed-systems",
+        "algorithms",
+        "systems",
+        "communication",
+        "design",
+        "philosophy"
+      ],
+      "SC4053": [
+        "distributed-systems",
+        "cybersecurity",
+        "networks",
+        "systems",
+        "business",
+        "law",
+        "environmental"
+      ],
+      "SC4055": [
+        "quantum-computing",
+        "programming",
+        "algorithms",
+        "mathematics",
+        "optimization",
+        "physics",
+        "electrical-engineering"
+      ],
+      "SC4060": [
+        "computer-graphics",
+        "embedded-systems"
+      ],
+      "SC4061": [
+        "computer-vision",
+        "artificial-intelligence",
+        "programming"
+      ],
+      "SC4062": [
+        "artificial-intelligence",
+        "algorithms",
+        "natural-language-processing",
+        "law",
+        "art",
+        "language",
+        "research"
+      ]
+    }
+  },
+  "databaseMismatch": "SC4025's row differed from data/modules.json before this work and holds none of the approved tags. It was not synced; its six tags were removed from the JSON only.",
+  "stages": {
+    "stage0": "before",
+    "stage1": "8 high-priority pairs removed",
+    "stage2": "7 medium-priority pairs also removed",
+    "stage3": "53 low-priority pairs also removed"
+  },
+  "backend": "Own backend on port 8001, no --reload, job-market factor at default (on), stopped by process id. The owner's server on port 8000 was left running."
+}

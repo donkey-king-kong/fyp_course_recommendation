@@ -880,3 +880,16 @@ Status: Decided on `course-tag-audit`. 68 of 75 proposed removals approved; appl
 - Limitations: the 39 low-priority proposals outside the check sample were labelled by the audit only; catalog descriptions can miss taught content, as `SC3000` showed. The outline is in `data/course_outline/`.
 - Next: apply the 68 removals in three staged captures (high, medium, low) and review the changed picks.
 
+## Apply The Course Tag Audit
+
+Date: 2026-12-22
+
+Status: Done on `apply-course-tag-audit`. The owner accepted all seven changed-pick patterns (2026-12-22).
+
+- Changed:
+  - `data/modules.json`: removed the 68 approved tags; updated 30 rows in local PostgreSQL;
+  - `data/review/course_tag_apply_2026-12-22/` (new): captures at four stages, provenance and `comparison.json`;
+  - [Course_Tag_Apply_Review_2026-12-22.md](../evaluation/Course_Tag_Apply_Review_2026-12-22.md) (new report); `STATUS.md` and the audit report updated.
+- Results: 16 of 413 slots change (Software Engineer 4, Data Engineer 4, AI/ML 3, Cybersecurity 3, Data Scientist 2), all at the high stage; 22 picks score lower; no violations; open slots unchanged (4). Draft-label nDCG@returned 0.7261 to 0.7190, precision@returned 0.7604 to 0.7465. The medium-stage undo was tested for real.
+- Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; `SC4025`'s stale database row was not synced; no browser check.
+- Next: sync the stale `SC4025` database row to the JSON in its own work unit, with before/after captures and owner review of any new picks.
