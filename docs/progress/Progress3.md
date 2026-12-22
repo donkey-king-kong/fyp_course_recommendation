@@ -814,3 +814,17 @@ Status: Done on `sc4052-database-tag`. The owner accepted all five changed-pick 
 - Results: 13 of 413 slots change (Software Engineer 3, Data Engineer 10, other careers 0); 35 unchanged `SC4052` picks score lower; no fact says "Covers database"; no violations and open slots unchanged (4). Draft-label nDCG@returned 0.7328 to 0.7533, precision@returned unchanged.
 - Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; no browser check; the 2026-12-21 factor comparison was not rerun.
 - Next: `SC4052`'s `data-science`, `algorithms` and `networks` tags, and `SC4001`'s `networks` defect, are candidates for a separate review; the January 2027 off versus on comparison will refresh the four Data Engineer slots.
+
+## Weak Course Tag Removals
+
+Date: 2026-12-22
+
+Status: Done on `remove-weak-course-tags`; changed picks pending owner review.
+
+- Changed:
+  - `data/modules.json`: removed `networks` from `SC4001` and `data-science` and `networks` from `SC4052`, and updated only those two rows in local PostgreSQL;
+  - `data/review/weak_course_tags_2026-12-22/` (new): captures at three stages, provenance and `comparison.json`;
+  - [Weak_Course_Tags_Review_2026-12-22.md](../evaluation/Weak_Course_Tags_Review_2026-12-22.md) (new report); `STATUS.md` updated.
+- Results: 52 of 413 slots change net (`SC4001` step 4, `SC4052` step 49; one slot changes twice); none changes back; no violations; open slots unchanged (4). Draft-label nDCG@returned 0.7533 to 0.7190, precision@returned 0.7778 to 0.7465.
+- Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; step 2 removes two tags together; no browser check; the factor comparison was not rerun.
+- Next: owner reviews the nine items in section 6 of the report; `SC4022`'s `networks` tag and the missing Software Engineer evidence for `SC4001` are candidates for a separate review.
