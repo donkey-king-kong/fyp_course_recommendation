@@ -1,0 +1,113 @@
+{
+ "commit": "547c609",
+ "branch": "sc4025-current-course-content",
+ "workingTree": "clean apart from the untracked handoff note",
+ "stateBefore": {
+  "row": {
+   "code": "SC4025",
+   "title": "Digital Product Management",
+   "description": "Data products are products whose principal thrust is to use data to facilitate certain end goals. These products may exhibit varied levels of complexity, spanning from being raw and derived data, intelligence and services derived from or driven by data, enabled by algorithmic and statistical tools such as machine learning. In many data products, the role of data can be subtle and the overall product may be composed of other modules, which could be more prominent in appearance. The scope of this course is confined to the exploration of the life-cycle of typical data products that deploy data-science dominantly or exclusively. We will deconstruct individual components across the full stack: ranging from data acquisition, wrangling and storage, testing, validation, and refinement - spanning exploratory analysis, issues of visualization and presentation, and application of machine learning techniques for decision support, anomaly detection and recommendation systems. We will explore this course with hands-on examples, illustrating how some data products utilize only a subset of these components, while others deploy the wider gamut. This course will also expose techniques to handle various kinds of data on their own and in conjunction, e.g., natural language data, datetime and timeseries, geoseries and graph data; the underlying systems and algorithms to support, analyze and learn using such data to build data products. Overall, in this course, we will describe several fundamental principles, and we will illustrate them in action using hands-on examples and tools. The choice of algorithms and software packages will be representative but not exhaustive. As such, the detailed description of course content uses 'e.g.,' to give possible indicative instances, but the actual delivery of the course may choose other tools, programming languages, frameworks and examples (including or excluding the indicative instances). Furthermore, the instantiation of tools and examples could vary over time, based on practical considerations, e.g., maturity and popularity of the tools among practitioners. The course will be delivered inter-mixing live lectures and hands-on exercises blended with some parts of the lectures offered in pre-recorded TEL format and curated reading materials.",
+   "recommendation_tags": [
+    "machine-learning",
+    "algorithms"
+   ]
+  },
+  "modulesJson": {
+   "code": "SC4025",
+   "title": "Digital Product Management",
+   "au": "3.0",
+   "faculty": "CSC",
+   "categories": [
+    "CORE"
+   ],
+   "latestYear": "2026",
+   "latestSemester": "1",
+   "isCurrentSemester": true,
+   "recommendationTags": [
+    "machine-learning",
+    "algorithms"
+   ]
+  },
+  "courseCatalog": {
+   "code": "SC4025",
+   "title": "DEVELOPING DATA PRODUCTS",
+   "no_of_credits": "3.0 AU",
+   "grading_type": null,
+   "prerequisites": [
+    "MH2500 & SC1015",
+    "SC2006",
+    "Study Year 3 standing"
+   ],
+   "mutually_exclusive": [],
+   "not_available_to_programme": [],
+   "not_available_to_all_programme_with": [
+    "(Admyr 2011-2020)"
+   ],
+   "not_available_as_bde_ue_to_programme": [],
+   "not_available_as_core_to_programme": [],
+   "not_offered_as_unrestricted_elective": false,
+   "description": "Data products are products whose principal thrust is to use data to facilitate certain end goals. These products may exhibit varied levels of complexity, spanning from being raw and derived data, intelligence and services derived from or driven by data, enabled by algorithmic and statistical tools such as machine learning. In many data products, the role of data can be subtle and the overall product may be composed of other modules, which could be more prominent in appearance. The scope of this course is confined to the exploration of the life-cycle of typical data products that deploy data-science dominantly or exclusively. We will deconstruct individual components across the full stack: ranging from data acquisition, wrangling and storage, testing, validation, and refinement - spanning exploratory analysis, issues of visualization and presentation, and application of machine learning techniques for decision support, anomaly detection and recommendation systems. We will explore this course with hands-on examples, illustrating how some data products utilize only a subset of these components, while others deploy the wider gamut. This course will also expose techniques to handle various kinds of data on their own and in conjunction, e.g., natural language data, datetime and timeseries, geoseries and graph data; the underlying systems and algorithms to support, analyze and learn using such data to build data products. Overall, in this course, we will describe several fundamental principles, and we will illustrate them in action using hands-on examples and tools. The choice of algorithms and software packages will be representative but not exhaustive. As such, the detailed description of course content uses 'e.g.,' to give possible indicative instances, but the actual delivery of the course may choose other tools, programming languages, frameworks and examples (including or excluding the indicative instances). Furthermore, the instantiation of tools and examples could vary over time, based on practical considerations, e.g., maturity and popularity of the tools among practitioners. The course will be delivered inter-mixing live lectures and hands-on exercises blended with some parts of the lectures offered in pre-recorded TEL format and curated reading materials."
+  }
+ },
+ "otherRowDrift": "none: recommendation_tags of 4317 courses in data/modules.json match their rows; SC3271 exists only in PostgreSQL",
+ "beforeMatchesSyncReviewAfter": "228 of 228 requests and responses identical",
+ "captureCommand": "per stage: uvicorn backend.main:app --port 8001 (no --reload, job-market factor at default), then run_recommendation_benchmark_predictions.py, evaluate_recommendation_benchmark.py, run_coverage_audit.py (grid and --mode positioned-scenarios) and run_counterfactual_sensitivity.py; own backend stopped by process id",
+ "stages": {
+  "before": "tags machine-learning/algorithms, old catalog title, description and prerequisites",
+  "after": "tags, title, description and prerequisites corrected (files and local row)"
+ },
+ "dataCommit": "2082680",
+ "stateAfter": {
+  "row": {
+   "code": "SC4025",
+   "title": "Digital Product Management",
+   "description": "This course offers a comprehensive and applied exploration of the digital product development lifecycle, spanning product discovery, design, delivery, and growth. Each topic is treated as a critical component of the process, supported by weekly tutorials and structured templates that guide students in applying concepts to real-world product challenges. The core areas such as design thinking, strategy, and metrics are emphasized, together with the ethical considerations and Artificial Intelligence being integrated throughout to foster responsible and forward-looking product management practices.",
+   "recommendation_tags": [
+    "product-management",
+    "design",
+    "strategy",
+    "metrics",
+    "ethics"
+   ]
+  },
+  "modulesJson": {
+   "code": "SC4025",
+   "title": "Digital Product Management",
+   "au": "3.0",
+   "faculty": "CSC",
+   "categories": [
+    "CORE"
+   ],
+   "latestYear": "2026",
+   "latestSemester": "1",
+   "isCurrentSemester": true,
+   "recommendationTags": [
+    "product-management",
+    "design",
+    "strategy",
+    "metrics",
+    "ethics"
+   ]
+  },
+  "courseCatalog": {
+   "code": "SC4025",
+   "title": "DIGITAL PRODUCT MANAGEMENT",
+   "no_of_credits": "3.0 AU",
+   "grading_type": null,
+   "prerequisites": [
+    "SC2006"
+   ],
+   "mutually_exclusive": [],
+   "not_available_to_programme": [],
+   "not_available_to_all_programme_with": [
+    "(Admyr 2011-2020)"
+   ],
+   "not_available_as_bde_ue_to_programme": [],
+   "not_available_as_core_to_programme": [],
+   "not_offered_as_unrestricted_elective": false,
+   "description": "This course offers a comprehensive and applied exploration of the digital product development lifecycle, spanning product discovery, design, delivery, and growth. Each topic is treated as a critical component of the process, supported by weekly tutorials and structured templates that guide students in applying concepts to real-world product challenges. The core areas such as design thinking, strategy, and metrics are emphasized, together with the ethical considerations and Artificial Intelligence being integrated throughout to foster responsible and forward-looking product management practices."
+  }
+ },
+ "undoTest": "git revert --no-commit 2082680 plus the row update restored the before row exactly; dropping the revert plus the same row update restored the after row exactly",
+ "port8000": "Owner's server left running; it shows the new row, but its catalog prerequisite list is cached from before the edit until it restarts"
+}
