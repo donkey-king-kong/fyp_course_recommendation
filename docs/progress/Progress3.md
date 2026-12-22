@@ -842,3 +842,16 @@ Status: Done on `sc4022-weak-tags`. The owner accepted all six changed-pick deci
 - Results: 15 of 413 slots change net, all Software Engineer (`networks` step 4, `cybersecurity` step 14); one slot changes and changes back; no violations; open slots unchanged (4). Of the 8 grid slots `SC4022` won in the previous change, 6 go to `SC4023` and 2 to `SC4052`; its 6 Data Scientist picks are unchanged. Draft-label nDCG@returned 0.7190 to 0.7261, precision@returned 0.7465 to 0.7604. Both reverse commands were run for real against the JSON and the database, then re-applied.
 - Limitations: benchmark and synthetic profiles, draft labels, one market snapshot; no browser check; the factor comparison was not rerun.
 - Next: the January 2027 job-market run and off-versus-on rerun, which also refreshes the slots changed by this week's tag reviews.
+
+## Course Tag Audit
+
+Date: 2026-12-22
+
+Status: Done on `course-tag-audit`. The proposals are pending owner decision.
+
+- Changed:
+  - `data/review/course_tag_audit_2026-12-22/` (new): `tag_glossary.json`, `tag_labels.json` and `impact_preview.json`;
+  - [Course_Tag_Audit_2026-12-22.md](../evaluation/Course_Tag_Audit_2026-12-22.md) (new report); `STATUS.md` updated.
+- Results: 241 tags on 49 courses: 123 supported, 37 partial, 33 application-only, 11 wrong-meaning, 31 unsupported, 6 unverifiable. 75 removals proposed: 12 high, 9 medium, 54 low. No data, scoring or database change.
+- Limitations: one AI labeller, catalog text only, inferred tag meanings, `SC3xxx`/`SC4xxx` only; the impact preview is not a measurement.
+- Next: the owner decides each proposal, then a separate work unit applies the approved removals and measures them.
