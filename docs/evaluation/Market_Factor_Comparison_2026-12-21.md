@@ -1,5 +1,7 @@
 # Static Versus Market-Informed Recommendations (2026-12-21)
 
+**Superseded (2026-12-22):** the course tags have since changed; see the [rerun](Market_Factor_Comparison_2026-12-22.md).
+
 First part of Step 5 (combined evaluation) in the [development plan](../plans/Development_Plan.md). Measurement only: no ranking, weight, constant, tag, dictionary, benchmark label or frozen case 001-005 was changed.
 
 ## 1. Question and setup
