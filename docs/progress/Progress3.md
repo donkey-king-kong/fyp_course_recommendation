@@ -907,3 +907,19 @@ Status: Done on `sync-sc4025-tags`. No pick changed.
 - Results: all 228 responses are identical; `before` matches the apply review's `stage3`. `SC4025` becomes a candidate in 58 AI/ML and Data Scientist requests and is never picked. Safety checks and draft-label metrics unchanged. Undo tested for real.
 - Limitations: benchmark and synthetic profiles, one local database, one market snapshot; no browser check.
 - Next: the owner looks at the `SC4025` title, the likely `CZ4125` duplicate and the "Product Management" interest option, which now matches no course.
+
+## Correct `SC4025` To Its Current Course Content
+
+Date: 2026-12-22
+
+Status: Done on `sc4025-current-course-content`. No pick changed.
+
+- Changed:
+  - `data/modules.json`: `SC4025` tags now `product-management`, `design`, `strategy`, `metrics`, `ethics`;
+  - `data/course_catalog.json`: `SC4025` title, description and prerequisites;
+  - local PostgreSQL: the `SC4025` row's tags and description;
+  - `data/review/sc4025_content_2026-12-22/` (new): captures, provenance and `comparison.json`;
+  - [SC4025_Content_Correction_2026-12-22.md](../evaluation/SC4025_Content_Correction_2026-12-22.md) (new report); correction notes in the audit and sync reports; `STATUS.md` updated.
+- Results: all 228 responses are identical before and after. `SC4025` drops from 58 candidate requests to none, and can appear only as an interest alternative. Safety checks and draft-label metrics unchanged. Undo tested for real.
+- Limitations: description from a student-run site; benchmark and synthetic profiles; one local database; no browser check or model call.
+- Next: confirm whether `CZ4125` is the former code, and check the 8 other courses with differing titles.
