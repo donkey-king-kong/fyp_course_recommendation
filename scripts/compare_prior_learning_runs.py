@@ -34,9 +34,17 @@ sys.path.insert(0, str(REPO_ROOT))
 from backend.services.prior_learning_factor import (  # noqa: E402
     APPROVED_COURSE_TAGS,
     get_course_skills,
+    get_skill_label,
     load_prior_learning,
 )
-from backend.services.prior_learning_settings import PRIOR_LEARNING_FACTOR_CAREERS  # noqa: E402
+from backend.services.prerequisite_rules import (  # noqa: E402
+    PREREQUISITE_EQUIVALENTS,
+    get_reviewed_prerequisite_groups,
+)
+from backend.services.prior_learning_settings import (  # noqa: E402
+    PRIOR_LEARNING_BROAD_SKILLS,
+    PRIOR_LEARNING_FACTOR_CAREERS,
+)
 from backend.services.recommendation_explanations import build_prior_learning_fact  # noqa: E402
 
 MARKET_CONDITIONS = ("off", "on")
@@ -161,6 +169,38 @@ def check_advanced_never_penalised(on: dict) -> dict[str, Any]:
                 offenders.append({"item": "|".join(key), "course": course_code})
     return invariant("advanced-never-penalised", "No course with an advanced role skill is penalised for any captured pilot request.", checked, offenders)
 
+# Every non-zero adjustment over all tagged courses and all captured pilot requests.
+def every_candidate_adjustment(on: dict):
+    for key in sorted(on):
+        item = on[key]
+        career = item["response"]["careerGoal"]
+        if career not in PRIOR_LEARNING_FACTOR_CAREERS:
+            continue
+        data = load_prior_learning(career, completed_codes_of(item))
+        for course_code in sorted(APPROVED_COURSE_TAGS):
+            yield key, course_code, data.get_course_result(course_code)
+
+# Worked out here from the reviewed rules, not with the factor's own helper.
+def prerequisite_codes_of(course_code: str) -> set[str]:
+    codes = {code for group in get_reviewed_prerequisite_groups(course_code) or () for code in group}
+    return codes | {PREREQUISITE_EQUIVALENTS[code] for code in codes if code in PREREQUISITE_EQUIVALENTS}
+
+def check_evidence(on: dict) -> list[dict[str, Any]]:
+    broad_labels = {get_skill_label(skill_id) for skill_id in PRIOR_LEARNING_BROAD_SKILLS}
+    own_prerequisite, broad_skill, checked = [], [], 0
+    for key, course_code, result in every_candidate_adjustment(on):
+        checked += 1
+        for skill, completed_code in result.skills:
+            offender = {"item": "|".join(key), "course": course_code, "skill": skill, "completedCourse": completed_code}
+            if completed_code in prerequisite_codes_of(course_code):
+                own_prerequisite.append(offender)
+            if skill in broad_labels:
+                broad_skill.append(offender)
+    return [
+        invariant("evidence-not-own-prerequisite", "No adjustment names a completed course that is a reviewed prerequisite of the candidate, or its old/new pair.", checked, own_prerequisite),
+        invariant("broad-skill-never-used", "No adjustment rests on a broad skill.", checked, broad_skill),
+    ]
+
 # Compare prior off with prior on for one set of items.
 def compare_pair(off: dict, on: dict, off_eval: dict, on_eval: dict) -> dict[str, Any]:
     changes = explain_changes(off, on)
@@ -175,6 +215,7 @@ def compare_pair(off: dict, on: dict, off_eval: dict, on_eval: dict) -> dict[str
         check_score_difference(off, on),
         check_picks("adjustment-in-range", "Every adjustment lies in [-3, +4].", conditions, lambda rec: True, lambda item, rec: not low <= adjustment_of(rec) <= high),
         check_advanced_never_penalised(on),
+        *check_evidence(on),
     ]
     return {
         "responses": {"priorOff": len(off), "priorOn": len(on), "keyMismatches": key_mismatches(off, on)},
