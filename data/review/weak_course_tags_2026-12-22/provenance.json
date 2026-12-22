@@ -1,0 +1,30 @@
+{
+  "commit": "bff5ac8",
+  "branch": "remove-weak-course-tags",
+  "workingTree": "clean apart from the untracked handoff note",
+  "tagsBefore": {
+    "modulesJsonAndPostgresql": {
+      "SC4001": [
+        "artificial-intelligence",
+        "data-science",
+        "algorithms",
+        "networks",
+        "education"
+      ],
+      "SC4052": [
+        "distributed-systems",
+        "cloud-computing",
+        "infrastructure",
+        "data-science",
+        "algorithms",
+        "networks"
+      ]
+    }
+  },
+  "stages": {
+    "stage0": "before",
+    "stage1": "networks removed from SC4001",
+    "stage2": "data-science and networks also removed from SC4052"
+  },
+  "backend": "Own backend on port 8001, no --reload, job-market factor at default (on), stopped by process id. The owner's server on port 8000 was left running."
+}
