@@ -295,6 +295,19 @@ Other things noticed, not proposed for change:
 
 ## 8. Owner decision sheet
 
+**Owner decision (2026-12-22): 68 of the 75 proposed removals approved**, as listed in [`approved_removals.json`](../../data/review/course_tag_audit_2026-12-22/approved_removals.json) (high 8, medium 7, low 53). The decision column below is left blank; the JSON file is the record. Seven proposals are rejected (kept):
+
+| Course and tag | Why kept |
+| --- | --- |
+| `SC3000` `machine-learning`, `algorithms` | The official course outline (OBTL+, AY2025 S1, supplied by the owner) covers supervised, unsupervised and reinforcement learning, Markov decision processes, policy gradient, generative models (Naïve Bayes, language and diffusion models), search, constraint satisfaction, minimax and inference engines. The short catalog description misses this. |
+| `SC3020` `backend-engineering` | A stated course purpose: "develop and design software systems utilizing databases" (`partial`). |
+| `SC4017` `data-science` | Privacy techniques taught on data-science and ML pipelines, such as privacy-preserving ML and federated learning (`partial`). |
+| `SC4064` `artificial-intelligence` | "hands-on experience running state-of-the-art AI models" (`partial`). |
+| `SC4015` `networks` | Wireless and RFID communication described as a technique (`partial`); the course is not currently recommended. |
+| `SC3030` `media` | "a bias toward multimedia applications" (`partial`); interest-only. |
+
+Two conflicts were resolved as remove, on one rule: introducing where a subject is *applied* is application-only. These are `SC4014` `networks` ("network monitoring utilities"), `SC4021` `artificial-intelligence` ("applications in artificial intelligence were also introduced"), and, by the same wording, `SC4055` `optimization` ("introducing contemporary applications in areas like optimization").
+
 An [independent AI check](Course_Tag_Audit_Independent_Check_2026-12-22.md) of 36 proposals found 6 keep/remove conflicts (rows 3, 30, 33, 39, 43 and 75); read it before deciding. Labels and proposals below are unchanged.
 
 Write `approve` or `reject` in the last column. Rows are grouped by course.

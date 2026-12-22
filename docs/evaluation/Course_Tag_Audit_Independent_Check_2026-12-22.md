@@ -6,6 +6,9 @@ Reviewer: an independent AI reviewer (a separate Claude Code session that did no
 
 Sources used: `data/course_catalog.json` for course content, `tag_glossary.json` for tag meanings, the audit's section 1 and the three tag reviews of this week. No outside knowledge of NTU courses was used.
 
+
+**Owner correction (2026-12-22):** this check approved removing `SC3000`'s `machine-learning` and `algorithms` from catalog text alone. The owner then supplied the official `SC3000` course outline, which shows both are taught, so both are **kept**. See section 8 of the [audit](Course_Tag_Audit_2026-12-22.md).
+
 ## 1. Scope and sampling
 
 36 course-tag pairs: all 21 high- and medium-priority proposals, and 15 of the 54 low-priority ones. Only `code`, `tag` and `priority` were read from `tag_labels.json` when choosing them:
