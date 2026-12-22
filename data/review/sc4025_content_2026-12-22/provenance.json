@@ -53,6 +53,61 @@
  "beforeMatchesSyncReviewAfter": "228 of 228 requests and responses identical",
  "captureCommand": "per stage: uvicorn backend.main:app --port 8001 (no --reload, job-market factor at default), then run_recommendation_benchmark_predictions.py, evaluate_recommendation_benchmark.py, run_coverage_audit.py (grid and --mode positioned-scenarios) and run_counterfactual_sensitivity.py; own backend stopped by process id",
  "stages": {
-  "before": "tags machine-learning/algorithms, old catalog title, description and prerequisites"
- }
+  "before": "tags machine-learning/algorithms, old catalog title, description and prerequisites",
+  "after": "tags, title, description and prerequisites corrected (files and local row)"
+ },
+ "dataCommit": "2082680",
+ "stateAfter": {
+  "row": {
+   "code": "SC4025",
+   "title": "Digital Product Management",
+   "description": "This course offers a comprehensive and applied exploration of the digital product development lifecycle, spanning product discovery, design, delivery, and growth. Each topic is treated as a critical component of the process, supported by weekly tutorials and structured templates that guide students in applying concepts to real-world product challenges. The core areas such as design thinking, strategy, and metrics are emphasized, together with the ethical considerations and Artificial Intelligence being integrated throughout to foster responsible and forward-looking product management practices.",
+   "recommendation_tags": [
+    "product-management",
+    "design",
+    "strategy",
+    "metrics",
+    "ethics"
+   ]
+  },
+  "modulesJson": {
+   "code": "SC4025",
+   "title": "Digital Product Management",
+   "au": "3.0",
+   "faculty": "CSC",
+   "categories": [
+    "CORE"
+   ],
+   "latestYear": "2026",
+   "latestSemester": "1",
+   "isCurrentSemester": true,
+   "recommendationTags": [
+    "product-management",
+    "design",
+    "strategy",
+    "metrics",
+    "ethics"
+   ]
+  },
+  "courseCatalog": {
+   "code": "SC4025",
+   "title": "DIGITAL PRODUCT MANAGEMENT",
+   "no_of_credits": "3.0 AU",
+   "grading_type": null,
+   "prerequisites": [
+    "SC2006"
+   ],
+   "mutually_exclusive": [],
+   "not_available_to_programme": [],
+   "not_available_to_all_programme_with": [
+    "(Admyr 2011-2020)"
+   ],
+   "not_available_as_bde_ue_to_programme": [],
+   "not_available_as_core_to_programme": [],
+   "not_offered_as_unrestricted_elective": false,
+   "description": "This course offers a comprehensive and applied exploration of the digital product development lifecycle, spanning product discovery, design, delivery, and growth. Each topic is treated as a critical component of the process, supported by weekly tutorials and structured templates that guide students in applying concepts to real-world product challenges. The core areas such as design thinking, strategy, and metrics are emphasized, together with the ethical considerations and Artificial Intelligence being integrated throughout to foster responsible and forward-looking product management practices."
+  }
+ },
+ "undoTest": "git revert --no-commit 2082680 plus the row update restored the before row exactly; dropping the revert plus the same row update restored the after row exactly",
+ "port8000": "Owner's server left running; it shows the new row, but its catalog prerequisite list is cached from before the edit until it restarts"
 }
