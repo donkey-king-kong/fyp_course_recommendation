@@ -393,17 +393,18 @@
       "skillId": "etl-pipelines",
       "depth": "introductory",
       "excerpt": "data acquisition, wrangling and storage",
-      "status": "approved",
+      "status": "rejected",
       "note": null,
-      "decisionReason": "depth changed from advanced: one phrase in a survey course"
+      "decisionReason": "stale: judged against the old Developing Data Products description; SC4025 is now Digital Product Management (PR #106), 2026-12-22"
     },
     {
       "courseCode": "SC4025",
       "skillId": "machine-learning",
       "depth": "introductory",
       "excerpt": "application of machine learning techniques for decision support, anomaly detection and recommendation systems",
-      "status": "approved",
-      "note": null
+      "status": "rejected",
+      "note": null,
+      "decisionReason": "stale: judged against the old Developing Data Products description; SC4025 is now Digital Product Management (PR #106), 2026-12-22"
     },
     {
       "courseCode": "SC4030",
