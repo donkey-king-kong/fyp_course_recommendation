@@ -351,6 +351,10 @@ Script `scripts/run_chat_quality_eval.py`, data in `data/review/chat_quality/`. 
 
 Script `scripts/compare_market_factor_runs.py` compares two capture folders (factor off and on, same commit, produced by the four scripts above) and writes `comparison.json`: every changed slot, counts per career, six invariants and the benchmark metrics side by side. Data in `data/review/market_comparison_2026-12-21/`. See the [report](Market_Factor_Comparison_2026-12-21.md). Rerun it after each monthly job-market run.
 
+### 6.9 Prior-learning factor off versus on
+
+Script `scripts/compare_prior_learning_runs.py` compares prior-learning off and on within each job-market condition (four capture folders plus 8 probe requests) and writes `comparison.json`: changed slots with the skill and completed course behind them, adjustment counts, eight invariants and the benchmark metrics. Run it with the project virtualenv from the repository root. Data in `data/review/prior_learning_2026-12-22/`. See the [report](Prior_Learning_Factor_2026-12-22.md).
+
 ---
 
 ## 7. Files
@@ -364,6 +368,7 @@ Script `scripts/compare_market_factor_runs.py` compares two capture folders (fac
 | `scripts/run_recommendation_benchmark_predictions.py` | Calls live backend and saves predictions |
 | `scripts/run_counterfactual_sensitivity.py` | Counterfactual checks against live backend |
 | `scripts/compare_market_factor_runs.py` | Compares factor-off and factor-on capture folders (changed slots, invariants, metrics) |
+| `scripts/compare_prior_learning_runs.py` | Compares prior-learning off and on captures (changed slots and causes, invariants, metrics) |
 | `scripts/run_chat_guardrail_tests.py` | Chat guardrail checks against live `/chat` (OWASP LLM categories) |
 | `scripts/validate_recommendation_mappings.py` | Validates career-skill tag names against modules.json |
 | `backend/services/career_skill_mappings.py` | Career-to-skill-to-tag mappings used by the recommender |

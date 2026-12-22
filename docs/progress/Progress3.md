@@ -952,3 +952,19 @@ Status: Done on `market-factor-comparison-rerun`. The owner accepted all four ch
 - Results: same job-market runs and constants. 13 of 413 slots change (Software Engineer 4, Data Engineer 9), none of them among the 6 of 2026-12-21; all six invariants pass. The factor moves no draft-label metric except diversity. The causes trace to tag removals in #100, #101, #102 and #104, checked by an in-memory replay that reproduced both dates' captures.
 - Limitations: one market snapshot, benchmark and synthetic profiles, draft labels; the replay script is not in the repo; no browser check.
 - Next: rerun after the January 2027 job-market run, and watch the one-point margins and the `SC4052` concentration for Data Engineer.
+
+## Add A Bounded Prior-Learning Ranking Factor
+
+Date: 2026-12-22
+
+Status: Done on `prior-learning-ranking`. Changed picks are waiting for owner review.
+
+- Changed:
+  - `backend/services/prior_learning_factor.py` and `prior_learning_settings.py` (new); ranking, schema and explanation facts updated (`priorLearningAdjustment`, `priorLearningFactor`, fact kind `prior-learning`);
+  - `data/course_skill_tags.json`: two stale `SC4025` tags rejected;
+  - `scripts/compare_prior_learning_runs.py` (new); the evaluator's score check now includes the adjustment;
+  - `data/review/prior_learning_2026-12-22/` (new): captures, probes, provenance and `comparison.json`;
+  - [Prior_Learning_Factor_2026-12-22.md](../evaluation/Prior_Learning_Factor_2026-12-22.md) (new report); `STATUS.md`, `Development_Plan.md` and `Evaluation.md` updated.
+- Results: both regression checks are identical in picks and scores. 2 of 413 slots change with the market factor on (Software Engineer 1, Data Engineer 1), 3 with it off (all Software Engineer); all invariants pass. Draft-label precision@returned falls from 0.7465 to 0.7257 with the market factor on. 63 of 64 adjusted picks come from core courses; the overlap penalty applies to candidates but changes no pick. The `SC4025` tag change altered nothing.
+- Limitations: untrusted browser completions, 53 approved tags, depth describes the course, AI-drafted tags, one skill ID (`performance`) spans database and parallel computing, two Data Engineer benchmark cases, no browser check or model call.
+- Next: owner review of the three changed-pick decisions in the report.
