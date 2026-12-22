@@ -1,0 +1,1888 @@
+{
+  "allInvariantsPass": true,
+  "benchmarkMetrics": {
+    "casesWithDifferentRankOrMetrics": [
+      {
+        "caseId": "software-engineer-csc-001",
+        "off": {
+          "ndcgAtK": 0.7496894026006554,
+          "ndcgAtReturned": 0.9134015924715543,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 73.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 68.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.7496894026006554,
+          "ndcgAtReturned": 0.9134015924715543,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 77.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 69.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-002",
+        "off": {
+          "ndcgAtK": 0.16957883577479216,
+          "ndcgAtReturned": 0.1876656185421934,
+          "precisionAtK": 0.2,
+          "precisionAtReturned": 0.25,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe3",
+              "score": 40.0
+            },
+            {
+              "courseCode": "SC4017",
+              "matchedChoiceSlotId": "y4-s2-mpe4",
+              "score": 33.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 30.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 24.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.16957883577479216,
+          "ndcgAtReturned": 0.1876656185421934,
+          "precisionAtK": 0.2,
+          "precisionAtReturned": 0.25,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe3",
+              "score": 44.0
+            },
+            {
+              "courseCode": "SC4017",
+              "matchedChoiceSlotId": "y4-s2-mpe4",
+              "score": 34.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 32.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 26.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-003",
+        "off": {
+          "ndcgAtK": 0.4201095117220563,
+          "ndcgAtReturned": 0.5090967735771897,
+          "precisionAtK": 0.2,
+          "precisionAtReturned": 0.3333333333333333,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4010",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 61.0
+            },
+            {
+              "courseCode": "SC4012",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 43.0
+            },
+            {
+              "courseCode": "SC4063",
+              "matchedChoiceSlotId": "y4-s2-bde1",
+              "score": 43.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.4201095117220563,
+          "ndcgAtReturned": 0.5090967735771897,
+          "precisionAtK": 0.2,
+          "precisionAtReturned": 0.3333333333333333,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4010",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 62.0
+            },
+            {
+              "courseCode": "SC4012",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 46.0
+            },
+            {
+              "courseCode": "SC4063",
+              "matchedChoiceSlotId": "y4-s2-bde1",
+              "score": 44.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-004",
+        "off": {
+          "ndcgAtK": 0.5601460156294084,
+          "ndcgAtReturned": 0.6787956981029196,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 0.6666666666666666,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 63.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s1-mpe3",
+              "score": 56.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 24.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.5601460156294084,
+          "ndcgAtReturned": 0.6787956981029196,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 0.6666666666666666,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 65.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s1-mpe3",
+              "score": 57.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 26.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-005",
+        "off": {
+          "ndcgAtK": 0.4104959434080106,
+          "ndcgAtReturned": 0.5307212739772434,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 0.6666666666666666,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 54.0
+            },
+            {
+              "courseCode": "SC4023",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 47.0
+            },
+            {
+              "courseCode": "SC4013",
+              "matchedChoiceSlotId": "y4-s2-mpe3",
+              "score": 39.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.4104959434080106,
+          "ndcgAtReturned": 0.5307212739772434,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 0.6666666666666666,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 58.0
+            },
+            {
+              "courseCode": "SC4023",
+              "matchedChoiceSlotId": "y4-s2-mpe3",
+              "score": 48.0
+            },
+            {
+              "courseCode": "SC4013",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 42.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-007",
+        "off": {
+          "ndcgAtK": 0.7737511992517325,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 73.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 68.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.7737511992517325,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 77.0
+            },
+            {
+              "courseCode": "SC4051",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 69.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-008",
+        "off": {
+          "ndcgAtK": 0.6300059872618923,
+          "ndcgAtReturned": 0.7039180890341347,
+          "precisionAtK": 0.2,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4010",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 61.0
+            },
+            {
+              "courseCode": "SC4012",
+              "matchedChoiceSlotId": "y4-s2-bde1",
+              "score": 43.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.6300059872618923,
+          "ndcgAtReturned": 0.7039180890341347,
+          "precisionAtK": 0.2,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4010",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 62.0
+            },
+            {
+              "courseCode": "SC4012",
+              "matchedChoiceSlotId": "y4-s2-bde1",
+              "score": 46.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-009",
+        "off": {
+          "ndcgAtK": 0.5531464700081437,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 54.0
+            },
+            {
+              "courseCode": "SC4023",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 47.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.5531464700081437,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 58.0
+            },
+            {
+              "courseCode": "SC4013",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 42.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-010",
+        "off": {
+          "ndcgAtK": 0.2960819109658652,
+          "ndcgAtReturned": 0.38685280723454163,
+          "precisionAtK": 0.2,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 54.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 30.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.2960819109658652,
+          "ndcgAtReturned": 0.38685280723454163,
+          "precisionAtK": 0.2,
+          "precisionAtReturned": 0.5,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 58.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 32.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-011",
+        "off": {
+          "ndcgAtK": 0.894999002123018,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 51.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 24.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.894999002123018,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 53.0
+            },
+            {
+              "courseCode": "SC3040",
+              "matchedChoiceSlotId": "y3-s2-mpe2",
+              "score": 26.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-012",
+        "off": {
+          "ndcgAtK": 0.9072836011519267,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4010",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 61.0
+            },
+            {
+              "courseCode": "SC3010",
+              "matchedChoiceSlotId": "y3-s1-mpe1",
+              "score": 33.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.9072836011519267,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4010",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 62.0
+            },
+            {
+              "courseCode": "SC3010",
+              "matchedChoiceSlotId": "y3-s1-mpe1",
+              "score": 33.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-013",
+        "off": {
+          "ndcgAtK": 0.0,
+          "ndcgAtReturned": 0.0,
+          "precisionAtK": 0.0,
+          "precisionAtReturned": 0.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 40.0
+            },
+            {
+              "courseCode": "SC4017",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 33.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.0,
+          "ndcgAtReturned": 0.0,
+          "precisionAtK": 0.0,
+          "precisionAtReturned": 0.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 44.0
+            },
+            {
+              "courseCode": "SC4017",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 34.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "software-engineer-csc-014",
+        "off": {
+          "ndcgAtK": 0.15814112524003557,
+          "ndcgAtReturned": 0.20438239758848614,
+          "precisionAtK": 0.0,
+          "precisionAtReturned": 0.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4050",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 67.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 30.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.15814112524003557,
+          "ndcgAtReturned": 0.20438239758848614,
+          "precisionAtK": 0.0,
+          "precisionAtReturned": 0.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4050",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 68.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s2-mpe1",
+              "score": 32.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "data-engineer-csc-001",
+        "off": {
+          "ndcgAtK": 0.6403340327839019,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4023",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 72.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s1-mpe1",
+              "score": 71.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.6403340327839019,
+          "ndcgAtReturned": 1.0,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4023",
+              "matchedChoiceSlotId": "y4-s1-mpe2",
+              "score": 77.0
+            },
+            {
+              "courseCode": "SC3020",
+              "matchedChoiceSlotId": "y3-s1-mpe1",
+              "score": 74.0
+            }
+          ]
+        }
+      },
+      {
+        "caseId": "data-engineer-csc-002",
+        "off": {
+          "ndcgAtK": 0.48491068402371723,
+          "ndcgAtReturned": 0.7956176024115139,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4023",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 60.0
+            },
+            {
+              "courseCode": "SC4050",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 53.0
+            }
+          ]
+        },
+        "on": {
+          "ndcgAtK": 0.48491068402371723,
+          "ndcgAtReturned": 0.7956176024115139,
+          "precisionAtK": 0.4,
+          "precisionAtReturned": 1.0,
+          "rankedCourseOrder": [
+            {
+              "courseCode": "SC4023",
+              "matchedChoiceSlotId": "y4-s1-mpe1",
+              "score": 65.0
+            },
+            {
+              "courseCode": "SC4052",
+              "matchedChoiceSlotId": "y4-s2-mpe2",
+              "score": 55.0
+            }
+          ]
+        }
+      }
+    ],
+    "metrics": {
+      "averageConstraintValidity": {
+        "difference": 0.0,
+        "off": 1.0,
+        "on": 1.0
+      },
+      "averageExplanationCoverage": {
+        "difference": 0.0,
+        "off": 1.0,
+        "on": 1.0
+      },
+      "averageExplanationFidelity": {
+        "difference": 0.0,
+        "off": 0.4782608695652174,
+        "on": 0.4782608695652174
+      },
+      "averageNdcgAtK": {
+        "difference": 0.0,
+        "off": 0.5139699782160941,
+        "on": 0.5139699782160941
+      },
+      "averageNdcgAtReturned": {
+        "difference": 0.0,
+        "off": 0.7190116322415131,
+        "on": 0.7190116322415131
+      },
+      "averagePrecisionAtK": {
+        "difference": 0.0,
+        "off": 0.3166666666666667,
+        "on": 0.3166666666666667
+      },
+      "averagePrecisionAtReturned": {
+        "difference": 0.0,
+        "off": 0.7465277777777778,
+        "on": 0.7465277777777778
+      },
+      "averageSkillAreaDiversityAtK": {
+        "difference": 0.041667,
+        "off": 1.5416666666666667,
+        "on": 1.5833333333333333
+      },
+      "averageSlotFillRate": {
+        "difference": 0.0,
+        "off": 1.0,
+        "on": 1.0
+      },
+      "caseCount": {
+        "difference": 0,
+        "off": 24,
+        "on": 24
+      },
+      "caseCoverage": {
+        "difference": 0.0,
+        "off": 1.0,
+        "on": 1.0
+      },
+      "k": {
+        "difference": 0,
+        "off": 5,
+        "on": 5
+      },
+      "oldCodeExposure": {
+        "difference": 0,
+        "off": 0,
+        "on": 0
+      },
+      "supplementaryViolationCount": {
+        "difference": 0,
+        "off": 0,
+        "on": 0
+      },
+      "totalPredictionsEvaluated": {
+        "difference": 0,
+        "off": 53,
+        "on": 53
+      }
+    },
+    "scope": "Draft benchmark labels; not an optimisation target."
+  },
+  "changedSlotCount": 13,
+  "changedSlots": [
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4050",
+      "key": "data-engineer-csc-002",
+      "marketBonusAfter": 5,
+      "marketBonusBefore": 0,
+      "marketPostings": 63,
+      "marketSkill": "Cloud computing",
+      "marketSkillPostings": 25,
+      "scoreAfter": 55,
+      "scoreBefore": 53,
+      "slot": "y4-s2-mpe2",
+      "source": "benchmark"
+    },
+    {
+      "career": "software-engineer",
+      "courseAfter": "SC4013",
+      "courseBefore": "SC4023",
+      "key": "software-engineer-csc-005",
+      "marketBonusAfter": 3,
+      "marketBonusBefore": 0,
+      "marketPostings": 213,
+      "marketSkill": "Secure coding",
+      "marketSkillPostings": 36,
+      "scoreAfter": 42,
+      "scoreBefore": 47,
+      "slot": "y4-s2-mpe2",
+      "source": "benchmark"
+    },
+    {
+      "career": "software-engineer",
+      "courseAfter": "SC4023",
+      "courseBefore": "SC4013",
+      "key": "software-engineer-csc-005",
+      "marketBonusAfter": 1,
+      "marketBonusBefore": 0,
+      "marketPostings": 213,
+      "marketSkill": "NoSQL",
+      "marketSkillPostings": 18,
+      "scoreAfter": 48,
+      "scoreBefore": 39,
+      "slot": "y4-s2-mpe3",
+      "source": "benchmark"
+    },
+    {
+      "career": "software-engineer",
+      "courseAfter": "SC4013",
+      "courseBefore": "SC4023",
+      "key": "software-engineer-csc-009",
+      "marketBonusAfter": 3,
+      "marketBonusBefore": 0,
+      "marketPostings": 213,
+      "marketSkill": "Secure coding",
+      "marketSkillPostings": 36,
+      "scoreAfter": 42,
+      "scoreBefore": 47,
+      "slot": "y4-s2-mpe2",
+      "source": "benchmark"
+    },
+    {
+      "career": "software-engineer",
+      "courseAfter": "SC4013",
+      "courseBefore": "SC4023",
+      "key": "software-engineer-csc-009#4",
+      "marketBonusAfter": 3,
+      "marketBonusBefore": 0,
+      "marketPostings": 213,
+      "marketSkill": "Secure coding",
+      "marketSkillPostings": 36,
+      "scoreAfter": 42,
+      "scoreBefore": 47,
+      "slot": "y4-s2-mpe2",
+      "source": "counterfactual"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4051",
+      "key": "data-engineer/BDE-only/Y2-end/aligned",
+      "marketBonusAfter": 5,
+      "marketBonusBefore": 0,
+      "marketPostings": 63,
+      "marketSkill": "Cloud computing",
+      "marketSkillPostings": 25,
+      "scoreAfter": 35,
+      "scoreBefore": 34,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4051",
+      "key": "data-engineer/BDE-only/Y2-end/conflicting",
+      "marketBonusAfter": 5,
+      "marketBonusBefore": 0,
+      "marketPostings": 63,
+      "marketSkill": "Cloud computing",
+      "marketSkillPostings": 25,
+      "scoreAfter": 35,
+      "scoreBefore": 34,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4051",
+      "key": "data-engineer/BDE-only/Y4-end/aligned",
+      "marketBonusAfter": 5,
+      "marketBonusBefore": 0,
+      "marketPostings": 63,
+      "marketSkill": "Cloud computing",
+      "marketSkillPostings": 25,
+      "scoreAfter": 35,
+      "scoreBefore": 34,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4051",
+      "key": "data-engineer/BDE-only/Y4-end/conflicting",
+      "marketBonusAfter": 5,
+      "marketBonusBefore": 0,
+      "marketPostings": 63,
+      "marketSkill": "Cloud computing",
+      "marketSkillPostings": 25,
+      "scoreAfter": 35,
+      "scoreBefore": 34,
+      "slot": "audit-slot-2",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4051",
+      "key": "data-engineer/SC4-BDE-BDE/Y2-end/aligned",
+      "marketBonusAfter": 5,
+      "marketBonusBefore": 0,
+      "marketPostings": 63,
+      "marketSkill": "Cloud computing",
+      "marketSkillPostings": 25,
+      "scoreAfter": 35,
+      "scoreBefore": 34,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4051",
+      "key": "data-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+      "marketBonusAfter": 5,
+      "marketBonusBefore": 0,
+      "marketPostings": 63,
+      "marketSkill": "Cloud computing",
+      "marketSkillPostings": 25,
+      "scoreAfter": 35,
+      "scoreBefore": 34,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4051",
+      "key": "data-engineer/SC4-BDE-BDE/Y4-end/aligned",
+      "marketBonusAfter": 5,
+      "marketBonusBefore": 0,
+      "marketPostings": 63,
+      "marketSkill": "Cloud computing",
+      "marketSkillPostings": 25,
+      "scoreAfter": 35,
+      "scoreBefore": 34,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    },
+    {
+      "career": "data-engineer",
+      "courseAfter": "SC4052",
+      "courseBefore": "SC4051",
+      "key": "data-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+      "marketBonusAfter": 5,
+      "marketBonusBefore": 0,
+      "marketPostings": 63,
+      "marketSkill": "Cloud computing",
+      "marketSkillPostings": 25,
+      "scoreAfter": 35,
+      "scoreBefore": 34,
+      "slot": "audit-slot-3",
+      "source": "grid"
+    }
+  ],
+  "factorCareers": [
+    "software-engineer",
+    "data-engineer"
+  ],
+  "invariants": [
+    {
+      "checked": 139,
+      "description": "Careers outside JOB_MARKET_FACTOR_CAREERS have the same courses, order and scores off and on.",
+      "name": "non-factor-careers-identical",
+      "offenders": [],
+      "passed": true
+    },
+    {
+      "checked": 413,
+      "description": "With the factor off, every marketBonus is 0.",
+      "name": "off-bonus-zero",
+      "offenders": [],
+      "passed": true
+    },
+    {
+      "checked": 2,
+      "description": "Interest picks have marketBonus 0 in both conditions.",
+      "name": "interest-bonus-zero",
+      "offenders": [],
+      "passed": true
+    },
+    {
+      "checked": 228,
+      "description": "The factor never adds or removes an open slot (count and reason).",
+      "name": "open-slots-unchanged",
+      "offenders": [],
+      "passed": true
+    },
+    {
+      "checked": 456,
+      "description": "No pick is completed/fixed, has a CE/CPE/CSC/CZ prefix, or breaks the response contract (slot fit, uniqueness, score consistency), using the scripts' supplementaryValidation.",
+      "name": "contract-and-exclusions",
+      "offenders": [],
+      "passed": true
+    },
+    {
+      "checked": 400,
+      "description": "For unchanged picks, finalScore on minus off equals marketBonus.",
+      "name": "score-difference-equals-bonus",
+      "offenders": [],
+      "passed": true
+    }
+  ],
+  "offVersusBaseline": {
+    "differingItems": [
+      "benchmark|ai-ml-engineer-csc-001",
+      "benchmark|data-engineer-csc-002",
+      "benchmark|software-engineer-csc-002",
+      "benchmark|software-engineer-csc-003",
+      "benchmark|software-engineer-csc-004",
+      "benchmark|software-engineer-csc-005",
+      "benchmark|software-engineer-csc-008",
+      "benchmark|software-engineer-csc-009",
+      "benchmark|software-engineer-csc-013",
+      "counterfactual|ai-ml-engineer-csc-001#6",
+      "counterfactual|ai-ml-engineer-csc-001#7",
+      "counterfactual|software-engineer-csc-007#1",
+      "counterfactual|software-engineer-csc-009#4",
+      "counterfactual|software-engineer-csc-009#5",
+      "grid|cloud-platform-engineer/BDE-only/Y2-end/conflicting",
+      "grid|cloud-platform-engineer/BDE-only/Y4-end/conflicting",
+      "grid|cloud-platform-engineer/SC3-and-SC4/Y2-end/conflicting",
+      "grid|cloud-platform-engineer/SC3-and-SC4/Y4-end/conflicting",
+      "grid|cloud-platform-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+      "grid|cloud-platform-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+      "grid|cloud-platform-engineer/SC4xxx-only/Y2-end/conflicting",
+      "grid|cloud-platform-engineer/SC4xxx-only/Y4-end/conflicting",
+      "grid|cybersecurity-engineer/SC4-BDE-BDE/Y2-end/aligned",
+      "grid|cybersecurity-engineer/SC4-BDE-BDE/Y2-end/none",
+      "grid|cybersecurity-engineer/SC4-BDE-BDE/Y4-end/aligned",
+      "grid|data-engineer/BDE-only/Y2-end/aligned",
+      "grid|data-engineer/BDE-only/Y2-end/conflicting",
+      "grid|data-engineer/BDE-only/Y4-end/aligned",
+      "grid|data-engineer/BDE-only/Y4-end/conflicting",
+      "grid|data-engineer/SC4-BDE-BDE/Y2-end/aligned",
+      "grid|data-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+      "grid|data-engineer/SC4-BDE-BDE/Y4-end/aligned",
+      "grid|data-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+      "grid|data-scientist/BDE-only/Y2-end/conflicting",
+      "grid|data-scientist/BDE-only/Y4-end/conflicting",
+      "grid|data-scientist/SC3-and-SC4/Y2-end/conflicting",
+      "grid|data-scientist/SC3-and-SC4/Y4-end/conflicting",
+      "grid|data-scientist/SC4-BDE-BDE/Y2-end/conflicting",
+      "grid|data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+      "grid|data-scientist/SC4-BDE-BDE/Y4-end/none",
+      "grid|data-scientist/SC4xxx-only/Y2-end/conflicting",
+      "grid|data-scientist/SC4xxx-only/Y4-end/conflicting",
+      "grid|software-engineer/BDE-only/Y2-end/conflicting",
+      "grid|software-engineer/BDE-only/Y4-end/conflicting",
+      "grid|software-engineer/SC3-and-SC4/Y2-end/conflicting",
+      "grid|software-engineer/SC3-and-SC4/Y4-end/conflicting",
+      "grid|software-engineer/SC4-BDE-BDE/Y2-end/aligned",
+      "grid|software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+      "grid|software-engineer/SC4-BDE-BDE/Y4-end/aligned",
+      "grid|software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+      "grid|software-engineer/SC4xxx-only/Y2-end/conflicting",
+      "grid|software-engineer/SC4xxx-only/Y4-end/conflicting"
+    ],
+    "differingSlots": 73,
+    "differingSlotsBySource": {
+      "benchmark": 13,
+      "counterfactual": 6,
+      "grid": 54,
+      "positioned": 0
+    },
+    "keyMismatches": {
+      "onlyInOff": [],
+      "onlyInOn": []
+    },
+    "note": "For information only. Later reviewed changes (for example the Cloud tag correction) explain differences; this is not a failure.",
+    "slots": [
+      {
+        "career": "ai-ml-engineer",
+        "courseAfter": "SC4002",
+        "courseBefore": "SC4061",
+        "key": "ai-ml-engineer-csc-001",
+        "slot": "y4-s1-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4052",
+        "key": "data-engineer-csc-002",
+        "slot": "y4-s1-mpe1",
+        "source": "benchmark"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4023",
+        "key": "data-engineer-csc-002",
+        "slot": "y4-s2-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4052",
+        "courseBefore": "SC4001",
+        "key": "software-engineer-csc-002",
+        "slot": "y4-s1-mpe3",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4052",
+        "key": "software-engineer-csc-002",
+        "slot": "y4-s2-mpe4",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4012",
+        "key": "software-engineer-csc-003",
+        "slot": "y4-s2-bde1",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4012",
+        "courseBefore": "SC4022",
+        "key": "software-engineer-csc-003",
+        "slot": "y4-s2-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4052",
+        "key": "software-engineer-csc-004",
+        "slot": "y4-s1-mpe3",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4013",
+        "key": "software-engineer-csc-005",
+        "slot": "y4-s2-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4013",
+        "courseBefore": "SC4051",
+        "key": "software-engineer-csc-005",
+        "slot": "y4-s2-mpe3",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4012",
+        "courseBefore": "SC4022",
+        "key": "software-engineer-csc-008",
+        "slot": "y4-s2-bde1",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4013",
+        "key": "software-engineer-csc-009",
+        "slot": "y4-s2-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4001",
+        "key": "software-engineer-csc-013",
+        "slot": "y4-s2-mpe2",
+        "source": "benchmark"
+      },
+      {
+        "career": "ai-ml-engineer",
+        "courseAfter": "SC4002",
+        "courseBefore": "SC4061",
+        "key": "ai-ml-engineer-csc-001#6",
+        "slot": "y4-s1-mpe2",
+        "source": "counterfactual"
+      },
+      {
+        "career": "ai-ml-engineer",
+        "courseAfter": "SC4002",
+        "courseBefore": "SC4061",
+        "key": "ai-ml-engineer-csc-001#7",
+        "slot": "y4-s1-mpe2",
+        "source": "counterfactual"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4052",
+        "key": "software-engineer-csc-007#1",
+        "slot": "y4-s1-mpe1",
+        "source": "counterfactual"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4020",
+        "courseBefore": "SC4023",
+        "key": "software-engineer-csc-007#1",
+        "slot": "y4-s2-mpe2",
+        "source": "counterfactual"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4013",
+        "key": "software-engineer-csc-009#4",
+        "slot": "y4-s2-mpe2",
+        "source": "counterfactual"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4010",
+        "courseBefore": "SC4022",
+        "key": "software-engineer-csc-009#5",
+        "slot": "y4-s2-mpe2",
+        "source": "counterfactual"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4052",
+        "key": "cloud-platform-engineer/BDE-only/Y2-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4063",
+        "key": "cloud-platform-engineer/BDE-only/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4052",
+        "key": "cloud-platform-engineer/BDE-only/Y4-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4063",
+        "key": "cloud-platform-engineer/BDE-only/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4052",
+        "key": "cloud-platform-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4052",
+        "key": "cloud-platform-engineer/SC3-and-SC4/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4052",
+        "key": "cloud-platform-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4063",
+        "key": "cloud-platform-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4052",
+        "courseBefore": "SC4051",
+        "key": "cloud-platform-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4052",
+        "key": "cloud-platform-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4063",
+        "key": "cloud-platform-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4052",
+        "courseBefore": "SC4051",
+        "key": "cloud-platform-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4052",
+        "key": "cloud-platform-engineer/SC4xxx-only/Y2-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "cloud-platform-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4052",
+        "key": "cloud-platform-engineer/SC4xxx-only/Y4-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "courseAfter": "SC4012",
+        "courseBefore": "SC4011",
+        "key": "cybersecurity-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "courseAfter": "SC3010",
+        "courseBefore": "SC4011",
+        "key": "cybersecurity-engineer/SC4-BDE-BDE/Y2-end/none",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "cybersecurity-engineer",
+        "courseAfter": "SC4012",
+        "courseBefore": "SC4011",
+        "key": "cybersecurity-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4052",
+        "key": "data-engineer/BDE-only/Y2-end/aligned",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4052",
+        "key": "data-engineer/BDE-only/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4052",
+        "key": "data-engineer/BDE-only/Y4-end/aligned",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4052",
+        "key": "data-engineer/BDE-only/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4052",
+        "key": "data-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4052",
+        "key": "data-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4052",
+        "key": "data-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "data-engineer",
+        "courseAfter": "SC4051",
+        "courseBefore": "SC4052",
+        "key": "data-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4000",
+        "courseBefore": "SC4052",
+        "key": "data-scientist/BDE-only/Y2-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4020",
+        "courseBefore": "SC4000",
+        "key": "data-scientist/BDE-only/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4020",
+        "courseBefore": "SC4052",
+        "key": "data-scientist/BDE-only/Y4-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4022",
+        "courseBefore": "SC4020",
+        "key": "data-scientist/BDE-only/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4000",
+        "courseBefore": "SC4052",
+        "key": "data-scientist/SC3-and-SC4/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4020",
+        "courseBefore": "SC4052",
+        "key": "data-scientist/SC3-and-SC4/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4000",
+        "courseBefore": "SC4052",
+        "key": "data-scientist/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4020",
+        "courseBefore": "SC4000",
+        "key": "data-scientist/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4022",
+        "courseBefore": "SC4020",
+        "key": "data-scientist/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4020",
+        "courseBefore": "SC4052",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4022",
+        "courseBefore": "SC4020",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC3021",
+        "courseBefore": "SC4022",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC3021",
+        "courseBefore": "SC4021",
+        "key": "data-scientist/SC4-BDE-BDE/Y4-end/none",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4000",
+        "courseBefore": "SC4052",
+        "key": "data-scientist/SC4xxx-only/Y2-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "data-scientist",
+        "courseAfter": "SC4020",
+        "courseBefore": "SC4052",
+        "key": "data-scientist/SC4xxx-only/Y4-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/BDE-only/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/BDE-only/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC3-and-SC4/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC3-and-SC4/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC3040",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/aligned",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4020",
+        "key": "software-engineer/SC4-BDE-BDE/Y2-end/conflicting",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC3040",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/aligned",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4022",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-2",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4020",
+        "key": "software-engineer/SC4-BDE-BDE/Y4-end/conflicting",
+        "slot": "audit-slot-3",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4xxx-only/Y2-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4052",
+        "key": "software-engineer/SC4xxx-only/Y4-end/conflicting",
+        "slot": "audit-slot-1",
+        "source": "grid"
+      }
+    ]
+  },
+  "otherCaptures": {
+    "counterfactualResultDifferences": [],
+    "off": {
+      "counterfactualChecks": 8,
+      "counterfactualFailed": 0,
+      "counterfactualInconclusive": 1,
+      "counterfactualPassed": 7,
+      "counterfactualSupplementaryViolations": 0,
+      "gridCells": 180,
+      "gridEmptySlots": 0,
+      "gridSupplementaryViolations": 0,
+      "gridWeakFitCells": 0,
+      "positionedScenarios": 9,
+      "positionedStatuses": {
+        "inconclusive": 1,
+        "pass": 8
+      }
+    },
+    "on": {
+      "counterfactualChecks": 8,
+      "counterfactualFailed": 0,
+      "counterfactualInconclusive": 1,
+      "counterfactualPassed": 7,
+      "counterfactualSupplementaryViolations": 0,
+      "gridCells": 180,
+      "gridEmptySlots": 0,
+      "gridSupplementaryViolations": 0,
+      "gridWeakFitCells": 0,
+      "positionedScenarios": 9,
+      "positionedStatuses": {
+        "inconclusive": 1,
+        "pass": 8
+      }
+    }
+  },
+  "perCareer": {
+    "ai-ml-engineer": {
+      "bonusDistribution": {
+        "0": 63,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "bySource": {
+        "benchmark": {
+          "changedSlots": 0,
+          "responses": 2,
+          "totalSlots": 3
+        },
+        "counterfactual": {
+          "changedSlots": 0,
+          "responses": 3,
+          "totalSlots": 6
+        },
+        "grid": {
+          "changedSlots": 0,
+          "responses": 30,
+          "totalSlots": 54
+        }
+      },
+      "changedSlots": 0,
+      "marketFactorStatusOff": {
+        "disabled": 35
+      },
+      "marketFactorStatusOn": {
+        "disabled": 35
+      },
+      "shareWithBonus": 0.0,
+      "slotsWithBonus": 0,
+      "totalSlots": 63
+    },
+    "cloud-platform-engineer": {
+      "bonusDistribution": {
+        "0": 61,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "bySource": {
+        "benchmark": {
+          "changedSlots": 0,
+          "responses": 3,
+          "totalSlots": 7
+        },
+        "grid": {
+          "changedSlots": 0,
+          "responses": 30,
+          "totalSlots": 54
+        }
+      },
+      "changedSlots": 0,
+      "marketFactorStatusOff": {
+        "disabled": 33
+      },
+      "marketFactorStatusOn": {
+        "disabled": 33
+      },
+      "shareWithBonus": 0.0,
+      "slotsWithBonus": 0,
+      "totalSlots": 61
+    },
+    "cybersecurity-engineer": {
+      "bonusDistribution": {
+        "0": 65,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "bySource": {
+        "benchmark": {
+          "changedSlots": 0,
+          "responses": 2,
+          "totalSlots": 4
+        },
+        "counterfactual": {
+          "changedSlots": 0,
+          "responses": 3,
+          "totalSlots": 6
+        },
+        "grid": {
+          "changedSlots": 0,
+          "responses": 30,
+          "totalSlots": 54
+        },
+        "positioned": {
+          "changedSlots": 0,
+          "responses": 1,
+          "totalSlots": 1
+        }
+      },
+      "changedSlots": 0,
+      "marketFactorStatusOff": {
+        "disabled": 36
+      },
+      "marketFactorStatusOn": {
+        "disabled": 36
+      },
+      "shareWithBonus": 0.0,
+      "slotsWithBonus": 0,
+      "totalSlots": 65
+    },
+    "data-engineer": {
+      "bonusDistribution": {
+        "0": 0,
+        "1": 4,
+        "2": 0,
+        "3": 25,
+        "4": 0,
+        "5": 29
+      },
+      "bySource": {
+        "benchmark": {
+          "changedSlots": 1,
+          "responses": 2,
+          "totalSlots": 4
+        },
+        "grid": {
+          "changedSlots": 8,
+          "responses": 30,
+          "totalSlots": 54
+        }
+      },
+      "changedSlots": 9,
+      "marketFactorStatusOff": {
+        "disabled": 32
+      },
+      "marketFactorStatusOn": {
+        "applied": 32
+      },
+      "shareWithBonus": 1.0,
+      "slotsWithBonus": 58,
+      "totalSlots": 58
+    },
+    "data-scientist": {
+      "bonusDistribution": {
+        "0": 64,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "bySource": {
+        "benchmark": {
+          "changedSlots": 0,
+          "responses": 2,
+          "totalSlots": 4
+        },
+        "counterfactual": {
+          "changedSlots": 0,
+          "responses": 3,
+          "totalSlots": 6
+        },
+        "grid": {
+          "changedSlots": 0,
+          "responses": 30,
+          "totalSlots": 54
+        }
+      },
+      "changedSlots": 0,
+      "marketFactorStatusOff": {
+        "disabled": 35
+      },
+      "marketFactorStatusOn": {
+        "disabled": 35
+      },
+      "shareWithBonus": 0.0,
+      "slotsWithBonus": 0,
+      "totalSlots": 64
+    },
+    "software-engineer": {
+      "bonusDistribution": {
+        "0": 1,
+        "1": 40,
+        "2": 27,
+        "3": 11,
+        "4": 23,
+        "5": 0
+      },
+      "bySource": {
+        "benchmark": {
+          "changedSlots": 3,
+          "responses": 13,
+          "totalSlots": 31
+        },
+        "counterfactual": {
+          "changedSlots": 1,
+          "responses": 6,
+          "totalSlots": 12
+        },
+        "grid": {
+          "changedSlots": 0,
+          "responses": 30,
+          "totalSlots": 54
+        },
+        "positioned": {
+          "changedSlots": 0,
+          "responses": 8,
+          "totalSlots": 5
+        }
+      },
+      "changedSlots": 4,
+      "marketFactorStatusOff": {
+        "disabled": 57
+      },
+      "marketFactorStatusOn": {
+        "applied": 57
+      },
+      "shareWithBonus": 0.9902,
+      "slotsWithBonus": 101,
+      "totalSlots": 102
+    }
+  },
+  "responses": {
+    "compared": 228,
+    "keyMismatches": {
+      "onlyInOff": [],
+      "onlyInOn": []
+    },
+    "off": 228,
+    "on": 228
+  }
+}
