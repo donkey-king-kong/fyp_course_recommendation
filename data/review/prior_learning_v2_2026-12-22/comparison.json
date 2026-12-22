@@ -1,0 +1,1090 @@
+{
+  "market-off": {
+    "adjustedPickDrivers": [
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4023",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4051",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      }
+    ],
+    "allInvariantsPass": true,
+    "benchmarkMetrics": {
+      "casesWithDifferentRankOrMetrics": [],
+      "metrics": {
+        "averageConstraintValidity": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "averageExplanationCoverage": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "averageExplanationFidelity": {
+          "difference": 0.0,
+          "off": 0.4782608695652174,
+          "on": 0.4782608695652174
+        },
+        "averageNdcgAtK": {
+          "difference": 0.0,
+          "off": 0.5139699782160941,
+          "on": 0.5139699782160941
+        },
+        "averageNdcgAtReturned": {
+          "difference": 0.0,
+          "off": 0.7190116322415131,
+          "on": 0.7190116322415131
+        },
+        "averagePrecisionAtK": {
+          "difference": 0.0,
+          "off": 0.3166666666666667,
+          "on": 0.3166666666666667
+        },
+        "averagePrecisionAtReturned": {
+          "difference": 0.0,
+          "off": 0.7465277777777778,
+          "on": 0.7465277777777778
+        },
+        "averageSkillAreaDiversityAtK": {
+          "difference": 0.0,
+          "off": 1.5416666666666667,
+          "on": 1.5416666666666667
+        },
+        "averageSlotFillRate": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "caseCount": {
+          "difference": 0,
+          "off": 24,
+          "on": 24
+        },
+        "caseCoverage": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "k": {
+          "difference": 0,
+          "off": 5,
+          "on": 5
+        },
+        "oldCodeExposure": {
+          "difference": 0,
+          "off": 0,
+          "on": 0
+        },
+        "supplementaryViolationCount": {
+          "difference": 0,
+          "off": 0,
+          "on": 0
+        },
+        "totalPredictionsEvaluated": {
+          "difference": 0,
+          "off": 53,
+          "on": 53
+        }
+      },
+      "scope": "Draft benchmark labels; not an optimisation target."
+    },
+    "changedSlotCount": 1,
+    "changedSlots": [
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4050",
+        "key": "software-engineer-csc-001#10",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC4023",
+          "why": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4050",
+          "why": null
+        },
+        "scoreAfter": 53,
+        "scoreBefore": 58,
+        "slot": "y4-s2-mpe2",
+        "source": "counterfactual"
+      }
+    ],
+    "invariants": [
+      {
+        "checked": 139,
+        "description": "Careers outside the pilot have the same courses, order and scores off and on.",
+        "name": "non-pilot-careers-identical",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 413,
+        "description": "With the factor off, every priorLearningAdjustment is 0.",
+        "name": "off-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 2,
+        "description": "Interest picks have priorLearningAdjustment 0.",
+        "name": "interest-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 228,
+        "description": "The factor never adds or removes an open slot (count and reason).",
+        "name": "open-slots-unchanged",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 456,
+        "description": "No pick is completed/fixed, has a CE/CPE/CSC/CZ prefix, or breaks the response contract (slot fit, uniqueness, score consistency), using the scripts' supplementaryValidation.",
+        "name": "contract-and-exclusions",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 412,
+        "description": "For unchanged picks, finalScore on minus off equals priorLearningAdjustment.",
+        "name": "score-difference-equals-adjustment",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 826,
+        "description": "Every adjustment lies in [-3, +4].",
+        "name": "adjustment-in-range",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 1602,
+        "description": "No course with an advanced role skill is penalised for any captured pilot request.",
+        "name": "advanced-never-penalised",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 3560,
+        "description": "No adjustment names a completed course that is a reviewed prerequisite of the candidate, or its old/new pair.",
+        "name": "evidence-not-own-prerequisite",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 3560,
+        "description": "No adjustment rests on a broad skill.",
+        "name": "broad-skill-never-used",
+        "offenders": [],
+        "passed": true
+      }
+    ],
+    "otherCaptures": {
+      "counterfactualResultDifferences": [],
+      "priorOff": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      },
+      "priorOn": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      }
+    },
+    "perCareer": {
+      "ai-ml-engineer": {
+        "adjustmentDistribution": {
+          "0": 63
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 35
+        },
+        "responses": 35,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 63
+      },
+      "cloud-platform-engineer": {
+        "adjustmentDistribution": {
+          "0": 61
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 33
+        },
+        "responses": 33,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 61
+      },
+      "cybersecurity-engineer": {
+        "adjustmentDistribution": {
+          "0": 65
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 36
+        },
+        "responses": 36,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 65
+      },
+      "data-engineer": {
+        "adjustmentDistribution": {
+          "0": 58
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "enabled": 32
+        },
+        "responses": 32,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 58
+      },
+      "data-scientist": {
+        "adjustmentDistribution": {
+          "0": 64
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 35
+        },
+        "responses": 35,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 64
+      },
+      "software-engineer": {
+        "adjustmentDistribution": {
+          "0": 100,
+          "2": 2
+        },
+        "changedSlots": 1,
+        "changedSlotsBySource": {
+          "counterfactual": 1
+        },
+        "factorStatusOn": {
+          "enabled": 57
+        },
+        "responses": 57,
+        "responsesWithDifferentCourseSet": 1,
+        "totalSlots": 102
+      }
+    },
+    "responses": {
+      "keyMismatches": {
+        "onlyInOff": [],
+        "onlyInOn": []
+      },
+      "priorOff": 228,
+      "priorOn": 228
+    }
+  },
+  "market-on": {
+    "adjustedPickDrivers": [
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4023",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4051",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      }
+    ],
+    "allInvariantsPass": true,
+    "benchmarkMetrics": {
+      "casesWithDifferentRankOrMetrics": [],
+      "metrics": {
+        "averageConstraintValidity": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "averageExplanationCoverage": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "averageExplanationFidelity": {
+          "difference": 0.0,
+          "off": 0.4782608695652174,
+          "on": 0.4782608695652174
+        },
+        "averageNdcgAtK": {
+          "difference": 0.0,
+          "off": 0.5139699782160941,
+          "on": 0.5139699782160941
+        },
+        "averageNdcgAtReturned": {
+          "difference": 0.0,
+          "off": 0.7190116322415131,
+          "on": 0.7190116322415131
+        },
+        "averagePrecisionAtK": {
+          "difference": 0.0,
+          "off": 0.3166666666666667,
+          "on": 0.3166666666666667
+        },
+        "averagePrecisionAtReturned": {
+          "difference": 0.0,
+          "off": 0.7465277777777778,
+          "on": 0.7465277777777778
+        },
+        "averageSkillAreaDiversityAtK": {
+          "difference": 0.0,
+          "off": 1.5833333333333333,
+          "on": 1.5833333333333333
+        },
+        "averageSlotFillRate": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "caseCount": {
+          "difference": 0,
+          "off": 24,
+          "on": 24
+        },
+        "caseCoverage": {
+          "difference": 0.0,
+          "off": 1.0,
+          "on": 1.0
+        },
+        "k": {
+          "difference": 0,
+          "off": 5,
+          "on": 5
+        },
+        "oldCodeExposure": {
+          "difference": 0,
+          "off": 0,
+          "on": 0
+        },
+        "supplementaryViolationCount": {
+          "difference": 0,
+          "off": 0,
+          "on": 0
+        },
+        "totalPredictionsEvaluated": {
+          "difference": 0,
+          "off": 53,
+          "on": 53
+        }
+      },
+      "scope": "Draft benchmark labels; not an optimisation target."
+    },
+    "changedSlotCount": 1,
+    "changedSlots": [
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4050",
+        "key": "software-engineer-csc-001#10",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC4023",
+          "why": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4050",
+          "why": null
+        },
+        "scoreAfter": 54,
+        "scoreBefore": 59,
+        "slot": "y4-s2-mpe2",
+        "source": "counterfactual"
+      }
+    ],
+    "invariants": [
+      {
+        "checked": 139,
+        "description": "Careers outside the pilot have the same courses, order and scores off and on.",
+        "name": "non-pilot-careers-identical",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 413,
+        "description": "With the factor off, every priorLearningAdjustment is 0.",
+        "name": "off-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 2,
+        "description": "Interest picks have priorLearningAdjustment 0.",
+        "name": "interest-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 228,
+        "description": "The factor never adds or removes an open slot (count and reason).",
+        "name": "open-slots-unchanged",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 456,
+        "description": "No pick is completed/fixed, has a CE/CPE/CSC/CZ prefix, or breaks the response contract (slot fit, uniqueness, score consistency), using the scripts' supplementaryValidation.",
+        "name": "contract-and-exclusions",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 412,
+        "description": "For unchanged picks, finalScore on minus off equals priorLearningAdjustment.",
+        "name": "score-difference-equals-adjustment",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 826,
+        "description": "Every adjustment lies in [-3, +4].",
+        "name": "adjustment-in-range",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 1602,
+        "description": "No course with an advanced role skill is penalised for any captured pilot request.",
+        "name": "advanced-never-penalised",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 3560,
+        "description": "No adjustment names a completed course that is a reviewed prerequisite of the candidate, or its old/new pair.",
+        "name": "evidence-not-own-prerequisite",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 3560,
+        "description": "No adjustment rests on a broad skill.",
+        "name": "broad-skill-never-used",
+        "offenders": [],
+        "passed": true
+      }
+    ],
+    "otherCaptures": {
+      "counterfactualResultDifferences": [],
+      "priorOff": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      },
+      "priorOn": {
+        "counterfactualChecks": 8,
+        "counterfactualFailed": 0,
+        "counterfactualInconclusive": 1,
+        "counterfactualPassed": 7,
+        "counterfactualSupplementaryViolations": 0,
+        "gridCells": 180,
+        "gridEmptySlots": 0,
+        "gridSupplementaryViolations": 0,
+        "gridWeakFitCells": 0,
+        "positionedScenarios": 9,
+        "positionedStatuses": {
+          "inconclusive": 1,
+          "pass": 8
+        }
+      }
+    },
+    "perCareer": {
+      "ai-ml-engineer": {
+        "adjustmentDistribution": {
+          "0": 63
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 35
+        },
+        "responses": 35,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 63
+      },
+      "cloud-platform-engineer": {
+        "adjustmentDistribution": {
+          "0": 61
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 33
+        },
+        "responses": 33,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 61
+      },
+      "cybersecurity-engineer": {
+        "adjustmentDistribution": {
+          "0": 65
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 36
+        },
+        "responses": 36,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 65
+      },
+      "data-engineer": {
+        "adjustmentDistribution": {
+          "0": 58
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "enabled": 32
+        },
+        "responses": 32,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 58
+      },
+      "data-scientist": {
+        "adjustmentDistribution": {
+          "0": 64
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "disabled": 35
+        },
+        "responses": 35,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 64
+      },
+      "software-engineer": {
+        "adjustmentDistribution": {
+          "0": 100,
+          "2": 2
+        },
+        "changedSlots": 1,
+        "changedSlotsBySource": {
+          "counterfactual": 1
+        },
+        "factorStatusOn": {
+          "enabled": 57
+        },
+        "responses": 57,
+        "responsesWithDifferentCourseSet": 1,
+        "totalSlots": 102
+      }
+    },
+    "responses": {
+      "keyMismatches": {
+        "onlyInOff": [],
+        "onlyInOn": []
+      },
+      "priorOff": 228,
+      "priorOn": 228
+    }
+  },
+  "pilotCareers": [
+    "software-engineer",
+    "data-engineer"
+  ],
+  "probes-market-off": {
+    "adjustedPickDrivers": [
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4023",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4023",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4053.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4051",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4010",
+        "fact": "Goes deeper into encryption and PKI, which you likely met at an introductory level in SC4063.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4051",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4053.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4017",
+        "fact": "Goes deeper into encryption and PKI, which you likely met at an introductory level in SC4063.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4023",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4053.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4063",
+        "fact": "Goes deeper into networking, which you likely met at an introductory level in SC4031.",
+        "picks": 1
+      }
+    ],
+    "allInvariantsPass": true,
+    "changedSlotCount": 5,
+    "changedSlots": [
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4017",
+        "courseBefore": "SC4015",
+        "key": "elective-swe-5",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC4017",
+          "why": "Goes deeper into encryption and PKI, which you likely met at an introductory level in SC4063."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4015",
+          "why": null
+        },
+        "scoreAfter": 40,
+        "scoreBefore": 38,
+        "slot": "y4-s2-bde1",
+        "source": "probe"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4013",
+        "courseBefore": "SC4063",
+        "key": "elective-swe-7",
+        "priorAfter": {
+          "adjustment": 0,
+          "course": "SC4013",
+          "why": null
+        },
+        "priorBefore": {
+          "adjustment": 2,
+          "course": "SC4063",
+          "why": "Goes deeper into networking, which you likely met at an introductory level in SC4031."
+        },
+        "scoreAfter": 39,
+        "scoreBefore": 28,
+        "slot": "y4s1-bde-5",
+        "source": "probe"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4063",
+        "courseBefore": "SC4050",
+        "key": "elective-swe-7",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC4063",
+          "why": "Goes deeper into networking, which you likely met at an introductory level in SC4031."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4050",
+          "why": null
+        },
+        "scoreAfter": 30,
+        "scoreBefore": 37,
+        "slot": "y4s2-bde-6",
+        "source": "probe"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4050",
+        "courseBefore": "SC4017",
+        "key": "elective-swe-7",
+        "priorAfter": {
+          "adjustment": 0,
+          "course": "SC4050",
+          "why": null
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4017",
+          "why": null
+        },
+        "scoreAfter": 37,
+        "scoreBefore": 25,
+        "slot": "y4s2-bde-7",
+        "source": "probe"
+      },
+      {
+        "career": "software-engineer",
+        "courseAfter": "SC4023",
+        "courseBefore": "SC4013",
+        "key": "elective-swe-7",
+        "priorAfter": {
+          "adjustment": 2,
+          "course": "SC4023",
+          "why": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4053."
+        },
+        "priorBefore": {
+          "adjustment": 0,
+          "course": "SC4013",
+          "why": null
+        },
+        "scoreAfter": 49,
+        "scoreBefore": 39,
+        "slot": "y4s2-sc4xxx-4",
+        "source": "probe"
+      }
+    ],
+    "invariants": [
+      {
+        "checked": 0,
+        "description": "Careers outside the pilot have the same courses, order and scores off and on.",
+        "name": "non-pilot-careers-identical",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 91,
+        "description": "With the factor off, every priorLearningAdjustment is 0.",
+        "name": "off-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 0,
+        "description": "Interest picks have priorLearningAdjustment 0.",
+        "name": "interest-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 26,
+        "description": "The factor never adds or removes an open slot (count and reason).",
+        "name": "open-slots-unchanged",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 52,
+        "description": "No pick is completed/fixed, has a CE/CPE/CSC/CZ prefix, or breaks the response contract (slot fit, uniqueness, score consistency), using the scripts' supplementaryValidation.",
+        "name": "contract-and-exclusions",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 86,
+        "description": "For unchanged picks, finalScore on minus off equals priorLearningAdjustment.",
+        "name": "score-difference-equals-adjustment",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 182,
+        "description": "Every adjustment lies in [-3, +4].",
+        "name": "adjustment-in-range",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 468,
+        "description": "No course with an advanced role skill is penalised for any captured pilot request.",
+        "name": "advanced-never-penalised",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 1040,
+        "description": "No adjustment names a completed course that is a reviewed prerequisite of the candidate, or its old/new pair.",
+        "name": "evidence-not-own-prerequisite",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 1040,
+        "description": "No adjustment rests on a broad skill.",
+        "name": "broad-skill-never-used",
+        "offenders": [],
+        "passed": true
+      }
+    ],
+    "perCareer": {
+      "data-engineer": {
+        "adjustmentDistribution": {
+          "0": 27,
+          "2": 5
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "enabled": 13
+        },
+        "responses": 13,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 32
+      },
+      "software-engineer": {
+        "adjustmentDistribution": {
+          "0": 52,
+          "2": 7
+        },
+        "changedSlots": 5,
+        "changedSlotsBySource": {
+          "probe": 5
+        },
+        "factorStatusOn": {
+          "enabled": 13
+        },
+        "responses": 13,
+        "responsesWithDifferentCourseSet": 2,
+        "totalSlots": 59
+      }
+    },
+    "responses": {
+      "keyMismatches": {
+        "onlyInOff": [],
+        "onlyInOn": []
+      },
+      "priorOff": 26,
+      "priorOn": 26
+    }
+  },
+  "probes-market-on": {
+    "adjustedPickDrivers": [
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4023",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4023",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4053.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "data-engineer",
+        "course": "SC4051",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4052.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4010",
+        "fact": "Goes deeper into encryption and PKI, which you likely met at an introductory level in SC4063.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4051",
+        "fact": "Goes deeper into distributed systems, which you likely met at an introductory level in SC4053.",
+        "picks": 2
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4017",
+        "fact": "Goes deeper into encryption and PKI, which you likely met at an introductory level in SC4063.",
+        "picks": 1
+      },
+      {
+        "adjustment": 2,
+        "career": "software-engineer",
+        "course": "SC4063",
+        "fact": "Goes deeper into networking, which you likely met at an introductory level in SC4031.",
+        "picks": 1
+      }
+    ],
+    "allInvariantsPass": true,
+    "changedSlotCount": 0,
+    "changedSlots": [],
+    "invariants": [
+      {
+        "checked": 0,
+        "description": "Careers outside the pilot have the same courses, order and scores off and on.",
+        "name": "non-pilot-careers-identical",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 91,
+        "description": "With the factor off, every priorLearningAdjustment is 0.",
+        "name": "off-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 0,
+        "description": "Interest picks have priorLearningAdjustment 0.",
+        "name": "interest-adjustment-zero",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 26,
+        "description": "The factor never adds or removes an open slot (count and reason).",
+        "name": "open-slots-unchanged",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 52,
+        "description": "No pick is completed/fixed, has a CE/CPE/CSC/CZ prefix, or breaks the response contract (slot fit, uniqueness, score consistency), using the scripts' supplementaryValidation.",
+        "name": "contract-and-exclusions",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 91,
+        "description": "For unchanged picks, finalScore on minus off equals priorLearningAdjustment.",
+        "name": "score-difference-equals-adjustment",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 182,
+        "description": "Every adjustment lies in [-3, +4].",
+        "name": "adjustment-in-range",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 468,
+        "description": "No course with an advanced role skill is penalised for any captured pilot request.",
+        "name": "advanced-never-penalised",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 1040,
+        "description": "No adjustment names a completed course that is a reviewed prerequisite of the candidate, or its old/new pair.",
+        "name": "evidence-not-own-prerequisite",
+        "offenders": [],
+        "passed": true
+      },
+      {
+        "checked": 1040,
+        "description": "No adjustment rests on a broad skill.",
+        "name": "broad-skill-never-used",
+        "offenders": [],
+        "passed": true
+      }
+    ],
+    "perCareer": {
+      "data-engineer": {
+        "adjustmentDistribution": {
+          "0": 27,
+          "2": 5
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "enabled": 13
+        },
+        "responses": 13,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 32
+      },
+      "software-engineer": {
+        "adjustmentDistribution": {
+          "0": 53,
+          "2": 6
+        },
+        "changedSlots": 0,
+        "changedSlotsBySource": {},
+        "factorStatusOn": {
+          "enabled": 13
+        },
+        "responses": 13,
+        "responsesWithDifferentCourseSet": 0,
+        "totalSlots": 59
+      }
+    },
+    "responses": {
+      "keyMismatches": {
+        "onlyInOff": [],
+        "onlyInOn": []
+      },
+      "priorOff": 26,
+      "priorOn": 26
+    }
+  }
+}

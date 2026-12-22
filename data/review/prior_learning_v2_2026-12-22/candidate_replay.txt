@@ -1,0 +1,66 @@
+In-process, read-only replay of the version 2 rule over every gate-passing candidate. The script is a throwaway and is not in the repository.
+== market off, original requests: 99 requests, replay mismatches 0
+ gate-passing candidate results by adjustment {-3: 6, 0: 1133, 2: 6}
+ requests with a penalised candidate 6
+  by course {'bonus SC4023': 3, 'bonus SC4051': 3, 'penalty SC4053': 6}
+  by skill {'bonus Distributed systems': 6, 'penalty Distributed systems': 6}
+  by completed course {'bonus SC4052': 6, 'penalty SC4023': 1, 'penalty SC4051': 2, 'penalty SC4052': 3}
+ penalty set to 0 changes picks in []
+== market off, new students: 16 requests, replay mismatches 0
+ gate-passing candidate results by adjustment {-3: 9, 0: 175, 2: 22}
+ requests with a penalised candidate 6
+  by course {'bonus SC3030': 2, 'bonus SC4010': 2, 'bonus SC4017': 2, 'bonus SC4023': 7, 'bonus SC4051': 7, 'bonus SC4063': 2, 'penalty SC4030': 3, 'penalty SC4031': 3, 'penalty SC4053': 3}
+  by skill {'bonus Distributed systems': 14, 'bonus Encryption and PKI': 4, 'bonus Networking': 4, 'penalty Distributed systems': 3, 'penalty Networking': 6}
+  by completed course {'bonus SC4030': 2, 'bonus SC4031': 2, 'bonus SC4052': 6, 'bonus SC4053': 8, 'bonus SC4063': 4, 'penalty SC4030': 1, 'penalty SC4031': 1, 'penalty SC4052': 3, 'penalty SC4063': 4}
+ per student (course: adjustment, over gate-passing candidates)
+   elective-swe-1 {'SC4023': 2, 'SC4051': 2, 'SC4053': -3}
+   elective-swe-2 {'SC4023': 2, 'SC4051': 2}
+   elective-swe-3 {'SC4010': 2, 'SC4017': 2, 'SC4030': -3, 'SC4031': -3}
+   elective-swe-4 {'SC3030': 2, 'SC4031': -3, 'SC4063': 2}
+   elective-swe-5 {'SC4010': 2, 'SC4017': 2, 'SC4023': 2, 'SC4030': -3, 'SC4031': -3, 'SC4051': 2, 'SC4053': -3}
+   elective-swe-6 no adjustment
+   elective-swe-7 {'SC3030': 2, 'SC4023': 2, 'SC4030': -3, 'SC4051': 2, 'SC4063': 2}
+   elective-swe-8 no adjustment
+   elective-de-1 {'SC4023': 2, 'SC4051': 2}
+   elective-de-2 no adjustment
+   elective-de-3 no adjustment
+   elective-de-4 no adjustment
+   elective-de-5 {'SC4023': 2, 'SC4051': 2, 'SC4053': -3}
+   elective-de-6 no adjustment
+   elective-de-7 {'SC4023': 2, 'SC4051': 2}
+   elective-de-8 no adjustment
+ penalty set to 0 changes picks in []
+== market on, original requests: 99 requests, replay mismatches 0
+ gate-passing candidate results by adjustment {-3: 6, 0: 1133, 2: 6}
+ requests with a penalised candidate 6
+  by course {'bonus SC4023': 3, 'bonus SC4051': 3, 'penalty SC4053': 6}
+  by skill {'bonus Distributed systems': 6, 'penalty Distributed systems': 6}
+  by completed course {'bonus SC4052': 6, 'penalty SC4023': 1, 'penalty SC4051': 2, 'penalty SC4052': 3}
+ penalty set to 0 changes picks in []
+== market on, new students: 16 requests, replay mismatches 0
+ gate-passing candidate results by adjustment {-3: 9, 0: 175, 2: 22}
+ requests with a penalised candidate 6
+  by course {'bonus SC3030': 2, 'bonus SC4010': 2, 'bonus SC4017': 2, 'bonus SC4023': 7, 'bonus SC4051': 7, 'bonus SC4063': 2, 'penalty SC4030': 3, 'penalty SC4031': 3, 'penalty SC4053': 3}
+  by skill {'bonus Distributed systems': 14, 'bonus Encryption and PKI': 4, 'bonus Networking': 4, 'penalty Distributed systems': 3, 'penalty Networking': 6}
+  by completed course {'bonus SC4030': 2, 'bonus SC4031': 2, 'bonus SC4052': 6, 'bonus SC4053': 8, 'bonus SC4063': 4, 'penalty SC4030': 1, 'penalty SC4031': 1, 'penalty SC4052': 3, 'penalty SC4063': 4}
+ per student (course: adjustment, over gate-passing candidates)
+   elective-swe-1 {'SC4023': 2, 'SC4051': 2, 'SC4053': -3}
+   elective-swe-2 {'SC4023': 2, 'SC4051': 2}
+   elective-swe-3 {'SC4010': 2, 'SC4017': 2, 'SC4030': -3, 'SC4031': -3}
+   elective-swe-4 {'SC3030': 2, 'SC4031': -3, 'SC4063': 2}
+   elective-swe-5 {'SC4010': 2, 'SC4017': 2, 'SC4023': 2, 'SC4030': -3, 'SC4031': -3, 'SC4051': 2, 'SC4053': -3}
+   elective-swe-6 no adjustment
+   elective-swe-7 {'SC3030': 2, 'SC4023': 2, 'SC4030': -3, 'SC4051': 2, 'SC4063': 2}
+   elective-swe-8 no adjustment
+   elective-de-1 {'SC4023': 2, 'SC4051': 2}
+   elective-de-2 no adjustment
+   elective-de-3 no adjustment
+   elective-de-4 no adjustment
+   elective-de-5 {'SC4023': 2, 'SC4051': 2, 'SC4053': -3}
+   elective-de-6 no adjustment
+   elective-de-7 {'SC4023': 2, 'SC4051': 2}
+   elective-de-8 no adjustment
+ penalty set to 0 changes picks in []
+counterfactual key [('counterfactual', 'software-engineer-csc-001#10')]
+ prior false [('SC4051', 69, 57, ['backend-engineering', 'distributed-systems', 'algorithms']), ('SC4050', 59, 51, ['parallel-computing', 'programming', 'algorithms', 'networks', 'cloud-computing']), ('SC4023', 52, 50, ['database', 'distributed-systems', 'data-science'])]
+ prior true [('SC4051', 71, 59, ['backend-engineering', 'distributed-systems', 'algorithms']), ('SC4050', 59, 51, ['parallel-computing', 'programming', 'algorithms', 'networks', 'cloud-computing']), ('SC4023', 54, 52, ['database', 'distributed-systems', 'data-science'])]

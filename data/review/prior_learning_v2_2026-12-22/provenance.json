@@ -1,0 +1,18 @@
+{
+  "branch": "prior-learning-ranking",
+  "ruleCommit": "0529421",
+  "conditions": "captured at c4a7731 (rule 0529421 plus the test-student requests); tree clean apart from the untracked captures and handoff notes; the comparison script's two new invariants were committed afterwards",
+  "testStudentsCommit": "c4a7731, made before any capture",
+  "backend": "Four backends started by this work without --reload, one per condition and run at the same time, each stopped by its process id. The owner's server on port 8000 was not touched.",
+  "ports": {"market-off_prior-off": 8001, "market-off_prior-on": 8002, "market-on_prior-off": 8003, "market-on_prior-on": 8004},
+  "environment": {
+    "market-off_prior-off": {"JOB_MARKET_FACTOR_ENABLED": "false", "PRIOR_LEARNING_FACTOR_ENABLED": "false"},
+    "market-off_prior-on": {"JOB_MARKET_FACTOR_ENABLED": "false", "PRIOR_LEARNING_FACTOR_ENABLED": "true"},
+    "market-on_prior-off": {"JOB_MARKET_FACTOR_ENABLED": "true", "PRIOR_LEARNING_FACTOR_ENABLED": "false"},
+    "market-on_prior-on": {"JOB_MARKET_FACTOR_ENABLED": "true", "PRIOR_LEARNING_FACTOR_ENABLED": "true"}
+  },
+  "exitCodes": "all five captures, the evaluator and the probe capture exited 0 in every condition; comparison script exited 0",
+  "tagDriftCheck": {"databaseRows": 4318, "modulesJsonCourses": 4317, "rowsWithDifferentRecommendationTags": [], "databaseOnlyRows": ["SC3271 (no tags)"]},
+  "constants": {"PRIOR_LEARNING_FACTOR_CAREERS": ["software-engineer", "data-engineer"], "PROGRESSION_BONUS_PER_SKILL": 2, "PROGRESSION_BONUS_CAP": 4, "OVERLAP_PENALTY": 3, "PRIOR_LEARNING_BROAD_SKILLS": ["performance"]},
+  "candidateReplay": "candidate_replay.txt: in-process, read-only replay that records every gate-passing candidate and reruns with OVERLAP_PENALTY set to 0. The replay script is a throwaway and is not in the repository."
+}
